@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-29T01:13:25.746Z",
+ "updated": "2026-11-29T12:19:27.853Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -661,6 +661,10 @@
     "t": "Revolution (feat. Faustix & Imanos and Kai)"
    }
   },
+  "dirty yachtin scoundrels": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "diva bleach": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/46/04/29/46042989-9dcf-46fa-450b-d6db18ca3fbe/790566200708_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -737,6 +741,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/38/af/bb38aff5-aabc-ec7b-34d3-39e3b48cd340/mzaf_11782023671526728125.plus.aac.p.m4a",
     "t": "NO KINGS"
+   }
+  },
+  "earthsurfaceopen": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/d5/8f/f7d58f78-2b5c-2aa1-2899-f9ff76c73d3f/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1558545403,
+   "link": "https://music.apple.com/us/artist/earthsurfaceopen/1558545403",
+   "checked": "2026-11-29",
+   "last": "2026-12-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/17/dc/5517dc14-f785-ca59-bc9c-0aafa5e1659b/mzaf_6651601624443905128.plus.aac.p.m4a",
+    "t": "Babylon's Chambers"
    }
   },
   "echoes in ashes": {
@@ -825,6 +841,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/80/16/cd801645-b531-9db9-e7ce-0845aeba8d4e/mzaf_3873136040065945192.plus.aac.p.m4a",
     "t": "Jack & Jill Daniel's"
+   }
+  },
+  "emma ruth rundle": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/28/91/4e289136-bbc1-97db-c15a-5829d6c0c1e7/843563128633.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 360994442,
+   "link": "https://music.apple.com/us/artist/emma-ruth-rundle/360994442",
+   "checked": "2026-11-29",
+   "last": "2026-11-29",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/d1/cb/80d1cb37-8cef-6566-c440-165c962625d9/mzaf_5382426020527654644.plus.aac.p.m4a",
+    "t": "Marked for Death"
    }
   },
   "emo nite": {
@@ -1189,6 +1217,10 @@
     "t": "Caffeine"
    }
   },
+  "jacob eary quartet plays the music of ornette coleman": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "jake shimabukuro": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/f0/10/mzi.thgsexoz.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1210,6 +1242,11 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/3e/4d/fc3e4dc4-4883-2740-5943-97172543b4a1/mzaf_3392638748706986804.plus.aac.p.m4a",
     "t": "California Rain"
    }
+  },
+  "jaripeo night presents": {
+   "none": true,
+   "checked": "2026-11-29",
+   "skip": "event"
   },
   "jerusafunk": {
    "none": true,
@@ -1321,6 +1358,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/93/dd/ac93ddcd-e212-b0a1-24bd-d770394ecbe4/mzaf_7001263480536860458.plus.aac.p.m4a",
     "t": "All My Exes (feat. Chase Matthew)"
    }
+  },
+  "law rocks": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "lazy summer": {
    "none": true,
@@ -1686,6 +1727,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/86/f1/9b/86f19bf7-0e5a-d858-6a01-531492465f91/mzaf_13073508025717205797.plus.aac.p.m4a",
     "t": "stay"
    }
+  },
+  "new year s eve 2027 with playboy manbaby and friends": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "nickelback": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/e4/40/bae44075-8cd6-ca2e-7f90-845983f30a70/mzi.tprsucpv.jpg/400x400bb.jpg",
@@ -2935,6 +2980,10 @@
   }
  },
  "shows": {
+  "2026-11-29-crescentballroom-emma-ruth-rundle": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "2026-11-29-mimtheater-edmar-castaneda": {
    "none": true,
    "checked": "2026-11-27"
@@ -2946,6 +2995,10 @@
   "2026-11-29-rhythmroom-summer-of-love": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2026-11-29-valleybar-jacob-eary-quartet-plays-the-music-of-ornette-coleman": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-11-29-walterstudios-suga-free": {
    "none": true,
@@ -3002,6 +3055,10 @@
   "2026-12-04-azfinancial-pedro-fern-ndez": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2026-12-04-crescentballroom-law-rocks--phoenix": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-12-04-lastexit-wayward-sons": {
    "none": true,
@@ -3163,6 +3220,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2026-12-11-crescentballroom-dirty-yachtin--scoundrels": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "2026-12-11-desertdiamond-ugly-sweater-holiday-party--sublime--slightly-stoopid--codefendants": {
    "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/UglySweater_DDA_1920x1080_EF66D227-C790-F9CD-900C04A44FC8A31A_ef677cd4-945d-9cff-fc7d72f58ddb68ee.jpg",
    "src": "venue"
@@ -3183,6 +3244,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2026-12-11-valleybar-earthsurfaceopen": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "2026-12-11-vanburen-zulan": {
    "none": true,
    "checked": "2026-11-27"
@@ -3198,6 +3263,10 @@
   "2026-12-12-celebrityphx-alice-cooper-s-christmas-pudding": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2026-12-12-crescentballroom-jaripeo-night-presents--noche-tribalera": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-12-12-ninthjackson-arizona-hip-hop-festival": {
    "none": true,
@@ -3398,6 +3467,10 @@
   "2026-12-31-classico-los-caimanes-de-sinaloa": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-12-31-rhythmroom-jimi-primetime-smith": {
    "none": true,
