@@ -508,5 +508,15 @@
     "type": "Brewery",
     "lat": 39.6799,
     "lon": -104.9915
+  },
+  "roxybroadway": {
+    "name": "Roxy on Broadway",
+    "addr": "554 S Broadway, Denver, CO",
+    "hood": "Baker",
+    "area": "Denver",
+    "type": "Bar/Restaurant",
+    "cap": 100,
+    "lat": 39.7066,
+    "lon": -104.9875
   }
 }

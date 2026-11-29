@@ -13,7 +13,7 @@
 - Westword, Denver Post and 303 Magazine concert calendars
 
 ## Every-run venues
-None yet.
+- Roxy on Broadway (`roxybroadway`, 554 S Broadway, Baker): small free-music bar with shows most nights. Check broadwayroxy.com and its Facebook events, plus milehighonthecheap.com/event/broadway-roxy-5. Weekly Open Jazz Jam on Wednesdays 7 PM, and a singer-songwriter open mic the first and last Tuesday of each month at 6:30 PM: keep the next 3 weeks of those listed.
 
 ## Venue checklist (rotation on light days, all on deep days)
 - Big rooms: Mission Ballroom, Fillmore, Bellco Theatre, Paramount, Ogden, Gothic, Boettcher Concert Hall (Colorado Symphony), Levitt Pavilion (seasonal), Dick's Sporting Goods Park and Coors Field concerts (seasonal).
