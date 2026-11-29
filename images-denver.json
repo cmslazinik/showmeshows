@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-28T10:41:58.074Z",
+ "updated": "2026-11-29T01:13:25.734Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -271,10 +271,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/48/31/6e4831f1-67fc-91b0-1d1d-3f202bbf9628/mzaf_6136827286633868093.plus.aac.p.m4a",
     "t": "Shining On"
    }
-  },
-  "big head todd and the monsters": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "big ol pig": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/1e/d1/631ed1f4-4ee7-78c3-bf4f-b070fede5689/923109.jpg/400x400bb.jpg",
@@ -718,23 +714,12 @@
    "none": true,
    "checked": "2026-11-20"
   },
-  "color ache": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/9c/fa/a89cfacb-aa7b-8756-3863-58f84702e2ec/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/color-ache/6792797100",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/be/23/ed/be23ed30-15a9-610d-609a-f35ae7ea8c3b/mzaf_1566597048990008555.plus.aac.p.m4a",
-    "t": "hvn and hell (demo)"
-   }
-  },
   "colorado ballet": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5a/57/f7/5a57f790-d70c-59f3-d6ed-df365734810a/800739255692.png/400x400bb.jpg",
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-11-28",
+   "last": "2026-11-29",
    "pvNone": "2026-11-23"
   },
   "colorado children s chorale": {
@@ -795,10 +780,6 @@
   "conrad taylor 360 in the round": {
    "none": true,
    "checked": "2026-11-21"
-  },
-  "costa": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "cracked ribs": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7c/40/84/7c408431-2ab7-0ce6-f2ff-a29b5f9e81c6/artwork.jpg/400x400bb.jpg",
@@ -1004,10 +985,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "distant": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "don broco and windwaker": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/97/e0/0597e0d2-234b-b15b-e84b-d37d6fd92d64/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1044,10 +1021,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "dub den records 2 year anniversary tour": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "duffrey": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/fd/3d/7dfd3d71-7419-a772-8eac-cdb1e6ca3828/193872248967_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1062,6 +1035,18 @@
   "dumm friends league": {
    "none": true,
    "checked": "2026-11-18"
+  },
+  "dylan hurwich": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/2d/95/cd2d955d-8456-8b76-2f07-446bcbc2c425/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1784699684,
+   "link": "https://music.apple.com/us/artist/dylan-hurwich/1784699684",
+   "checked": "2026-11-29",
+   "last": "2026-12-08",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9b/18/47/9b1847c1-0f39-8edb-160f-1e0cf4543833/mzaf_17187001591246402086.plus.aac.p.m4a",
+    "t": "A Hero's Journey"
+   }
   },
   "dylan scott": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/9c/b7/079cb7f8-e67b-970d-8896-33b6f63e8a38/Dylan_Scott_Cover.jpg/400x400bb.jpg",
@@ -1140,10 +1125,6 @@
   "elias medina": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "eptic": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "face vocal band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/67/67/a667678c-e1e9-d62a-70a5-abdf4d10c4b2/191061408376.jpg/400x400bb.jpg",
@@ -1431,10 +1412,6 @@
    "none": true,
    "checked": "2026-11-20"
   },
-  "hazel miller and the collective holiday spectacular": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "henge": {
    "none": true,
    "checked": "2026-11-22"
@@ -1684,17 +1661,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "jim e brown": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b1/9f/47/b19f4752-f9e8-811f-2592-687a0fb95b48/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/jim-e-brown/1556075072",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/43/3b/3a/433b3a22-194d-33aa-a40d-c28653427016/mzaf_10234660867567032206.plus.aac.p.m4a",
-    "t": "I'm Quitting Prozac to Continue Drinking"
-   }
-  },
   "jim james": {
    "none": true,
    "checked": "2026-11-17"
@@ -1757,10 +1723,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/46/e2/2f46e248-1fe3-f800-f86f-73c5547cb75c/mzaf_2378209038865005817.plus.aac.p.m4a",
     "t": "Burnin' Up"
    }
-  },
-  "jonathan powell quintet plays chet baker": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "josiah queen": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/50/30/ea5030f4-9832-9ac8-1589-c55d5e370e27/25SYMIM20370.rgb.jpg/400x400bb.jpg",
@@ -1940,25 +1902,10 @@
     "t": "No Homo"
    }
   },
-  "leftover salmon feat sam bush": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m04/d19/h11/s05.ugqmejed.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/leftover-salmon/5380045",
-   "checked": "2026-11-18",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/f3/34/a3f3343c-6406-72fe-295f-c366c0fce878/mzaf_11530681247204173275.plus.aac.p.m4a",
-    "t": "Pasta on the Mountain"
-   }
-  },
   "lespecial presents": {
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "letdown": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "lil fish": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ff/c2/99/ffc299a5-9fb9-d1e7-8048-7b4701bc9359/193872328102_cover.jpg/400x400bb.jpg",
@@ -1985,17 +1932,6 @@
   "lola young": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "los huracanes del norte": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/90/19/71/mzi.hmifkjng.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/los-huracanes-del-norte/64619809",
-   "checked": "2026-11-18",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/a3/d5/6ba3d512-5944-65a9-114a-2a2aefaeda5e/mzaf_4385372860082224466.plus.aac.p.m4a",
-    "t": "Nomás Por Tu Culpa"
-   }
   },
   "los lobos": {
    "none": true,
@@ -2086,10 +2022,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/22/67/402267aa-27db-ac83-9d13-61a116985508/mzaf_18312175029349844053.plus.aac.p.m4a",
     "t": "Home"
    }
-  },
-  "marco flores y la 1 banda jerez": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "marian hill": {
    "none": true,
@@ -2205,10 +2137,6 @@
     "t": "Look at the Stars"
    }
   },
-  "mr majestyk s 8 track revival": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "murdock junior": {
    "none": true,
    "checked": "2026-11-18"
@@ -2250,17 +2178,6 @@
   "neal francis": {
    "none": true,
    "checked": "2026-11-21"
-  },
-  "neumonic": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/a9/84/b3a98420-f304-19b3-0437-5e883355f32c/198342278239_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/neumonic/1583578959",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/21/07/7b/21077b1a-4868-58cc-fa58-960c48bc9e0d/mzaf_7386912056307710223.plus.aac.p.m4a",
-    "t": "Movin'"
-   }
   },
   "neuromorphic let them burn": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/04/54/2a045407-ee9f-ac3f-4061-460b7b1bf725/artwork.jpg/400x400bb.jpg",
@@ -2315,6 +2232,18 @@
    "none": true,
    "checked": "2026-11-18"
   },
+  "nolen and friends": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/ae/5e/f2ae5e27-00f3-068d-6c26-0f41e7513175/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1530522191,
+   "link": "https://music.apple.com/us/artist/nolen-friends/1530522191",
+   "checked": "2026-11-29",
+   "last": "2026-12-04",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a2/e3/9d/a2e39da1-bf8d-ced0-196b-ff8c70da501c/mzaf_2065558145597535202.plus.aac.p.m4a",
+    "t": "Eulogy (Furry Friend)"
+   }
+  },
   "nora en pure presents purified red rocks": {
    "none": true,
    "checked": "2026-11-17",
@@ -2361,10 +2290,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "open house feat j me": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "open house feat kenyon": {
    "none": true,
    "checked": "2026-11-18"
@@ -2380,6 +2305,10 @@
   "open house feat proppa": {
    "none": true,
    "checked": "2026-11-18"
+  },
+  "open jazz jam": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "oteil and friends ft steve kimock jason crosby lamar williams jr johnny kimock and tom guarna": {
    "none": true,
@@ -2410,6 +2339,11 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/42/50/d14250c4-cfd7-3337-44d6-93dc801bbfcc/mzaf_17533353797579046603.plus.aac.p.m4a",
     "t": "The Fate of Ophelia"
    }
+  },
+  "outlaw grass showcase": {
+   "none": true,
+   "checked": "2026-11-29",
+   "skip": "event"
   },
   "panchiko": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/99/fa/4599fa9a-da4c-542b-5663-7d3aa14ba6d2/067003163453.png/400x400bb.jpg",
@@ -2503,17 +2437,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/5e/68/375e68d1-7062-88a4-d021-e35bf8855a7a/mzaf_8873627777984168086.plus.aac.p.m4a",
     "t": "Is It All"
-   }
-  },
-  "phyphr": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c6/2b/72c62b24-a5c1-7a73-0c3c-0aab8c51e70e/196922340918_Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/phyphr/1492371526",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/8b/a5/48/8ba54815-131a-79aa-56f0-2c37ebf462a0/mzaf_6551967207359530025.plus.aac.p.m4a",
-    "t": "The 80's"
    }
   },
   "pivot gang": {
@@ -2847,25 +2770,9 @@
     "t": "Dirty Dan (with the Saxsquatch)"
    }
   },
-  "senses fail presents": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
-  },
   "shakedown street": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "shanghai doom": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b3/b7/61/b3b7613f-24fd-5a96-9d67-561fe05722ef/8720996726716.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/shanghai-doom/1257746473",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/f0/2c/03f02cc9-1a83-7448-4c5c-386eda219c37/mzaf_10154740486922604687.plus.aac.p.m4a",
-    "t": "Dune"
-   }
   },
   "shift ft atyya": {
    "none": true,
@@ -2937,6 +2844,11 @@
    "checked": "2026-11-21",
    "last": "2026-12-31",
    "pvNone": "2026-11-25"
+  },
+  "singer songwriter open mic": {
+   "none": true,
+   "checked": "2026-11-29",
+   "skip": "event"
   },
   "sippy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e0/18/2a/e0182ac8-c18a-97b3-8883-d624176858a3/23UMGIM01730.rgb.jpg/400x400bb.jpg",
@@ -3035,17 +2947,6 @@
   "stella lefty": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "stillhouse junkies": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3d/e8/d0/3de8d082-3cef-78f2-fdbd-ff76044194ca/194660900340.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/stillhouse-junkies/1318088135",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/95/75/ce95754d-7611-31c2-14c2-de1e6f5ce9ca/mzaf_17456178118703480534.plus.aac.p.m4a",
-    "t": "Walk of Life"
-   }
   },
   "strongboi": {
    "none": true,
@@ -3362,10 +3263,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/f7/fe/33f7fead-a630-7aea-a169-325d54fcc566/mzaf_5030724894482588133.plus.aac.p.m4a",
     "t": "Habit 2016 (feat. Collie Buddz & Bobby Hustle)"
    }
-  },
-  "the munchies": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "the okee dokee brothers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/77/2e/e7/772ee70e-4220-781c-058e-3c92e2755acd/dj.mfiauipq.jpg/400x400bb.jpg",
@@ -3892,98 +3789,6 @@
   }
  },
  "shows": {
-  "2026-11-28-blackbox-dub-den-records-2-year-anniversary-tour--chairless--lounge-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-blackbox-shanghai-doom": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-bluebird-costa": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-boettcher-home-alone-in-concert---colorado-symphony": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/Home-Alone-Boettcher-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-11-28-bouldertheater-leftover-salmon-feat--sam-bush": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-cervantes-phyphr": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-dairy-hazel-miller-and-the-collective-holiday-spectacular": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-etown-stillhouse-junkies": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-fillmore-big-head-todd---the-monsters": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-globehall-color-ache": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-herbs-the-munchies": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-larimer-open-house-feat--j-me": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-lostlake-letdown-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-marquis-distant": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-mission-eptic": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-nationalwestern-los-huracanes-del-norte": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-nocturne-jonathan-powell-quintet-plays-chet-baker": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-ophelias-jim-e--brown": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-oriental-mr-majestyk-s-8-track-revival--a-musical-tribute-to-the-1970s": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-otherside-neumonic": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-stampede-marco-flores-y-la--1-banda-jerez": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-summit-senses-fail-presents--still-searching": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-11-29-boettcher-home-alone-in-concert---colorado-symphony": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/Home-Alone-Boettcher-720x400-1.jpg",
    "src": "venue"
@@ -4068,6 +3873,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2026-12-01-roxybroadway-singer-songwriter-open-mic": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "2026-12-02-ballarena-gracie-abrams": {
    "none": true,
    "checked": "2026-11-27"
@@ -4095,6 +3904,10 @@
   "2026-12-02-otherside-yaelokre": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2026-12-02-roxybroadway-open-jazz-jam": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-12-02-soileddove-mindi-abair--early-show-": {
    "none": true,
@@ -4236,6 +4049,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2026-12-04-roxybroadway-nolen-friends": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "2026-12-04-soileddove-mary-louise-lee": {
    "none": true,
    "checked": "2026-11-27"
@@ -4327,6 +4144,10 @@
   "2026-12-05-otherside-lil-fish": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2026-12-05-roxybroadway-outlaw-grass-showcase": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-12-05-stampede-conjunto-atardecer": {
    "none": true,
@@ -4440,6 +4261,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2026-12-08-roxybroadway-dylan-hurwich": {
+   "none": true,
+   "checked": "2026-11-29"
+  },
   "2026-12-09-ballarena-jonas-brothers": {
    "none": true,
    "checked": "2026-11-27"
@@ -4463,6 +4288,10 @@
   "2026-12-09-ogden-night-lovell": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2026-12-09-roxybroadway-open-jazz-jam": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-12-09-stampede-ladies-night---noche-sonidera": {
    "none": true,
@@ -4795,6 +4624,10 @@
   "2026-12-16-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
    "none": true,
    "checked": "2026-11-28"
+  },
+  "2026-12-16-roxybroadway-open-jazz-jam": {
+   "none": true,
+   "checked": "2026-11-29"
   },
   "2026-12-16-stampede-ladies-night---noche-sonidera": {
    "img": "https://i.ticketweb.com/i/00/12/87/25/04_Edp.jpg?v=4",
@@ -5906,7 +5739,7 @@
   },
   "2027-04-03-bluebird-susannah-joffe": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-03-fillmore-crystal-methyd-and-the-enchanted-forest": {
    "none": true,
@@ -5926,7 +5759,7 @@
   },
   "2027-04-04-fillmore-jay-wheeler": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-04-redrocks-hol-": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/23111307/hol-tickets_04-04-27_18_6adb91bb7b96f.png",
@@ -5938,27 +5771,27 @@
   },
   "2027-04-06-ogden-lambrini-girls": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-07-bluebird-hudson-freeman": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-07-fillmore-poison-the-well": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-07-gothic-shygirl": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-09-bellco-jesse---joy": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-09-boettcher-thievery-corporation---colorado-symphony": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-09-globehall-earth-to-eve": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/earth-to-eve.jpeg",
@@ -5978,7 +5811,7 @@
   },
   "2027-04-10-boettcher-thievery-corporation---colorado-symphony": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-10-cervantes-tauk": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/tauk.jpeg",
@@ -5986,15 +5819,15 @@
   },
   "2027-04-10-gothic-marc-broussard": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-10-ogden-boy-throb": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-10-paramount-el-as-medina": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-10-redrocks-prof": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/10090513/prof-tickets_04-10-27_18_6af2b916e28ab.png",
@@ -6002,7 +5835,7 @@
   },
   "2027-04-11-bluebird-alex-sampson": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-11-cervantes-isaiah-collier--joy----brandee-younger--denver-jazz-fest-presents-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/isaiah-collier-joy-brandee-younger-1.jpeg",
@@ -6010,7 +5843,7 @@
   },
   "2027-04-12-ogden-brakence": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-14-globehall-charley-crockett": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/charley-crockett.jpeg",
@@ -6070,7 +5903,7 @@
   },
   "2027-04-23-mission-the-interrupters": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-23-redrocks-bunt-": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/26100510/bunt-tickets_04-23-27_18_6adf777ae0d99.jpg",
@@ -6078,11 +5911,11 @@
   },
   "2027-04-24-ballarena-nickelback": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-25-fillmore-lola-young": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-25-otherside-magenta-wave": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/magenta-wave.jpeg",
@@ -6090,7 +5923,7 @@
   },
   "2027-04-25-paramount-ha-ash": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-25-redrocks-carly-rae-jepsen--day-and-night-tour": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/01080516/uploadedimage_6abd63e5efb55.jpg",
@@ -6098,19 +5931,19 @@
   },
   "2027-04-27-bouldertheater-twrp": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-28-fillmore-the-warning": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-28-gothic-french-79": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-29-mission-fkj": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-29-redrocks-sam-fender--north-america-tour--27": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/12102310/uploadedimage_6af511bbc842c.jpg",
@@ -6118,7 +5951,7 @@
   },
   "2027-04-30-ogden-ricky-montgomery": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-04-30-redrocks-two-friends--big-bootie-world": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/13100513/uploadedimage_6acd322cb3be7.jpg",
@@ -6138,7 +5971,7 @@
   },
   "2027-05-02-fillmore-slash-featuring-myles-kennedy-and-the-conspirators": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-05-02-larimer-yellow-house": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/yellow-house.jpeg",
@@ -6146,7 +5979,7 @@
   },
   "2027-05-04-fillmore-panchiko": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-05-05-fillmore-angus---julia-stone": {
    "none": true,
@@ -6162,7 +5995,7 @@
   },
   "2027-05-08-gothic-haiden-henderson": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-05-10-globehall-keo": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/keo.jpeg",
@@ -6186,7 +6019,7 @@
   },
   "2027-05-13-ballarena-marc-anthony": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-11-29"
   },
   "2027-05-13-redrocks-turnpike-troubadours": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/19092009/turnpike-troubadours-tickets_05-13-27_18_6ad5a29f7b8ec.png",

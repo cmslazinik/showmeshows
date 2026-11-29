@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-28T10:41:58.088Z",
+ "updated": "2026-11-29T01:13:25.746Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -106,10 +106,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cf/e4/29/cfe42964-9a4e-30b8-da59-024649c4fa0f/mzaf_5727476941516775362.plus.aac.p.m4a",
     "t": "Empire In Ashes"
    }
-  },
-  "animate": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "anna shoemaker": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/ae/dc/62aedcb1-16f5-0c85-e306-66bb3dd3ef3c/896710998702.jpg/400x400bb.jpg",
@@ -219,10 +215,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/f3/30/6cf33065-eb26-cd85-7cbd-6989855b8c0a/mzaf_6276803003098130536.plus.aac.p.m4a",
     "t": "Cali Girl"
    }
-  },
-  "banda ms": {
-   "none": true,
-   "checked": "2026-11-22"
   },
   "barely alive": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c7/55/87/c75587ed-2917-4518-33f5-81defc16e120/075679899712.jpg/400x400bb.jpg",
@@ -984,17 +976,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "gnarwhal jrz": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/76/46/bd7646e3-7200-9ba0-34bd-a398cd690e11/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/gnarwhal-jrz/1506139819",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/90/d9/67/90d967ec-8a7c-4dd2-feab-5f4d9e8831e4/mzaf_4869915887722077436.plus.aac.p.m4a",
-    "t": "Moth to the Flame (Black Matter Salamander)"
-   }
-  },
   "grace potter": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/76/b0/9d76b00f-f30c-ac3f-e553-986a21f59df6/19CRGIM11892.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1328,17 +1309,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/be/1d/5ebe1da7-28b2-398d-280d-211005d89037/mzaf_7167288071334600998.plus.aac.p.m4a",
     "t": "Woman To Blame"
-   }
-  },
-  "key glock": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/77/29/62/772962b0-b212-f10e-546c-72e609790d89/194690455483_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/key-glock/1199258326",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/87/76/8f8776f3-db72-f98e-5749-bc6b4ba33d1b/mzaf_4659052849952973419.plus.aac.p.m4a",
-    "t": "Mr. Glock"
    }
   },
   "lauren alaina": {
@@ -1717,17 +1687,6 @@
     "t": "stay"
    }
   },
-  "nic vans": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/54/45/ef5445b3-91fe-3488-a246-e00fd015ee0b/810129962451.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/nic-vans/1840595578",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ae/09/9d/ae099d25-b95b-2265-3e80-e756504e61ea/mzaf_9702945236109093511.plus.aac.p.m4a",
-    "t": "Nothing's Better Than This (feat. Cate Downey)"
-   }
-  },
   "nickelback": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/e4/40/bae44075-8cd6-ca2e-7f90-845983f30a70/mzi.tprsucpv.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1914,10 +1873,6 @@
     "t": "LET THERE BE LIGHT"
    }
   },
-  "r and b only live": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "ragie ban": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/91/04/2d/91042df2-706e-56a9-a09c-42ad927b17e0/25UMGIM48023.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2101,26 +2056,11 @@
     "t": "SHAPESHIFTER (feat. Tia Wood)"
    }
   },
-  "sorry x": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/80/1b/d6801bac-64cd-4e05-1007-edabf5bf13d8/193436455626_SorryXTheWrongOneArtConcept.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/sorry-x/1438777924",
-   "checked": "2026-11-18",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/38/7c/bc/387cbcd8-0fca-fe59-03bf-814861a0936d/mzaf_13341434454899424977.plus.aac.p.m4a",
-    "t": "Bring Me to Life (Sorry X Version)"
-   }
-  },
   "sosmula": {
    "none": true,
    "checked": "2026-11-17"
   },
   "soul junkies": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "soul power band": {
    "none": true,
    "checked": "2026-11-18"
   },
@@ -2995,38 +2935,6 @@
   }
  },
  "shows": {
-  "2026-11-28-footprint-banda-ms": {
-   "img": "https://v36lr0x7.media.zestyio.com/09.18.27-_-Banda-MS_Admat_1200x675.jpg?width=1200",
-   "src": "venue"
-  },
-  "2026-11-28-ninthjackson-key-glock": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-rebellounge-sorry-x": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-rhythmroom-soul-power-band": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-sunbartempe-nic-vans": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-valleybar-gnarwhal-jrz": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-vanburen-r-b-only-live": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-walterwherehouse-animate": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-11-29-mimtheater-edmar-castaneda": {
    "none": true,
    "checked": "2026-11-27"

@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-28T10:36:10.158Z",
+ "updated": "2026-11-29T01:12:18.615Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -72,10 +72,6 @@
    "checked": "2026-11-18"
   },
   "alligator wine": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "allman betts family revival": {
    "none": true,
    "checked": "2026-11-18"
   },
@@ -200,10 +196,6 @@
   "big notes": {
    "none": true,
    "checked": "2026-11-17"
-  },
-  "bill murray and his blood brothers": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "billy lockett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ec/b5/b7/ecb5b71b-58bb-8189-f8b5-706012f5c3c3/192641384868_Cover.jpg/400x400bb.jpg",
@@ -774,14 +766,6 @@
     "t": "Skin"
    }
   },
-  "harbour": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
-  "hard promises": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "hip hop orchestra": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/ed/80/d1ed8001-05fb-6596-aeba-032367bf26e2/7300348766440.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1071,10 +1055,6 @@
     "t": "It's Love"
    }
   },
-  "know good": {
-   "none": true,
-   "checked": "2026-11-28"
-  },
   "koffin kats": {
    "none": true,
    "checked": "2026-11-23"
@@ -1353,10 +1333,6 @@
     "t": "Hoosier Love"
    }
   },
-  "neal sugar caine": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "new arts jazztet": {
    "none": true,
    "checked": "2026-11-18"
@@ -1532,10 +1508,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "plastic kings": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "porcelain": {
    "none": true,
    "checked": "2026-11-17"
@@ -1672,10 +1644,6 @@
     "t": "Alice in Wonderland"
    }
   },
-  "sean canan s voodoo players": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "sean michaels christmas dinner with elvis": {
    "none": true,
    "checked": "2026-11-18"
@@ -1725,10 +1693,6 @@
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "somebody to love": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "sons of seattle": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/e0/98/b3e09831-4297-fcb3-f888-d8a35d58fbb1/0.jpg/400x400bb.jpg",
@@ -1881,17 +1845,6 @@
     "t": "Walk With Me, Lord (SOUND  SPIRIT)"
    }
   },
-  "the conformists": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/6a/85/ca/mzi.ajewdfrb.tif/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-conformists/256061639",
-   "checked": "2026-11-17",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview18/v4/59/9f/72/599f7299-e12b-3a17-7c4c-9fb8549a96f3/mzaf_1206630863989321771.plus.aac.p.m4a",
-    "t": "Reverse Alchemist"
-   }
-  },
   "the crimson armada": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/c9/53/c2c9534e-b385-14bd-bde6-19da02f2692b/mzi.jwaygwnz.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1969,10 +1922,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/51/19/f4511911-9a26-d11b-1ec3-57f46b08999b/mzaf_17479201253202503296.plus.aac.p.m4a",
     "t": "She's Kerosene"
    }
-  },
-  "the larry johnson jazz quartet": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "the last stop": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/50/5c/10/505c104b-dd57-3cff-9833-9d4cf64bbe8e/0885014092803.png/400x400bb.jpg",
@@ -2080,18 +2029,6 @@
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "the walls group": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/78/b0/5478b0a2-601b-9b97-39df-e162c94f665c/886444258012.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 412765968,
-   "link": "https://music.apple.com/us/artist/the-walls-group/412765968",
-   "checked": "2026-11-28",
-   "last": "2026-11-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/17/0c/d2170c1c-b3bd-e6f3-7dad-2bf2466216f3/mzaf_3734442023300923569.plus.aac.p.m4a",
-    "t": "And You Don't Stop"
-   }
   },
   "tiny habits": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/21/c8/4b/21c84be3-147a-2cb8-4fae-bf8118c0f530/197188551964.jpg/400x400bb.jpg",
@@ -2327,66 +2264,6 @@
   }
  },
  "shows": {
-  "2026-11-28-bob-all-roostered-up": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-bob-plastic-kings": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-citywinery-the-walls-group": {
-   "none": true,
-   "checked": "2026-11-28"
-  },
-  "2026-11-28-delmar-sean-canan-s-voodoo-players": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-evangelines-the-larry-johnson-jazz-quartet": {
-   "img": "https://static1.squarespace.com/static/5269f435e4b0825dbf5ed968/52b4b1bde4b060add9434aa0/6ab96d6ab51d1639535658b4/1794718287411/image.jpg?format=1500w",
-   "src": "venue"
-  },
-  "2026-11-28-factory-bill-murray---his-blood-brothers": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-golden-the-conformists": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-hihat-ish-ensemble": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-jazzstl-neal--sugar--caine--thanksgiving-homecoming": {
-   "img": "https://www.metrotix.com/assets/img/NealCaine_thanksgivinghomecoming_spotlight-2c38043dce.jpg",
-   "src": "venue"
-  },
-  "2026-11-28-missunderground-know-good": {
-   "none": true,
-   "checked": "2026-11-28"
-  },
-  "2026-11-28-offbroadway-harbour": {
-   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6ac7d31c0967a84aa0f30db6_26-11-28_Harbour_FBEvent.jpeg",
-   "src": "venue"
-  },
-  "2026-11-28-orh-somebody-to-love--a-queen-tribute": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-pageant-hard-promises": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-stifel-allman-betts-family-revival": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-28-wildey-grand-allusion--styx-tribute-": {
-   "img": "https://www.riversandroutes.com/imager/files_idss_com/C391/5bc90a4c-edc7-420e-8161-427173e3adda_91852798b59be8b28fc00edfe4aec23a.jpg",
-   "src": "venue"
-  },
   "2026-11-29-atomic-stevie-stone": {
    "none": true,
    "checked": "2026-11-27"
