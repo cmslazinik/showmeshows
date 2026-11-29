@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T11:19:25Z",
+ "updated": "2026-11-29T11:18:52Z",
  "note": "Denver-area listings, refreshed every morning by a scheduled task.",
  "lastDeep": "2026-11-21",
  "shows": [
@@ -3430,6 +3430,19 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-11-28-roxybroadway-deja-nu-band",
+   "date": "2026-11-28",
+   "time": "18:00",
+   "artist": "Deja Nu Band",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Other",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28"
+  },
+  {
    "id": "2026-11-28-etown-stillhouse-junkies",
    "date": "2026-11-28",
    "time": "19:00",
@@ -3805,6 +3818,20 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-12-01-roxybroadway-singer-songwriter-open-mic",
+   "date": "2026-12-01",
+   "time": "18:30",
+   "artist": "Singer-Songwriter Open Mic",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Singer-Songwriter",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28",
+   "timeNote": "Musician sign-up 6:30 PM; first and last Tuesday of the month"
+  },
+  {
    "id": "2026-12-01-globehall-father-of-peace--the-year-of-madness---the-mystery-century-tour",
    "date": "2026-12-01",
    "time": "20:00",
@@ -3937,6 +3964,20 @@
    "ages": "All ages",
    "priceRange": "$37.32–$234.54",
    "added": "2026-11-12"
+  },
+  {
+   "id": "2026-12-02-roxybroadway-open-jazz-jam",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "artist": "Open Jazz Jam",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Jazz",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28",
+   "timeNote": "Every Wednesday, 7-10 PM"
   },
   {
    "id": "2026-12-02-boettcher-celtic-woman--silver-bells-christmas-tour-2026",
@@ -4323,6 +4364,19 @@
    "source": "https://grizzlyrose.com/home-bkup/?twpage=3",
    "priceRange": "$24.15",
    "added": "2026-11-12"
+  },
+  {
+   "id": "2026-12-04-roxybroadway-nolen-friends",
+   "date": "2026-12-04",
+   "time": "18:00",
+   "artist": "Nolen & Friends",
+   "support": "Kevin Matthews",
+   "venue": "roxybroadway",
+   "genre": "Other",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28"
   },
   {
    "id": "2026-12-04-macky-cu-boulder-college-of-music--holiday-festival",
@@ -4721,6 +4775,19 @@
    "added": "2026-11-21"
   },
   {
+   "id": "2026-12-05-roxybroadway-outlaw-grass-showcase",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "artist": "Outlaw Grass Showcase",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28"
+  },
+  {
    "id": "2026-12-05-otherside-lil-fish",
    "date": "2026-12-05",
    "time": "20:30",
@@ -5052,6 +5119,19 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-12-08-roxybroadway-dylan-hurwich",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "artist": "Dylan Hurwich",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Other",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28"
+  },
+  {
    "id": "2026-12-08-bouldertheater-jim-james--solo-acoustic-",
    "date": "2026-12-08",
    "time": "20:00",
@@ -5130,6 +5210,20 @@
    "source": "https://www.songkick.com/venues/537-ogden-theatre/calendar",
    "status": "cancelled",
    "added": "2026-11-12"
+  },
+  {
+   "id": "2026-12-09-roxybroadway-open-jazz-jam",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "artist": "Open Jazz Jam",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Jazz",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28",
+   "timeNote": "Every Wednesday, 7-10 PM"
   },
   {
    "id": "2026-12-09-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
@@ -6247,6 +6341,20 @@
    "tickets": "https://nocturnejazz.com/music?date=2026-12-01",
    "source": "https://nocturnejazz.com/music?date=2026-12-01",
    "added": "2026-11-12"
+  },
+  {
+   "id": "2026-12-16-roxybroadway-open-jazz-jam",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "artist": "Open Jazz Jam",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Jazz",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-11-28",
+   "timeNote": "Every Wednesday, 7-10 PM"
   },
   {
    "id": "2026-12-16-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
@@ -10790,112 +10898,30 @@
    "added": "2026-11-23"
   },
   {
-   "id": "2026-11-28-roxybroadway-deja-nu-band",
-   "date": "2026-11-28",
-   "time": "18:00",
-   "artist": "Deja Nu Band",
-   "support": "",
-   "venue": "roxybroadway",
-   "genre": "Other",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "2026-12-01-roxybroadway-singer-songwriter-open-mic",
-   "date": "2026-12-01",
-   "time": "18:30",
-   "artist": "Singer-Songwriter Open Mic",
-   "support": "",
-   "venue": "roxybroadway",
-   "genre": "Singer-Songwriter",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28",
-   "timeNote": "Musician sign-up 6:30 PM; first and last Tuesday of the month"
-  },
-  {
-   "id": "2026-12-02-roxybroadway-open-jazz-jam",
-   "date": "2026-12-02",
+   "id": "2027-05-26-redrocks-megadeth--vaccination-of-the-nations-tour",
+   "date": "2027-05-26",
    "time": "19:00",
-   "artist": "Open Jazz Jam",
-   "support": "",
-   "venue": "roxybroadway",
-   "genre": "Jazz",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28",
-   "timeNote": "Every Wednesday, 7-10 PM"
+   "artist": "Megadeth: Vaccination of the Nations Tour",
+   "support": "Anthrax, Kerry King",
+   "venue": "redrocks",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1698155/megadeth-vaccination-of-the-nations-tour-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events/megadeth-vaccination-of-the-nations-tour-1698155/",
+   "added": "2026-11-29"
   },
   {
-   "id": "2026-12-04-roxybroadway-nolen-friends",
-   "date": "2026-12-04",
-   "time": "18:00",
-   "artist": "Nolen & Friends",
-   "support": "Kevin Matthews",
-   "venue": "roxybroadway",
-   "genre": "Other",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "2026-12-05-roxybroadway-outlaw-grass-showcase",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "artist": "Outlaw Grass Showcase",
-   "support": "",
-   "venue": "roxybroadway",
-   "genre": "Americana/Folk/Bluegrass",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "2026-12-08-roxybroadway-dylan-hurwich",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "artist": "Dylan Hurwich",
-   "support": "",
-   "venue": "roxybroadway",
-   "genre": "Other",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "2026-12-09-roxybroadway-open-jazz-jam",
-   "date": "2026-12-09",
-   "time": "19:00",
-   "artist": "Open Jazz Jam",
-   "support": "",
-   "venue": "roxybroadway",
-   "genre": "Jazz",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28",
-   "timeNote": "Every Wednesday, 7-10 PM"
-  },
-  {
-   "id": "2026-12-16-roxybroadway-open-jazz-jam",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "artist": "Open Jazz Jam",
-   "support": "",
-   "venue": "roxybroadway",
-   "genre": "Jazz",
-   "price": "Free",
-   "tickets": "",
-   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
-   "added": "2026-11-28",
-   "timeNote": "Every Wednesday, 7-10 PM"
+   "id": "2027-05-27-redrocks-a-perfect-circle-with-special-guest-the-cult",
+   "date": "2027-05-27",
+   "time": "19:30",
+   "artist": "A Perfect Circle with special guest THE CULT",
+   "support": "THE CULT",
+   "venue": "redrocks",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1622799/a-perfect-circle-with-special-guest-the-cult-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/",
+   "added": "2026-11-29"
   }
  ]
 }
