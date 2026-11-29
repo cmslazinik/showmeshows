@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-29T01:13:25.734Z",
+ "updated": "2026-11-29T11:19:31.234Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -39,6 +39,15 @@
   "a night in vienna colorado symphony": {
    "none": true,
    "checked": "2026-11-21"
+  },
+  "a perfect circle with special guest the cult": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/8c/22/128c225e-2d75-a283-c13f-0aaaf92ef865/13UABIM59271.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 652503,
+   "link": "https://music.apple.com/us/artist/a-perfect-circle/652503",
+   "checked": "2026-11-29",
+   "last": "2027-05-27",
+   "pvNone": "2026-11-29"
   },
   "ahee": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/82/75/71827510-3f84-f97f-15a9-ccee9a49ab2b/810060813850.png/400x400bb.jpg",
@@ -2050,6 +2059,18 @@
   "mc4d": {
    "none": true,
    "checked": "2026-11-20"
+  },
+  "megadeth": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/99/d2/6c/99d26c81-b2f7-21ec-ee5a-7f428bc85803/13UABIM59296.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 488289,
+   "link": "https://music.apple.com/us/artist/megadeth/488289",
+   "checked": "2026-11-29",
+   "last": "2027-05-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/e2/2c/e9e22c1d-2781-0629-b6f9-472a2107d35d/mzaf_901045915115560835.plus.aac.p.m4a",
+    "t": "Symphony of Destruction"
+   }
   },
   "mercy club": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/39/af/57/39af570c-352f-ae45-2a31-ed659cfd2f53/198026701800.jpg/400x400bb.jpg",
@@ -6068,6 +6089,14 @@
   "2027-05-24-redrocks-chris-tomlin-worship-under-the-stars": {
    "none": true,
    "checked": "2026-11-23"
+  },
+  "2027-05-26-redrocks-megadeth--vaccination-of-the-nations-tour": {
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/16130515/Static_Social-Instagram_1080x1080_Megadeth_2027_Regional_RedRocksAmphitheatre_0526-4e5bf41ffe.jpg",
+   "src": "venue"
+  },
+  "2027-05-27-redrocks-a-perfect-circle-with-special-guest-the-cult": {
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/09/29073110/a-perfect-circle-tickets_05-27-27_18_6abae6492a377.png",
+   "src": "venue"
   }
  },
  "generic": [
