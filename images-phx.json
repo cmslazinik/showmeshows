@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-29T12:19:27.853Z",
+ "updated": "2026-11-30T10:36:14.005Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -777,17 +777,6 @@
     "t": "Blowin’ Up"
    }
   },
-  "edmar castaneda": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/88/4d/bf/884dbfd4-3580-c89e-85b3-8dd1ae245b7f/mzi.tymwtyuf.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/edmar-castaneda/131220374",
-   "checked": "2026-11-18",
-   "last": "2026-11-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/20/8c/69/208c6948-4840-cfea-c701-cea447ba9ee3/mzaf_4186878742631852641.plus.aac.p.m4a",
-    "t": "Agua Fresca"
-   }
-  },
   "effin": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6e/a7/f5/6ea7f5c0-2325-1777-691d-0d5d43e044f4/5056017302939.png/400x400bb.jpg",
    "src": "apple",
@@ -841,18 +830,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/80/16/cd801645-b531-9db9-e7ce-0845aeba8d4e/mzaf_3873136040065945192.plus.aac.p.m4a",
     "t": "Jack & Jill Daniel's"
-   }
-  },
-  "emma ruth rundle": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/28/91/4e289136-bbc1-97db-c15a-5829d6c0c1e7/843563128633.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 360994442,
-   "link": "https://music.apple.com/us/artist/emma-ruth-rundle/360994442",
-   "checked": "2026-11-29",
-   "last": "2026-11-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/d1/cb/80d1cb37-8cef-6566-c440-165c962625d9/mzaf_5382426020527654644.plus.aac.p.m4a",
-    "t": "Marked for Death"
    }
   },
   "emo nite": {
@@ -1216,10 +1193,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/4a/a2/664aa284-d579-2b9e-a2f9-8027586ebc3d/mzaf_7690339946183669666.plus.aac.p.m4a",
     "t": "Caffeine"
    }
-  },
-  "jacob eary quartet plays the music of ornette coleman": {
-   "none": true,
-   "checked": "2026-11-29"
   },
   "jake shimabukuro": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/f0/10/mzi.thgsexoz.jpg/400x400bb.jpg",
@@ -1691,10 +1664,6 @@
     "t": "Tension"
    }
   },
-  "n8noface and ho99o9": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "neon indian": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/aa/48/c2/mzi.ntxiqlex.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2143,10 +2112,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "suga free": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "sugaray rayford": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dc/81/9f/dc819f21-653a-ff16-de05-88d26655ee10/4053.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2159,10 +2124,6 @@
    }
   },
   "sully and gunpoint": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "summer of love": {
    "none": true,
    "checked": "2026-11-18"
   },
@@ -2980,30 +2941,6 @@
   }
  },
  "shows": {
-  "2026-11-29-crescentballroom-emma-ruth-rundle": {
-   "none": true,
-   "checked": "2026-11-29"
-  },
-  "2026-11-29-mimtheater-edmar-castaneda": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-rebellounge-n8noface-and-ho99o9": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-rhythmroom-summer-of-love": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-valleybar-jacob-eary-quartet-plays-the-music-of-ornette-coleman": {
-   "none": true,
-   "checked": "2026-11-29"
-  },
-  "2026-11-29-walterstudios-suga-free": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-11-30-footprint-the-neighbourhood": {
    "none": true,
    "checked": "2026-11-27"

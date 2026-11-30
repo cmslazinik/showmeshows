@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-29T11:19:31.234Z",
+ "updated": "2026-11-30T10:35:34.774Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -96,14 +96,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/0c/c1/650cc180-93e4-6cbc-d9c5-989ca50283fc/mzaf_2271400400422685507.plus.aac.p.m4a",
     "t": "Pretty Baby"
    }
-  },
-  "alicia villarreal": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/fa/14/c3/fa14c3ef-b37b-ad45-fd0d-f14b74a7fa23/190394980740.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/alicia-villarreal/1157654806",
-   "checked": "2026-11-17",
-   "last": "2026-11-29",
-   "pvNone": "2026-11-23"
   },
   "all out war": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/e3/16/60/e3166078-1204-2c39-a75c-e2655e3b0991/OCR062_AllOutWar_RGB.jpg/400x400bb.jpg",
@@ -410,10 +402,6 @@
    "checked": "2026-11-18"
   },
   "boulder philharmonic": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "boulder philharmonic and boulder ballet": {
    "none": true,
    "checked": "2026-11-18"
   },
@@ -728,7 +716,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-11-29",
+   "last": "2026-12-03",
    "pvNone": "2026-11-23"
   },
   "colorado children s chorale": {
@@ -1040,10 +1028,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/70/0f/8a/700f8a22-6584-9166-c52f-85f2ccbf3593/mzaf_5025808762400939891.plus.aac.p.m4a",
     "t": "Honeysuckling"
    }
-  },
-  "dumm friends league": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "dylan hurwich": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cd/2d/95/cd2d955d-8456-8b76-2f07-446bcbc2c425/artwork.jpg/400x400bb.jpg",
@@ -1357,10 +1341,6 @@
     "t": "Bloody Poetry"
    }
   },
-  "grupo kachimba el poblanisimo chilangote": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "ha ash": {
    "none": true,
    "checked": "2026-11-20"
@@ -1455,10 +1435,6 @@
   "hol": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "home alone in concert colorado symphony": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "home free": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/7e/af/9a7eaf66-4494-a08b-fc0d-12cc4f79787e/886444416108.jpg/400x400bb.jpg",
@@ -1828,10 +1804,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/88/e0/d288e066-9185-d22c-7083-46ae45121bcd/mzaf_12580305017831718015.plus.aac.p.m4a",
     "t": "Anna Tells Me"
    }
-  },
-  "key glock": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "kind hearted strangers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/6e/98/bb6e9843-4bea-0ab2-eb40-0ec40e6e07f8/195999162454.jpg/400x400bb.jpg",
@@ -3348,14 +3320,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "the reals": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/33/8c/ce/338cce02-32d0-3ca0-7796-5d8933c012a8/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-reals/1651196831",
-   "checked": "2026-11-17",
-   "last": "2026-11-29",
-   "pvNone": "2026-11-23"
-  },
   "the rock and roll playhouse": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/29/20/322920dc-3c1e-eddb-f26d-9984e4494fd3/24UMGIM63028.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3442,10 +3406,6 @@
    "last": "2026-12-06",
    "pvNone": "2026-11-24"
   },
-  "the zach howarth quartet plays joe henderson": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "thievery corporation and colorado symphony": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/4e/1f/904e1fdf-86c9-a1c0-f837-6e04313b960d/192641417856_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3509,10 +3469,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/44/88/4a44887d-1be7-3eae-1216-f6d7bc7a88c1/mzaf_5312094420631898373.plus.aac.p.m4a",
     "t": "The Mountain Song"
    }
-  },
-  "tori rose": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "tove lo": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/37/b7/ac/37b7ac09-03be-0889-9698-3ac9254e8d08/19UMGIM69301.rgb.jpg/400x400bb.jpg",
@@ -3810,50 +3766,6 @@
   }
  },
  "shows": {
-  "2026-11-29-boettcher-home-alone-in-concert---colorado-symphony": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/Home-Alone-Boettcher-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-11-29-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-globehall-the-reals": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-herbs-dumm-friends-league": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-larimer-tori-rose": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-larumba-salsa-sundays-at-la-rumba": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20110415-105333-492202.jpg",
-   "src": "venue"
-  },
-  "2026-11-29-macky-boulder-philharmonic---boulder-ballet--the-nutcracker": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-nocturne-the-zach-howarth-quartet-plays-joe-henderson": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-paramount-alicia-villarreal": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-stampede-grupo-kachimba-el-poblan-simo-chilangote": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-summit-key-glock--big5-live-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-11-30-herbs-monday-night-jazz-with-vlad-girshevich": {
    "none": true,
    "checked": "2026-11-27"

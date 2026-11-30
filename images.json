@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-29T01:12:18.615Z",
+ "updated": "2026-11-30T10:35:34.763Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -169,10 +169,6 @@
   "ballyhoo": {
    "none": true,
    "checked": "2026-11-17"
-  },
-  "bazooka joe reunion show": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "beast in black": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/0e/f1/530ef1aa-a25b-69d0-8a7c-99219739e745/cover.jpg/400x400bb.jpg",
@@ -961,17 +957,6 @@
     "t": "demons"
    }
   },
-  "joslyn and the sweet compression": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/12/3f/2d/123f2d47-47d1-46ad-8a7a-8cda85aed8da/194171234477.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/joslyn-the-sweet-compression/1363810784",
-   "checked": "2026-11-18",
-   "last": "2026-11-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/17/7b/c6/177bc6b2-1d52-d090-900a-8771ca34f379/mzaf_7680353005990319152.plus.aac.p.m4a",
-    "t": "Honey, Be"
-   }
-  },
   "jubu smith": {
    "none": true,
    "checked": "2026-11-23"
@@ -1290,11 +1275,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "miss jubilee and the yas yas boys": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
-  },
   "mitchell tenpenny": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ec/8a/b3/ec8ab3a8-46b1-0f72-6440-2ce6f31b80f8/886447352113.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1481,10 +1461,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "phil n co featuring brian sax": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "phillipalooza 2026": {
    "none": true,
    "checked": "2026-11-20"
@@ -1588,17 +1564,6 @@
   "riley": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "ro james": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/7b/e6/047be666-3b34-830e-befa-7805861b245f/dj.vrrxyuiz.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/ro-james/584520570",
-   "checked": "2026-11-17",
-   "last": "2026-11-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/7d/a2/c07da24d-d103-55e6-7e96-0e6dd25b5f9f/mzaf_4217725274353140077.plus.aac.p.m4a",
-    "t": "A.D.I.D.A.S. (All Day I)"
-   }
   },
   "ruby waters": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/c9/53/e3c953f6-740f-9280-2c4d-4786ff51e006/276059.jpg/400x400bb.jpg",
@@ -1713,17 +1678,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "st louis symphony orchestra": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/54/f4/f4/54f4f4e1-71c2-8bb2-d5f2-cf05f353e5d8/dj.oqkskkyx.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/st-louis-symphony-orchestra/104663346",
-   "checked": "2026-11-18",
-   "last": "2026-11-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/08/37/81083750-93e7-7371-af61-5b2fa65ef33a/mzaf_5108144359918265173.plus.aac.p.m4a",
-    "t": "Concerto No. 2 in C Minor for Piano and Orchestra, Op. 18: II. Adagio Sostenuto"
-   }
-  },
   "stella lefty": {
    "none": true,
    "checked": "2026-11-17"
@@ -1742,10 +1696,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2e/b5/35/2eb5359b-f14c-2a19-25f2-d608964632d4/mzaf_4328291262407542085.plus.aac.p.m4a",
     "t": "Jenny Leigh"
    }
-  },
-  "stevie stone": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "straight no chaser": {
    "none": true,
@@ -1931,10 +1881,6 @@
    "last": "2027-01-08",
    "pvNone": "2026-11-24"
   },
-  "the living": {
-   "none": true,
-   "checked": "2026-11-28"
-  },
   "the mersey beatles": {
    "none": true,
    "checked": "2026-11-18"
@@ -1946,17 +1892,6 @@
   "the phil collins experience": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "the pineapple thief": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a3/24/01/a3240146-c646-14ad-0106-a73911086e8a/802644805665.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-pineapple-thief/278648772",
-   "checked": "2026-11-17",
-   "last": "2026-11-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/f7/90/acf790ea-a880-bb32-025c-0253d74168ef/mzaf_9290304943157180489.plus.aac.p.m4a",
-    "t": "New World Order"
-   }
   },
   "the psychedelic furs": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c9/65/46/c9654693-d5ae-183e-d946-95e008ae0a5a/074646148129.jpg/400x400bb.jpg",
@@ -1994,17 +1929,6 @@
   "the retronerds present": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "the reverend peyton s big damn band": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c7/49/d8/c749d898-1f28-3a5d-906d-e04c69bc393f/666973103027_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-reverend-peytons-big-damn-band/181437659",
-   "checked": "2026-11-17",
-   "last": "2026-11-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/6e/3a/dc6e3a38-6c8d-9f95-2d2b-e18c8323a9d3/mzaf_5026656324913459295.plus.aac.p.m4a",
-    "t": "Honeysuckle"
-   }
   },
   "the seven wonders": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/24/ea/9f/24ea9fef-259e-1bb0-f290-5746e9896f22/artwork.jpg/400x400bb.jpg",
@@ -2264,46 +2188,6 @@
   }
  },
  "shows": {
-  "2026-11-29-atomic-stevie-stone": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-bob-joslyn---the-sweet-compression": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-bob-phil-n-co-featuring-brian-sax": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-citywinery-the-living": {
-   "none": true,
-   "checked": "2026-11-28"
-  },
-  "2026-11-29-delmar-the-pineapple-thief": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-duck-the-reverend-peyton-s-big-damn-band": {
-   "img": "https://blueberryhill.com/wp-content/uploads/2026/07/112926_RPBDB_Square.jpg",
-   "src": "venue"
-  },
-  "2026-11-29-evangelines-miss-jubilee---the-yas-yas-boys--hot-swing-jazz-brunch-": {
-   "img": "https://static1.squarespace.com/static/5269f435e4b0825dbf5ed968/52b4b1bde4b060add9434aa0/6ad41b01f9aaa174b803181b/1792285462506/image.jpeg?format=1500w",
-   "src": "venue"
-  },
-  "2026-11-29-houseofsoul-ro-james": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1193381801%252F220062388620%252F1%252Foriginal.20260913-162137%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.286%26fp-y%3D0.109%26s%3D4d917bdf17dc7c29d94d4a8e69564af9&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-11-29-pops-bazooka-joe-reunion-show": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-29-powell-st--louis-symphony-orchestra--pictures-at-an-exhibition": {
-   "img": "https://slso.org/wp-content/uploads/2025/01/25-26_homepage_mega-menu_969x768.jpg",
-   "src": "venue"
-  },
   "2026-11-30-bob-soulard-blues-band": {
    "none": true,
    "checked": "2026-11-27"
@@ -2434,7 +2318,7 @@
   },
   "2026-12-04-orh-phillipalooza-2026--night-1": {
    "none": true,
-   "checked": "2026-11-20"
+   "checked": "2026-11-30"
   },
   "2026-12-04-pops-bodysnatcher": {
    "none": true,
@@ -2482,7 +2366,7 @@
   },
   "2026-12-05-orh-phillipalooza-2026--night-2": {
    "none": true,
-   "checked": "2026-11-20"
+   "checked": "2026-11-30"
   },
   "2026-12-05-pops-the-subliminal-verses--a-tribute-to-slipknot": {
    "none": true,
@@ -3090,7 +2974,7 @@
   },
   "2027-01-16-orh-taylor-steele---the-love-preachers": {
    "none": true,
-   "checked": "2026-11-20"
+   "checked": "2026-11-30"
   },
   "2027-01-16-pageant-the-phil-collins-experience": {
    "none": true,
@@ -3306,7 +3190,7 @@
   },
   "2027-02-26-orh-kaitlin-butts": {
    "none": true,
-   "checked": "2026-11-20"
+   "checked": "2026-11-30"
   },
   "2027-02-27-orh-sons-of-seattle": {
    "none": true,
@@ -3498,7 +3382,7 @@
   },
   "2027-03-25-orh-j--roddy-walston---the-automatic-band": {
    "none": true,
-   "checked": "2026-11-20"
+   "checked": "2026-11-30"
   },
   "2027-03-25-sheldon-modi": {
    "img": "https://www.metrotix.com/assets/img/Modi_spotlight-d6cd23a05c.jpg",
@@ -3594,7 +3478,7 @@
   },
   "2027-04-20-sovereign-frank-turner---the-sleeping-souls": {
    "none": true,
-   "checked": "2026-11-20"
+   "checked": "2026-11-30"
   },
   "2027-04-22-sheldon-st--louis-symphony-live-at-the-sheldon--wind-quintet": {
    "img": "https://www.metrotix.com/assets/img/SLSO_LiveAtTheSheldon_spotlight-0de7d61c57.jpg",
