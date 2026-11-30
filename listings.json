@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T10:35:27Z",
+ "updated": "2026-11-30T10:35:17Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -2550,14 +2550,16 @@
   {
    "id": "2026-12-02-pageant-black-smurf",
    "date": "2026-12-02",
-   "time": "",
+   "time": "20:00",
    "artist": "Pouya",
    "support": "Ramirez, Fat Nick, Black Smurf, comehelpglo",
    "venue": "pageant",
    "genre": "Hip-Hop/Rap",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43270200-black-smurf-at-pageant",
-   "source": "https://www.songkick.com/concerts/43270200-black-smurf-at-pageant"
+   "source": "https://www.songkick.com/concerts/43270200-black-smurf-at-pageant",
+   "ages": "All ages",
+   "priceRange": "$35–$40"
   },
   {
    "id": "2026-12-02-wildey-grand-allusion--styx-tribute-",
@@ -2672,14 +2674,16 @@
   {
    "id": "2026-12-03-delmar-eddie-9v",
    "date": "2026-12-03",
-   "time": "",
+   "time": "20:00",
    "artist": "Eddie 9V",
    "support": "",
    "venue": "delmar",
    "genre": "Blues",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43330983-eddie-9v-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43330983-eddie-9v-at-delmar-hall"
+   "source": "https://www.songkick.com/concerts/43330983-eddie-9v-at-delmar-hall",
+   "ages": "All ages",
+   "priceRange": "$25–$30"
   },
   {
    "id": "2026-12-03-sheldon-los-lobos",
@@ -2946,14 +2950,16 @@
   {
    "id": "2026-12-05-delmar-matisyahu--festival-of-lights",
    "date": "2026-12-05",
-   "time": "",
+   "time": "20:00",
    "artist": "Matisyahu: Festival of Lights",
    "support": "",
    "venue": "delmar",
    "genre": "Reggae/Ska",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/festivals/3805534-matisyahu-of-lights/id/43416905-matisyahu--festival-of-lights-2026",
-   "source": "https://www.songkick.com/festivals/3805534-matisyahu-of-lights/id/43416905-matisyahu--festival-of-lights-2026"
+   "source": "https://www.songkick.com/festivals/3805534-matisyahu-of-lights/id/43416905-matisyahu--festival-of-lights-2026",
+   "ages": "All ages",
+   "priceRange": "$35–$40"
   },
   {
    "id": "2026-12-05-pops-the-subliminal-verses--a-tribute-to-slipknot",
@@ -3367,14 +3373,16 @@
   {
    "id": "2026-12-11-pageant-dimefest-2026",
    "date": "2026-12-11",
-   "time": "",
+   "time": "20:00",
    "artist": "DimeFest 2026",
    "support": "Cemetery Gatez",
    "venue": "pageant",
    "genre": "Metal/Hardcore",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/festivals/3542151-dimefest/id/43472415-dimefest-2026",
-   "source": "https://www.songkick.com/festivals/3542151-dimefest/id/43472415-dimefest-2026"
+   "source": "https://www.songkick.com/festivals/3542151-dimefest/id/43472415-dimefest-2026",
+   "ages": "All ages",
+   "priceRange": "$20–$25"
   },
   {
    "id": "2026-12-11-atomic-ish-ensemble",
