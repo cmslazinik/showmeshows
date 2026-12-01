@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-30T10:36:14.005Z",
+ "updated": "2026-12-01T18:34:53.602Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -282,14 +282,6 @@
   "bobby rush": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "bonnie prince billy": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1d/ba/52/1dba52d7-0dd9-9406-2385-25e1c8b04c63/8712488978673.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/bonnie-prince-billy/1627827610",
-   "checked": "2026-11-18",
-   "last": "2026-11-30",
-   "pvNone": "2026-11-23"
   },
   "boogie t": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/33/3a/38333a7e-c6ca-7fe9-b534-611e7f5eb196/859723387796_cover.jpg/400x400bb.jpg",
@@ -1150,7 +1142,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/indian-school/498538082",
    "checked": "2026-11-17",
-   "last": "2026-11-30",
+   "last": "2026-12-20",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/fd/9d/90fd9dd1-ee78-e30f-b61b-175eb4b245a7/mzaf_11203013261614126076.plus.aac.p.m4a",
     "t": "Rob Your House"
@@ -2448,10 +2440,6 @@
     "t": "No Children"
    }
   },
-  "the neighbourhood": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "the olllam": {
    "none": true,
    "checked": "2026-11-17"
@@ -2941,18 +2929,6 @@
   }
  },
  "shows": {
-  "2026-11-30-footprint-the-neighbourhood": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-30-mimtheater-bonnie--prince--billy": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-30-rebellounge-indian-school": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20120815-233237-229578.jpg",
-   "src": "venue"
-  },
   "2026-12-01-crescentballroom-ripe": {
    "none": true,
    "checked": "2026-11-27"

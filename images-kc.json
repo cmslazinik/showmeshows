@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-11-30T10:36:13.998Z",
+ "updated": "2026-12-01T18:34:53.595Z",
  "artists": {
   "a winter s evening with ryanhood": {
    "none": true,
@@ -165,17 +165,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/c6/54/a5c654bd-e0f7-a27d-cfed-c434ac756371/mzaf_14849207367250158814.plus.aac.p.m4a",
     "t": "Easy Talk"
-   }
-  },
-  "chrissy chlapecka": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/1d/35/541d35a2-dd0d-bbbc-6d99-8e02524586df/656465376848_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/chrissy-chlapecka/1663699402",
-   "checked": "2026-11-17",
-   "last": "2026-11-30",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/12/00/b61200b3-7ff0-010e-eb5a-0e666dca2e4e/mzaf_10257595990423095919.plus.aac.p.m4a",
-    "t": "Passionfruit"
    }
   },
   "christmas with zuzu": {
@@ -604,17 +593,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "kurt travis": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ac/b2/8b/acb28ba9-ad28-4231-d1a5-8d7a71f8d0a7/886443851481.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kurt-travis/484819804",
-   "checked": "2026-11-20",
-   "last": "2026-11-30",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/78/20/ae/7820ae67-c46f-8cbd-e35e-2123f005e449/mzaf_16690586305448562973.plus.aac.p.m4a",
-    "t": "Desperate"
-   }
-  },
   "lang lang": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/b0/00/4f/mzi.qkooolpg.jpg/400x400bb.jpg",
    "src": "apple",
@@ -755,17 +733,6 @@
   "mike farris": {
    "none": true,
    "checked": "2026-11-27"
-  },
-  "millennial choirs and orchestras": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/74/48/75/744875cf-6198-c79b-19b1-9d6a525eb611/millennialchoirsorchestr.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/millennial-choirs-orchestras/738616844",
-   "checked": "2026-11-20",
-   "last": "2026-11-30",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/bd/52/02bd5264-51d4-408d-16fe-926255131aaf/mzaf_7266297617454259109.plus.aac.p.m4a",
-    "t": "O Holy Night (feat. Ashley Stewart)"
-   }
   },
   "modeling": {
    "none": true,
@@ -1398,47 +1365,12 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "your arms are my cocoon": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/71/e2/34/71e23481-d74d-9384-25ec-5b866a82eebe/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/your-arms-are-my-cocoon/1531332217",
-   "checked": "2026-11-17",
-   "last": "2026-11-30",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f5/17/8d/f5178ddd-cebf-6bc2-1af4-3822fb6bc92b/mzaf_16964444401739867311.plus.aac.p.m4a",
-    "t": "Metamorphosis"
-   }
-  },
   "zoso": {
    "none": true,
    "checked": "2026-11-27"
   }
  },
  "shows": {
-  "2026-11-30-blueroomkc-monday-night-jam-session": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885469%252F2197883838193%252F1%252Foriginal.20261015-175040%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Dec0a966ad1f37799260012d03d9cf82f&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-11-30-bottleneck-kurt-travis": {
-   "none": true,
-   "checked": "2026-11-30"
-  },
-  "2026-11-30-kauffman-millennial-choirs---orchestras--fall-on-your-knees": {
-   "none": true,
-   "checked": "2026-11-30"
-  },
-  "2026-11-30-kcblackdolphin-mark-slimm-duo": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-30-kcencore-chrissy-chlapecka": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-11-30-libertyhall-your-arms-are-my-cocoon": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-01-kcbbslawnside-kelsey-miles": {
    "none": true,
    "checked": "2026-11-27"
