@@ -25,6 +25,8 @@ Use today's date in the city's time zone.
 
 Do the whole pass you picked. Don't cut it short to save time; the search budgets below are already sized for usage. If one site fails, note it in your final summary and move on to the next source.
 
+**Blocked or broken sites (403, 404, 503, empty pages):** many venue sites block automated visits. Don't give up on that venue. Check it on Songkick, Bandsintown or JamBase (the venue's page, or the city's concerts page there) and count each such failed site as one of your budgeted fetches. A show those pages list with artist, venue and date counts as confirmed for this run. Use the official ticket link if the page gives one; otherwise set `tickets` to the venue's own events page and `source` to the page where you found it. Never use resale links.
+
 ## Step 3 — Find shows
 
 ### Light pass (about 6–8 searches/fetches total — keep it tight to save usage)
@@ -70,6 +72,7 @@ Each show, keys in this order:
 - A recurring weekly act counts as one show per date a page confirms.
 - Keep past shows 60 days after their date, then delete. Nothing more than 183 days out.
 - Sort by date, then time. Set `updated` to the current UTC time.
+- `updated` means "last checked". Always set it and commit at the end of a pass you finished, even if no shows changed, so the health check knows the run happened.
 
 ## Step 5 — Validate
 
@@ -77,7 +80,7 @@ With Python: both of your city's files parse; every show's venue exists; ids are
 
 ## Step 6 — Commit and push
 
-`git add` your two files; commit with the city's `commit_prefix` from `cities.json` plus today's date (e.g. "Daily listings update 2026-11-13"), plus any attribution lines your instructions require; `git pull --rebase origin main`; `git push origin HEAD:main`. If rejected because another push landed, pull --rebase and retry up to 3 times. If refused for permissions, go to Step 8.
+Commit even when the only change is `updated` (see the accuracy rules). `git add` your two files; commit with the city's `commit_prefix` from `cities.json` plus today's date (e.g. "Daily listings update 2026-11-13"), plus any attribution lines your instructions require; `git pull --rebase origin main`; `git push origin HEAD:main`. If rejected because another push landed, pull --rebase and retry up to 3 times. If refused for permissions, go to Step 8.
 
 ## Step 7 — Summary
 
