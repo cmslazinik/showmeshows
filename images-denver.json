@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-01T18:34:53.589Z",
+ "updated": "2026-12-02T10:34:59.299Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -184,17 +184,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/9e/e7/6a9ee7b2-0731-2441-a80b-b2a753d1fe87/mzaf_2452189965833995139.plus.aac.p.m4a",
     "t": "Simple Man (Acoustic)"
-   }
-  },
-  "avery cochrane": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8d/8e/a3/8d8ea325-1470-8ec5-1873-6177085d5c31/199806975701.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/avery-cochrane/1556978969",
-   "checked": "2026-11-17",
-   "last": "2026-12-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/3a/90/113a903b-d8a6-ec64-02c0-003300136465/mzaf_11762578364741768675.plus.aac.p.m4a",
-    "t": "Shapeshifting on a Saturday Night"
    }
   },
   "baby jane": {
@@ -1119,17 +1108,6 @@
     "t": "Real Love Baby"
    }
   },
-  "father of peace": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/04/3c/b4043ca1-4adb-5948-b84a-f8e4ed73540a/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/father-of-peace/1747590941",
-   "checked": "2026-11-18",
-   "last": "2026-12-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/d7/6c/21d76c1e-16c4-c6be-5c56-07232d98d6a2/mzaf_8534656387522221493.plus.aac.p.m4a",
-    "t": "The Chaos"
-   }
-  },
   "feid": {
    "none": true,
    "checked": "2026-11-20"
@@ -1200,11 +1178,6 @@
   "frosh": {
    "none": true,
    "checked": "2026-11-17"
-  },
-  "frost children": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
   },
   "fruition": {
    "none": true,
@@ -2812,11 +2785,6 @@
    "last": "2026-12-31",
    "pvNone": "2026-11-25"
   },
-  "singer songwriter open mic": {
-   "none": true,
-   "checked": "2026-11-29",
-   "skip": "event"
-  },
   "sippy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e0/18/2a/e0182ac8-c18a-97b3-8883-d624176858a3/23UMGIM01730.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3031,17 +2999,6 @@
   "the azar lawrence quartet": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "the bad plus": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/45/d9/mzi.vhvtrcsc.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-bad-plus/526589",
-   "checked": "2026-11-17",
-   "last": "2026-12-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/cc/d2/82ccd2e3-8def-b68d-7af9-3a4dbbd9b979/mzaf_8892386056167359093.plus.aac.p.m4a",
-    "t": "Kerosene II"
-   }
   },
   "the ben markley quintet": {
    "none": true,
@@ -3625,10 +3582,6 @@
    "last": "2027-01-07",
    "pvNone": "2026-11-25"
   },
-  "whitechapel": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "wildflower arts": {
    "none": true,
    "checked": "2026-11-18"
@@ -3643,10 +3596,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/5b/88/4e5b8891-bde1-89cc-3c4e-1f063a9952b7/mzaf_781647920538845470.plus.aac.p.m4a",
     "t": "Gas Station"
    }
-  },
-  "wishy": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "wolfie": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/63/90/c363903d-0336-9558-0a64-6975cbb30b2e/612891238693.jpg/400x400bb.jpg",
@@ -3740,38 +3689,6 @@
   }
  },
  "shows": {
-  "2026-12-01-blackbox-sub-mission-electronic-tuesdays--n--n-m--j": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-bluebird-the-bad-plus": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-globehall-father-of-peace--the-year-of-madness---the-mystery-century-tour": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-gothic-avery-cochrane": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-larimer-frost-children--dj-set---afterlife-after-party-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-marquis-wishy": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-ogden-whitechapel": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-roxybroadway-singer-songwriter-open-mic": {
-   "none": true,
-   "checked": "2026-11-29"
-  },
   "2026-12-02-ballarena-gracie-abrams": {
    "none": true,
    "checked": "2026-11-27"

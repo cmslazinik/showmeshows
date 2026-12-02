@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-01T18:34:38.422Z",
+ "updated": "2026-12-02T10:34:59.287Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -96,10 +96,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/20/e1/b120e13d-5b65-eff9-8615-c867b26d6256/mzaf_3449683518854597537.plus.aac.p.m4a",
     "t": "Punk Rock Princess (Strings Attached Version)"
    }
-  },
-  "andy waggoner and friends": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "anita jackson": {
    "none": true,
@@ -1674,6 +1670,11 @@
    "none": true,
    "checked": "2026-11-18"
   },
+  "st louis blues society presents": {
+   "none": true,
+   "checked": "2026-12-02",
+   "skip": "event"
+  },
   "st louis symphony live at the sheldon": {
    "none": true,
    "checked": "2026-11-18"
@@ -1793,17 +1794,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/ab/96/4cab96d5-b0d7-47de-9e9c-ac1d35f9a9fc/mzaf_337841085646408721.plus.aac.p.m4a",
     "t": "Walk With Me, Lord (SOUND  SPIRIT)"
-   }
-  },
-  "the crimson armada": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/c9/53/c2c9534e-b385-14bd-bde6-19da02f2692b/mzi.jwaygwnz.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-crimson-armada/317835215",
-   "checked": "2026-11-17",
-   "last": "2026-12-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/89/77/c7/8977c7ed-e4db-e9c3-e487-da16ca3bcfa3/mzaf_12360487467090121945.plus.aac.p.m4a",
-    "t": "Revelations II"
    }
   },
   "the dead daisies": {
@@ -1953,17 +1943,6 @@
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "tiny habits": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/21/c8/4b/21c84be3-147a-2cb8-4fae-bf8118c0f530/197188551964.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/tiny-habits/1643949763",
-   "checked": "2026-11-17",
-   "last": "2026-12-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/42/7f/45427f85-48ad-c0db-2407-f1543e03f9e9/mzaf_8894438840987393789.plus.aac.p.m4a",
-    "t": "Anything He Was"
-   }
   },
   "tish period special friday show": {
    "none": true,
@@ -2188,22 +2167,6 @@
   }
  },
  "shows": {
-  "2026-12-01-bob-steve-bauer---matt-rudolf": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-delmar-tiny-habits": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-fubar-the-crimson-armada": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-sheldon-andy-waggoner---friends": {
-   "img": "https://www.grandcenter.org/wp-content/uploads/2026/11/Andy-791x791-3bd7ed8964.png",
-   "src": "venue"
-  },
   "2026-12-02-bob-emily-wallace": {
    "none": true,
    "checked": "2026-11-27"
@@ -2951,6 +2914,10 @@
   "2027-01-09-wildey-mr--blue-sky": {
    "img": "https://www.cityofedwardsville.com/ImageRepository/Document?documentID=5903",
    "src": "venue"
+  },
+  "2027-01-10-orh-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase": {
+   "none": true,
+   "checked": "2026-12-02"
   },
   "2027-01-12-duck-the-retrograde": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/10/011227_TheRetrograde_Squarejpg.jpg",

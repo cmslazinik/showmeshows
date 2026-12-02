@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-01T18:34:53.602Z",
+ "updated": "2026-12-02T10:35:00.707Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -1942,10 +1942,6 @@
     "t": "Mr Loverman"
    }
   },
-  "ripe": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "roberto tapia": {
    "none": true,
    "checked": "2026-11-18"
@@ -1977,7 +1973,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/rush/50526",
    "checked": "2026-11-22",
-   "last": "2026-12-01",
+   "last": "2026-12-03",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/9e/ee/cc9eee22-b1ba-537a-dae3-e2dd2ccc3e8e/mzaf_16866705035787590233.plus.aac.p.m4a",
     "t": "Tom Sawyer"
@@ -2929,14 +2925,6 @@
   }
  },
  "shows": {
-  "2026-12-01-crescentballroom-ripe": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-01-desertdiamond-rush": {
-   "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/RUSH-2-_3A759938-976E-1514-A965AFE95BED6E5E_3a76236f-a425-7160-2e36abe22c729b61.png",
-   "src": "venue"
-  },
   "2026-12-02-azfinancial-trivium": {
    "none": true,
    "checked": "2026-11-27"
@@ -3091,7 +3079,7 @@
   },
   "2026-12-09-desertdiamond-gracie-abrams": {
    "none": true,
-   "checked": "2026-11-22"
+   "checked": "2026-12-02"
   },
   "2026-12-09-mullettarena-kenny-whitmire": {
    "none": true,
@@ -3119,7 +3107,7 @@
   },
   "2026-12-10-desertdiamond-gracie-abrams": {
    "none": true,
-   "checked": "2026-11-22"
+   "checked": "2026-12-02"
   },
   "2026-12-10-rhythmroom-mark-hummel": {
    "none": true,
