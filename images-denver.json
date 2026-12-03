@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-02T10:34:59.299Z",
+ "updated": "2026-12-03T11:18:47.545Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -69,17 +69,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/1e/28/9f/1e289fda-a5f0-d784-9406-4996f0b9a2e2/mzaf_14014633835019545068.plus.aac.p.m4a",
     "t": "Seaside Town (feat. Rainbow Girls)"
-   }
-  },
-  "aj mclean": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ef/1e/bf/ef1ebfaf-7286-0ea1-0bc3-f767f5bdf99f/199976000814-copy-b1d38bde.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/aj-mclean/1480610",
-   "checked": "2026-11-17",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/48/05/d0/4805d0eb-14e7-d482-2db8-1baaddd3703b/mzaf_11016804782704938490.plus.aac.p.m4a",
-    "t": "Into Your Heart (Clean)"
    }
   },
   "akira yamaoka": {
@@ -360,10 +349,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "bodysnatcher": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "boogie t": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/33/3a/38333a7e-c6ca-7fe9-b534-611e7f5eb196/859723387796_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -550,10 +535,6 @@
    "none": true,
    "checked": "2026-11-21"
   },
-  "celtic woman": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "charley crockett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/8f/51/a98f515f-91ce-77fb-6afb-f4f691501323/195081519548.jpg/400x400bb.jpg",
    "src": "apple",
@@ -600,17 +581,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/6f/17/a06f1799-4e94-02d4-db8d-60d10feab495/mzaf_3913032410654580171.plus.aac.p.m4a",
     "t": "Good News Of Great Joy"
-   }
-  },
-  "chrissy chlapecka": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/1d/35/541d35a2-dd0d-bbbc-6d99-8e02524586df/656465376848_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/chrissy-chlapecka/1663699402",
-   "checked": "2026-11-17",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/12/00/b61200b3-7ff0-010e-eb5a-0e666dca2e4e/mzaf_10257595990423095919.plus.aac.p.m4a",
-    "t": "Passionfruit"
    }
   },
   "christian sands trio": {
@@ -1242,7 +1212,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/gracie-abrams/1450554836",
    "checked": "2026-11-17",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/76/a5/6d76a5fc-02b2-a904-b4ac-02913dd09d0f/mzaf_10033696475953050923.plus.aac.p.m4a",
     "t": "Lost in It"
@@ -1355,6 +1325,10 @@
   "henge": {
    "none": true,
    "checked": "2026-11-22"
+  },
+  "hermanos gutierrez": {
+   "none": true,
+   "checked": "2026-12-03"
   },
   "heyz": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/06/a3/8806a33f-e1a4-2915-1b87-fb1ae2309bfd/21UMGIM28287.rgb.jpg/400x400bb.jpg",
@@ -1772,7 +1746,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kip-moore/424037434",
    "checked": "2026-11-17",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/42/80/4d428089-f4d0-5650-f7e5-0b39f2c37ce0/mzaf_6497925030675087506.plus.aac.p.m4a",
     "t": "Somethin' 'Bout a Truck"
@@ -2038,10 +2012,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/83/50/3c83507f-9613-1644-f138-d07e062d2d51/mzaf_6079345186185959763.plus.aac.p.m4a",
     "t": "Pressure"
    }
-  },
-  "mindi abair": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "miss may i x born of osiris": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/81/7e/5c/817e5c65-55f1-10d8-6976-b15b71f91968/cover.jpg/400x400bb.jpg",
@@ -3620,17 +3590,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "yaelokre": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/e0/e9/2ae0e94a-a62f-03d7-157c-a69437c1b60d/198083005705.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/yaelokre/1722325489",
-   "checked": "2026-11-17",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/b4/98/4db49838-eb25-0105-6bc9-7542e761a35e/mzaf_14422833957201999091.plus.aac.p.m4a",
-    "t": "Harpy Hare"
-   }
-  },
   "yellow house": {
    "none": true,
    "checked": "2026-11-22"
@@ -3689,50 +3648,6 @@
   }
  },
  "shows": {
-  "2026-12-02-ballarena-gracie-abrams": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-bluebird-chrissy-chlapecka": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-boettcher-celtic-woman--silver-bells-christmas-tour-2026": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/Celtic-Woman-Silver-Bells-Christmas-Tour-2026-720x400-1.webp",
-   "src": "venue"
-  },
-  "2026-12-02-gothic-aj-mclean": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-ogden-kip-moore": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-oriental-bodysnatcher--hell-is-here--hell-is-home-tour": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-otherside-yaelokre": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-roxybroadway-open-jazz-jam": {
-   "none": true,
-   "checked": "2026-11-29"
-  },
-  "2026-12-02-soileddove-mindi-abair--early-show-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-soileddove-mindi-abair--late-show-": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1192062778%252F263069407054%252F1%252Foriginal.20260827-190641%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dbf8187ff63a047431d0b34d033892dcc&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-02-stampede-ladies-night---noche-sonidera": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-03-ballarena-gracie-abrams": {
    "none": true,
    "checked": "2026-11-27"
@@ -4692,6 +4607,10 @@
   "2026-12-23-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
    "none": true,
    "checked": "2026-11-28"
+  },
+  "2026-12-23-roxybroadway-open-jazz-jam": {
+   "none": true,
+   "checked": "2026-12-03"
   },
   "2026-12-23-stampede-ladies-night---noche-sonidera": {
    "img": "https://i.ticketweb.com/i/00/12/87/25/04_Edp.jpg?v=4",
@@ -5879,7 +5798,7 @@
   },
   "2027-05-24-redrocks-chris-tomlin-worship-under-the-stars": {
    "none": true,
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   "2027-05-26-redrocks-megadeth--vaccination-of-the-nations-tour": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/16130515/Static_Social-Instagram_1080x1080_Megadeth_2027_Regional_RedRocksAmphitheatre_0526-4e5bf41ffe.jpg",
@@ -5888,6 +5807,10 @@
   "2027-05-27-redrocks-a-perfect-circle-with-special-guest-the-cult": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/09/29073110/a-perfect-circle-tickets_05-27-27_18_6abae6492a377.png",
    "src": "venue"
+  },
+  "2027-06-03-redrocks-hermanos-guti-rrez": {
+   "none": true,
+   "checked": "2026-12-03"
   }
  },
  "generic": [

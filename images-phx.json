@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-02T12:21:15.877Z",
+ "updated": "2026-12-03T11:18:47.554Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -1406,10 +1406,6 @@
     "t": "Lovin' In My Baby's Eyes"
    }
   },
-  "letdown": {
-   "none": true,
-   "checked": "2026-11-25"
-  },
   "letters to lions": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/18/5a/fb/185afbe7-96b3-7ee6-d22c-daafaac7ca9b/0.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1823,10 +1819,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/56/4f/61564fad-08a8-d4ee-ca55-01b23a2b2017/mzaf_13755271627907366304.plus.aac.p.m4a",
     "t": "Dandelion"
    }
-  },
-  "one way sky": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "oscar lindsey": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/67/5a/1c675af1-d69b-ce51-4e31-aff9c83a503e/810090099743_Cover.jpg/400x400bb.jpg",
@@ -2458,17 +2450,6 @@
     "t": "Why Is It Light Out?"
    }
   },
-  "the klezmatics": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/7c/45/11/mzi.grdqvjfj.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-klezmatics/2584634",
-   "checked": "2026-11-18",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/70/59/92/7059921d-9840-baae-2297-ffafecb88663/mzaf_11895217268336353452.plus.aac.p.m4a",
-    "t": "Mermaid's Avenue"
-   }
-  },
   "the lemonheads": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/80/4a/9a/804a9a8a-e528-0a79-0f23-873dda3f5118/809236162403_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2674,17 +2655,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/6c/9e/086c9e33-e0cf-b2d2-ef78-feac673e60ab/mzaf_6906406477353909040.plus.aac.p.m4a",
     "t": "Excitement"
-   }
-  },
-  "trivium": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/52/34/145234ba-2cca-ca87-4b82-c13ef5b9236f/mzi.bdcewbho.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/trivium/47123955",
-   "checked": "2026-11-17",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/60/39/d4603964-3ac1-8605-efb5-cac1f8b2111c/mzaf_16858074978637676413.plus.aac.p.m4a",
-    "t": "The Haunting Never Ends"
    }
   },
   "truck violence": {
@@ -3002,22 +2972,6 @@
   }
  },
  "shows": {
-  "2026-12-02-azfinancial-trivium": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-mimtheater-the-klezmatics": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-rebellounge-one-way-sky": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-valleybar-letdown-": {
-   "none": true,
-   "checked": "2026-11-25"
-  },
   "2026-12-03-desertdiamond-rush": {
    "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/RUSH-2-_3A7814E4-EF54-37DF-11A259A120140BBF_3a7877af-073b-fa14-c067c23071f21c8c.png",
    "src": "venue"

@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-02T10:34:59.287Z",
+ "updated": "2026-12-03T11:18:38.427Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -256,17 +256,6 @@
    "last": "2026-12-26",
    "pvNone": "2026-11-24"
   },
-  "brendan bayliss": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/23/c7/34/23c734cb-81c3-411a-dc02-41f8c40607f2/859743259806_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/brendan-bayliss/457576819",
-   "checked": "2026-11-23",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/3f/62/05/3f620594-795d-74fc-6223-a625cc34c0b8/mzaf_10485239613567865971.plus.aac.p.m4a",
-    "t": "Twist"
-   }
-  },
   "brett eldredge": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/45/d2/b045d2b3-77af-13e9-8437-17e87c2f3e32/075679950024.jpg/400x400bb.jpg",
    "src": "apple",
@@ -428,17 +417,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/64/d7/1964d7bc-e71a-af70-45b6-cc4ee4c0fc5b/mzaf_10412283081833081231.plus.aac.p.m4a",
     "t": "The Way That I Am"
-   }
-  },
-  "daisy grenade": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/63/68/75/6368757e-93ae-c0a6-188d-6ba7987e97cb/075679680990.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/daisy-grenade/1611437131",
-   "checked": "2026-11-17",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/63/ab/dd/63abddfb-5f83-ab5e-d6ca-77ea3c336f33/mzaf_5364974167709120229.plus.aac.p.m4a",
-    "t": "Riot"
    }
   },
   "daughtry": {
@@ -712,10 +690,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7c/1c/b1/7c1cb12f-8506-1a86-c2b6-4bab40eca30a/mzaf_6371941226701830882.plus.aac.p.m4a",
     "t": "Trespasser"
    }
-  },
-  "grand allusion": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "greensky bluegrass": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/21/cd/b5/21cdb599-8be0-a9bc-08ff-09c913879c8b/dj.jvinsjrv.jpg/400x400bb.jpg",
@@ -1076,10 +1050,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/45/f5/8745f53f-a748-c58d-bf9f-6acb66a478c9/mzaf_11396705435970054020.plus.aac.p.m4a",
     "t": "Hypotheticals"
    }
-  },
-  "leslie odom jr": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "lindsey stirling": {
    "none": true,
@@ -1484,18 +1454,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "pouya": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/aa/87/11/aa871103-dba3-4797-4ccd-38e0a811bfe6/195497822997.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1109554148,
-   "link": "https://music.apple.com/us/artist/pouya/1109554148",
-   "checked": "2026-11-25",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/7a/a0/e67aa02a-dcb2-ee5f-9414-dd201b7d655e/mzaf_11986732706008678528.plus.aac.p.m4a",
-    "t": "SATELLITE"
-   }
-  },
   "ptah williams jazz band": {
    "none": true,
    "checked": "2026-11-18"
@@ -1790,7 +1748,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/the-baylor-project/771791508",
    "checked": "2026-11-17",
-   "last": "2026-12-02",
+   "last": "2026-12-03",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/ab/96/4cab96d5-b0d7-47de-9e9c-ac1d35f9a9fc/mzaf_337841085646408721.plus.aac.p.m4a",
     "t": "Walk With Me, Lord (SOUND  SPIRIT)"
@@ -1931,10 +1889,6 @@
     "t": "Landslide (feat. Teagan L. Ward)"
    }
   },
-  "the st louis rhythm makers with tj muller": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "the subliminal verses": {
    "none": true,
    "checked": "2026-11-18"
@@ -2009,17 +1963,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/7c/45/aa7c45e5-cf14-af6f-ccfd-7fecbd66f150/mzaf_17703922463204484225.plus.aac.p.m4a",
     "t": "New Jesus"
-   }
-  },
-  "twen": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/30/f0/cd/30f0cded-ee4a-94ec-55fe-06d1a17cbb56/193483570648.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/twen/284936071",
-   "checked": "2026-11-17",
-   "last": "2026-12-02",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/92/2b/fb922b19-9e06-fdc8-1969-ec39ce0ee960/mzaf_1810272665335711487.plus.aac.p.m4a",
-    "t": "One Stop Shop (For a Fading Revolution)"
    }
   },
   "valley": {
@@ -2167,46 +2110,6 @@
   }
  },
  "shows": {
-  "2026-12-02-bob-emily-wallace": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-bob-ethan-jones": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-citywinery-brendan-bayliss": {
-   "none": true,
-   "checked": "2026-11-23"
-  },
-  "2026-12-02-duck-twen": {
-   "img": "https://blueberryhill.com/wp-content/uploads/2026/09/120226_twen_Square-1024x1024.jpg",
-   "src": "venue"
-  },
-  "2026-12-02-evangelines-the-st--louis-rhythm-makers-with-tj-muller": {
-   "img": "https://static1.squarespace.com/static/5269f435e4b0825dbf5ed968/52b4b1bde4b060add9434aa0/6ad41b39f9aaa174b80319b5/1792285662569/IMG_1103+2.jpg?format=1500w",
-   "src": "venue"
-  },
-  "2026-12-02-jazzstl-the-baylor-project": {
-   "img": "https://www.metrotix.com/assets/img/BaylorProject_spotlight-0ba6e192c4.jpg",
-   "src": "venue"
-  },
-  "2026-12-02-offbroadway-daisy-grenade": {
-   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6a5e6ddcd6d9144a074297cb_26-12-02_DaisyGrenade_FBEvent.jpeg",
-   "src": "venue"
-  },
-  "2026-12-02-pageant-black-smurf": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-stifel-leslie-odom-jr---the-christmas-tour": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-02-wildey-grand-allusion--styx-tribute-": {
-   "img": "https://www.riversandroutes.com/imager/files_idss_com/C391/ecd3f091-2f58-4c76-b368-f181ff8b8f3d_91852798b59be8b28fc00edfe4aec23a.jpg",
-   "src": "venue"
-  },
   "2026-12-03-bob-steven-woolley": {
    "none": true,
    "checked": "2026-11-27"
@@ -2345,7 +2248,7 @@
   },
   "2026-12-06-citywinery-jubu-smith": {
    "none": true,
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   "2026-12-06-evangelines-miss-jubilee--hot-swing-jazz-brunch-": {
    "img": "https://static1.squarespace.com/static/5269f435e4b0825dbf5ed968/52b4b1bde4b060add9434aa0/6ad41f895c34411e2fe0cf65/1792286621654/image.jpeg?format=1500w",
@@ -2525,7 +2428,7 @@
   },
   "2026-12-12-redflag-koffin-kats": {
    "none": true,
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   "2026-12-12-redflag-voodoo-glow-skulls": {
    "none": true,
@@ -2537,7 +2440,7 @@
   },
   "2026-12-13-citywinery-glenn-jones": {
    "none": true,
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   "2026-12-13-darkroom-sarah-politte": {
    "img": "https://www.metrotix.com/assets/img/SarahPolitte_spotlight-e6409f4c64.jpg",
@@ -2573,7 +2476,7 @@
   },
   "2026-12-14-citywinery-king-s-x": {
    "none": true,
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   "2026-12-14-duck-guilt-trip": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/08/121426_GuiltTrip_Square.jpg",
@@ -2629,7 +2532,7 @@
   },
   "2026-12-17-citywinery-october-london": {
    "none": true,
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   "2026-12-17-familyarena-the-gatlin-brothers": {
    "none": true,
@@ -2729,7 +2632,7 @@
   },
   "2026-12-19-duck-the-hirelings": {
    "none": true,
-   "checked": "2026-11-23"
+   "checked": "2026-12-03"
   },
   "2026-12-19-factory-jon-pardi": {
    "none": true,
