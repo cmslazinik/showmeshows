@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T11:18:52Z",
+ "updated": "2026-12-03T11:18:14Z",
  "note": "Denver-area listings, refreshed every morning by a scheduled task.",
  "lastDeep": "2026-11-21",
  "shows": [
@@ -7216,6 +7216,20 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-12-23-roxybroadway-open-jazz-jam",
+   "date": "2026-12-23",
+   "time": "19:00",
+   "artist": "Open Jazz Jam",
+   "support": "",
+   "venue": "roxybroadway",
+   "genre": "Jazz",
+   "price": "Free",
+   "tickets": "",
+   "source": "https://www.milehighonthecheap.com/event/broadway-roxy-5",
+   "added": "2026-12-03",
+   "timeNote": "Every Wednesday, 7-10 PM"
+  },
+  {
    "id": "2026-12-24-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
    "date": "2026-12-24",
    "time": "13:00",
@@ -10922,6 +10936,19 @@
    "tickets": "https://www.axs.com/events/1622799/a-perfect-circle-with-special-guest-the-cult-tickets?skin=redrocks",
    "source": "https://www.redrocksonline.com/events/a-perfect-circle-1622799/",
    "added": "2026-11-29"
+  },
+  {
+   "id": "2027-06-03-redrocks-hermanos-guti-rrez",
+   "date": "2027-06-03",
+   "time": "",
+   "artist": "Hermanos Gutiérrez",
+   "support": "with The Colorado Symphony",
+   "venue": "redrocks",
+   "genre": "Latin",
+   "price": "Ticketed",
+   "tickets": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-03"
   }
  ]
 }
