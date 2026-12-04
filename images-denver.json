@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-03T11:18:47.545Z",
+ "updated": "2026-12-04T00:04:49.800Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -424,14 +424,6 @@
     "t": "RETURN AGAIN!"
    }
   },
-  "bryan andrews": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/22/2b/7f/mzi.hczrawvm.tif/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/bryan-andrews/1610606353",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pvNone": "2026-11-23"
-  },
   "bryan martin": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d6/04/cb/d604cbd1-79f5-0f29-6cfd-0de495668aeb/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -653,7 +645,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-03",
+   "last": "2026-12-04",
    "pvNone": "2026-11-23"
   },
   "colorado children s chorale": {
@@ -1048,10 +1040,6 @@
     "t": "Inner Light"
    }
   },
-  "electric avenue": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "elias medina": {
    "none": true,
    "checked": "2026-11-20"
@@ -1134,17 +1122,6 @@
     "t": "Diamond Veins (feat. Sarah Rebecca)"
    }
   },
-  "friends on the hill": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/c0/b3/33c0b3cc-0a63-9d21-66d0-0f07f8446c3e/823000383719.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/friends-on-the-hill/1895129396",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/b1/56/6ab1567f-7e7d-6edd-50cd-bbaaf4e073ea/mzaf_12799558793424490269.plus.aac.p.m4a",
-    "t": "Homesick"
-   }
-  },
   "frosh": {
    "none": true,
    "checked": "2026-11-17"
@@ -1205,17 +1182,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/d6/20/28d620ca-e8fd-b049-9837-647b74c6fa1e/mzaf_13120188357731912785.plus.aac.p.m4a",
     "t": "Paris (Ooh La La)"
-   }
-  },
-  "gracie abrams": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/78/81/26788143-5e5f-0813-2480-ecf4280ef221/24UM1IM07082.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/gracie-abrams/1450554836",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/76/a5/6d76a5fc-02b2-a904-b4ac-02913dd09d0f/mzaf_10033696475953050923.plus.aac.p.m4a",
-    "t": "Lost in It"
    }
   },
   "grateful shred": {
@@ -1352,11 +1318,6 @@
     "t": "Is You Is"
    }
   },
-  "hitech presents techquavious": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
-  },
   "hol": {
    "none": true,
    "checked": "2026-11-20"
@@ -1427,17 +1388,6 @@
    "checked": "2026-11-21",
    "last": "2027-01-14",
    "pvNone": "2026-11-25"
-  },
-  "imminence": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/2b/20/472b20de-e2f0-7db8-d22e-f29093c01aa2/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/imminence/405241524",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/64/d3/fd64d3b2-0cfc-ed29-6bfb-04791dac4a30/mzaf_8071702542827025598.plus.aac.p.m4a",
-    "t": "God Fearing Man"
-   }
   },
   "interplanetary criminal": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f3/df/5b/f3df5b83-5e1a-0fff-b05d-91eae8b071e8/5054197307126.jpg/400x400bb.jpg",
@@ -1700,10 +1650,6 @@
     "t": "Sundown"
    }
   },
-  "kat edmonson": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "keenan trevon": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0d/21/ef/0d21ef95-61e1-583f-9efe-0dbac65c9828/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1741,17 +1687,6 @@
     "t": "Redwood"
    }
   },
-  "kip moore": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/38/c9/d938c9a3-ab1e-5d00-5832-4af00dac6b85/00602577202766.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kip-moore/424037434",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/42/80/4d428089-f4d0-5650-f7e5-0b39f2c37ce0/mzaf_6497925030675087506.plus.aac.p.m4a",
-    "t": "Somethin' 'Bout a Truck"
-   }
-  },
   "kream": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/45/f1/e8/45f1e894-3e7a-96e8-1332-5d57671cf887/075679903570.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1762,10 +1697,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/73/a6/2e73a64e-48b6-b0ce-15fa-65f43263d9cf/mzaf_7809252600211894172.plus.aac.p.m4a",
     "t": "Water (feat. ZOHARA)"
    }
-  },
-  "kygo st jude jam": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "l a b": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d1/88/1a/d1881af8-7afe-88cd-8fbe-14e4bbcc64bd/9421018243653.jpg/400x400bb.jpg",
@@ -2720,10 +2651,6 @@
    "none": true,
    "checked": "2026-11-21"
   },
-  "shift ft seth david s r and bass tour": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "shygirl": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/53/fd/40/53fd405f-8275-1f06-9295-c938698b7f28/5060766765693_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3022,17 +2949,6 @@
     "t": "Nothing to Lose (feat. Gibbz & Eric Benny Bloom)"
    }
   },
-  "the great north special": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/cb/0d/41cb0d34-0945-09e3-c2ed-cc9f15faa51c/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-great-north-special/1508749409",
-   "checked": "2026-11-18",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/b2/74/26b27497-4229-02c3-a34c-872d05faa69f/mzaf_14573442187129282997.plus.aac.p.m4a",
-    "t": "Toketee Breakdown"
-   }
-  },
   "the grouch": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/06/29/16/06291603-ccc6-a0de-207f-cce2b445d36e/mzi.gmmplkmn.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3182,17 +3098,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/0e/a6/ef0ea6b9-6942-b81b-58da-0e6df40e1fe1/mzaf_4715636389524584285.plus.aac.p.m4a",
     "t": "Locusts"
-   }
-  },
-  "the pineapple thief": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a3/24/01/a3240146-c646-14ad-0106-a73911086e8a/802644805665.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-pineapple-thief/278648772",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/f7/90/acf790ea-a880-bb32-025c-0253d74168ef/mzaf_9290304943157180489.plus.aac.p.m4a",
-    "t": "New World Order"
    }
   },
   "the plot in you": {
@@ -3556,17 +3461,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "willi carlisle": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/0a/03/cc0a03eb-c8ec-f18f-93eb-e6bd38208094/128092.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/willi-carlisle/1166038141",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/5b/88/4e5b8891-bde1-89cc-3c4e-1f063a9952b7/mzaf_781647920538845470.plus.aac.p.m4a",
-    "t": "Gas Station"
-   }
-  },
   "wolfie": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/63/90/c363903d-0336-9558-0a64-6975cbb30b2e/612891238693.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3648,62 +3542,6 @@
   }
  },
  "shows": {
-  "2026-12-03-ballarena-gracie-abrams": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-bluebird-willi-carlisle": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-cervantes-shift-ft--seth-david-s-r-bass-tour": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-dazzle-kat-edmonson--have-your-merry-christmas-with-me": {
-   "img": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_f8fbb188db42874110f5be613a96e20cd27cabbc753c6aa36bbbffd4cfe9ea46.jpg",
-   "src": "venue"
-  },
-  "2026-12-03-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-fillmore-imminence": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-globehall-bryan-andrews": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-gothic-electric-avenue": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-grizzlyrose-kygo-st--jude-jam--chris-young---lee-brice": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-hidive-friends-on-the-hill": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-larimer-hitech-presents-techquavious": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-ogden-kip-moore": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-otherside-the-great-north-special--two-sets--one-all-little-feat----kory-montgomery--album-release-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-summit-the-pineapple-thief": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-04-blackbox-trash-box--zone-drums--dj-set-": {
    "none": true,
    "checked": "2026-11-27"

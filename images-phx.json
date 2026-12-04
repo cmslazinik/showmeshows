@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-03T11:18:47.554Z",
+ "updated": "2026-12-04T00:04:52.444Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -175,17 +175,6 @@
    "checked": "2026-11-17",
    "last": "2026-12-13",
    "pvNone": "2026-11-24"
-  },
-  "babe haven": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/8b/e8/518be879-089c-1b07-891d-b22fb66a2a40/5061122880753_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/babe-haven/1598477704",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/f7/44/89f7445a-da29-abb4-ee49-5e6416286f02/mzaf_5184607001516104949.plus.aac.p.m4a",
-    "t": "Final Girl"
-   }
   },
   "babes in canyon": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/79/a3/7f/79a37f37-e6b8-5a0a-6a3b-0663ea4e963e/artwork.jpg/400x400bb.jpg",
@@ -1005,17 +994,6 @@
   "gimme gimme disco": {
    "none": true,
    "checked": "2026-12-02"
-  },
-  "giovannie and the hired guns": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/55/a7/4b/55a74b43-1471-c6ee-7e2b-3c0eb29dcfa0/093624862451.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/giovannie-and-the-hired-guns/1153085400",
-   "checked": "2026-11-17",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/a7/00/07a700ac-96be-9118-8d3d-7b36f2eb628c/mzaf_4778747200605708800.plus.aac.p.m4a",
-    "t": "Rooster Tattoo"
-   }
   },
   "girl ultra": {
    "none": true,
@@ -2021,17 +1999,6 @@
     "t": "WET T-SHIRT"
    }
   },
-  "rush": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/6b/0e/bf/6b0ebfd4-4060-dbdc-07c6-a26e328be4c6/016861765644.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/rush/50526",
-   "checked": "2026-11-22",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/9e/ee/cc9eee22-b1ba-537a-dae3-e2dd2ccc3e8e/mzaf_16866705035787590233.plus.aac.p.m4a",
-    "t": "Tom Sawyer"
-   }
-  },
   "sad and boujee": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c9/e5/ac/c9e5ac16-0596-e04e-1f96-85f8ac246a7f/193428098251.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2972,18 +2939,6 @@
   }
  },
  "shows": {
-  "2026-12-03-desertdiamond-rush": {
-   "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/RUSH-2-_3A7814E4-EF54-37DF-11A259A120140BBF_3a7877af-073b-fa14-c067c23071f21c8c.png",
-   "src": "venue"
-  },
-  "2026-12-03-marqueetempe-giovannie-and-the-hired-guns": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-rebellounge-babe-haven": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-04-azfinancial-pedro-fern-ndez": {
    "none": true,
    "checked": "2026-11-27"

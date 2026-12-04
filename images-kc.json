@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-03T11:18:47.549Z",
+ "updated": "2026-12-04T00:04:52.435Z",
  "artists": {
   "a winter s evening with ryanhood": {
    "none": true,
@@ -94,10 +94,6 @@
   "black panther in concert": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "blue october": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "boundaries": {
    "none": true,
@@ -208,17 +204,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "darkest hour": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/76/7c/67/mzi.jpwfwzec.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/darkest-hour/15366902",
-   "checked": "2026-11-20",
-   "last": "2026-12-03",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/bc/35/08bc3512-e217-6ac9-9181-5a21c846c04e/mzaf_3122529051771717579.plus.aac.p.m4a",
-    "t": "Salvation"
-   }
-  },
   "darryl white": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/07/28/ab0728cf-e395-6f4d-9426-24547343cd33/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -319,10 +304,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a2/e9/afa2e9c3-6391-57de-1127-191daacd34de/mzaf_2130404436844695987.plus.aac.p.m4a",
     "t": "1,000,0005"
    }
-  },
-  "echos": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "effin": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6e/a7/f5/6ea7f5c0-2325-1777-691d-0d5d43e044f4/5056017302939.png/400x400bb.jpg",
@@ -487,10 +468,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/8b/fd/c68bfd69-87cd-4b50-9a00-64ed9429b446/mzaf_1320149172442532132.plus.aac.p.m4a",
     "t": "Everybody's Waitin' for: The Man with the Bag (feat. Veronica Swift)"
    }
-  },
-  "jazz noon": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "jeff black": {
    "none": true,
@@ -719,10 +696,6 @@
    }
   },
   "mico": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "mike farris": {
    "none": true,
    "checked": "2026-11-27"
   },
@@ -1355,30 +1328,6 @@
   }
  },
  "shows": {
-  "2026-12-03-blueroomkc-jazz---noon--kckcc-blue-devil-funk-band": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885509%252F2197883838193%252F1%252Foriginal.20261015-175102%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Dd46ebc0d1b7dbe70c7ae85c91abf5867&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-03-bottleneck-darkest-hour": {
-   "none": true,
-   "checked": "2026-11-30"
-  },
-  "2026-12-03-kcblackdolphin-mark-slimm-duo": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-kcmidland-blue-october": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-kcrino-echos": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-03-knuckleheads-mike-farris": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-04-blueroomkc-eboni-fondren": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885548%252F2197883838193%252F1%252Foriginal.20261015-175139%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D1ae582e7f0d0d2ba72d6451f341f9470&w=940&q=75",
    "src": "venue"
@@ -1725,7 +1674,7 @@
   },
   "2027-01-14-kctruman-nardo-wick": {
    "none": true,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   "2027-01-15-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart": {
    "none": true,
@@ -1829,7 +1778,7 @@
   },
   "2027-01-30-kctruman-reggaeton-rave": {
    "none": true,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   "2027-01-30-knuckleheads-eric-johanson": {
    "none": true,
@@ -2065,7 +2014,7 @@
   },
   "2027-03-09-kctruman-comehelpglo": {
    "none": true,
-   "checked": "2026-11-24"
+   "checked": "2026-12-04"
   },
   "2027-03-10-kauffman-pink-martini": {
    "none": true,
