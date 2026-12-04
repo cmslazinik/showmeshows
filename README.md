@@ -56,3 +56,5 @@ Tab "Passport" (#passport). On a show's card, from 3 hours before start until 6 
 ## Pages for Google
 
 Cloudflare's build command is `node scripts/build-site.mjs`. It copies the app into dist/ and writes a page for each city (/st-louis/, /denver/, /kansas-city/, /phoenix/) and each venue (/st-louis/off-broadway/ …) with schema.org MusicEvent data, plus /sitemap.xml and /robots.txt. They rebuild on every push, so they stay current with the listings.
+
+Chicago (added Dec 3, 2026): `venues-chi.json`, `listings-chi.json`, guide `updates/chi.md`, task "Show Me Shows Chicago update" (Tue/Sat, deep sweep Saturdays, 6:47 AM).
