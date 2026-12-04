@@ -1,7 +1,11 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-04T00:04:52.435Z",
+ "updated": "2026-12-04T11:51:23.969Z",
  "artists": {
+  "2000 s rave": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "a winter s evening with ryanhood": {
    "none": true,
    "checked": "2026-11-18"
@@ -95,6 +99,10 @@
    "none": true,
    "checked": "2026-11-18"
   },
+  "boa": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "boundaries": {
    "none": true,
    "checked": "2026-11-17"
@@ -162,6 +170,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/c6/54/a5c654bd-e0f7-a27d-cfed-c434ac756371/mzaf_14849207367250158814.plus.aac.p.m4a",
     "t": "Easy Talk"
    }
+  },
+  "christmas at the kauffman center": {
+   "none": true,
+   "checked": "2026-12-04"
   },
   "christmas with zuzu": {
    "none": true,
@@ -768,6 +780,10 @@
    "checked": "2026-11-20",
    "skip": "event"
   },
+  "nirvana grunge night": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "not so silent night iii": {
    "none": true,
    "checked": "2026-11-20"
@@ -809,6 +825,10 @@
    "none": true,
    "checked": "2026-11-20"
   },
+  "power trip": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "prairie winds festival with special guest boston brass": {
    "none": true,
    "checked": "2026-11-17",
@@ -839,6 +859,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/6e/ce/b76eced6-a87c-4869-cb33-7829db5564fa/mzaf_12619237161289082596.plus.aac.p.m4a",
     "t": "Public Image"
    }
+  },
+  "queens of country": {
+   "none": true,
+   "checked": "2026-12-04"
   },
   "randy rogers band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d10/h15/mzi.mftdvpqi.tif/400x400bb.jpg",
@@ -998,6 +1022,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6c/c2/db6cc284-0384-38a3-0a6c-88c6ab2d9814/mzaf_9105124563116581811.plus.aac.p.m4a",
     "t": "Denial"
+   }
+  },
+  "shadow of intent": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/00/fd/4300fdb3-9713-4ff9-74f3-01fc0f997b6b/859720290785_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 897993639,
+   "link": "https://music.apple.com/us/artist/shadow-of-intent/897993639",
+   "checked": "2026-12-04",
+   "last": "2027-04-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/c3/d6/35c3d6b8-2c7c-ee38-304e-47765e2bda8d/mzaf_8280800765141497246.plus.aac.p.m4a",
+    "t": "The Heretic Prevails"
    }
   },
   "skerryvore": {
@@ -1240,6 +1276,10 @@
   "trombone shorty and orleans avenue": {
    "none": true,
    "checked": "2026-11-18"
+  },
+  "twilight in concert": {
+   "none": true,
+   "checked": "2026-12-04"
   },
   "two steppin": {
    "none": true,
@@ -1520,6 +1560,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2026-12-13-kauffman-christmas-at-the-kauffman-center": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "2026-12-13-kcfolly-preservation-hall-jazz-band": {
    "img": "https://follytheater.org/wp-content/uploads/2026/09/7817ddbf-b8d5-4ad4-adc7-3fb6446ff58f.jpg",
    "src": "venue"
@@ -1652,6 +1696,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2027-01-08-granadalawrence-queens-of-country": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "2027-01-08-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony": {
    "none": true,
    "checked": "2026-11-27"
@@ -1775,6 +1823,10 @@
   "2027-01-30-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2027-01-30-kauffman-twilight-in-concert": {
+   "none": true,
+   "checked": "2026-12-04"
   },
   "2027-01-30-kctruman-reggaeton-rave": {
    "none": true,
@@ -1968,6 +2020,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2027-03-05-granadalawrence-nirvana-grunge-night": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "2027-03-05-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life": {
    "none": true,
    "checked": "2026-11-27"
@@ -2032,6 +2088,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2027-03-13-granadalawrence-2000-s-rave": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "2027-03-13-kauffman-kansas-city-symphony--tropical-rock-for-five-o-clock-somewhere--jimmy-buffett-and-friends": {
    "none": true,
    "checked": "2026-11-27"
@@ -2055,6 +2115,10 @@
   "2027-03-19-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2027-03-20-granadalawrence-power-trip": {
+   "none": true,
+   "checked": "2026-12-04"
   },
   "2027-03-20-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
@@ -2172,6 +2236,10 @@
    "none": true,
    "checked": "2026-11-27"
   },
+  "2027-04-13-granadalawrence-b-a": {
+   "none": true,
+   "checked": "2026-12-04"
+  },
   "2027-04-13-kauffman-lang-lang": {
    "none": true,
    "checked": "2026-11-30"
@@ -2207,6 +2275,10 @@
   "2027-04-18-kcmidland-tinashe": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2027-04-21-granadalawrence-shadow-of-intent": {
+   "none": true,
+   "checked": "2026-12-04"
   },
   "2027-04-23-kauffman-national-symphony-orchestra-with-gianandrea-noseda-and-ray-chen": {
    "none": true,
