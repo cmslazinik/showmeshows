@@ -1,0 +1,441 @@
+{
+  "unitedcenter": {
+    "name": "United Center",
+    "addr": "1901 W Madison St, Chicago, IL",
+    "hood": "Near West Side",
+    "area": "Downtown",
+    "type": "Arena",
+    "lat": 41.8807,
+    "lon": -87.6742,
+    "cap": 23500
+  },
+  "wintrust": {
+    "name": "Wintrust Arena",
+    "addr": "200 E Cermak Rd, Chicago, IL",
+    "hood": "South Loop",
+    "area": "Downtown",
+    "type": "Arena",
+    "lat": 41.8535,
+    "lon": -87.6219,
+    "cap": 10000
+  },
+  "soldierfield": {
+    "name": "Soldier Field",
+    "addr": "1410 Special Olympics Dr, Chicago, IL",
+    "hood": "Museum Campus",
+    "area": "Downtown",
+    "type": "Arena",
+    "lat": 41.8623,
+    "lon": -87.6167,
+    "cap": 61500
+  },
+  "northerlyisland": {
+    "name": "Huntington Bank Pavilion at Northerly Island",
+    "addr": "1300 S Linn White Dr, Chicago, IL",
+    "hood": "Museum Campus",
+    "area": "Downtown",
+    "type": "Arena",
+    "lat": 41.8641,
+    "lon": -87.611,
+    "cap": 30000
+  },
+  "grantpark": {
+    "name": "Grant Park",
+    "addr": "337 E Randolph St, Chicago, IL",
+    "hood": "Loop",
+    "area": "Downtown",
+    "type": "Festival",
+    "lat": 41.8826,
+    "lon": -87.6226
+  },
+  "chicagotheatre": {
+    "name": "The Chicago Theatre",
+    "addr": "175 N State St, Chicago, IL",
+    "hood": "Loop",
+    "area": "Downtown",
+    "type": "Theater",
+    "lat": 41.8854,
+    "lon": -87.6274,
+    "cap": 3600
+  },
+  "auditoriumtheatre": {
+    "name": "Auditorium Theatre",
+    "addr": "50 E Ida B. Wells Dr, Chicago, IL",
+    "hood": "Loop",
+    "area": "Downtown",
+    "type": "Theater",
+    "lat": 41.8761,
+    "lon": -87.6252,
+    "cap": 3900
+  },
+  "symphonycenter": {
+    "name": "Symphony Center (Chicago Symphony Orchestra)",
+    "addr": "220 S Michigan Ave, Chicago, IL",
+    "hood": "Loop",
+    "area": "Downtown",
+    "type": "Theater",
+    "lat": 41.8794,
+    "lon": -87.6247,
+    "cap": 2500
+  },
+  "hobchicago": {
+    "name": "House of Blues Chicago",
+    "addr": "329 N Dearborn St, Chicago, IL",
+    "hood": "River North",
+    "area": "Downtown",
+    "type": "Club",
+    "lat": 41.888,
+    "lon": -87.6293,
+    "cap": 1500
+  },
+  "bottomlounge": {
+    "name": "Bottom Lounge",
+    "addr": "1375 W Lake St, Chicago, IL",
+    "hood": "West Loop",
+    "area": "Downtown",
+    "type": "Club",
+    "lat": 41.8853,
+    "lon": -87.6612,
+    "cap": 700
+  },
+  "cobralounge": {
+    "name": "Cobra Lounge",
+    "addr": "235 N Ashland Ave, Chicago, IL",
+    "hood": "West Loop",
+    "area": "Downtown",
+    "type": "Club",
+    "lat": 41.8862,
+    "lon": -87.6669,
+    "cap": 300
+  },
+  "jazzshowcase": {
+    "name": "Jazz Showcase",
+    "addr": "806 S Plymouth Ct, Chicago, IL",
+    "hood": "South Loop",
+    "area": "Downtown",
+    "type": "Club",
+    "lat": 41.8718,
+    "lon": -87.6291,
+    "cap": 170
+  },
+  "buddyguys": {
+    "name": "Buddy Guy's Legends",
+    "addr": "700 S Wabash Ave, Chicago, IL",
+    "hood": "South Loop",
+    "area": "Downtown",
+    "type": "Club",
+    "lat": 41.8728,
+    "lon": -87.626,
+    "cap": 500
+  },
+  "reggieschicago": {
+    "name": "Reggies Chicago",
+    "addr": "2105 S State St, Chicago, IL",
+    "hood": "South Loop",
+    "area": "Downtown",
+    "type": "Club",
+    "lat": 41.8538,
+    "lon": -87.627,
+    "cap": 400
+  },
+  "saltshed": {
+    "name": "The Salt Shed",
+    "addr": "1357 N Elston Ave, Chicago, IL",
+    "hood": "Goose Island",
+    "area": "Northwest Side",
+    "type": "Theater",
+    "lat": 41.9071,
+    "lon": -87.662,
+    "cap": 3600
+  },
+  "hideoutchi": {
+    "name": "The Hideout",
+    "addr": "1354 W Wabansia Ave, Chicago, IL",
+    "hood": "Goose Island",
+    "area": "Northwest Side",
+    "type": "Bar/Restaurant",
+    "lat": 41.9132,
+    "lon": -87.6624,
+    "cap": 150
+  },
+  "emptybottle": {
+    "name": "The Empty Bottle",
+    "addr": "1035 N Western Ave, Chicago, IL",
+    "hood": "Ukrainian Village",
+    "area": "Northwest Side",
+    "type": "Club",
+    "lat": 41.9003,
+    "lon": -87.6866,
+    "cap": 400
+  },
+  "subterranean": {
+    "name": "Subterranean",
+    "addr": "2011 W North Ave, Chicago, IL",
+    "hood": "Wicker Park",
+    "area": "Northwest Side",
+    "type": "Club",
+    "lat": 41.9104,
+    "lon": -87.6777,
+    "cap": 400
+  },
+  "concordmusichall": {
+    "name": "Concord Music Hall",
+    "addr": "2047 N Milwaukee Ave, Chicago, IL",
+    "hood": "Logan Square",
+    "area": "Northwest Side",
+    "type": "Club",
+    "lat": 41.918,
+    "lon": -87.6948,
+    "cap": 1400
+  },
+  "sleepingvillage": {
+    "name": "Sleeping Village",
+    "addr": "3734 W Belmont Ave, Chicago, IL",
+    "hood": "Avondale",
+    "area": "Northwest Side",
+    "type": "Club",
+    "lat": 41.9393,
+    "lon": -87.7206,
+    "cap": 350
+  },
+  "avondalemusichall": {
+    "name": "Avondale Music Hall",
+    "addr": "3336 N Milwaukee Ave, Chicago, IL",
+    "hood": "Avondale",
+    "area": "Northwest Side",
+    "type": "Club",
+    "lat": 41.9418,
+    "lon": -87.7177,
+    "cap": 800
+  },
+  "metrochicago": {
+    "name": "Metro",
+    "addr": "3730 N Clark St, Chicago, IL",
+    "hood": "Wrigleyville",
+    "area": "North Side",
+    "type": "Club",
+    "lat": 41.9497,
+    "lon": -87.6588,
+    "cap": 1100
+  },
+  "smartbar": {
+    "name": "Smartbar",
+    "addr": "3730 N Clark St, Chicago, IL",
+    "hood": "Wrigleyville",
+    "area": "North Side",
+    "type": "Club",
+    "lat": 41.9498,
+    "lon": -87.6586,
+    "cap": 400
+  },
+  "wrigleyfield": {
+    "name": "Wrigley Field",
+    "addr": "1060 W Addison St, Chicago, IL",
+    "hood": "Wrigleyville",
+    "area": "North Side",
+    "type": "Arena",
+    "lat": 41.9484,
+    "lon": -87.6553,
+    "cap": 41000
+  },
+  "victheatre": {
+    "name": "The Vic Theatre",
+    "addr": "3145 N Sheffield Ave, Chicago, IL",
+    "hood": "Lakeview",
+    "area": "North Side",
+    "type": "Theater",
+    "lat": 41.9396,
+    "lon": -87.6538,
+    "cap": 1400
+  },
+  "schubas": {
+    "name": "Schubas Tavern",
+    "addr": "3159 N Southport Ave, Chicago, IL",
+    "hood": "Lakeview",
+    "area": "North Side",
+    "type": "Club",
+    "lat": 41.9398,
+    "lon": -87.6637,
+    "cap": 165
+  },
+  "lincolnhall": {
+    "name": "Lincoln Hall",
+    "addr": "2424 N Lincoln Ave, Chicago, IL",
+    "hood": "Lincoln Park",
+    "area": "North Side",
+    "type": "Club",
+    "lat": 41.9258,
+    "lon": -87.6497,
+    "cap": 500
+  },
+  "parkwest": {
+    "name": "Park West",
+    "addr": "322 W Armitage Ave, Chicago, IL",
+    "hood": "Lincoln Park",
+    "area": "North Side",
+    "type": "Theater",
+    "lat": 41.9184,
+    "lon": -87.6378,
+    "cap": 1000
+  },
+  "kingstonmines": {
+    "name": "Kingston Mines",
+    "addr": "2548 N Halsted St, Chicago, IL",
+    "hood": "Lincoln Park",
+    "area": "North Side",
+    "type": "Club",
+    "lat": 41.9285,
+    "lon": -87.6492,
+    "cap": 400
+  },
+  "beatkitchen": {
+    "name": "Beat Kitchen",
+    "addr": "2100 W Belmont Ave, Chicago, IL",
+    "hood": "Roscoe Village",
+    "area": "North Side",
+    "type": "Club",
+    "lat": 41.9398,
+    "lon": -87.6806,
+    "cap": 250
+  },
+  "martyrs": {
+    "name": "Martyrs'",
+    "addr": "3855 N Lincoln Ave, Chicago, IL",
+    "hood": "North Center",
+    "area": "North Side",
+    "type": "Club",
+    "lat": 41.9518,
+    "lon": -87.68,
+    "cap": 300
+  },
+  "oldtownschool": {
+    "name": "Old Town School of Folk Music",
+    "addr": "4544 N Lincoln Ave, Chicago, IL",
+    "hood": "Lincoln Square",
+    "area": "North Side",
+    "type": "Theater",
+    "lat": 41.9645,
+    "lon": -87.6853,
+    "cap": 420
+  },
+  "riviera": {
+    "name": "Riviera Theatre",
+    "addr": "4746 N Racine Ave, Chicago, IL",
+    "hood": "Uptown",
+    "area": "North Side",
+    "type": "Theater",
+    "lat": 41.9683,
+    "lon": -87.6596,
+    "cap": 2500
+  },
+  "aragon": {
+    "name": "Byline Bank Aragon Ballroom",
+    "addr": "1106 W Lawrence Ave, Chicago, IL",
+    "hood": "Uptown",
+    "area": "North Side",
+    "type": "Theater",
+    "lat": 41.969,
+    "lon": -87.6575,
+    "cap": 4500
+  },
+  "greenmill": {
+    "name": "Green Mill Cocktail Lounge",
+    "addr": "4802 N Broadway, Chicago, IL",
+    "hood": "Uptown",
+    "area": "North Side",
+    "type": "Bar/Restaurant",
+    "lat": 41.969,
+    "lon": -87.6597,
+    "cap": 180
+  },
+  "thaliahall": {
+    "name": "Thalia Hall",
+    "addr": "1807 S Allport St, Chicago, IL",
+    "hood": "Pilsen",
+    "area": "South Side",
+    "type": "Club",
+    "lat": 41.8576,
+    "lon": -87.6578,
+    "cap": 800
+  },
+  "radiuschicago": {
+    "name": "Radius Chicago",
+    "addr": "640 W Cermak Rd, Chicago, IL",
+    "hood": "Pilsen",
+    "area": "South Side",
+    "type": "Club",
+    "lat": 41.8528,
+    "lon": -87.6431,
+    "cap": 4000
+  },
+  "allstatearena": {
+    "name": "Allstate Arena",
+    "addr": "6920 Mannheim Rd, Rosemont, IL",
+    "hood": "Rosemont",
+    "area": "Chicago Suburbs",
+    "type": "Arena",
+    "lat": 41.9758,
+    "lon": -87.8888,
+    "cap": 18500
+  },
+  "rosemonttheatre": {
+    "name": "Rosemont Theatre",
+    "addr": "5400 N River Rd, Rosemont, IL",
+    "hood": "Rosemont",
+    "area": "Chicago Suburbs",
+    "type": "Theater",
+    "lat": 41.9787,
+    "lon": -87.8619,
+    "cap": 4400
+  },
+  "cu1amp": {
+    "name": "Credit Union 1 Amphitheatre",
+    "addr": "19100 Ridgeland Ave, Tinley Park, IL",
+    "hood": "Tinley Park",
+    "area": "Chicago Suburbs",
+    "type": "Arena",
+    "lat": 41.5627,
+    "lon": -87.7809,
+    "cap": 28000
+  },
+  "ravinia": {
+    "name": "Ravinia Festival",
+    "addr": "418 Sheridan Rd, Highland Park, IL",
+    "hood": "Highland Park",
+    "area": "Chicago Suburbs",
+    "type": "Arena",
+    "lat": 42.1572,
+    "lon": -87.7764,
+    "cap": 18000
+  },
+  "evanstonspace": {
+    "name": "SPACE",
+    "addr": "1245 Chicago Ave, Evanston, IL",
+    "hood": "Evanston",
+    "area": "Chicago Suburbs",
+    "type": "Club",
+    "lat": 42.0393,
+    "lon": -87.6799,
+    "cap": 250
+  },
+  "fitzgeralds": {
+    "name": "FitzGerald's",
+    "addr": "6615 Roosevelt Rd, Berwyn, IL",
+    "hood": "Berwyn",
+    "area": "Chicago Suburbs",
+    "type": "Club",
+    "lat": 41.8661,
+    "lon": -87.7883,
+    "cap": 300
+  },
+  "arcada": {
+    "name": "Arcada Theatre",
+    "addr": "105 E Main St, St. Charles, IL",
+    "hood": "St. Charles (IL)",
+    "area": "Chicago Suburbs",
+    "type": "Theater",
+    "lat": 41.9136,
+    "lon": -88.311,
+    "cap": 900
+  }
+}

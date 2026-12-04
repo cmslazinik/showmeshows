@@ -75,6 +75,24 @@
     "Sun",
     "Wed"
    ]
+  },
+  {
+   "key": "chi",
+   "name": "Chicago",
+   "guide": "updates/chi.md",
+   "listings": "listings-chi.json",
+   "venues": "venues-chi.json",
+   "timezone": "America/Chicago",
+   "schedule": "Tue/Sat",
+   "deep_day": "Saturday",
+   "commit_prefix": "Chicago listings update",
+   "task_id": "TBD",
+   "min_shows": 30,
+   "max_age_hours": 110,
+   "run_days": [
+    "Tue",
+    "Sat"
+   ]
   }
  ]
 }
