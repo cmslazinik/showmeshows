@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-04T00:04:49.800Z",
+ "updated": "2026-12-05T10:35:11.356Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -349,17 +349,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "boogie t": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/38/33/3a/38333a7e-c6ca-7fe9-b534-611e7f5eb196/859723387796_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/boogie-t/925972965",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bd/a8/74/bda874ec-39e3-9fea-bcce-630f36c238f1/mzaf_7444817311788104609.plus.aac.p.m4a",
-    "t": "Raven Master"
-   }
-  },
   "boredomfighters benefit": {
    "none": true,
    "checked": "2026-11-18"
@@ -422,17 +411,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/4a/9f/a14a9f3a-f068-2ba8-a367-4b431ff4f549/mzaf_7550727105560315299.plus.aac.p.m4a",
     "t": "RETURN AGAIN!"
-   }
-  },
-  "bryan martin": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d6/04/cb/d604cbd1-79f5-0f29-6cfd-0de495668aeb/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/bryan-martin/1530124649",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/32/6f/d4326f9f-23cc-1d43-a720-38bd18c35ad5/mzaf_13330880614163874394.plus.aac.p.m4a",
-    "t": "Everyone's an Outlaw"
    }
   },
   "bttrfly ft eric benny bloom dominic lalli adam deitch borahm lee hunter roberts": {
@@ -645,7 +623,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "pvNone": "2026-11-23"
   },
   "colorado children s chorale": {
@@ -1150,10 +1128,6 @@
    "last": "2026-12-11",
    "pvNone": "2026-11-24"
   },
-  "glueman": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "godhandusa": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/89/38/14893881-22a1-1301-f4f4-2aa8877a72a8/797885348722_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1423,17 +1397,6 @@
   "izcalli": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "jai wolf": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3c/25/55/3c2555fd-f31f-98c9-4d75-7dbacf4e89a7/810090096155.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/jai-wolf/896670451",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/07/78/4b/07784b36-0b4e-8f8e-bc06-008d37cb3bbc/mzaf_7861057914119045093.plus.aac.p.m4a",
-    "t": "Indian Summer"
-   }
   },
   "jakarta feat isaac points": {
    "none": true,
@@ -1864,14 +1827,6 @@
    "none": true,
    "checked": "2026-11-20"
   },
-  "mary louise lee": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/41/19/9b4119d2-2acc-cee3-eee0-a8493bd04b02/198595984154.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mary-louise-lee/1580449228",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pvNone": "2026-11-23"
-  },
   "matchbox twenty 30": {
    "none": true,
    "checked": "2026-11-22"
@@ -2073,18 +2028,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "nolen and friends": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/ae/5e/f2ae5e27-00f3-068d-6c26-0f41e7513175/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1530522191,
-   "link": "https://music.apple.com/us/artist/nolen-friends/1530522191",
-   "checked": "2026-11-29",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/a2/e3/9d/a2e39da1-bf8d-ced0-196b-ff8c70da501c/mzaf_2065558145597535202.plus.aac.p.m4a",
-    "t": "Eulogy (Furry Friend)"
-   }
-  },
   "nora en pure presents purified red rocks": {
    "none": true,
    "checked": "2026-11-17",
@@ -2115,21 +2058,6 @@
   "nothing but thieves": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "oliver hazard": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/e5/6e/ace56e96-53f8-a45b-05ce-eaf968a884ea/OLIVER_HAZARD_ALBUM_COVER_FINAL_1.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/oliver-hazard/1304041365",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/56/4f/61564fad-08a8-d4ee-ca55-01b23a2b2017/mzaf_13755271627907366304.plus.aac.p.m4a",
-    "t": "Dandelion"
-   }
-  },
-  "open house": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "open house feat kenyon": {
    "none": true,
@@ -2807,17 +2735,6 @@
     "t": "Long Been Gone"
    }
   },
-  "suicide silence": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/20/61/1d/20611d6e-2b56-da9f-5796-d7eeadae8492/mzm.zztsrsow.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/suicide-silence/181915332",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6d/0b/94/6d0b940e-c3cd-34ec-1218-54f4401e5ca6/mzaf_12678355754514855161.plus.aac.p.m4a",
-    "t": "You Only Live Once"
-   }
-  },
   "susannah joffe": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7c/6f/b9/7c6fb9fc-2953-004b-42ee-fe88e25bb231/0.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2936,17 +2853,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a6/8b/38/a68b3822-24bf-bff9-9c53-0d1f07aeff2b/mzaf_1541567252881194449.plus.aac.p.m4a",
     "t": "World is Spinning"
-   }
-  },
-  "the floozies": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/bd/de/19/bdde19f5-8a8c-c585-56b6-088c578e7eaa/192641459276_Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-floozies/287904525",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/7f/05/a97f05be-5551-eeaf-80f6-785f24ef9eb1/mzaf_14245146670466772241.plus.aac.p.m4a",
-    "t": "Nothing to Lose (feat. Gibbz & Eric Benny Bloom)"
    }
   },
   "the grouch": {
@@ -3084,10 +2990,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/43/81/f843812b-ab31-725b-b032-b4c4ee761e60/mzaf_6810483394561359974.plus.aac.p.m4a",
     "t": "Baby Mine"
    }
-  },
-  "the olllam": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "the peasantry": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/45/2f/d6452ffe-bfa0-f6be-c69e-957648237634/859722010961_cover.jpg/400x400bb.jpg",
@@ -3242,10 +3144,6 @@
     "t": "Du hast kein Herz"
    }
   },
-  "tiny habits": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "tiny little tourists": {
    "none": true,
    "checked": "2026-11-21"
@@ -3298,10 +3196,6 @@
     "t": "Sweet Child O' Mine"
    }
   },
-  "trash box": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "trever m keith and lilly hiatt": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/11/70/3d117048-36af-48ba-dfb2-1fbc335f2027/8721465905557.png/400x400bb.jpg",
    "src": "apple",
@@ -3309,17 +3203,6 @@
    "checked": "2026-11-21",
    "last": "2027-03-09",
    "pvNone": "2026-11-25"
-  },
-  "trey lewis": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/52/d8/7e/52d87e27-ea47-b1c1-b581-e8236a27cd50/884501945981.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/trey-lewis/1500524990",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/9b/9f/cc9b9f6e-1dd4-9c2d-ac1a-f1505a187ce0/mzaf_15596492907478119385.plus.aac.p.m4a",
-    "t": "How Bout We Don't"
-   }
   },
   "trippie redd": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/7c/00/e47c0068-6ea8-b5c9-eaa1-106869295361/196922826320_Cover.jpg/400x400bb.jpg",
@@ -3394,10 +3277,6 @@
   "twrp": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "ukg proper colours": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "umphrey s mcgee": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/63/4e/bc/634ebc2d-3e01-52d4-afb0-a53db8f402a2/dj.tjpmtxmq.jpg/400x400bb.jpg",
@@ -3514,17 +3393,6 @@
     "t": "Left for Dead"
    }
   },
-  "yung bae": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cf/9f/c5/cf9fc559-c6ba-b30b-0b9c-ad0ee82679a3/886448143475.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/yung-bae/1123891394",
-   "checked": "2026-11-21",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9e/19/ec/9e19ec99-68cb-94d5-0249-1c8b6a91ff1d/mzaf_4307119284683580708.plus.aac.p.m4a",
-    "t": "Straight Up Relaxin' (feat. Cosmo's Midnight)"
-   }
-  },
   "zach seabaugh": {
    "none": true,
    "checked": "2026-11-21"
@@ -3542,90 +3410,6 @@
   }
  },
  "shows": {
-  "2026-12-04-blackbox-trash-box--zone-drums--dj-set-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-blackbox-ukg-proper---colours--dumbsteppaz--lounge-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-bluebird-the-olllam": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-cervantes-bertha--grateful-drag": {
-   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/bertha-grateful-drag-friday-12-4.jpeg",
-   "src": "venue"
-  },
-  "2026-12-04-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-fillmore-decibel-metal---beer-fest-2026--day-1---suicidal-tendencies": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-foxboulder-the-floozies": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-globehall-yung-bae": {
-   "img": "https://globehall.com/wp-content/uploads/2026/09/yung-bae.jpeg",
-   "src": "venue"
-  },
-  "2026-12-04-gothic-tiny-habits": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-grizzlyrose-bryan-martin": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-grizzlyrose-trey-lewis": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-hidive-glueman": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-larimer-open-house--backroom-records-feat--garrett-dix": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-macky-cu-boulder-college-of-music--holiday-festival": {
-   "img": "https://cupresents.org/storage/header_image/cupresents/20d5ab648e9d40d518d9300e814811c662641b16.webp",
-   "src": "venue"
-  },
-  "2026-12-04-marquis-oliver-hazard": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-mission-boogie-t": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-ogden-jai-wolf": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-otherside-magoo": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-roxybroadway-nolen-friends": {
-   "none": true,
-   "checked": "2026-11-29"
-  },
-  "2026-12-04-soileddove-mary-louise-lee": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-summit-suicide-silence--reminders-of-hell-tour": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-05-blackbox-wildflower-arts--iyasu--lounge-": {
    "none": true,
    "checked": "2026-11-27"

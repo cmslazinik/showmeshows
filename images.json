@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-04T10:35:36.128Z",
+ "updated": "2026-12-05T10:35:11.346Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -105,17 +105,6 @@
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "anthony gomes": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/bd/f8/06bdf853-0fd2-05e4-2420-6cefe2fb27fe/638647817127_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/anthony-gomes/160711580",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ca/dc/85/cadc858f-af8b-ae50-d12a-abf1d44fa748/mzaf_10493272780024888049.plus.aac.p.m4a",
-    "t": "The Whiskey Made Me Do It"
-   }
   },
   "arkansauce": {
    "none": true,
@@ -227,17 +216,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/f5/4b/7f/f54b7f8c-35c3-e5e7-a3c7-4657832ae66b/mzaf_5045008210912451719.plus.aac.p.m4a",
     "t": "(Don't Fear) The Reaper"
-   }
-  },
-  "bodysnatcher": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/c1/fd/22c1fded-9cfb-f491-884c-7764a8c5d7f0/634164284923.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/bodysnatcher/331072097",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d2/68/67d26856-9f1e-44c2-9798-e5727dd7e652/mzaf_11154578569690709841.plus.aac.p.m4a",
-    "t": "Take Me to Hell"
    }
   },
   "bootygroove ft hazard to ya booty and the grooveliner": {
@@ -362,17 +340,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/68/51/c86851a6-30fc-efc1-8a61-924a4e106c48/mzaf_7526892952145126976.plus.aac.p.m4a",
     "t": "Death Keeps Me Alive"
-   }
-  },
-  "cole swindell": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/11/5b/87/115b87cd-475b-ea93-f03f-cac139ff69ba/093624939290.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/cole-swindell/354625084",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ed/06/84/ed068455-1af6-431a-b919-6cf057b0dc76/mzaf_17217632413706622352.plus.aac.p.m4a",
-    "t": "She Had Me At Heads Carolina"
    }
   },
   "colour revolt": {
@@ -613,10 +580,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "evereverever middle class fashion and meatus": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "fantasia and anthony hamilton": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/a2/c8/2ba2c805-4145-7dd6-0213-d09f93141bbc/886443865136.jpg/400x400bb.jpg",
    "src": "apple",
@@ -836,17 +799,6 @@
     "t": "Choctaw Bingo"
    }
   },
-  "janet evra": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fb/4d/17/fb4d177e-dd33-ea00-1dd1-07ceca578505/198026168832.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/janet-evra/1440108424",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/bf/34/84/bf3484ca-25ea-bbf0-50d4-cbe0598e5fed/mzaf_10024030505103598640.plus.aac.p.m4a",
-    "t": "Paris"
-   }
-  },
   "jason robert brown": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c6/2c/f2/c62cf28d-ee72-b2df-c096-07b41bedc0eb/23UMGIM27572.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -969,17 +921,6 @@
   "jump": {
    "none": true,
    "checked": "2026-11-17"
-  },
-  "juos": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/e2/77/74e27747-d85f-a2e5-c2f0-74fabefbf0ca/612891070743.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/juos/1554922274",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/14/ff/1914ffd6-b60e-e58d-deb3-5c40b4e33e0b/mzaf_17459025581484341522.plus.aac.p.m4a",
-    "t": "Side Man (feat. Techno Tupac)"
-   }
   },
   "jurassic party raze the dead": {
    "none": true,
@@ -1113,17 +1054,6 @@
   "magic man the music of heart": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "mannheim steamroller": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/db/01/07/db010777-943b-12a5-06ce-f57307e92467/Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mannheim-steamroller/81761511",
-   "checked": "2026-11-18",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/78/27/567827cd-11ab-f200-4ebd-f72942172a4d/mzaf_16006267740449452357.plus.aac.p.m4a",
-    "t": "Carol of the Bells"
-   }
   },
   "marbin": {
    "none": true,
@@ -1463,10 +1393,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "ptah williams jazz band": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "public image ltd": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/36/eb/9136eb83-208c-f9a5-37d0-1cff4672913f/dj.mbmyeirs.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1582,18 +1508,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "shooting with annie": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/3e/a7/51/mzi.vhxpwcll.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 402283864,
-   "link": "https://music.apple.com/us/artist/shooting-with-annie/402283864",
-   "checked": "2026-11-25",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/ee/0c/a4/mzm.hekepwnm.aac.p.m4a",
-    "t": "November Ocean"
-   }
-  },
   "sir eddie c and friends v": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9a/13/b3/9a13b356-806a-7935-a6a3-d412c96da9e8/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1690,7 +1604,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/taylor-steele-the-love-preachers/1473819989",
    "checked": "2026-11-18",
-   "last": "2026-12-04",
+   "last": "2027-01-16",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview123/v4/f5/fd/41/f5fd4148-5a54-c708-c76b-1c555da31348/mzaf_16666214243604248184.plus.aac.p.m4a",
     "t": "My Time with You"
@@ -1747,7 +1661,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/the-baylor-project/771791508",
    "checked": "2026-11-17",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/ab/96/4cab96d5-b0d7-47de-9e9c-ac1d35f9a9fc/mzaf_337841085646408721.plus.aac.p.m4a",
     "t": "Walk With Me, Lord (SOUND  SPIRIT)"
@@ -2020,6 +1934,18 @@
    "none": true,
    "checked": "2026-11-18"
   },
+  "ward davis": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/0c/40/db0c4006-6e4f-9a78-7032-5ab6ea0483da/859715435344_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 350690676,
+   "link": "https://music.apple.com/us/artist/ward-davis/350690676",
+   "checked": "2026-12-05",
+   "last": "2027-02-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/a6/68/cba66832-eeef-45e5-538c-9b336cb57b0e/mzaf_14109741504739919307.plus.aac.p.m4a",
+    "t": "Time to Move On"
+   }
+  },
   "welcome back my friends an evening with emerson lake and palmer": {
    "none": true,
    "checked": "2026-11-18"
@@ -2105,58 +2031,6 @@
   }
  },
  "shows": {
-  "2026-12-04-avagarden-juos": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-bob-drew-lance---friends": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-bob-taylor-steele---the-love-preachers": {
-   "img": "https://cdn.prod.website-files.com/689a04d756ffc770571109d2/6aa40202a7d55d2929df3ba2_OG%20ticketspice.png",
-   "src": "venue"
-  },
-  "2026-12-04-delmar-anthony-gomes": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-duck-shooting": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-evangelines-ptah-williams-jazz-band": {
-   "img": "https://static1.squarespace.com/static/5269f435e4b0825dbf5ed968/52b4b1bde4b060add9434aa0/6ad41f330b8c7254f204f31f/1793497336673/image.jpeg?format=1500w",
-   "src": "venue"
-  },
-  "2026-12-04-fox-mannheim-steamroller": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-jazzstl-the-baylor-project": {
-   "img": "https://www.metrotix.com/assets/img/BaylorProject_spotlight-0ba6e192c4.jpg",
-   "src": "venue"
-  },
-  "2026-12-04-offbroadway-evereverever--middle-class-fashion---meatus": {
-   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6aeb8a13338811fe2430b6e6_26-12-04_evereverever_FBEvent.jpeg",
-   "src": "venue"
-  },
-  "2026-12-04-orh-phillipalooza-2026--night-1": {
-   "none": true,
-   "checked": "2026-11-30"
-  },
-  "2026-12-04-pops-bodysnatcher": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-sheldon-janet-evra": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-stifel-cole-swindell": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-05-bob-all-roostered-up": {
    "none": true,
    "checked": "2026-11-27"
@@ -2924,6 +2798,10 @@
   "2027-02-11-factory-vincent-mason": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "2027-02-11-orh-ward-davis": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-02-11-sheldon-julie-fowlis": {
    "img": "https://www.metrotix.com/assets/img/JulieFowlis_spotlight-f9e014f576.jpg",

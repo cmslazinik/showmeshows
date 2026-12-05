@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-04T11:51:23.969Z",
+ "updated": "2026-12-05T10:35:11.361Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -306,17 +306,6 @@
     "t": "Coal"
    }
   },
-  "eboni fondren": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4e/67/56/4e675635-54a8-8477-d777-3071bdfa33d8/8447352071357.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/eboni-fondren/1659236328",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/af/a2/e9/afa2e9c3-6391-57de-1127-191daacd34de/mzaf_2130404436844695987.plus.aac.p.m4a",
-    "t": "1,000,0005"
-   }
-  },
   "effin": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6e/a7/f5/6ea7f5c0-2325-1777-691d-0d5d43e044f4/5056017302939.png/400x400bb.jpg",
    "src": "apple",
@@ -481,10 +470,6 @@
     "t": "Everybody's Waitin' for: The Man with the Bag (feat. Veronica Swift)"
    }
   },
-  "jeff black": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "jesse and joy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/04/b8/f104b805-9295-99e1-9c65-2985ceeecdcb/mzi.vvlnoxph.jpg/400x400bb.jpg",
    "src": "apple",
@@ -546,7 +531,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-symphony/215824247",
    "checked": "2026-11-18",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/60/21/0d6021c0-6021-096a-50e7-12bb0b8951ec/mzaf_11541663737041635755.plus.aac.p.m4a",
     "t": "American Symphony: III. Rondo"
@@ -668,10 +653,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/40/22/67/402267aa-27db-ac83-9d13-61a116985508/mzaf_18312175029349844053.plus.aac.p.m4a",
     "t": "Home"
    }
-  },
-  "mark slimm duo": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "marty stuart and his fabulous superlatives": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/57/e4/e4/57e4e429-22c6-5a14-268b-1cba9e05d85b/857223004670.jpg/400x400bb.jpg",
@@ -949,7 +930,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/rss-trio/1480618718",
    "checked": "2026-11-17",
-   "last": "2026-12-04",
+   "last": "2026-12-05",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f8/e2/34/f8e234ff-95ab-59a8-ed4b-73c063f6c9d9/mzaf_14204617799293332764.plus.aac.p.m4a",
     "t": "Allison Sucks"
@@ -969,10 +950,6 @@
   "rumours atl": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "sam barber": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "sam platt trio": {
    "none": true,
@@ -1216,18 +1193,6 @@
    "none": true,
    "checked": "2026-11-20"
   },
-  "the wooten brothers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2b/d2/25/2bd22531-823b-50bc-849b-7b41ba70e564/859777804294_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1705506057,
-   "link": "https://music.apple.com/us/artist/the-wooten-brothers/1705506057",
-   "checked": "2026-11-27",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/85/75/f8/8575f865-60d6-fadd-afd8-8c17e292f387/mzaf_8096845444443200486.plus.aac.p.m4a",
-    "t": "Sweat (Version A)"
-   }
-  },
   "tinashe": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/1c/5e/431c5e0f-140b-bf2f-9678-8790c369987a/886444673228.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1368,46 +1333,6 @@
   }
  },
  "shows": {
-  "2026-12-04-blueroomkc-eboni-fondren": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885548%252F2197883838193%252F1%252Foriginal.20261015-175139%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D1ae582e7f0d0d2ba72d6451f341f9470&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-04-blueroomkc-indigo-hour--pure-sweetness": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885523%252F2197883838193%252F1%252Foriginal.20261015-175122%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D2c16bccd29f5bdea9ad8691f215e5022&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-04-granadalawrence-the-wooten-brothers": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-kauffman-kansas-city-symphony--handel-s-messiah": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-kcblackdolphin-mark-slimm-duo": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-kcblackdolphin-rss-trio": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-kccabledahmer-sam-barber": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-kcfolly-heartland-men-s-chorus--don-we-now-": {
-   "img": "https://follytheater.org/wp-content/uploads/2026/06/Folly-Performance-1-scaled-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-04-knuckleheads-jeff-black": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20121001-045814-848371.jpg",
-   "src": "venue"
-  },
-  "2026-12-04-knuckleheads-los-lobos": {
-   "img": "https://www.jambase.com/wp-content/uploads/2025/04/los-lobos-2025-press-1200x675.jpg",
-   "src": "venue"
-  },
   "2026-12-05-blueroomkc-darryl-white": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885579%252F2197883838193%252F1%252Foriginal.20261015-175158%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D860db27f549d7015238cae4db606d3c8&w=940&q=75",
    "src": "venue"

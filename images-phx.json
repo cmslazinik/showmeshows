@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-04T00:04:52.444Z",
+ "updated": "2026-12-05T10:35:11.367Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -654,17 +654,6 @@
    "none": true,
    "checked": "2026-11-29"
   },
-  "diva bleach": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/46/04/29/46042989-9dcf-46fa-450b-d6db18ca3fbe/790566200708_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/diva-bleach/1574351657",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/0f/50/c30f502a-9ac5-8e99-41e5-9f127a868f5d/mzaf_8645734872470517776.plus.aac.p.m4a",
-    "t": "WAKE UP!"
-   }
-  },
   "dogpark": {
    "none": true,
    "checked": "2026-11-19"
@@ -1259,7 +1248,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/jimi-primetime-smith/940176041",
    "checked": "2026-11-17",
-   "last": "2026-12-04",
+   "last": "2026-12-31",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/98/ac/9c/98ac9c5b-5ef7-e6f0-6ca7-8c211ab176ea/mzaf_15211395331998939928.plus.aac.p.m4a",
     "t": "I Got the World in a Jug"
@@ -1349,10 +1338,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/93/dd/ac93ddcd-e212-b0a1-24bd-d770394ecbe4/mzaf_7001263480536860458.plus.aac.p.m4a",
     "t": "All My Exes (feat. Chase Matthew)"
    }
-  },
-  "law rocks": {
-   "none": true,
-   "checked": "2026-11-29"
   },
   "lazy summer": {
    "none": true,
@@ -1680,17 +1665,6 @@
     "t": "Call My Name"
    }
   },
-  "n2n": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/30/64/c0/3064c0e2-7a57-7644-9735-8d6ae1c1192e/859726227846_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/n2n/269063682",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/26/65/24/266524b3-bef7-4d9b-0bee-5e58241f7ed0/mzaf_15297097559148239148.plus.aac.p.m4a",
-    "t": "Tension"
-   }
-  },
   "neon indian": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/aa/48/c2/mzi.ntxiqlex.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1841,10 +1815,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/49/76/bd/4976bdd9-b0cc-815e-23f0-62666ba7ed0f/mzaf_10619452520269072141.plus.aac.p.m4a",
     "t": "forever, with you"
    }
-  },
-  "pedro fernandez": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "penelope road": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/01/0d/a3010d87-423a-a5a2-a2d1-3839b270a6ae/093624830894.jpg/400x400bb.jpg",
@@ -2329,17 +2299,6 @@
     "t": "Now She's Gone"
    }
   },
-  "the four freshmen": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/97/83/34/mzi.halhwinu.tif/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-four-freshmen/530730",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/0c/72/c80c72f2-f748-66af-379d-19496e76c8bf/mzaf_14363222920847461309.plus.aac.p.m4a",
-    "t": "It's a Blue World"
-   }
-  },
   "the grouch and eligh": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c6/78/c3/c678c370-fa49-f451-3c86-4f95bb4bee14/T_C-1500x1500.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2635,17 +2594,6 @@
     "t": "New Jesus"
    }
   },
-  "tvboo": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/04/d9/03/04d903e6-9e19-ab86-95d5-580790731c75/197077481297_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/tvboo/1369760253",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a4/c2/a3/a4c2a309-b58f-9624-368f-775a76137948/mzaf_18357670873607109771.plus.aac.p.m4a",
-    "t": "This Ain't Dubstep"
-   }
-  },
   "twrp": {
    "none": true,
    "checked": "2026-11-19"
@@ -2765,17 +2713,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/d9/d9/69d9d97c-1219-a74a-ef07-0f3a637609fa/mzaf_295048510538792252.plus.aac.p.m4a",
     "t": "Comandos del M.P (500 Balazos)"
-   }
-  },
-  "wayward sons": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9c/f5/33/9cf53325-3c8e-38a0-a604-045586d5e7d1/191773154240.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/wayward-sons/322497788",
-   "checked": "2026-11-17",
-   "last": "2026-12-04",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/fa/39/c5/fa39c547-2f8d-d0f6-17aa-77d20b63700f/mzaf_10941244474472225856.plus.aac.p.m4a",
-    "t": "Don't Wanna Go"
    }
   },
   "wheeler walker jr": {
@@ -2939,38 +2876,6 @@
   }
  },
  "shows": {
-  "2026-12-04-azfinancial-pedro-fern-ndez": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-crescentballroom-law-rocks--phoenix": {
-   "none": true,
-   "checked": "2026-11-29"
-  },
-  "2026-12-04-lastexit-wayward-sons": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-mimtheater-the-four-freshmen": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-rhythmroom-jimi-primetime-smith": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-sunbartempe-tvboo": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-valleybar-diva-bleach": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-04-walterwherehouse-n2n": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-05-azfinancial-victoria-mon-t": {
    "none": true,
    "checked": "2026-11-27"
