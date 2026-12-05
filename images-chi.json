@@ -1,7 +1,11 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-05T10:43:48.508Z",
+ "updated": "2026-12-05T13:06:34.596Z",
  "artists": {
+  "a chanticleer christmas": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "alan gresik s swing orchestra": {
    "none": true,
    "checked": "2026-12-04"
@@ -16,6 +20,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/29/f1/d5/29f1d5ce-dea0-2403-280d-74ad28805a2e/mzaf_4961513212161793432.plus.aac.p.m4a",
     "t": "Lito's Place"
+   }
+  },
+  "animal panic": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f1/eb/b9/f1ebb980-a379-81eb-4608-b0a02865525e/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1592439773,
+   "link": "https://music.apple.com/us/artist/animal-panic/1592439773",
+   "checked": "2026-12-05",
+   "last": "2026-12-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/d4/48/6cd44873-d853-95ad-2421-f38d21e3c032/mzaf_17443977542921182960.plus.aac.p.m4a",
+    "t": "Loveless"
    }
   },
   "anne heaton": {
@@ -34,7 +50,15 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "answering machines": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "antje duvekot and david berkeley": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "arkose": {
    "none": true,
    "checked": "2026-12-05"
   },
@@ -87,6 +111,18 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "avantist": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/74/0f/9f/740f9fc6-ac57-ad3e-19e3-73488d71bb09/klA0Qn3zAGzWE-avantist-original-copy-0cfc1f81.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1151915311,
+   "link": "https://music.apple.com/us/artist/avantist/1151915311",
+   "checked": "2026-12-05",
+   "last": "2026-12-23",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/0b/22/320b226b-86cd-8175-cb82-df2f7b448c3a/mzaf_11825535702974372933.plus.aac.p.m4a",
+    "t": "Tidalwave"
+   }
+  },
   "barry and the fountains": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/43/e4/67/43e467a4-0f6c-b82f-5ef2-a4179e8fcd0b/194660931474.jpg/400x400bb.jpg",
    "src": "apple",
@@ -128,6 +164,30 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "bike routes": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/26/90/5426901b-4168-3d1c-a5f0-f617208f5239/198588385180.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1507733686,
+   "link": "https://music.apple.com/us/artist/bike-routes/1507733686",
+   "checked": "2026-12-05",
+   "last": "2026-12-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/50/97/7a509796-3453-5794-e76f-cd25bfc0564e/mzaf_16429203477070581981.plus.aac.p.m4a",
+    "t": "World Apart"
+   }
+  },
+  "bird and byron": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/c8/64/27c8642e-2163-d9da-11a8-127ad4864903/859774895530.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1500528052,
+   "link": "https://music.apple.com/us/artist/bird-and-byron/1500528052",
+   "checked": "2026-12-05",
+   "last": "2026-12-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/5b/dd/3a5bdd67-9671-c8c1-80fe-9fc98ea02675/mzaf_3902048592761246528.plus.aac.p.m4a",
+    "t": "I'll Always Be There"
+   }
+  },
   "bodysnatcher": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/c1/fd/22c1fded-9cfb-f491-884c-7764a8c5d7f0/634164284923.png/400x400bb.jpg",
    "src": "apple",
@@ -144,6 +204,10 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "brendan bayliss and a few of his friends": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "brett eldredge": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/45/d2/b045d2b3-77af-13e9-8437-17e87c2f3e32/075679950024.jpg/400x400bb.jpg",
    "src": "apple",
@@ -154,6 +218,32 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/07/2a/ac072ac3-57bd-bcf1-64ae-2314116a4c35/mzaf_10343657881490904072.plus.aac.p.m4a",
     "t": "Wanna Be That Song"
+   }
+  },
+  "bursting": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/29/bd/f5/29bdf59b-3f4d-cd7b-86fa-c4519ceaa061/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1778876875,
+   "link": "https://music.apple.com/us/artist/bursting/1778876875",
+   "checked": "2026-12-05",
+   "last": "2026-12-21",
+   "pvNone": "2026-12-05"
+  },
+  "can t feel my face": {
+   "none": true,
+   "checked": "2026-12-05",
+   "skip": "event"
+  },
+  "charlotte cornfield": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/40/39/c0403919-8990-733a-8f51-c82e13fb0da6/60984.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 281901047,
+   "link": "https://music.apple.com/us/artist/charlotte-cornfield/281901047",
+   "checked": "2026-12-05",
+   "last": "2026-12-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1e/25/2a/1e252af3-4fbb-4cc2-04bc-d632910ac684/mzaf_14902768583883411042.plus.aac.p.m4a",
+    "t": "Hurts Like Hell"
    }
   },
   "chicago cellar boys": {
@@ -180,7 +270,27 @@
     "t": "On the way to be free (feat. Dee Alexander)"
    }
   },
+  "chicago symphony orchestra brass": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/d2/5f/1a/mzi.hzbcxiot.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 461491939,
+   "link": "https://music.apple.com/us/artist/chicago-symphony-orchestra-brass/461491939",
+   "checked": "2026-12-05",
+   "last": "2026-12-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b8/5c/40/b85c40d5-7be9-6443-f37b-f67e906f1fa1/mzaf_5711976903080772796.plus.aac.p.m4a",
+    "t": "Crown Imperial: Coronation March (Arr. J. Kreines)"
+   }
+  },
   "choir choir choir": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "chris farren": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "chris simpson": {
    "none": true,
    "checked": "2026-12-05"
   },
@@ -212,6 +322,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/be/ac/1abeac31-3d19-8dae-62e9-cfbb26dffe48/mzaf_9628409626673667316.plus.aac.p.m4a",
     "t": "Soft Spot"
    }
+  },
+  "covers for cover": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "cyril neville": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/99/4a/4d994a47-abf9-2495-0aae-7fe6ce8d74ac/00016351574923_Cover.jpg/400x400bb.jpg",
@@ -257,6 +371,18 @@
    "checked": "2026-12-05",
    "last": "2026-12-18",
    "pvNone": "2026-12-05"
+  },
+  "dave specter": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ab/3a/13/ab3a1337-efe6-f8e2-7cee-c8adf98686cb/853043002186_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 41450224,
+   "link": "https://music.apple.com/us/artist/dave-specter/41450224",
+   "checked": "2026-12-05",
+   "last": "2026-12-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0c/8e/1e/0c8e1e86-95d9-d951-54fb-efb8699e4d3a/mzaf_9905362830012792836.plus.aac.p.m4a",
+    "t": "New West Side Stroll"
+   }
   },
   "debasement": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/03/bd/4a03bdc1-18b8-118d-b5c1-740d69b2617b/820233872126.jpg/400x400bb.jpg",
@@ -314,6 +440,31 @@
     "t": "Step Outside"
    }
   },
+  "dj meredith marks": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/87/74/d38774a5-b74e-adb2-7c9c-675d55ae7057/36b18815-4d5c-4255-af92-8d538744ca18.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1849794884,
+   "link": "https://music.apple.com/us/artist/dj-meredith-marks/1849794884",
+   "checked": "2026-12-05",
+   "last": "2026-12-18",
+   "pvNone": "2026-12-05"
+  },
+  "dogs in a pile": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/b6/d5/82b6d582-54ed-8729-9a28-4d9674f2cf63/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1564339412,
+   "link": "https://music.apple.com/us/artist/dogs-in-a-pile/1564339412",
+   "checked": "2026-12-05",
+   "last": "2026-12-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/2f/a9/c92fa92c-3015-e192-ad4f-c30c4041a774/mzaf_15862768664893706912.plus.aac.p.m4a",
+    "t": "Fenway"
+   }
+  },
+  "dos santos": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "durand bernarr": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/a3/ad/a9a3adca-9f0d-8b58-b997-4b835c71cd86/663918967751.jpg/400x400bb.jpg",
    "src": "apple",
@@ -338,9 +489,57 @@
     "t": "From Womb to Waste"
    }
   },
+  "ego doppler": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/b4/a4/88b4a4cc-5b61-9ed3-61a6-5f665e8a9f1c/1718237.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 6834006569,
+   "link": "https://music.apple.com/us/artist/ego-doppler/6834006569",
+   "checked": "2026-12-05",
+   "last": "2026-12-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/f1/06/f5f10642-87af-015e-dfb5-6d891d1f318a/mzaf_15946466999041116959.plus.aac.p.m4a",
+    "t": "Second Wind"
+   }
+  },
   "elrow": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "emily cavanagh": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2e/19/5d/2e195da1-f84e-4757-d5f5-e519ed0e92a6/707541549394.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 308716437,
+   "link": "https://music.apple.com/us/artist/emily-cavanagh/308716437",
+   "checked": "2026-12-05",
+   "last": "2026-12-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/f3/7d/35f37d87-99fb-8b9d-f4fd-e7e322c4081f/mzaf_7163655523000746538.plus.aac.p.m4a",
+    "t": "Treehouse"
+   }
+  },
+  "emma ruth rundle": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/28/91/4e289136-bbc1-97db-c15a-5829d6c0c1e7/843563128633.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 360994442,
+   "link": "https://music.apple.com/us/artist/emma-ruth-rundle/360994442",
+   "checked": "2026-12-05",
+   "last": "2026-12-16",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/d1/cb/80d1cb37-8cef-6566-c440-165c962625d9/mzaf_5382426020527654644.plus.aac.p.m4a",
+    "t": "Marked for Death"
+   }
+  },
+  "endearments": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/35/aa/9b/35aa9b0b-1393-dd73-daeb-68a3ff250cf6/197773572015_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1557197790,
+   "link": "https://music.apple.com/us/artist/endearments/1557197790",
+   "checked": "2026-12-05",
+   "last": "2026-12-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7f/0f/8a/7f0f8a33-ce9e-93b6-19de-349e0bd8d942/mzaf_8345900148740792169.plus.aac.p.m4a",
+    "t": "Real Deal"
+   }
   },
   "eric prydz": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/cc/b9/19ccb90a-9b79-2a5b-410f-8c35d06c763b/13UABIM53338.rgb.jpg/400x400bb.jpg",
@@ -366,6 +565,18 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "facs": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/18/54/41185408-3a2b-43a3-83e5-0d6f6fdf8838/630125982419.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1295170358,
+   "link": "https://music.apple.com/us/artist/facs/1295170358",
+   "checked": "2026-12-05",
+   "last": "2026-12-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/57/3e/22573e23-bc30-1afc-e91e-e7c4b54577b1/mzaf_12110959986162184073.plus.aac.p.m4a",
+    "t": "When You Say"
+   }
+  },
   "fareed haque tony monaco trio featuring tommy campbell": {
    "none": true,
    "checked": "2026-12-04"
@@ -386,6 +597,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "funkadesi": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "genre is death": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/c9/c0/fec9c0e1-7366-6d94-e27e-531aea9e7cd3/ticket.bddnurmx.jpg/400x400bb.jpg",
    "src": "apple",
@@ -398,9 +613,74 @@
     "t": "Attractive People"
    }
   },
+  "godhandusa": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "gorilla glue": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "grandma s cottage": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9e/50/3a/9e503ad4-8730-9507-a4ab-95e6605783aa/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1534102530,
+   "link": "https://music.apple.com/us/artist/grandmas-cottage/1534102530",
+   "checked": "2026-12-05",
+   "last": "2026-12-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f0/5f/5f/f05f5fef-6227-269d-7a70-fabcc6408d70/mzaf_4285072496366457988.plus.aac.p.m4a",
+    "t": "Painting Eggs"
+   }
+  },
+  "haggus": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/4a/14/3b4a1416-59ab-e705-f44e-95ca8d115378/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1525261074,
+   "link": "https://music.apple.com/us/artist/haggus/1525261074",
+   "checked": "2026-12-05",
+   "last": "2026-12-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/a5/49/7aa54941-5087-4cc0-5f86-afd07d4f507b/mzaf_8815306623018734848.plus.aac.p.m4a",
+    "t": "Plastic Mincer"
+   }
+  },
+  "heathen axe": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/92/ed/df92ed2b-07fe-e0d5-c7ec-0664bff39ae6/769152437613.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1895769479,
+   "link": "https://music.apple.com/us/artist/heathen-axe/1895769479",
+   "checked": "2026-12-05",
+   "last": "2026-12-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ff/ff/faffff30-b899-e000-5b0e-86df91f3a328/mzaf_12537592309128196585.plus.aac.p.m4a",
+    "t": "GUZZLER"
+   }
+  },
+  "henhouse prowlers": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9d/b3/34/mzi.iehhlqeq.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 218993933,
+   "link": "https://music.apple.com/us/artist/henhouse-prowlers/218993933",
+   "checked": "2026-12-05",
+   "last": "2026-12-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/94/2c/d4942c9e-748c-b565-6de4-20be71260cae/mzaf_13113970237291496646.plus.aac.p.m4a",
+    "t": "Land of Confusion"
+   }
+  },
+  "hidanny": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "his": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "hollyy": {
+   "none": true,
+   "checked": "2026-12-05",
+   "skip": "event"
   },
   "honey revenge": {
    "none": true,
@@ -512,6 +792,18 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "joe gorka": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/d4/ef/10d4efc2-3240-ee68-3af6-f26cdfea8963/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1747784077,
+   "link": "https://music.apple.com/us/artist/joe-gorka/1747784077",
+   "checked": "2026-12-05",
+   "last": "2026-12-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/40/33/ce403390-3657-1d89-2cce-191f98a44347/mzaf_13432320192236486969.plus.aac.p.m4a",
+    "t": "The Siren Song"
+   }
+  },
   "joel paterson": {
    "none": true,
    "checked": "2026-12-05"
@@ -521,6 +813,10 @@
    "checked": "2026-12-04"
   },
   "john cicora": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "johnnascus": {
    "none": true,
    "checked": "2026-12-05"
   },
@@ -535,6 +831,46 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/c8/e1/25/c8e1256c-f2ef-f4fd-f55a-1157d489daef/mzaf_15639470625283582410.plus.aac.p.m4a",
     "t": "Hammer and Tickle"
    }
+  },
+  "jon mclaughlin": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4f/6b/f4/4f6bf47f-5d45-4415-6617-3e3d6a4153a4/859711215728_cover.tif/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 214422030,
+   "link": "https://music.apple.com/us/artist/jon-mclaughlin/214422030",
+   "checked": "2026-12-05",
+   "last": "2026-12-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/1e/78/4b1e7863-686a-436b-f6c1-c2068ff3af6f/mzaf_17747323987058585983.plus.aac.p.m4a",
+    "t": "Beautiful Disaster"
+   }
+  },
+  "josh spinner": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/10/ee/f810ee92-9d1c-9f7d-dd6b-ce0c52cbf879/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1522411623,
+   "link": "https://music.apple.com/us/artist/josh-spinner/1522411623",
+   "checked": "2026-12-05",
+   "last": "2026-12-22",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2f/42/b2/2f42b29c-db5c-97f4-e0a0-669547dc1f6c/mzaf_17764636938807242715.plus.aac.p.m4a",
+    "t": "Desert of My Mind"
+   }
+  },
+  "josie edwards": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/4d/e1/5a4de1de-6148-6432-ad93-72b4b422d02b/199538607376.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1750143054,
+   "link": "https://music.apple.com/us/artist/josie-edwards/1750143054",
+   "checked": "2026-12-05",
+   "last": "2026-12-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/1f/59/8e1f5908-b04e-ff81-33f0-39d33391d269/mzaf_6335181239732082314.plus.aac.p.m4a",
+    "t": "good girls"
+   }
+  },
+  "justice hill": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "katseye": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/92/ca/ad92ca90-90f5-eb46-7a56-e7b6b88584f7/25UMGIM37394.rgb.jpg/400x400bb.jpg",
@@ -574,6 +910,15 @@
    "checked": "2026-12-04",
    "skip": "event"
   },
+  "late night thoughts": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/94/8b/9a948bd2-7562-351f-0d05-c609b0c88daf/956563.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1872437713,
+   "link": "https://music.apple.com/us/artist/late-night-thoughts/1872437713",
+   "checked": "2026-12-05",
+   "last": "2026-12-12",
+   "pvNone": "2026-12-05"
+  },
   "laura jane grace": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b0/64/f8/b064f8b3-993a-ddfd-bf9d-efba347e3c22/644110048899.png/400x400bb.jpg",
    "src": "apple",
@@ -594,6 +939,19 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "letdown": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "littlebirds": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/ca/07/ca/ca07ca19-5ece-9277-7ef9-9d1f22c57201/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1245282437,
+   "link": "https://music.apple.com/us/artist/littlebirds/1245282437",
+   "checked": "2026-12-05",
+   "last": "2026-12-11",
+   "pvNone": "2026-12-05"
+  },
   "lord huron": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7f/18/82/7f188215-c2bf-2662-b2db-5e66545a94b3/21UMGIM06680.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -606,9 +964,33 @@
     "t": "The Night We Met"
    }
   },
+  "mariachi herencia de mexico": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e0/36/f4/e036f4e3-4a19-4fb7-3e4b-95807b5f7c63/859765434816_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1233450733,
+   "link": "https://music.apple.com/us/artist/mariachi-herencia-de-mexico/1233450733",
+   "checked": "2026-12-05",
+   "last": "2026-12-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/53/9c/be539cdc-328b-8abb-cc1d-db9d429e35c4/mzaf_161595263628026987.plus.aac.p.m4a",
+    "t": "El Gavilán"
+   }
+  },
   "marisela": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "marital bed": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ff/99/f6/ff99f665-97da-80a9-aedf-ac4f909adf15/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1818952393,
+   "link": "https://music.apple.com/us/artist/marital-bed/1818952393",
+   "checked": "2026-12-05",
+   "last": "2026-12-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e1/70/86/e1708671-1c72-56b3-0f33-cb79f810db2d/mzaf_2470138894684316117.plus.aac.p.m4a",
+    "t": "Ghost"
+   }
   },
   "marquis hill": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/85/a4/ce/85a4cef9-6976-3247-fdf5-3fc6da114b26/859713539488_cover.tif/400x400bb.jpg",
@@ -654,6 +1036,48 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "midnight blue": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/71/c6/4d71c6aa-d073-c452-c261-18e41f298cd4/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 319226315,
+   "link": "https://music.apple.com/us/artist/midnight-blue/319226315",
+   "checked": "2026-12-05",
+   "last": "2026-12-20",
+   "pvNone": "2026-12-05"
+  },
+  "midwest blender company": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/89/b5/1289b541-7439-0cf1-b710-d1bf6f7fdc05/1597539.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1716582728,
+   "link": "https://music.apple.com/us/artist/midwest-blender-company/1716582728",
+   "checked": "2026-12-05",
+   "last": "2026-12-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/bd/a1/66bda1ea-40eb-f68e-38b6-0b3a340696b2/mzaf_5617913039954756784.plus.aac.p.m4a",
+    "t": "(in charge of) Breaking My Heart"
+   }
+  },
+  "miniature tigers": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/ac/31/0cac3103-7526-2e98-dd3d-f89b2eb5aeb5/856375005702.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 159132058,
+   "link": "https://music.apple.com/us/artist/miniature-tigers/159132058",
+   "checked": "2026-12-05",
+   "last": "2026-12-09",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/cc/cd/52cccd97-05d9-4464-bac6-80766f82afbc/mzaf_12334453167360780358.plus.aac.p.m4a",
+    "t": "Like or Like Like"
+   }
+  },
+  "miriah": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/40/e8/f0/40e8f0ec-9ce9-a36b-b315-583e67653315/808391408647.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1797464664,
+   "link": "https://music.apple.com/us/artist/miriah/1797464664",
+   "checked": "2026-12-05",
+   "last": "2026-12-21",
+   "pvNone": "2026-12-05"
+  },
   "missio": {
    "none": true,
    "checked": "2026-12-05"
@@ -668,6 +1092,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/d2/e6/6ad2e6b3-89e8-00b4-eb27-188b045ebd9d/mzaf_17149316111005193085.plus.aac.p.m4a",
     "t": "Float On"
+   }
+  },
+  "molly carberry": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/dc/77/c9dc77cd-9482-c282-241d-2120ba0fc200/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1745743694,
+   "link": "https://music.apple.com/us/artist/molly-carberry/1745743694",
+   "checked": "2026-12-05",
+   "last": "2026-12-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/ac/10/eaac10bd-f010-5593-0c41-add8ea190559/mzaf_16716811661304109268.plus.aac.p.m4a",
+    "t": "Raining"
    }
   },
   "montell fish": {
@@ -685,6 +1121,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/6c/de/756cde95-cf8b-e37b-c2de-368433a6b6c5/mzaf_8031675526909964932.plus.aac.p.m4a",
     "t": "Nightlife"
    }
+  },
+  "motown christmas": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "mustard plug": {
    "none": true,
@@ -730,6 +1170,18 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "nora o connor": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/3a/00/c3/3a00c3af-b08e-d188-e672-c1122f95bed2/196925575027.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 4671055,
+   "link": "https://music.apple.com/us/artist/nora-oconnor/4671055",
+   "checked": "2026-12-05",
+   "last": "2026-12-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/dd/e6/8c/dde68ca2-5f9a-99fe-1dcb-a4bea2aaeb6a/mzaf_2069204929311494949.plus.aac.p.m4a",
+    "t": "That's Alright"
+   }
+  },
   "oddysseys": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/78/d7/a6/78d7a6d7-1bad-0cfc-0a38-1b930e67bcbd/859774416841_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -773,6 +1225,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/0d/0c/be/0d0cbe5d-e403-6b9b-e8ba-1e38bb36da91/mzaf_17104700323134867797.plus.aac.p.m4a",
     "t": "Shirt"
+   }
+  },
+  "pinksqueeze": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/60/a9/8c/60a98c48-9cf0-05cf-426c-1de1622452d9/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1483124192,
+   "link": "https://music.apple.com/us/artist/pinksqueeze/1483124192",
+   "checked": "2026-12-05",
+   "last": "2026-12-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/4e/3b/9f/4e3b9fed-f898-ae20-dc9d-5632fe5334df/mzaf_3620618795085689586.plus.aac.p.m4a",
+    "t": "Stacy's Mom (Sapphic Version)"
    }
   },
   "polyphia": {
@@ -835,9 +1299,17 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "repent": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "rhye": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "rolled oats": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "rudolf buchbinder and chicago symphony orchestra": {
    "none": true,
@@ -859,6 +1331,18 @@
    "checked": "2026-12-05",
    "last": "2027-01-09",
    "pvNone": "2026-12-05"
+  },
+  "sara evans": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/f5/3e/a4/f53ea4a3-6ee2-14cc-3d39-66ae80d53e80/dj.xcmnvgin.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 210152,
+   "link": "https://music.apple.com/us/artist/sara-evans/210152",
+   "checked": "2026-12-05",
+   "last": "2026-12-09",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/2d/b3/032db308-d95d-dd61-725a-ff701c7e93ec/mzaf_16424351922655182796.plus.aac.p.m4a",
+    "t": "A Little Bit Stronger"
+   }
   },
   "second hand news": {
    "none": true,
@@ -952,7 +1436,15 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "spafford": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "sparkling queen": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "stems on blondie goodnight darling style 2000": {
    "none": true,
    "checked": "2026-12-05"
   },
@@ -972,6 +1464,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "sugarman band super stars feat kay reed and rene mccarrell": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "sunshy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/fc/8d/d4fc8d23-cb0f-7db3-c65a-318356d18b82/193436401227_AlbumCoverdigital.jpg/400x400bb.jpg",
    "src": "apple",
@@ -980,6 +1476,10 @@
    "checked": "2026-12-05",
    "last": "2027-01-08",
    "pvNone": "2026-12-05"
+  },
+  "super show 2": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "svdden death": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b6/87/69/b687696c-bc1a-fa7f-23da-1630e601e899/cover.jpg/400x400bb.jpg",
@@ -1009,7 +1509,36 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "the band feel": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/e1/86/6ce18675-ffa4-0a3d-0532-2bb31e2dbacf/0.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1763114034,
+   "link": "https://music.apple.com/us/artist/the-band-feel/1763114034",
+   "checked": "2026-12-05",
+   "last": "2026-12-11",
+   "pvNone": "2026-12-05"
+  },
   "the blood club": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "the brothers sinatra holiday special": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "the dog and everything": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m05/d16/h02/s05.ixwucdvi.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 44818927,
+   "link": "https://music.apple.com/us/artist/the-dog-and-everything/44818927",
+   "checked": "2026-12-05",
+   "last": "2026-12-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/60/16/5c/60165c53-7e9f-f9de-6115-0d35f573a140/mzaf_2663137551552185048.plus.aac.p.m4a",
+    "t": "Hey Luv"
+   }
+  },
+  "the handsome devilz": {
    "none": true,
    "checked": "2026-12-05"
   },
@@ -1024,6 +1553,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/15/9c/ee/mzm.xhniesbd.aac.p.m4a",
     "t": "End of the Road"
    }
+  },
+  "the illegal smiles": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "the lawrence arms": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/d1/5b/90/mzi.jzblblbv.jpg/400x400bb.jpg",
@@ -1061,6 +1594,34 @@
     "t": "Punk Rock Girls"
    }
   },
+  "the renaissance orchestra": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "the rock and roll playhouse": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/29/20/322920dc-3c1e-eddb-f26d-9984e4494fd3/24UMGIM63028.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1704944011,
+   "link": "https://music.apple.com/us/artist/the-rock-and-roll-playhouse/1704944011",
+   "checked": "2026-12-05",
+   "last": "2026-12-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d2/78/01/d2780170-2bb9-b6d1-dec8-d04dd422a1e6/mzaf_15862981735833435483.plus.aac.p.m4a",
+    "t": "Call Me Maybe"
+   }
+  },
+  "the transference": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/02/a4/5d/02a45d5e-b226-dd3d-42dd-7096c15451af/199800088001.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1709436033,
+   "link": "https://music.apple.com/us/artist/the-transference/1709436033",
+   "checked": "2026-12-05",
+   "last": "2026-12-09",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/c6/b0/62/c6b062bf-a97e-68fa-97a6-210a375d4d8d/mzaf_8063469291676935565.plus.aac.p.m4a",
+    "t": "Aliens"
+   }
+  },
   "thee sinseers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/d1/43/a3d1432c-cb3a-137e-8eb7-6d1088082feb/65692.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1071,6 +1632,30 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/5a/67/195a677f-4b45-5b83-abc6-c6d9b85998d7/mzaf_10595666943908211826.plus.aac.p.m4a",
     "t": "Seems Like"
+   }
+  },
+  "tommy fleece": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/7e/c0/4a7ec02d-e9bb-2a12-e607-8ed7fbd30839/26UMGIM76789.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1481290154,
+   "link": "https://music.apple.com/us/artist/tommy-fleece/1481290154",
+   "checked": "2026-12-05",
+   "last": "2026-12-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/ee/0d/2bee0dd8-4213-47fc-0e30-27fc5daed84b/mzaf_12216372414249415308.plus.aac.p.m4a",
+    "t": "Tune In"
+   }
+  },
+  "trans siberian orchestra": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/7c/f4/e07cf4d8-8fbf-96df-ae7a-6a25c8583256/mzi.sxqwkjew.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 165340,
+   "link": "https://music.apple.com/us/artist/trans-siberian-orchestra/165340",
+   "checked": "2026-12-05",
+   "last": "2026-12-23",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/70/c4/cd70c456-dacc-58a9-f389-5b7ceb18ae91/mzaf_7116838988915665212.plus.aac.p.m4a",
+    "t": "Christmas / Sarajevo 12/24 (Instrumental)"
    }
   },
   "vansire": {
@@ -1085,6 +1670,18 @@
     "t": "Metamodernity"
    }
   },
+  "weekend nachos": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/88/b3/1388b3d6-25b6-f8b3-1f69-b795a282dc66/mzi.qmzcunlo.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 281319703,
+   "link": "https://music.apple.com/us/artist/weekend-nachos/281319703",
+   "checked": "2026-12-05",
+   "last": "2026-12-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/95/84/c995843c-f302-89af-93c0-4ce39c7365b2/mzaf_15263032607770418818.plus.aac.p.m4a",
+    "t": "The Meeting"
+   }
+  },
   "westwood": {
    "none": true,
    "checked": "2026-12-05"
@@ -1092,6 +1689,15 @@
   "whores": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "wide orbit disiac big smudge": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a7/be/48/a7be486e-3447-cbd9-6755-775cccaf4c49/115063.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1790129450,
+   "link": "https://music.apple.com/us/artist/wide-orbit/1790129450",
+   "checked": "2026-12-05",
+   "last": "2026-12-15",
+   "pvNone": "2026-12-05"
   },
   "wilco": {
    "none": true,
@@ -1112,6 +1718,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/3a/e9/b23ae91f-f9a6-463f-56da-73bd0c9ae743/mzaf_9134500251122266770.plus.aac.p.m4a",
     "t": "Estuary"
    }
+  },
+  "xyta voidtheory make like marigold": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "young dro": {
    "none": true,
@@ -1143,6 +1753,14 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-05-emptybottle-dos-santos": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-05-evanstonspace-nora-o-connor": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-05-greenmill-chicago-soul-jazz-collective-with-dee-alexander": {
    "none": true,
    "checked": "2026-12-04"
@@ -1151,13 +1769,25 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-05-lincolnhall-animal-panic": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-05-2026-animal-panic.png",
+   "src": "venue"
+  },
   "2026-12-05-metrochicago-the-lawrence-arms--12th-annual-war-on-xmas": {
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-05-parkwest-spafford": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-05-radiuschicago-eric-prydz": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-05-schubas-josie-edwards": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-05-2026-josie-edwards.png",
+   "src": "venue"
   },
   "2026-12-05-subterranean-beach-bunny": {
    "none": true,
@@ -1171,6 +1801,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-06-beatkitchen-endearments": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-06-cobralounge-whores-": {
    "img": "https://images.sk-static.com/images/media/img/col6/20130924-143632-926305.jpg",
    "src": "venue"
@@ -1178,6 +1812,10 @@
   "2026-12-06-concordmusichall-durand-bernarr": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-06-evanstonspace-nora-o-connor": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-06-greenmill-soul-message": {
    "none": true,
@@ -1191,9 +1829,25 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-06-lincolnhall-covers-for-cover": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/Screenshot-2026-10-18-at-6.46.32-PM.png",
+   "src": "venue"
+  },
+  "2026-12-06-reggieschicago-haggus": {
+   "img": "https://www.reggieslive.com/wp-content/uploads/DEC-6-Haggus-FLYER-388x600.jpg",
+   "src": "venue"
+  },
   "2026-12-06-riviera-story-of-the-year": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-06-schubas-marital-bed": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-06-2026-marital-bed.png",
+   "src": "venue"
+  },
+  "2026-12-06-subterranean-hidanny--": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-06-thaliahall-jamila-woods": {
    "none": true,
@@ -1207,6 +1861,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-07-emptybottle-answering-machines": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-07-evanstonspace-young-dro": {
    "none": true,
    "checked": "2026-12-04"
@@ -1214,6 +1872,10 @@
   "2026-12-07-greenmill-joel-paterson---friends": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-07-schubas-stems-on-blondie--goodnight-darling--style-2000": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-07-2026-schubas-high-five.png",
+   "src": "venue"
   },
   "2026-12-07-subterranean-damager": {
    "none": true,
@@ -1231,6 +1893,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-08-beatkitchen-chris-simpson": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-08-chicagotheatre-lord-huron": {
    "none": true,
    "checked": "2026-12-04"
@@ -1247,9 +1913,17 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-08-lincolnhall-daine": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-08-2026-daine-1.png",
+   "src": "venue"
+  },
   "2026-12-08-schubas-daine": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-08-schubas-xyta--voidtheory--make-like-marigold": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/12-08-2026-schubas-high-five-1.png",
+   "src": "venue"
   },
   "2026-12-08-sleepingvillage-rad-payoff": {
    "img": "https://sleeping-village.com/wp-content/uploads/2023/03/SleepingVillageinAvondale.jpeg",
@@ -1258,6 +1932,10 @@
   "2026-12-08-subterranean-sheer-mag": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-08-symphonycenter-a-chanticleer-christmas": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-08-thaliahall-wilco": {
    "none": true,
@@ -1287,6 +1965,18 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-09-lincolnhall-miniature-tigers": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/07/12-09-2026-miniature-tigers.png",
+   "src": "venue"
+  },
+  "2026-12-09-riviera-sara-evans": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-09-schubas-the-transference": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/Screenshot-2026-10-20-at-2.02.07-PM.png",
+   "src": "venue"
+  },
   "2026-12-09-subterranean-ashes-to-amber": {
    "none": true,
    "checked": "2026-12-04"
@@ -1303,6 +1993,14 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-10-avondalemusichall-gorilla-glue": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-10-beatkitchen-chris-farren": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-10-chicagotheatre-brett-eldredge": {
    "none": true,
    "checked": "2026-12-04"
@@ -1311,6 +2009,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-10-evanstonspace-jon-mclaughlin": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-10-greenmill-alan-gresik-s-swing-orchestra": {
    "none": true,
    "checked": "2026-12-04"
@@ -1318,6 +2020,14 @@
   "2026-12-10-riviera-imminence": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-10-schubas-justice-hill": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-10-2027-justice-hill-1.png",
+   "src": "venue"
+  },
+  "2026-12-10-subterranean-godhandusa": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-10-thaliahall-thee-sinseers": {
    "none": true,
@@ -1331,6 +2041,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-11-beatkitchen-grandma-s-cottage": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-11-bottomlounge-honey-revenge": {
    "none": true,
    "checked": "2026-12-04"
@@ -1339,9 +2053,29 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-11-concordmusichall-honey-revenge": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-11-emptybottle-heathen-axe": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-11-emptybottle-the-hoyle-brothers": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-11-evanstonspace-funkadesi": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-11-greenmill-fareed-haque-tony-monaco-trio-featuring-tommy-campbell": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-11-lincolnhall-henhouse-prowlers": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-11-2026-henhouse-prowlers.png",
+   "src": "venue"
   },
   "2026-12-11-metrochicago-montell-fish--the-nest-tour": {
    "none": true,
@@ -1351,6 +2085,26 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-11-reggieschicago-the-band-feel": {
+   "img": "https://www.reggieslive.com/wp-content/uploads/TBF_ADMAT_FEED_12-11-2026.jpg",
+   "src": "venue"
+  },
+  "2026-12-11-schubas-tommy-fleece": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-11-2026-tommy-fleece-1.png",
+   "src": "venue"
+  },
+  "2026-12-11-subterranean-littlebirds": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-11-thaliahall-hollyy--6th-annual-hollyy-days-celebration-with-nico-segal": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-12-beatkitchen-bird-and-byron": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-12-chicagotheatre-straight-no-chaser": {
    "none": true,
    "checked": "2026-12-04"
@@ -1359,9 +2113,17 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-12-emptybottle-facs": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-12-greenmill-fareed-haque-tony-monaco-trio-featuring-tommy-campbell": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-12-lincolnhall-pinksqueeze": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-12-2026-pinksqueeze.png",
+   "src": "venue"
   },
   "2026-12-12-metrochicago-hot-in-herre--2000s-dance-party": {
    "none": true,
@@ -1374,6 +2136,14 @@
   "2026-12-12-reggieschicago-detroit-cobras": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-12-schubas-late-night-thoughts": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-12-2026-late-night-thoughts.png",
+   "src": "venue"
+  },
+  "2026-12-12-subterranean-weekend-nachos": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-12-thaliahall-temples": {
    "none": true,
@@ -1391,9 +2161,33 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-13-reggieschicago-sugarman-band-super-stars-feat--kay-reed-and-rene-mccarrell": {
+   "img": "https://www.reggieslive.com/wp-content/uploads/DEC-13-Sugarman-Allstars-FLYER.jpg",
+   "src": "venue"
+  },
   "2026-12-13-rosemonttheatre-marisela": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-13-schubas-molly-carberry": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-13-2027-molly-carberry.png",
+   "src": "venue"
+  },
+  "2026-12-13-schubas-the-brothers-sinatra-holiday-special": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/12-13-2026-the-brothers-sinatra.png",
+   "src": "venue"
+  },
+  "2026-12-13-subterranean-letdown-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-13-thaliahall-the-rock-and-roll-playhouse": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-14-beatkitchen-extraordinary-popular-delusions": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-14-evanstonspace-johnny-iguana": {
    "none": true,
@@ -1402,6 +2196,10 @@
   "2026-12-14-subterranean-sosmula": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-15-emptybottle-ego-doppler": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-15-emptybottle-maximiano": {
    "none": true,
@@ -1415,6 +2213,10 @@
    "img": "https://images.sk-static.com/images/media/img/col6/20110704-162938-782390.jpg",
    "src": "venue"
   },
+  "2026-12-15-schubas-wide-orbit--disiac--big-smudge": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/12-15-2026-schubas-high-five.png",
+   "src": "venue"
+  },
   "2026-12-15-smartbar-jane-remover": {
    "img": "https://smartbarchicago.com/wp-content/uploads/2024/03/20230225_SMARTBAR-2023-INTERIORS_SS0483WEB-1024x683.jpg",
    "src": "venue"
@@ -1422,6 +2224,10 @@
   "2026-12-15-subterranean-meyou": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-15-symphonycenter-chicago-symphony-orchestra-brass": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-16-cobralounge-dino-gala": {
    "none": true,
@@ -1439,6 +2245,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-16-lincolnhall-emma-ruth-rundle": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/07/12-16-2026-emma-ruth-rundle.png",
+   "src": "venue"
+  },
   "2026-12-16-reggieschicago-barry-and-the-fountains": {
    "none": true,
    "checked": "2026-12-04"
@@ -1451,13 +2261,45 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-17-evanstonspace-dave-specter": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-17-lincolnhall-midwest-blender-company--ep-release-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/mosaicpic-scaled.jpg",
+   "src": "venue"
+  },
+  "2026-12-17-schubas-emily-cavanagh": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-17-2026-emily-cavanagh.png",
+   "src": "venue"
+  },
+  "2026-12-17-subterranean-johnnascus": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-17-unitedcenter-nick-cannon": {
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-18-emptybottle-repent": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-18-emptybottle-the-hoyle-brothers": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-18-evanstonspace-charlotte-cornfield": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-18-hobchicago-into-it--over-it-": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-18-parkwest-dj-meredith-marks--you--can--dance--tour": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-18-radiuschicago-dare": {
    "none": true,
@@ -1467,9 +2309,29 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-18-riviera-the-renaissance-orchestra--renaissance-live--holiday-jam": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-18-saltshed-svdden-death": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-18-schubas-arkose": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/08/image3-scaled.jpeg",
+   "src": "venue"
+  },
+  "2026-12-18-subterranean-joe-gorka": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-18-thaliahall-dogs-in-a-pile": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-19-beatkitchen-the-dog-and-everything": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2026-12-19-bottomlounge-mustard-plug": {
    "none": true,
@@ -1479,9 +2341,21 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-19-parkwest-brendan-bayliss-and-a-few-of-his-friends--annual-holiday-concert-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-19-reggieschicago-the-handsome-devilz": {
+   "img": "https://www.reggieslive.com/wp-content/uploads/1000023001.jpeg",
+   "src": "venue"
+  },
   "2026-12-19-saltshed-ratboys": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-19-schubas-super-show-2": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-09-2026-the-super-show.png",
+   "src": "venue"
   },
   "2026-12-19-subterranean-saint-pepsi": {
    "img": "https://images.sk-static.com/images/media/img/col6/20140206-234749-964906.jpg",
@@ -1491,9 +2365,125 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-19-victheatre-motown-christmas": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-20-schubas-bike-routes": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-20-2026-bike-routes.png",
+   "src": "venue"
+  },
+  "2026-12-20-subterranean-midnight-blue": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-20-thaliahall-mariachi-herencia-de-mexico": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-21-beatkitchen-extraordinary-popular-delusions": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-21-emptybottle-bursting": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-21-schubas-miriah": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/12-21-2027-miriah.png",
+   "src": "venue"
+  },
+  "2026-12-22-schubas-josh-spinner": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/js-schubas-show-poster.jpeg",
+   "src": "venue"
+  },
+  "2026-12-23-allstatearena-trans-siberian-orchestra": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-23-emptybottle-avantist": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-23-evanstonspace-the-illegal-smiles": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-23-schubas-rolled-oats": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/12-23-2026-rolled-oats.png",
+   "src": "venue"
+  },
+  "2026-12-26-concordmusichall-conrad-taylor": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-26-emptybottle-ric-wilson": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-28-beatkitchen-extraordinary-popular-delusions": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-29-evanstonspace-steve-gunn": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-29-lincolnhall-neptune-s-core": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-29-2026-neptunes-core.png",
+   "src": "venue"
+  },
+  "2026-12-30-evanstonspace-ben-kweller": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-30-saltshed-greensky-bluegrass": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-31-avondalemusichall-dj-slugo": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-31-concordmusichall-airod": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-31-emptybottle-the-spits": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-31-evanstonspace-ben-kweller": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2026-12-31-metrochicago-sparkling-queen---new-year-s-eve": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2026-12-31-parkwest-dj-lex": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-31-saltshed-greensky-bluegrass": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2026-12-31-schubas-runner-and-bobby": {
+   "img": "https://lh-st.com/wp-content/uploads/2025/11/01-02-2026-runner-and-bobby.png",
+   "src": "venue"
+  },
+  "2027-01-02-emptybottle-stomatopod": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-02-schubas-flake-michigan": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/12/01-02-2027-flake-michigan.png",
+   "src": "venue"
+  },
+  "2027-01-02-subterranean-the-1-800s": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-01-03-evanstonspace-anne-hills": {
    "img": "https://images.sk-static.com/images/media/img/col6/20110718-204918-156867.jpg",
@@ -1502,6 +2492,10 @@
   "2027-01-03-jazzshowcase-marquis-hill": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-01-03-schubas-morris-and-shea--andrew-hoyt": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/01-03-2027-schubas-high-five.png",
+   "src": "venue"
   },
   "2027-01-04-beatkitchen-extraordinary-popular-delusions": {
    "none": true,
@@ -1519,9 +2513,21 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-07-lincolnhall-stuck--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-07-2027-stuck-and-cel-ray-1.png",
+   "src": "venue"
+  },
   "2027-01-07-metrochicago-lake-j--tomorrow-never-knows-festival-2027-": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-01-07-schubas-j-bambii--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-07-2027-j-bambii.png",
+   "src": "venue"
+  },
+  "2027-01-07-subterranean-alan-vuong": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-01-07-subterranean-morning-silk": {
    "none": true,
@@ -1539,9 +2545,21 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-08-beatkitchen-melissa---the-black-stars--a-tribute-to-avril-lavigne-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-08-emptybottle-pure-intention": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-01-08-hobchicago-led-zeppelin-2": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-01-08-lincolnhall-blood-club--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-08-2027-blood-club.png",
+   "src": "venue"
   },
   "2027-01-08-lincolnhall-the-blood-club": {
    "none": true,
@@ -1551,6 +2569,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-08-schubas-clark-street-jams": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/12/IMG_9091.png",
+   "src": "venue"
+  },
   "2027-01-08-schubas-sunshy": {
    "none": true,
    "checked": "2026-12-04"
@@ -1558,6 +2580,10 @@
   "2027-01-09-beatkitchen-social-cig": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-01-09-emptybottle-daarling": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-01-09-hobchicago-led-zeppelin-2": {
    "none": true,
@@ -1574,6 +2600,10 @@
   "2027-01-09-reggieschicago-his": {
    "img": "https://images.sk-static.com/images/media/img/col6/20110617-110028-622793.jpg",
    "src": "venue"
+  },
+  "2027-01-09-schubas-hollow-bastion--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-01-09-subterranean-sana-all": {
    "none": true,
@@ -1615,6 +2645,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-13-emptybottle-mancho-sounds": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-01-13-evanstonspace-antje-duvekot-and-david-berkeley": {
    "none": true,
    "checked": "2026-12-04"
@@ -1623,33 +2657,485 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-15-emptybottle-regulator-watts": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-15-evanstonspace-rebirth-brass-band": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-15-lincolnhall-swirlies--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-15-2027-swirlies.png",
+   "src": "venue"
+  },
+  "2027-01-15-schubas-john-roseboro--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-15-2027-john-roseboro.png",
+   "src": "venue"
+  },
+  "2027-01-15-thaliahall-anna-von-hausswolff": {
+   "img": "https://images.sk-static.com/images/media/img/col6/20130705-104813-449124.jpg",
+   "src": "venue"
+  },
+  "2027-01-16-beatkitchen-night-spice": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-16-emptybottle-north-by-north": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-16-evanstonspace-wild-horses": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-16-lincolnhall-chrissy-chlapecka--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/06/11-27-2026-chrissy-chlapecka.png",
+   "src": "venue"
+  },
+  "2027-01-16-parkwest-think-floyd-usa": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-16-schubas-them---i--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-16-thaliahall-rebirth-brass-band": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-17-metrochicago-for-frankie": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-17-schubas-presley-regier--sensitive-to-the-room-tour-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/01-17-2027-presley-regier.png",
+   "src": "venue"
+  },
+  "2027-01-17-subterranean-josh-conway": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-18-schubas-ktwheels": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-19-evanstonspace-fancy-hagood": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-01-19-metrochicago-wolves-in-the-throne-room": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-01-19-schubas-jon-spencer": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-21-emptybottle-stalled": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-21-evanstonspace-amelia-day": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-21-lincolnhall----tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-21-thaliahall-jess-williamson": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-22-beatkitchen-choose-your-character": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-22-concordmusichall-tynan": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-22-lincolnhall-scoochie-boochie--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/01-22-2027-scoochie-boochie.png",
+   "src": "venue"
+  },
+  "2027-01-22-metrochicago-can-t-feel-my-face--2010s-dance-party": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-22-schubas-star-moles-and-sam-and-louise-sullivan--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-22-subterranean-seb-lowe": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-22-thaliahall-state-radio": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-22-victheatre-seb-lowe-us-2027": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-23-beatkitchen-the-yacht-rock-ettes": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-23-emptybottle-willi-carlisle": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-23-evanstonspace-s-g--goodman": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-23-lincolnhall-wombo-and-krill--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-23-parkwest-six-foot-blonde--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-23-schubas-heathers--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-23-2027-heathers.png",
+   "src": "venue"
+  },
+  "2027-01-23-subterranean-the-second-summer": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-25-evanstonspace-alela-diane": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-26-beatkitchen-isabel-van-gelder": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-26-evanstonspace-matt-the-electrician": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-27-evanstonspace-yonder-mountain-string-band": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-01-27-metrochicago-feeble-little-horse": {
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-27-schubas-lightris": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/03-22-2027-priya-ragu-1.png",
+   "src": "venue"
+  },
+  "2027-01-27-subterranean-proleter": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-28-allstatearena-the-red-clay-strays": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-28-avondalemusichall-babytron": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-28-beatkitchen-hot-freaks": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-28-evanstonspace-yonder-mountain-string-band": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-28-lincolnhall-sadurn--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-01-28-metrochicago-clarion--tomorrow-never-knows-festival-2027-": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-01-28-schubas-helen-sun--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-29-avondalemusichall-montana-700": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-29-lincolnhall-nirosta-steel--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/01-29-2027-nirosta-steel-1.png",
+   "src": "venue"
+  },
+  "2027-01-29-reggieschicago-bleech-9-3": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-29-schubas-max-fry--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-29-2027-max-fry.png",
+   "src": "venue"
+  },
+  "2027-01-29-subterranean-st--julien": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-30-evanstonspace-liquid-soul": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-30-lincolnhall-ciar-n--tomorrow-never-knows-2027-": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-01-30-metrochicago-sons-of-the-silent-age--bowie-80": {
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-30-schubas-big-sis--tomorrow-never-knows-2027-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-30-2027-big-sis.png",
+   "src": "venue"
+  },
+  "2027-01-30-subterranean-ellie-banke": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-30-victheatre-richard-thompson---band": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-31-lincolnhall-jake-minch--getting-big-tour-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-01-31-symphonycenter-mitsuko-uchida--piano": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-01-evanstonspace-kahil-el-zabar": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-01-schubas-la-reezy": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-01-thaliahall-rayland-baxter-and-dylan-leblanc": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-02-thaliahall-ibeyi": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-03-emptybottle-girl-ultra": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-03-lincolnhall-cloud-nothings": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-04-schubas-marfa": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-05-beatkitchen-dmb-the-etymology": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-05-concordmusichall-effin": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-05-evanstonspace-shemekia-copeland": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-05-thaliahall-tophouse": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-06-concordmusichall-spencer-brown": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-06-evanstonspace-lydia-loveless": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-02-06-metrochicago-second-hand-news--rumours-50th-anniversary-": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-02-06-subterranean-brothel-in-belize": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-07-lincolnhall-nat---alex-wolff--the-soon-tour-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-07-subterranean-saidan": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-08-lincolnhall-bella-poarch--picnic-at-the-cemetery-tour-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/02-08-2027-bella-poarch.png",
+   "src": "venue"
+  },
+  "2027-02-08-thaliahall-johnnyswim": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-09-aragon-2hollis-and-lucy-bedroque": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-09-avondalemusichall-nemzzz": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-09-schubas-baileyrp": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-09-thaliahall-la-roux": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-10-lincolnhall-marian-hill--act-two--the-tour-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-11-unitedcenter-gracie-abrams": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-12-allstatearena-greta-van-fleet": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-12-beatkitchen-good-boy-daisy": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-12-emptybottle-omni": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-12-lincolnhall-hans-williams": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/02-12-2027-hans-williams-1.png",
+   "src": "venue"
+  },
+  "2027-02-12-unitedcenter-gracie-abrams": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-13-concordmusichall-miss-bashful": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-13-sleepingvillage-romare--live-": {
+   "img": "https://sleeping-village.com/wp-content/uploads/2023/03/SleepingVillageinAvondale.jpeg",
+   "src": "venue"
+  },
+  "2027-02-13-unitedcenter-karan-aujla": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-14-evanstonspace-over-the-rhine": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-16-subterranean-jackzebra": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-17-beatkitchen-adult-dvd": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-17-emptybottle-bonny-doon": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-17-evanstonspace-brian-dunne": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-17-schubas-jonah-yano--spin-tour-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-17-thaliahall-rhiannon-giddens": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-18-emptybottle-lightning-bolt": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-18-lincolnhall-paris-jackson--identity-crisis-": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-02-18-metrochicago-james-marriott": {
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-02-18-schubas-zach-seabaugh": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/02-18-2027-zach-seabaugh.png",
+   "src": "venue"
+  },
+  "2027-02-18-unitedcenter-nickelback": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-19-aragon-flo": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-19-beatkitchen-primary--the-cure-tribute-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-19-emptybottle-lightning-bolt": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-19-lincolnhall-bo-staloch--too-big--too-big-tour-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/02-19-2027-bo-staloch.png",
+   "src": "venue"
+  },
+  "2027-02-19-subterranean-best-girl": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-19-thaliahall-dogpark": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-20-aragon-stella-lefty": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-02-20-chicagotheatre-bianca-del-rio": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-02-20-evanstonspace-snail-mail": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-02-20-thaliahall-ikkimel": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-02-21-auditoriumtheatre-sonic-live-in-concert-2027": {
    "none": true,
@@ -1686,6 +3172,10 @@
   "2027-02-22-schubas-danz-cm": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-02-23-lincolnhall-empress-of": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/02-23-2027-empress-of.png",
+   "src": "venue"
   },
   "2027-02-23-thaliahall-ericdoa": {
    "none": true,
@@ -1739,6 +3229,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-02-26-lincolnhall-strongboi": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-02-26-northerlyisland-babymetal": {
    "none": true,
    "checked": "2026-12-04"
@@ -1759,6 +3253,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-02-27-lincolnhall-surfaces": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
   "2027-02-27-metrochicago-the-flaming-lips": {
    "none": true,
    "checked": "2026-12-04"
@@ -1766,6 +3264,14 @@
   "2027-02-27-northerlyisland-babymetal": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-02-27-reggieschicago-firewind---powerglove": {
+   "img": "https://www.reggieslive.com/wp-content/uploads/FEB-27-Firewind-FLYER.jpg",
+   "src": "venue"
+  },
+  "2027-02-27-riviera-currents--our-fates-lie-in-tandem": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-02-27-riviera-vana": {
    "none": true,
@@ -1794,6 +3300,82 @@
   "2027-02-28-metrochicago-the-flaming-lips": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-02-28-subterranean-kate-yeager": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-02-beatkitchen-asiris": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-02-schubas-surfer-girl--the-midnight-tour-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-02-thaliahall-mei-semones": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-03-beatkitchen-coey-redd": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-03-lincolnhall-gabriel-jacoby--gutta-child-tour-": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/11/03-03-2027-gabriel-jacoby.png",
+   "src": "venue"
+  },
+  "2027-03-03-schubas-beach-vacation": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/09/03-03-2027-beach-vacation.png",
+   "src": "venue"
+  },
+  "2027-03-04-evanstonspace-dessa": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-04-reggieschicago-minka": {
+   "img": "https://www.reggieslive.com/wp-content/uploads/CHICAGO-MINKA-POSTER-1-388x600.png",
+   "src": "venue"
+  },
+  "2027-03-04-schubas-carissa-s-wierd": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-05-aragon-alleycvt--kompany--and-lucky": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-05-emptybottle-way-dynamic": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-05-evanstonspace-marc-broussard": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-05-lincolnhall-crowe-boys--gareth": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/03-05-2027-crowe-boys-and-gareth.png",
+   "src": "venue"
+  },
+  "2027-03-05-metrochicago-afrobeats-to-the-world-": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-05-riviera-vacations--pursuit-of-anything-tour": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-05-schubas-carissa-s-wierd": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-05-unitedcenter-hans-zimmer": {
+   "none": true,
+   "checked": "2026-12-05"
+  },
+  "2027-03-06-parkwest-the-robert-cray-band--all-over-again-tour": {
+   "none": true,
+   "checked": "2026-12-05"
   },
   "2027-03-19-metrochicago-babyfxce-e": {
    "none": true,
@@ -1853,6 +3435,10 @@
   "https://static1.squarespace.com/static/5b088cce620b85511ff9c68d/t/5e13b9e17ec0a61af3041a50/1578351076278/TH_box_black-Cream.jpg?format=1500w",
   "https://concordmusichall.com/wp-content/uploads/2016/09/DSC_3711.jpg",
   "https://lh-st.com/wp-content/uploads/2022/06/cropped-92D2D928-E2EE-41E6-B728-4562E1FACF95-1.jpeg",
-  "https://www.radius-chicago.com/assets/img/radius-front-d5d1c9d9e9.jpg"
+  "https://www.radius-chicago.com/assets/img/radius-front-d5d1c9d9e9.jpg",
+  "https://www.jamusa.com/assets/img/default_thumbnail-b243bc31e2.jpg",
+  "https://www.jambase.com/wp-content/uploads/2017/02/empty-bottle-empty-bottle-9003v.gif",
+  "https://www.jambase.com/wp-content/uploads/2017/03/subterranean-subterranean-9563v.jpg",
+  "https://www.jambase.com/wp-content/uploads/2017/03/united-center-united-center-12910v.jpg"
  ]
 }
