@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:34:37Z",
+ "updated": "2026-12-05T10:34:43Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -3701,15 +3701,16 @@
   {
    "id": "2026-12-13-pageant-dexter-and-the-moonrocks",
    "date": "2026-12-13",
-   "time": "",
+   "time": "20:00",
    "artist": "Dexter and The Moonrocks",
    "support": "",
    "venue": "pageant",
    "genre": "Country",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43270298-dexter-and-the-moonrocks-at-pageant",
-   "source": "https://www.songkick.com/concerts/43270298-dexter-and-the-moonrocks-at-pageant",
-   "status": "soldout"
+   "source": "https://www.thepageant.com/event/dexter-and-the-moonrocks-121326/",
+   "status": "soldout",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-13-powell-the-muppet-christmas-carol-in-concert--st--louis-symphony-orchestra-",
@@ -4006,7 +4007,8 @@
    "genre": "Cover/Tribute",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43444842-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444842-el-monstero-at-pageant"
+   "source": "https://www.songkick.com/concerts/43444842-el-monstero-at-pageant",
+   "status": "soldout"
   },
   {
    "id": "2026-12-17-bob-drew-lance---friends",
@@ -4102,14 +4104,16 @@
   {
    "id": "2026-12-18-pageant-el-monstero",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "artist": "El Monstero",
    "support": "",
    "venue": "pageant",
    "genre": "Cover/Tribute",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43444844-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444844-el-monstero-at-pageant"
+   "source": "https://www.thepageant.com/event/el-monstero-121826/",
+   "status": "soldout",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-18-pops-jump--america-s-van-halen-",
@@ -5379,6 +5383,20 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/julie-fowlis",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
+  },
+  {
+   "id": "2027-02-11-orh-ward-davis",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "artist": "Ward Davis",
+   "support": "",
+   "venue": "orh",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/64835334/",
+   "source": "https://oldrockhouse.com/concert-calendar",
+   "added": "2026-12-05",
+   "ages": "All ages"
   },
   {
    "id": "2027-02-12-pageant-badfish---a-tribute-to-sublime",
