@@ -1,10 +1,18 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-06T12:30:57.808Z",
+ "updated": "2026-12-06T15:08:43.495Z",
  "artists": {
+  "2hollis and lucy bedroque": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "a chanticleer christmas": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "adult dvd": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "airod": {
    "none": true,
@@ -15,6 +23,10 @@
    "checked": "2026-12-04"
   },
   "alan vuong": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "alan walker": {
    "none": true,
    "checked": "2026-12-06"
   },
@@ -147,6 +159,18 @@
     "t": "Tidalwave"
    }
   },
+  "babymetal": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f0/c4/dd/f0c4ddaa-8ab5-7c1c-e27d-12eae296c81d/25UMGIM49566.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 477101776,
+   "link": "https://music.apple.com/us/artist/babymetal/477101776",
+   "checked": "2026-12-06",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/44/60/17446014-760a-aada-a16b-afb11f0d27f4/mzaf_13553452256012500737.plus.aac.p.m4a",
+    "t": "Gimme Chocolate!!"
+   }
+  },
   "babytron": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/47/6e/43/476e43d3-6053-6501-7548-24433aea6927/197342047081_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -158,6 +182,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/79/4b/18794b5d-e5be-e9fc-8f88-d276914eb2a0/mzaf_4391485862334529050.plus.aac.p.m4a",
     "t": "Summer 24'"
    }
+  },
+  "baileyrp": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "barry and the fountains": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/43/e4/67/43e467a4-0f6c-b82f-5ef2-a4179e8fcd0b/194660931474.jpg/400x400bb.jpg",
@@ -175,6 +203,18 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "bella poarch": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2e/a1/44/2ea1446e-9e2b-a583-8eb9-2da891422dd4/093624870913.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1567245769,
+   "link": "https://music.apple.com/us/artist/bella-poarch/1567245769",
+   "checked": "2026-12-06",
+   "last": "2027-02-08",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/e1/0b/b8e10bc2-f205-c97e-195a-cca4d645c7a8/mzaf_11982897439445848532.plus.aac.p.m4a",
+    "t": "INFERNO"
+   }
+  },
   "ben kweller": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/a8/1a/78/dj.qyqctjln.jpg/400x400bb.jpg",
    "src": "apple",
@@ -186,6 +226,15 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/68/40/dd6840a3-b2b1-58f5-2013-d1b906902874/mzaf_6112857718630493013.plus.aac.p.m4a",
     "t": "Wasted & Ready"
    }
+  },
+  "best girl": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b3/a0/c4/b3a0c441-342b-cfcb-86a5-a9ebefd657f5/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1831344952,
+   "link": "https://music.apple.com/us/artist/best-girl/1831344952",
+   "checked": "2026-12-06",
+   "last": "2027-02-19",
+   "pvNone": "2026-12-06"
   },
   "bianca del rio": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/6f/a5/81/6fa581a7-5ee7-a639-0015-b02bbfcca5f9/888174666143.jpg/400x400bb.jpg",
@@ -199,6 +248,15 @@
   "big band": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "big sis": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e4/ac/42/e4ac4251-2913-4910-89aa-9dbf81dc00d7/195562228617.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 528467974,
+   "link": "https://music.apple.com/us/artist/big-sis/528467974",
+   "checked": "2026-12-06",
+   "last": "2027-01-30",
+   "pvNone": "2026-12-06"
   },
   "bike routes": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/26/90/5426901b-4168-3d1c-a5f0-f617208f5239/198588385180.jpg/400x400bb.jpg",
@@ -224,6 +282,10 @@
     "t": "I'll Always Be There"
    }
   },
+  "bleech 9": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "blood club": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/07/43/39/07433928-ed5d-448a-186e-58622aaf2040/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -235,6 +297,22 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3b/a8/f2/3ba8f2e5-e4de-1f28-a7bf-29ea257408d2/mzaf_9579110987735940763.plus.aac.p.m4a",
     "t": "Forever"
    }
+  },
+  "bo staloch": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/18/93/04189383-12c9-8fdd-a9df-da7c0cb892f8/24UM1IM09990.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1698048247,
+   "link": "https://music.apple.com/us/artist/bo-staloch/1698048247",
+   "checked": "2026-12-06",
+   "last": "2027-02-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/12/0c/e9/120ce93e-3377-f34f-7c8e-24d30f313e42/mzaf_14408079437374064542.plus.aac.p.m4a",
+    "t": "Santa Fe"
+   }
+  },
+  "bonny doon": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "bowie ball": {
    "none": true,
@@ -254,6 +332,22 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/07/2a/ac072ac3-57bd-bcf1-64ae-2314116a4c35/mzaf_10343657881490904072.plus.aac.p.m4a",
     "t": "Wanna Be That Song"
+   }
+  },
+  "brian dunne": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "brothel in belize": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/5b/da/db5bda06-2cf2-aa3b-b8b2-cce1ad56e6ab/075679576767.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1706705120,
+   "link": "https://music.apple.com/us/artist/brothel-in-belize/1706705120",
+   "checked": "2026-12-06",
+   "last": "2027-02-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7e/4f/fc/7e4ffc51-f995-3752-3948-6c6ed9194b63/mzaf_7872464678193238244.plus.aac.p.m4a",
+    "t": "envy"
    }
   },
   "bursting": {
@@ -351,6 +445,15 @@
     "t": "Evil"
    }
   },
+  "ciaran": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/21/c6/7f/21c67fc5-fd00-f24c-7b15-40048fe950c2/055120450983.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1596292964,
+   "link": "https://music.apple.com/us/artist/ciaran/1596292964",
+   "checked": "2026-12-06",
+   "last": "2027-01-30",
+   "pvNone": "2026-12-06"
+  },
   "clarion": {
    "none": true,
    "checked": "2026-12-04",
@@ -370,6 +473,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1a/be/ac/1abeac31-3d19-8dae-62e9-cfbb26dffe48/mzaf_9628409626673667316.plus.aac.p.m4a",
     "t": "Soft Spot"
+   }
+  },
+  "cloud nothings": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/54/be/f5/54bef559-3ae8-980b-a4c3-d2341e356803/642610484476.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 377952839,
+   "link": "https://music.apple.com/us/artist/cloud-nothings/377952839",
+   "checked": "2026-12-06",
+   "last": "2027-02-03",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/42/a3/e942a3b3-177a-4932-d627-6992c88df5ed/mzaf_4103817875159965346.plus.aac.p.m4a",
+    "t": "That's Life"
    }
   },
   "conrad taylor": {
@@ -538,6 +653,22 @@
     "t": "Godzilla (114799)"
    }
   },
+  "dmb the etymology": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/e0/d9/c9e0d9e0-a53d-f456-82c6-b32a58f1aa46/199976284009.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1867830035,
+   "link": "https://music.apple.com/us/artist/dmb-the-etymology/1867830035",
+   "checked": "2026-12-06",
+   "last": "2027-02-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/32/e6/f2/32e6f264-1684-8e99-c9c0-531121bfb4e2/mzaf_15866681941178982354.plus.aac.p.m4a",
+    "t": "City Living"
+   }
+  },
+  "dogpark": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "dogs in a pile": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/b6/d5/82b6d582-54ed-8729-9a28-4d9674f2cf63/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -549,6 +680,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/c9/2f/a9/c92fa92c-3015-e192-ad4f-c30c4041a774/mzaf_15862768664893706912.plus.aac.p.m4a",
     "t": "Fenway"
    }
+  },
+  "don omar": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "durand bernarr": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/a3/ad/a9a3adca-9f0d-8b58-b997-4b835c71cd86/663918967751.jpg/400x400bb.jpg",
@@ -574,6 +709,18 @@
     "t": "From Womb to Waste"
    }
   },
+  "effin": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6e/a7/f5/6ea7f5c0-2325-1777-691d-0d5d43e044f4/5056017302939.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 963912636,
+   "link": "https://music.apple.com/us/artist/effin/963912636",
+   "checked": "2026-12-06",
+   "last": "2027-02-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/63/6a/e4636a27-9656-1c61-78ad-dfe76c8a5ed6/mzaf_1205184335838000317.plus.aac.p.m4a",
+    "t": "Divine"
+   }
+  },
   "ego doppler": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/b4/a4/88b4a4cc-5b61-9ed3-61a6-5f665e8a9f1c/1718237.jpg/400x400bb.jpg",
    "src": "apple",
@@ -584,6 +731,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f5/f1/06/f5f10642-87af-015e-dfb5-6d891d1f318a/mzaf_15946466999041116959.plus.aac.p.m4a",
     "t": "Second Wind"
+   }
+  },
+  "ellie banke": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/a3/74/6ca37495-4b1b-ba67-1514-563a4352e4d9/7333583266956.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1322824303,
+   "link": "https://music.apple.com/us/artist/ellie-banke/1322824303",
+   "checked": "2026-12-06",
+   "last": "2027-01-30",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/f8/89/58f8897f-ccbf-8c82-23ea-e24bf9340244/mzaf_17157251846480708425.plus.aac.p.m4a",
+    "t": "Dive (Ellie's Version)"
    }
   },
   "elrow": {
@@ -612,6 +771,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/d1/cb/80d1cb37-8cef-6566-c440-165c962625d9/mzaf_5382426020527654644.plus.aac.p.m4a",
     "t": "Marked for Death"
+   }
+  },
+  "empress of": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/4d/71/a8/4d71a8be-9c23-12ca-e4bc-4efe2b2e1b79/634904703868.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 568038037,
+   "link": "https://music.apple.com/us/artist/empress-of/568038037",
+   "checked": "2026-12-06",
+   "last": "2027-02-23",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ce/4a/66/ce4a66c4-d5ee-b0d3-d1b1-a8d7f6aebad3/mzaf_4476328266706445123.plus.aac.p.m4a",
+    "t": "Blue Light (feat. Blood Orange)"
    }
   },
   "endearments": {
@@ -694,6 +865,18 @@
     "t": "Aurora"
    }
   },
+  "flo": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/91/79/d091790e-872b-c66a-7617-aea13e47f080/22UMGIM67844.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1615611716,
+   "link": "https://music.apple.com/us/artist/flo/1615611716",
+   "checked": "2026-12-06",
+   "last": "2027-02-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/f2/86/c9f2868b-a436-afc7-2827-6be494ba44a3/mzaf_1206625993257377753.plus.aac.p.m4a",
+    "t": "Fly Girl (feat. Missy Elliott)"
+   }
+  },
   "for frankie": {
    "none": true,
    "checked": "2026-12-06"
@@ -714,13 +897,49 @@
     "t": "Attractive People"
    }
   },
+  "girl ultra": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/e3/b5/d0/e3b5d057-d9e2-7fba-5b95-35d080739a6c/8445162658898.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1207957662,
+   "link": "https://music.apple.com/us/artist/girl-ultra/1207957662",
+   "checked": "2026-12-06",
+   "last": "2027-02-03",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/97/e5/ec97e5e8-4797-3edd-ef15-6d3b6c6b9e83/mzaf_8218033951879700994.plus.aac.p.m4a",
+    "t": "Mentirasmentiras"
+   }
+  },
   "godhandusa": {
    "none": true,
    "checked": "2026-12-05"
   },
+  "good boy daisy": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/16/0c/c0160c01-e1f6-3da9-820c-2d7892c841a1/445170.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1162056840,
+   "link": "https://music.apple.com/us/artist/good-boy-daisy/1162056840",
+   "checked": "2026-12-06",
+   "last": "2027-02-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/6e/a2/706ea25a-c2da-e6df-4c0f-9d6cbb9bde60/mzaf_86608216401270471.plus.aac.p.m4a",
+    "t": "Someone Like You"
+   }
+  },
   "gorilla glue": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "gracie abrams": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/78/81/26788143-5e5f-0813-2480-ecf4280ef221/24UM1IM07082.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1450554836,
+   "link": "https://music.apple.com/us/artist/gracie-abrams/1450554836",
+   "checked": "2026-12-06",
+   "last": "2027-02-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/c7/db/45c7db11-8d3d-d844-e9bc-f507f0c4f687/mzaf_2993660845008958510.plus.aac.p.m4a",
+    "t": "Hit the Wall"
+   }
   },
   "grandma s cottage": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9e/50/3a/9e503ad4-8730-9507-a4ab-95e6605783aa/artwork.jpg/400x400bb.jpg",
@@ -746,6 +965,18 @@
     "t": "Time/Breathe Reprise (Live)"
    }
   },
+  "greta van fleet": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/72/c7/e9/72c7e9db-75ce-ffc2-6bec-dceee843adb9/18UMGIM53994.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 646178956,
+   "link": "https://music.apple.com/us/artist/greta-van-fleet/646178956",
+   "checked": "2026-12-06",
+   "last": "2027-02-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/b3/11/9cb31101-479b-d75f-f00d-2fac945461b3/mzaf_8566768722455711699.plus.aac.p.m4a",
+    "t": "Highway Tune"
+   }
+  },
   "haggus": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3b/4a/14/3b4a1416-59ab-e705-f44e-95ca8d115378/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -756,6 +987,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/a5/49/7aa54941-5087-4cc0-5f86-afd07d4f507b/mzaf_8815306623018734848.plus.aac.p.m4a",
     "t": "Plastic Mincer"
+   }
+  },
+  "hans williams": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a2/f7/30/a2f73013-efa7-d2b9-ded9-9061e145420a/0.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1368674949,
+   "link": "https://music.apple.com/us/artist/hans-williams/1368674949",
+   "checked": "2026-12-06",
+   "last": "2027-02-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8f/0f/72/8f0f728c-8f15-54b5-d996-b6ed85f328e9/mzaf_5117425611839110416.plus.aac.p.m4a",
+    "t": "Skin"
    }
   },
   "heathen axe": {
@@ -853,6 +1096,22 @@
    "checked": "2026-12-04",
    "skip": "event"
   },
+  "ibeyi": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "ikkimel": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1b/ef/9d/1bef9d09-3cb8-08bb-ba45-779862708235/196871872690.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1595090263,
+   "link": "https://music.apple.com/us/artist/ikkimel/1595090263",
+   "checked": "2026-12-06",
+   "last": "2027-02-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9f/83/9d/9f839dc6-5092-3f67-05f8-ca7057394a18/mzaf_10766750441414012874.plus.aac.p.m4a",
+    "t": "COUNTRY GIRL"
+   }
+  },
   "imminence": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/2b/20/472b20de-e2f0-7db8-d22e-f29093c01aa2/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -896,6 +1155,22 @@
   "j bambii": {
    "none": true,
    "checked": "2026-12-06"
+  },
+  "jackzebra": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "jake minch": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/81/e4/6981e4ad-d12b-3fc0-1170-bdb53b489df4/25UMGIM72041.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1524217026,
+   "link": "https://music.apple.com/us/artist/jake-minch/1524217026",
+   "checked": "2026-12-06",
+   "last": "2027-01-31",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/4d/2e/374d2e80-4f62-aee6-8ebe-cca29388dea0/mzaf_10631537280069429224.plus.aac.p.m4a",
+    "t": "First I Was"
+   }
   },
   "jalen ngonda": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/58/b1/46/58b14668-1a6a-500f-52ad-b8dd39d4b24b/634457134683.png/400x400bb.jpg",
@@ -1019,6 +1294,10 @@
     "t": "Hammer and Tickle"
    }
   },
+  "johnnyswim": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "jon mclaughlin": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4f/6b/f4/4f6bf47f-5d45-4415-6617-3e3d6a4153a4/859711215728_cover.tif/400x400bb.jpg",
    "src": "apple",
@@ -1042,6 +1321,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/db/fe/99dbfe48-6211-64a9-80f7-df01eb79116c/mzaf_548182091972194708.plus.aac.p.m4a",
     "t": "Fanfare (Another Point of View)"
    }
+  },
+  "jonah yano": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "josh conway": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f1/8c/2d/f18c2d07-eaf3-dc59-9d8c-c47a4b82a1ce/075679575715.jpg/400x400bb.jpg",
@@ -1070,6 +1353,30 @@
   "justice hill": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "kahil el zabar": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1a/6b/bb/1a6bbb38-5f73-59a6-766d-1297edb3ada3/38153055721.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 6046831,
+   "link": "https://music.apple.com/us/artist/kahil-elzabar/6046831",
+   "checked": "2026-12-06",
+   "last": "2027-02-01",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/e4/55/c6/e455c6b2-8ad2-650b-8724-9423a68ab809/mzaf_7583605728860105882.plus.aac.p.m4a",
+    "t": "How Can We Mend a Broken Heart"
+   }
+  },
+  "karan aujla": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/72/19/5e721924-43dc-4362-3fcf-6d664c1eb0c7/8902633324657.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 914892130,
+   "link": "https://music.apple.com/us/artist/karan-aujla/914892130",
+   "checked": "2026-12-06",
+   "last": "2027-02-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/d7/c0/abd7c047-6d91-8278-7e2d-29c8c861ba6b/mzaf_4654636851560936713.plus.aac.p.m4a",
+    "t": "Ashke"
+   }
   },
   "katseye": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/92/ca/ad92ca90-90f5-eb46-7a56-e7b6b88584f7/25UMGIM37394.rgb.jpg/400x400bb.jpg",
@@ -1107,6 +1414,30 @@
   "ktwheels": {
    "none": true,
    "checked": "2026-12-06"
+  },
+  "la reezy": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/19/bc/d719bcce-2827-5299-a126-80037be4e37a/664367.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1472684455,
+   "link": "https://music.apple.com/us/artist/la-reezy/1472684455",
+   "checked": "2026-12-06",
+   "last": "2027-02-01",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/08/d0/82/08d082c4-1ef7-bdea-2ef6-f3c60f341e6c/mzaf_15011571611636119976.plus.aac.p.m4a",
+    "t": "TIANA  ANTHEM"
+   }
+  },
+  "la roux": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/83/bf/f2/83bff256-6f6b-678f-049a-aa3f721a83b0/09UMGIM20182.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 292533375,
+   "link": "https://music.apple.com/us/artist/la-roux/292533375",
+   "checked": "2026-12-06",
+   "last": "2027-02-09",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3a/6f/66/3a6f66c8-ed8b-ecd7-9354-8ee72542ea71/mzaf_4251901688180685850.plus.aac.p.m4a",
+    "t": "Bulletproof"
+   }
   },
   "lake j": {
    "none": true,
@@ -1146,7 +1477,23 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "lightning bolt": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ef/61/27/ef612742-6c3e-f58f-64ae-26ba7b613319/mzi.gczmxchk.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 3208711,
+   "link": "https://music.apple.com/us/artist/lightning-bolt/3208711",
+   "checked": "2026-12-06",
+   "last": "2027-02-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/27/b0/e927b033-37d3-e921-48f2-7872f15f1558/mzaf_4167694655929920418.plus.aac.p.m4a",
+    "t": "Assassins"
+   }
+  },
   "lightris": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "liquid soul": {
    "none": true,
    "checked": "2026-12-06"
   },
@@ -1171,6 +1518,18 @@
     "t": "The Night We Met"
    }
   },
+  "lydia loveless": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/e9/e7/b6/mzi.hxrxqbny.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 360720332,
+   "link": "https://music.apple.com/us/artist/lydia-loveless/360720332",
+   "checked": "2026-12-06",
+   "last": "2027-02-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/2b/0f/db2b0f22-8897-1588-4b3e-5f7c51026b64/mzaf_13138019944429028984.plus.aac.p.m4a",
+    "t": "Avoiding Highways"
+   }
+  },
   "mancho sounds": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ca/9c/8a/ca9c8ae9-6a07-95e4-f6ca-a313c4c0878d/059442003087.png/400x400bb.jpg",
    "src": "apple",
@@ -1183,6 +1542,10 @@
     "t": "All I Need (feat. Shannon Smiley)"
    }
   },
+  "marfa": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "mariachi herencia de mexico": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e0/36/f4/e036f4e3-4a19-4fb7-3e4b-95807b5f7c63/859765434816_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1194,6 +1557,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/53/9c/be539cdc-328b-8abb-cc1d-db9d429e35c4/mzaf_161595263628026987.plus.aac.p.m4a",
     "t": "El Gavilán"
    }
+  },
+  "marian hill": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "marisela": {
    "none": true,
@@ -1247,6 +1614,18 @@
     "t": "I Will Do the Breathing"
    }
   },
+  "max fry": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/44/74/27447407-3b12-c166-b992-ed22dd5f3321/193436383479_morethandeadtomefrontcover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1208090002,
+   "link": "https://music.apple.com/us/artist/max-fry/1208090002",
+   "checked": "2026-12-06",
+   "last": "2027-01-29",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/17/b5/d5/17b5d50a-6a4f-ff81-3bd8-03d7fa9a81f8/mzaf_2970774964449479931.plus.aac.p.m4a",
+    "t": "stare at the sun"
+   }
+  },
   "maximiano": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/41/e9/7441e979-32c8-7d16-816a-6b6662ad6748/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1292,6 +1671,18 @@
     "t": "(in charge of) Breaking My Heart"
    }
   },
+  "mike viola": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/44/8d/d1/mzi.vhcrppzy.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 876017,
+   "link": "https://music.apple.com/us/artist/mike-viola/876017",
+   "checked": "2026-12-06",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/a8/87/77a887e1-8000-a551-1d21-7e8c5df83012/mzaf_4283521553607767968.plus.aac.p.m4a",
+    "t": "The Biggest Fan"
+   }
+  },
   "miniature tigers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/ac/31/0cac3103-7526-2e98-dd3d-f89b2eb5aeb5/856375005702.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1313,9 +1704,33 @@
    "last": "2026-12-21",
    "pvNone": "2026-12-05"
   },
+  "miss bashful": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/69/e3/3e/69e33e41-d57e-4280-a9a3-b51f9e197648/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1631422136,
+   "link": "https://music.apple.com/us/artist/miss-bashful/1631422136",
+   "checked": "2026-12-06",
+   "last": "2027-02-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c8/4b/b6/c84bb657-2735-4b13-639e-1ef19b19ee69/mzaf_14670697744574943836.plus.aac.p.m4a",
+    "t": "Sexy Boy"
+   }
+  },
   "missio": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "mitsuko uchida piano": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3a/30/cb/3a30cb18-446e-a6a4-4356-7e911bd361cb/06UMGIM30768.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 341168,
+   "link": "https://music.apple.com/us/artist/mitsuko-uchida/341168",
+   "checked": "2026-12-06",
+   "last": "2027-01-31",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/84/60/e6/8460e6f3-17bd-ea7d-2071-0d2073189deb/mzaf_9375254388457317743.plus.aac.p.m4a",
+    "t": "Piano Sonata No. 16 in C, K. 545 \"Sonata facile\": I. Allegro"
+   }
   },
   "modest mouse": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9c/e3/cd/9ce3cdd7-d699-99b3-71a3-4b34e0125731/mzi.gdcjcime.jpg/400x400bb.jpg",
@@ -1340,6 +1755,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/ac/10/eaac10bd-f010-5593-0c41-add8ea190559/mzaf_16716811661304109268.plus.aac.p.m4a",
     "t": "Raining"
    }
+  },
+  "montana 700": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "montell fish": {
    "none": true,
@@ -1368,6 +1787,14 @@
   "mustard plug": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "nat and alex wolff": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "nemzzz": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "neptune s core": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/ed/3a/5eed3ac3-71e1-d559-5ecd-586836e5f95d/197189108464.jpg/400x400bb.jpg",
@@ -1405,6 +1832,18 @@
     "t": "Gigolo (feat. R. Kelly)"
    }
   },
+  "nickelback": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/e4/40/bae44075-8cd6-ca2e-7f90-845983f30a70/mzi.tprsucpv.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 5280361,
+   "link": "https://music.apple.com/us/artist/nickelback/5280361",
+   "checked": "2026-12-06",
+   "last": "2027-02-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/e2/23/d4e223c1-58e1-8bcf-72c1-c760b3f540db/mzaf_8753858293203555793.plus.aac.p.m4a",
+    "t": "How You Remind Me"
+   }
+  },
   "night spice": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/56/71/69/567169c3-5042-a532-f86b-7acbf652c8e0/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1427,6 +1866,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2d/cb/5d/2dcb5d7d-9827-87f6-0d10-d7a8594c677f/mzaf_13223693110374767797.plus.aac.p.m4a",
     "t": "iPod Touch"
+   }
+  },
+  "nirosta steel": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/b3/57/c8b35745-4fb9-e1a9-9c12-80c7b5431303/10138.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 768185855,
+   "link": "https://music.apple.com/us/artist/nirosta-steel/768185855",
+   "checked": "2026-12-06",
+   "last": "2027-01-29",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/ac/66/fdac666c-4767-de06-34b4-2fed126647c3/mzaf_14694228233533112591.plus.aac.p.m4a",
+    "t": "BOSS TRIX (BENNY'S SONG)"
    }
   },
   "nocturna": {
@@ -1469,6 +1920,22 @@
     "t": "Fever Dreams"
    }
   },
+  "omni": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "over the rhine": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2f/b0/b5/2fb0b5e9-2d22-682c-4ee9-7f96454b5387/dj.uvxbyltb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 654493,
+   "link": "https://music.apple.com/us/artist/over-the-rhine/654493",
+   "checked": "2026-12-06",
+   "last": "2027-02-14",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/54/3a/f3543ace-3b5e-d6da-6408-ae19e41d34de/mzaf_2324000805748518888.plus.aac.p.m4a",
+    "t": "I Want You to Be My Love"
+   }
+  },
   "packaging": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/63/e6/c163e65a-7496-1481-9780-a8dc1608e5c0/098787604665.png/400x400bb.jpg",
    "src": "apple",
@@ -1477,6 +1944,30 @@
    "checked": "2026-12-05",
    "last": "2026-12-17",
    "pvNone": "2026-12-05"
+  },
+  "paris jackson": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/9b/1e/bd9b1e4c-c651-6ed3-c92b-3fde1253dbfe/20UM1IM00052.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 442691924,
+   "link": "https://music.apple.com/us/artist/paris-jackson/442691924",
+   "checked": "2026-12-06",
+   "last": "2027-02-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1d/60/fe/1d60feee-0a72-e590-96b6-3f4499fabcb6/mzaf_14538663864878261145.plus.aac.p.m4a",
+    "t": "the breeze"
+   }
+  },
+  "penelope road": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/01/0d/a3010d87-423a-a5a2-a2d1-3839b270a6ae/093624830894.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1742324131,
+   "link": "https://music.apple.com/us/artist/penelope-road/1742324131",
+   "checked": "2026-12-06",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/85/15/0f8515d7-7391-bcbf-bbb5-747d3768ecc9/mzaf_3662436781343293067.plus.aac.p.m4a",
+    "t": "Mercy"
+   }
   },
   "pete yorn": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/d0/0d/dd/mzi.gqjqspnp.jpg/400x400bb.jpg",
@@ -1550,6 +2041,10 @@
     "t": "Luck"
    }
   },
+  "primary": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "proleter": {
    "none": true,
    "checked": "2026-12-06"
@@ -1579,6 +2074,18 @@
     "t": "The Skim"
    }
   },
+  "rare americans": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/04/b7/ed04b764-770a-c182-82ec-66273bea1758/194690580895_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1401691888,
+   "link": "https://music.apple.com/us/artist/rare-americans/1401691888",
+   "checked": "2026-12-06",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/e1/81/58e1817e-3102-edb4-6c2b-a0c91ec85729/mzaf_3704615830223824415.plus.aac.p.m4a",
+    "t": "Mr. Please"
+   }
+  },
   "rat tally": {
    "none": true,
    "checked": "2026-12-04"
@@ -1598,6 +2105,10 @@
   "raye": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "rayland baxter and dylan leblanc": {
+   "none": true,
+   "checked": "2026-12-06"
   },
   "rebirth brass band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/11/e8/26/11e8268b-ba0c-2688-60fe-a7383eee6686/mzi.vpusbdcl.jpg/400x400bb.jpg",
@@ -1627,6 +2138,10 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "rhiannon giddens": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "ric wilson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/ba/d8/61bad82e-af8f-905c-4c3e-a83f41b79c26/194690149214_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1639,9 +2154,25 @@
     "t": "Life's Been Good To Me"
    }
   },
+  "richard thompson and band": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "rolled oats": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "romare": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/56/bb/b3/56bbb3b2-01a7-a4ec-f2d7-d614f90dea2d/dj.fozridvu.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 504834916,
+   "link": "https://music.apple.com/us/artist/romare/504834916",
+   "checked": "2026-12-06",
+   "last": "2027-02-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/30/4c/a4/304ca462-ed02-7f5d-36c2-64ba3f1ed75d/mzaf_1989675821187286711.plus.aac.p.m4a",
+    "t": "Hey Now (When I Give You All My Lovin')"
+   }
   },
   "rudolf buchbinder and chicago symphony orchestra": {
    "none": true,
@@ -1678,6 +2209,18 @@
   "sadurn": {
    "none": true,
    "checked": "2026-12-06"
+  },
+  "saidan": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5e/bb/d5/5ebbd513-11a8-20e6-79bf-5303fba60b94/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1567690733,
+   "link": "https://music.apple.com/us/artist/saidan/1567690733",
+   "checked": "2026-12-06",
+   "last": "2027-02-07",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8e/99/86/8e9986d3-695a-7c50-44e3-ee42ec87bef5/mzaf_16039221022447453218.plus.aac.p.m4a",
+    "t": "Razorblade Temptation"
+   }
   },
   "saint pepsi": {
    "none": true,
@@ -1743,6 +2286,18 @@
   "sheer mag": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "shemekia copeland": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/40/0b/37/400b378d-c425-0c4c-797b-82ffcd0debf0/810020505610.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 5308320,
+   "link": "https://music.apple.com/us/artist/shemekia-copeland/5308320",
+   "checked": "2026-12-06",
+   "last": "2027-02-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/b3/6a/48b36a7a-6171-d5a0-77da-66a6d08b7be2/mzaf_7019580841063473361.plus.aac.p.m4a",
+    "t": "Stay a Little Longer, Santa"
+   }
   },
   "sister hazel": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f3/27/05/f3270550-399a-dae2-5324-7cb7ecf8b9fe/cover.jpg/400x400bb.jpg",
@@ -1832,6 +2387,14 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "spencer brown": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "st julien": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
   "stalled": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a2/74/1b/a2741ba1-5c46-e4b8-35df-29fd1062d364/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1849,6 +2412,10 @@
    "checked": "2026-12-06"
   },
   "state radio": {
+   "none": true,
+   "checked": "2026-12-06"
+  },
+  "stella lefty": {
    "none": true,
    "checked": "2026-12-06"
   },
@@ -1887,6 +2454,18 @@
   "straight no chaser": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "strongboi": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/33/97/c133976b-d4c6-8eff-695a-635f1d016d9f/5059449108285.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1502458898,
+   "link": "https://music.apple.com/us/artist/strongboi/1502458898",
+   "checked": "2026-12-06",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a3/08/ac/a308ac96-e9cf-8394-4cac-96ac74b829df/mzaf_12123188704646354341.plus.aac.p.m4a",
+    "t": "fool around"
+   }
   },
   "stuck": {
    "none": true,
@@ -2131,6 +2710,18 @@
     "t": "Tune In"
    }
   },
+  "tophouse": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f9/a5/9a/f9a59a48-91ce-86d8-9684-4b5fad2ffbe9/198015192183_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1267553474,
+   "link": "https://music.apple.com/us/artist/tophouse/1267553474",
+   "checked": "2026-12-06",
+   "last": "2027-02-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/44/88/4a44887d-1be7-3eae-1216-f6d7bc7a88c1/mzaf_5312094420631898373.plus.aac.p.m4a",
+    "t": "The Mountain Song"
+   }
+  },
   "trans siberian orchestra": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/7c/f4/e07cf4d8-8fbf-96df-ae7a-6a25c8583256/mzi.sxqwkjew.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2251,6 +2842,22 @@
   "young dro": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "youth fountain": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/a4/44/94a4444d-404e-5f7a-1eec-a3c2184fda11/197189664984.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1408889394,
+   "link": "https://music.apple.com/us/artist/youth-fountain/1408889394",
+   "checked": "2026-12-06",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/51/a6/0351a67e-d495-1da3-531a-8bc21a3f65bb/mzaf_14772340774294830020.plus.aac.p.m4a",
+    "t": "Rose Coloured Glass"
+   }
+  },
+  "zach seabaugh": {
+   "none": true,
+   "checked": "2026-12-06"
   }
  },
  "shows": {
