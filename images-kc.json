@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-05T10:35:11.361Z",
+ "updated": "2026-12-06T12:19:02.585Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -9,10 +9,6 @@
   "a winter s evening with ryanhood": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "ahee": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "alex sampson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/b6/ec/84b6ecd6-262e-3771-ebfe-edd770c18df8/054391271075.jpg/400x400bb.jpg",
@@ -216,17 +212,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "darryl white": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ab/07/28/ab0728cf-e395-6f4d-9426-24547343cd33/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/darryl-white/188959321",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2c/90/5f/2c905f5d-5364-62cc-9acd-60c51bb4136b/mzaf_17484499823269838853.plus.aac.p.m4a",
-    "t": "Italian Restaurant"
-   }
-  },
   "david cook": {
    "none": true,
    "checked": "2026-11-17"
@@ -385,10 +370,6 @@
     "t": "Paris (Ooh La La)"
    }
   },
-  "hanukkah rocks": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "heartland men s chorus": {
    "none": true,
    "checked": "2026-11-18"
@@ -531,7 +512,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-symphony/215824247",
    "checked": "2026-11-18",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/60/21/0d6021c0-6021-096a-50e7-12bb0b8951ec/mzaf_11541663737041635755.plus.aac.p.m4a",
     "t": "American Symphony: III. Rondo"
@@ -600,10 +581,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/52/b7/7b52b754-157a-6946-1a7f-3885d0d4b45f/mzaf_11031506980503485356.plus.aac.p.m4a",
     "t": "ceilings"
    }
-  },
-  "los lobos": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "lotus": {
    "none": true,
@@ -765,10 +742,6 @@
    "none": true,
    "checked": "2026-12-04"
   },
-  "not so silent night iii": {
-   "none": true,
-   "checked": "2026-11-20"
-  },
   "pepper": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/03/22/7c032210-7906-7f19-062a-34253d4b5a55/mzi.tdhupgdh.tif/400x400bb.jpg",
    "src": "apple",
@@ -925,17 +898,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "rss trio": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/d4/94/72d49420-e9bc-0eea-b19b-bf42bcfe220e/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/rss-trio/1480618718",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/f8/e2/34/f8e234ff-95ab-59a8-ed4b-73c063f6c9d9/mzaf_14204617799293332764.plus.aac.p.m4a",
-    "t": "Allison Sucks"
-   }
-  },
   "ruby waters": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/c9/53/e3c953f6-740f-9280-2c4d-4786ff51e006/276059.jpg/400x400bb.jpg",
    "src": "apple",
@@ -950,10 +912,6 @@
   "rumours atl": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "sam platt trio": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "samara joy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3c/1f/b8/3c1fb8bc-0b20-19c0-0993-250b8091b7d9/22UMGIM80456.rgb.jpg/400x400bb.jpg",
@@ -975,18 +933,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/02/37/0502377b-0f7c-08af-8a84-1235de87c8cb/mzaf_5819160441073279487.plus.aac.p.m4a",
     "t": "Creep (feat. Haley Reinhart)"
-   }
-  },
-  "scott h biram": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/ee/ac/ef/eeacef0f-5c7a-85d0-5693-14a80af1d327/dj.qcduxpcy.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 48827004,
-   "link": "https://music.apple.com/us/artist/scott-h-biram/48827004",
-   "checked": "2026-11-27",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/9f/e6/4e9fe64f-cf42-bf91-93a6-dc1d71a52da5/mzaf_13741605978493989920.plus.aac.p.m4a",
-    "t": "Blood Sweat & Murder"
    }
   },
   "sevendust": {
@@ -1333,46 +1279,6 @@
   }
  },
  "shows": {
-  "2026-12-05-blueroomkc-darryl-white": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885579%252F2197883838193%252F1%252Foriginal.20261015-175158%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D860db27f549d7015238cae4db606d3c8&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-05-bottleneck-not-so-silent-night-iii": {
-   "none": true,
-   "checked": "2026-11-30"
-  },
-  "2026-12-05-granadalawrence-hanukkah-rocks": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-kauffman-kansas-city-symphony--handel-s-messiah": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-kcblackdolphin-rss-trio": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-kcblackdolphin-sam-platt-trio": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-kcfolly-heartland-men-s-chorus--don-we-now-": {
-   "img": "https://follytheater.org/wp-content/uploads/2026/06/Folly-Performance-1-scaled-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-05-kctruman-ahee": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-knuckleheads-los-lobos": {
-   "img": "https://www.jambase.com/wp-content/uploads/2025/04/los-lobos-2025-press-1200x675.jpg",
-   "src": "venue"
-  },
-  "2026-12-05-knuckleheads-scott-h--biram": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-06-bottleneck-two-steppin-": {
    "none": true,
    "checked": "2026-11-30"

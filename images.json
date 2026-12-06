@@ -1,13 +1,8 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-05T10:35:11.346Z",
+ "updated": "2026-12-06T12:19:02.569Z",
  "artists": {
   "1 productions presents": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
-  },
-  "120 minutes presents": {
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
@@ -472,10 +467,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "distant worlds": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "dj mahf": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/43/77/a8/4377a80b-0126-6c05-cff4-21d14954ca4b/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -521,10 +512,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ad/22/1e/ad221e99-0502-ab4a-3a80-9f294819270f/mzaf_3032253011914309423.plus.aac.p.m4a",
     "t": "Boys Back Home"
    }
-  },
-  "edwardsville municipal band holiday concert": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "el monstero": {
    "none": true,
@@ -1028,10 +1015,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "love in the club": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "lucky daye": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0a/d4/dd/0ad4dd3c-f559-b23d-456c-7e4608cac78c/886447390184.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1042,14 +1025,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/b4/99/2cb4999a-9d83-d784-9296-1f0ca8ccbbe3/mzaf_14781160151911763314.plus.aac.p.m4a",
     "t": "That's You"
    }
-  },
-  "lupita infante": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6b/e3/29/6be3293c-f9af-7ce5-43f1-f68634490a4a/7703770268320.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/lupita-infante/954759259",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pvNone": "2026-11-23"
   },
   "magic man the music of heart": {
    "none": true,
@@ -1082,11 +1057,6 @@
   "masters of hawaiian music": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "matisyahu": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
   },
   "matt nathanson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/32/47/2d/dj.dzdzoxhs.jpg/400x400bb.jpg",
@@ -1365,10 +1335,6 @@
   "phil and co": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "phillipalooza 2026": {
-   "none": true,
-   "checked": "2026-11-20"
   },
   "pianist peter t noonan": {
    "none": true,
@@ -1656,17 +1622,6 @@
     "t": "Kerosene II"
    }
   },
-  "the baylor project": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a9/6a/82/a96a8296-4bd3-e384-15f5-592380421962/21UM1IM51715.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-baylor-project/771791508",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/ab/96/4cab96d5-b0d7-47de-9e9c-ac1d35f9a9fc/mzaf_337841085646408721.plus.aac.p.m4a",
-    "t": "Walk With Me, Lord (SOUND  SPIRIT)"
-   }
-  },
   "the dead daisies": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/00/eb/74/00eb744f-2665-1107-2865-26bf790e6cb8/4001617085677.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1797,10 +1752,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/39/fe/44/39fe44e3-148c-b180-d065-b89780c48574/mzaf_16805593009451510338.plus.aac.p.m4a",
     "t": "Landslide (feat. Teagan L. Ward)"
    }
-  },
-  "the subliminal verses": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "the taylor party": {
    "none": true,
@@ -2031,50 +1982,6 @@
   }
  },
  "shows": {
-  "2026-12-05-bob-all-roostered-up": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-bob-ghost-kitchen": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-delmar-matisyahu--festival-of-lights": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-duck-love-in-the-club": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-fox-distant-worlds--music-from-final-fantasy": {
-   "img": "https://www.metrotix.com/assets/img/FF-1024x540-HomePage-3049e1970d.jpg",
-   "src": "venue"
-  },
-  "2026-12-05-hawthorn-lupita-infante": {
-   "img": "https://static1.squarespace.com/static/625f7910284ad60552418944/62ff85ab0d655800609d907a/69bf3e656f5ac0743eda92c8/1791398141247/Lupita+Infante+-+Ticketing.jpg?format=1500w",
-   "src": "venue"
-  },
-  "2026-12-05-jazzstl-the-baylor-project": {
-   "img": "https://www.metrotix.com/assets/img/BaylorProject_spotlight-0ba6e192c4.jpg",
-   "src": "venue"
-  },
-  "2026-12-05-offbroadway-120-minutes-presents--a-tribute-to-the-cure": {
-   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6ac7f0682f5f4214ebfad4ec_26-12-05_ATributeToTheCure_FBEvent.jpeg",
-   "src": "venue"
-  },
-  "2026-12-05-orh-phillipalooza-2026--night-2": {
-   "none": true,
-   "checked": "2026-11-30"
-  },
-  "2026-12-05-pops-the-subliminal-verses--a-tribute-to-slipknot": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-wildey-edwardsville-municipal-band-holiday-concert": {
-   "img": "https://www.riversandroutes.com/imager/files_idss_com/C391/04106b08-421c-4a20-bb34-440191f45f77_91852798b59be8b28fc00edfe4aec23a.jpg",
-   "src": "venue"
-  },
   "2026-12-06-bob-broken-jukebox": {
    "none": true,
    "checked": "2026-11-27"

@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-05T10:35:11.356Z",
+ "updated": "2026-12-06T12:19:02.579Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -84,17 +84,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/0c/c1/650cc180-93e4-6cbc-d9c5-989ca50283fc/mzaf_2271400400422685507.plus.aac.p.m4a",
     "t": "Pretty Baby"
-   }
-  },
-  "all out war": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/e3/16/60/e3166078-1204-2c39-a75c-e2655e3b0991/OCR062_AllOutWar_RGB.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/all-out-war/191579176",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/a5/19/8ea519ea-34b0-f513-68e4-7769ff55a9b1/mzaf_14966119921955050771.plus.aac.p.m4a",
-    "t": "Soaked In Torment"
    }
   },
   "almost a m": {
@@ -219,11 +208,6 @@
    "checked": "2026-11-18",
    "last": "2026-12-11",
    "pvNone": "2026-11-24"
-  },
-  "bertha": {
-   "none": true,
-   "checked": "2026-11-21",
-   "skip": "event"
   },
   "bethel music": {
    "none": true,
@@ -398,10 +382,6 @@
     "t": "Blackout"
    }
   },
-  "bresh": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "brimco": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4b/50/41/4b504112-17f1-d58e-a54b-8e07be6c0eef/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -557,10 +537,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "christy wessler s 22nd annual holiday sing along concert": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "cid": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bb/7f/1a/bb7f1acf-126a-a9f4-f441-4295251fcdad/075679905796.jpg/400x400bb.jpg",
    "src": "apple",
@@ -591,14 +567,6 @@
     "t": "She Won't Be Lonely Long"
    }
   },
-  "cleaner": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e7/5b/cb/e75bcbeb-d343-38ec-2bb7-e1c34b51a679/885000038037.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/cleaner/1684330931",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pvNone": "2026-11-23"
-  },
   "clementine": {
    "none": true,
    "checked": "2026-11-18"
@@ -623,7 +591,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "pvNone": "2026-11-23"
   },
   "colorado children s chorale": {
@@ -643,7 +611,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-symphony/29769512",
    "checked": "2026-11-18",
-   "last": "2026-12-05",
+   "last": "2026-12-06",
    "pvNone": "2026-11-23"
   },
   "colorado symphony with yumi hwang williams": {
@@ -669,17 +637,6 @@
    "checked": "2026-11-18",
    "last": "2026-12-12",
    "pvNone": "2026-11-24"
-  },
-  "conjunto atardecer": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/cb/da/6a/cbda6ac0-ed4c-9971-f7a4-a5509143be60/dj.jnjzfbkh.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/conjunto-atardecer/1965757",
-   "checked": "2026-11-18",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/65/45/00654588-3703-71af-aab9-cc2e9266ca20/mzaf_17029435192645948777.plus.aac.p.m4a",
-    "t": "El Punto Final (feat. Grupo Montéz de Durango)"
-   }
   },
   "conrad taylor 360 in the round": {
    "none": true,
@@ -832,11 +789,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/3a/cb/8b3acbb4-f58a-aac0-50ac-e2c9bea9da6a/mzaf_7564289711670368152.plus.aac.p.m4a",
     "t": "Enemy"
    }
-  },
-  "decibel metal and beer fest 2026": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
   },
   "dennett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/e6/33/dbe63337-0d22-eea3-0826-6b79a260dbc8/193436431880_WastinMyTimeFINALCOVERART.jpg/400x400bb.jpg",
@@ -1099,10 +1051,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/d6/cf/36d6cfa4-365d-7e18-829f-362eb7979198/mzaf_12445011930357916186.plus.aac.p.m4a",
     "t": "Diamond Veins (feat. Sarah Rebecca)"
    }
-  },
-  "frosh": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "fruition": {
    "none": true,
@@ -1639,17 +1587,6 @@
     "t": "Anna Tells Me"
    }
   },
-  "kind hearted strangers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bb/6e/98/bb6e9843-4bea-0ab2-eb40-0ec40e6e07f8/195999162454.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kind-hearted-strangers/1228018265",
-   "checked": "2026-11-18",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/e9/98/d1/e998d170-2c00-55b5-0b31-6b1ecaca1ce9/mzaf_15897776178615939126.plus.aac.p.m4a",
-    "t": "Redwood"
-   }
-  },
   "kream": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/45/f1/e8/45f1e894-3e7a-96e8-1332-5d57671cf887/075679903570.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1706,17 +1643,6 @@
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "lil fish": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ff/c2/99/ffc299a5-9fb9-d1e7-8048-7b4701bc9359/193872328102_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/lil-fish/1463051054",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/e7/bb/58e7bb5f-e8cc-8129-473f-d465eb6815c6/mzaf_10080184068148166942.plus.aac.p.m4a",
-    "t": "Mantra"
-   }
   },
   "little stranger": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ca/d6/5e/cad65ec9-f1a1-f168-f9c9-964702821ac7/197077574531_cover.jpg/400x400bb.jpg",
@@ -1803,10 +1729,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/17/ab/3f17abde-eead-04eb-de25-612e184b5e5b/mzaf_3090088274043413076.plus.aac.p.m4a",
     "t": "Sex on the Floor"
    }
-  },
-  "magoo": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "marc anthony": {
    "none": true,
@@ -1952,14 +1874,6 @@
     "t": "My Love Is Like...Wo"
    }
   },
-  "mystic methods and boogie t": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/1f/75/7b1f7533-b047-6dad-9bb1-d8b6c02d2b99/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mystic-methods/1789006948",
-   "checked": "2026-11-18",
-   "last": "2026-12-05",
-   "pvNone": "2026-11-23"
-  },
   "naethan apollo": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7b/85/ab/7b85ab72-9b65-7f0f-db6a-2314966224b5/709401297230_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2071,10 +1985,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "open house feat proppa": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "open jazz jam": {
    "none": true,
    "checked": "2026-11-29"
@@ -2108,11 +2018,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/42/50/d14250c4-cfd7-3337-44d6-93dc801bbfcc/mzaf_17533353797579046603.plus.aac.p.m4a",
     "t": "The Fate of Ophelia"
    }
-  },
-  "outlaw grass showcase": {
-   "none": true,
-   "checked": "2026-11-29",
-   "skip": "event"
   },
   "panchiko": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/45/99/fa/4599fa9a-da4c-542b-5663-7d3aa14ba6d2/067003163453.png/400x400bb.jpg",
@@ -2225,17 +2130,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/96/70/73/9670730e-e989-7d7e-40ef-c7318ca09fe2/mzaf_12820668727556375283.plus.aac.p.m4a",
     "t": "Nerdy"
-   }
-  },
-  "pokey lafarge": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/29/f7/cb/mzi.ejspyyuu.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/pokey-lafarge/209549495",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/03/ed/45/03ed451f-3b38-d8ab-c7cf-1fe6a9e66c57/mzaf_10783621978860987343.plus.aac.p.m4a",
-    "t": "Rent Money"
    }
   },
   "polyphia": {
@@ -2814,10 +2708,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "the ben markley quintet": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "the black box and recon present": {
    "none": true,
    "checked": "2026-11-19"
@@ -2831,17 +2721,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/44/f4/7c44f4e6-692b-0045-e024-70a45e45a273/mzaf_9089810564366413174.plus.aac.p.m4a",
     "t": "Drugs & Liquor"
-   }
-  },
-  "the dead yetis": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/b9/7e/75b97e01-958f-eaed-8f7e-a049ee28e2ef/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-dead-yetis/1839817520",
-   "checked": "2026-11-17",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/58/90/c35890c8-401a-b4e2-6c28-9882ebdccaff/mzaf_4929386392917485351.plus.aac.p.m4a",
-    "t": "Jig's Up!"
    }
   },
   "the disco biscuits": {
@@ -3043,17 +2922,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "the sax syndicate": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cd/7b/6f/cd7b6f42-bc0f-f017-f0fb-7591848ccf69/S_A8721162133048.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-sax-syndicate/1791744482",
-   "checked": "2026-11-18",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/fb/8f/52fb8f33-1558-3045-1df8-fa7e6e369918/mzaf_218483861524399186.plus.aac.p.m4a",
-    "t": "A Time for Love (feat. Jeff Miguel) [Live]"
-   }
-  },
   "the sheepdogs": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/26/a1/b726a142-b9d6-c3a8-398a-e8f941797675/075679967794.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3122,17 +2990,6 @@
    "last": "2027-04-09",
    "pvNone": "2026-11-27"
   },
-  "thoughts on bowling": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0c/47/d2/0c47d22e-8880-2487-1854-bcec50ad8c4c/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/thoughts-on-bowling/1768678540",
-   "checked": "2026-11-21",
-   "last": "2026-12-05",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/71/e7/f871e76e-3f97-367a-0e4d-89652c4d6781/mzaf_11865146955726377101.plus.aac.p.m4a",
-    "t": "Cavity"
-   }
-  },
   "till lindemann": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/a6/b8/b0a6b839-7356-9fb8-8754-9befce010a1d/21UMGIM40540.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3147,10 +3004,6 @@
   "tiny little tourists": {
    "none": true,
    "checked": "2026-11-21"
-  },
-  "toadstool": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "tommy lefroy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/aa/9e/dbaa9e0d-0f00-ceb0-6a8c-b67d64106754/197338904091.jpg/400x400bb.jpg",
@@ -3309,10 +3162,6 @@
    "none": true,
    "checked": "2026-11-22"
   },
-  "victor wooten and the wooten brothers": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "vincent lima": {
    "none": true,
    "checked": "2026-11-20"
@@ -3336,10 +3185,6 @@
    "last": "2027-01-07",
    "pvNone": "2026-11-25"
   },
-  "wildflower arts": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "wolfie": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/63/90/c363903d-0336-9558-0a64-6975cbb30b2e/612891238693.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3358,10 +3203,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/54/e2/e8/54e2e8bc-e795-f62d-424f-3793b4b04794/mzaf_13812040230289416827.plus.aac.p.m4a",
     "t": "WOOK DANCER"
    }
-  },
-  "wookiefoot": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "yellow house": {
    "none": true,
@@ -3410,114 +3251,6 @@
   }
  },
  "shows": {
-  "2026-12-05-blackbox-wildflower-arts--iyasu--lounge-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-boettcher-colorado-children-s-chorale--merry---bright": {
-   "img": "https://images.discovery-prod.axs.com/2026/11/colorado-children-s-chorale-presents-merry-bright-tickets_12-05-26_86_6aee176b67efd.jpg",
-   "src": "venue"
-  },
-  "2026-12-05-boettcher-colorado-symphony---chorus--a-classical-christmas": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-bouldertheater-victor-wooten-and-the-wooten-brothers": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-cervantes-bertha--grateful-drag": {
-   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/bertha-grateful-drag-friday-12-4.jpeg",
-   "src": "venue"
-  },
-  "2026-12-05-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-fillmore-decibel-metal---beer-fest-2026--day-2-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-foxboulder-wookiefoot": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-globehall-thoughts-on-bowling": {
-   "img": "https://globehall.com/wp-content/uploads/2026/08/thoughts-on-bowling-w-softly-hummusvacuum-moosecreek-park.jpeg",
-   "src": "venue"
-  },
-  "2026-12-05-gothic-pokey-lafarge": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-hidive-cleaner": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-larimer-open-house-feat--proppa": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-larimer-the-dead-yetis": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-littlebear-kind-hearted-strangers": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1196863638%252F2199107031023%252F1%252Foriginal.20261029-155724%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Db232407b6f3e8f7920085b18741cb72c&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-05-lostlake-toadstool": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-macky-cu-boulder-college-of-music--holiday-festival": {
-   "img": "https://cupresents.org/storage/header_image/cupresents/20d5ab648e9d40d518d9300e814811c662641b16.webp",
-   "src": "venue"
-  },
-  "2026-12-05-marquis-all-out-war": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-mission-mystic-methods---boogie-t": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-nocturne-the-ben-markley-quintet": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-ogden-magoo": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-otherside-lil-fish": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-roxybroadway-outlaw-grass-showcase": {
-   "none": true,
-   "checked": "2026-11-29"
-  },
-  "2026-12-05-stampede-conjunto-atardecer": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-summit-bresh": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-05-swallowhill-christy-wessler-s-22nd-annual-holiday-sing-along-concert": {
-   "img": "https://swallowhillmusic.org/wp-content/uploads/2026/08/d6dcef53-e1b8-4398-9c0f-e24a93c71152.jpg",
-   "src": "venue"
-  },
-  "2026-12-05-swallowhill-the-sax-syndicate--sensory-friendly-show": {
-   "img": "https://swallowhillmusic.org/wp-content/uploads/2026/07/e31ac121-2f8d-4526-a3e0-fe83db2da847.jpg",
-   "src": "venue"
-  },
-  "2026-12-05-trident-frosh": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-06-bluebird-the-wooten-brothers-feat--victor-wooten": {
    "none": true,
    "checked": "2026-11-27"
