@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T12:19:33Z",
+ "updated": "2026-12-06T12:18:48Z",
  "note": "Phoenix listings. Refreshed by the Phoenix scheduled update (see updates/RULES.md).",
  "lastDeep": "2026-11-15",
  "shows": [
@@ -1509,19 +1509,6 @@
    "added": "2026-11-15"
   },
   {
-   "id": "2026-12-06-azfinancial-udit-narayan",
-   "date": "2026-12-06",
-   "time": "",
-   "artist": "Udit Narayan",
-   "support": "",
-   "venue": "azfinancial",
-   "genre": "Pop",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
-   "source": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
-   "added": "2026-11-15"
-  },
-  {
    "id": "2026-12-06-rebellounge-silk-stockings",
    "date": "2026-12-06",
    "time": "",
@@ -1574,6 +1561,19 @@
    "added": "2026-11-15"
   },
   {
+   "id": "2026-12-06-azfinancial-udit-narayan",
+   "date": "2026-12-06",
+   "time": "18:30",
+   "artist": "Udit Narayan",
+   "support": "",
+   "venue": "azfinancial",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
+   "source": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
+   "added": "2026-11-15"
+  },
+  {
    "id": "2026-12-07-celebrityphx-lauren-alaina",
    "date": "2026-12-07",
    "time": "",
@@ -1613,6 +1613,32 @@
    "added": "2026-11-15"
   },
   {
+   "id": "2026-12-07-lastexit-savage-master",
+   "date": "2026-12-07",
+   "time": "",
+   "artist": "Savage Master",
+   "support": "",
+   "venue": "lastexit",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43529097-savage-master-at-last-exit-live",
+   "source": "https://www.songkick.com/concerts/43529097-savage-master-at-last-exit-live",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "2026-12-07-mimtheater-irish-christmas-in-america",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "artist": "Irish Christmas In America",
+   "support": "",
+   "venue": "mimtheater",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://mim.org/events/",
+   "source": "https://americanarenas.com/city/phoenix-events/concerts/december/",
+   "added": "2026-12-06"
+  },
+  {
    "id": "2026-12-07-valleybar-sosmula",
    "date": "2026-12-07",
    "time": "19:00",
@@ -1623,19 +1649,6 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43445541-sosmula-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43445541-sosmula-at-valley-bar",
-   "added": "2026-11-15"
-  },
-  {
-   "id": "2026-12-08-vanburen-matt-hansen",
-   "date": "2026-12-08",
-   "time": "",
-   "artist": "Matt Hansen",
-   "support": "",
-   "venue": "vanburen",
-   "genre": "Pop",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43237075-matt-hansen-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43237075-matt-hansen-at-van-buren",
    "added": "2026-11-15"
   },
   {
@@ -1654,7 +1667,7 @@
   {
    "id": "2026-12-08-mimtheater-storm-large",
    "date": "2026-12-08",
-   "time": "",
+   "time": "19:00",
    "artist": "Storm Large",
    "support": "",
    "venue": "mimtheater",
@@ -1678,16 +1691,16 @@
    "added": "2026-11-15"
   },
   {
-   "id": "2026-12-09-vanburen-whitechapel",
-   "date": "2026-12-09",
-   "time": "",
-   "artist": "Whitechapel",
-   "support": "Chelsea Grin, The Acacia Strain",
+   "id": "2026-12-08-vanburen-matt-hansen",
+   "date": "2026-12-08",
+   "time": "20:00",
+   "artist": "Matt Hansen",
+   "support": "",
    "venue": "vanburen",
-   "genre": "Metal/Hardcore",
+   "genre": "Pop",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
+   "tickets": "https://www.songkick.com/concerts/43237075-matt-hansen-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43237075-matt-hansen-at-van-buren",
    "added": "2026-11-15"
   },
   {
@@ -1756,6 +1769,19 @@
    "added": "2026-11-22"
   },
   {
+   "id": "2026-12-09-vanburen-whitechapel",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "artist": "Whitechapel",
+   "support": "Chelsea Grin, The Acacia Strain",
+   "venue": "vanburen",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
+   "added": "2026-11-15"
+  },
+  {
    "id": "2026-12-09-crescentballroom-the-barflies",
    "date": "2026-12-09",
    "time": "19:00",
@@ -1766,19 +1792,6 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43517664-barflies-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43517664-barflies-at-crescent-ballroom",
-   "added": "2026-11-15"
-  },
-  {
-   "id": "2026-12-10-vanburen-yung-gravy",
-   "date": "2026-12-10",
-   "time": "",
-   "artist": "Yung Gravy",
-   "support": "Terror Reid",
-   "venue": "vanburen",
-   "genre": "Hip-Hop/Rap",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43381925-yung-gravy-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43381925-yung-gravy-at-van-buren",
    "added": "2026-11-15"
   },
   {
@@ -1808,6 +1821,32 @@
    "added": "2026-11-22"
   },
   {
+   "id": "2026-12-10-mimtheater-canadian-brass-holiday-concert",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "artist": "Canadian Brass Holiday Concert",
+   "support": "",
+   "venue": "mimtheater",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://mim.org/events/",
+   "source": "https://americanarenas.com/city/phoenix-events/concerts/december/",
+   "added": "2026-12-06"
+  },
+  {
+   "id": "2026-12-10-vanburen-yung-gravy",
+   "date": "2026-12-10",
+   "time": "20:00",
+   "artist": "Yung Gravy",
+   "support": "Terror Reid",
+   "venue": "vanburen",
+   "genre": "Hip-Hop/Rap",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43381925-yung-gravy-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43381925-yung-gravy-at-van-buren",
+   "added": "2026-11-15"
+  },
+  {
    "id": "2026-12-10-crescentballroom-rave-jesus",
    "date": "2026-12-10",
    "time": "20:00",
@@ -1821,45 +1860,6 @@
    "added": "2026-11-15"
   },
   {
-   "id": "2026-12-11-azfinancial-sam-barber",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Sam Barber",
-   "support": "Josiah and the Bonnevilles, Wild Horses",
-   "venue": "azfinancial",
-   "genre": "Country",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43190763-sam-barber-at-arizona-financial-theatre",
-   "source": "https://www.songkick.com/concerts/43190763-sam-barber-at-arizona-financial-theatre",
-   "added": "2026-11-15"
-  },
-  {
-   "id": "2026-12-11-vanburen-zulan",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "ZULAN",
-   "support": "",
-   "venue": "vanburen",
-   "genre": "Electronic/DJ",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43458320-zulan-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43458320-zulan-at-van-buren",
-   "added": "2026-11-15"
-  },
-  {
-   "id": "2026-12-11-mimtheater-david-arkenstone",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "David Arkenstone",
-   "support": "",
-   "venue": "mimtheater",
-   "genre": "Other",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43380358-david-arkenstone-at-musical-instrument-museum",
-   "source": "https://www.songkick.com/concerts/43380358-david-arkenstone-at-musical-instrument-museum",
-   "added": "2026-11-15"
-  },
-  {
    "id": "2026-12-11-marqueetempe-earlybirds-club",
    "date": "2026-12-11",
    "time": "",
@@ -1870,19 +1870,6 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43453078-earlybirds-club-at-marquee-theatre",
    "source": "https://www.songkick.com/concerts/43453078-earlybirds-club-at-marquee-theatre",
-   "added": "2026-11-15"
-  },
-  {
-   "id": "2026-12-11-walterwherehouse-ragie-ban",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Ragie Ban",
-   "support": "",
-   "venue": "walterwherehouse",
-   "genre": "Electronic/DJ",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43493566-ragie-ban-at-walter-wherehouse",
-   "source": "https://www.songkick.com/concerts/43493566-ragie-ban-at-walter-wherehouse",
    "added": "2026-11-15"
   },
   {
@@ -1951,6 +1938,32 @@
    "added": "2026-11-29"
   },
   {
+   "id": "2026-12-11-azfinancial-sam-barber",
+   "date": "2026-12-11",
+   "time": "19:00",
+   "artist": "Sam Barber",
+   "support": "Josiah and the Bonnevilles, Wild Horses",
+   "venue": "azfinancial",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43190763-sam-barber-at-arizona-financial-theatre",
+   "source": "https://www.songkick.com/concerts/43190763-sam-barber-at-arizona-financial-theatre",
+   "added": "2026-11-15"
+  },
+  {
+   "id": "2026-12-11-mimtheater-david-arkenstone",
+   "date": "2026-12-11",
+   "time": "19:30",
+   "artist": "David Arkenstone",
+   "support": "",
+   "venue": "mimtheater",
+   "genre": "Other",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43380358-david-arkenstone-at-musical-instrument-museum",
+   "source": "https://www.songkick.com/concerts/43380358-david-arkenstone-at-musical-instrument-museum",
+   "added": "2026-11-15"
+  },
+  {
    "id": "2026-12-11-crescentballroom-dirty-yachtin--scoundrels",
    "date": "2026-12-11",
    "time": "19:30",
@@ -1962,6 +1975,32 @@
    "tickets": "https://www.ticketweb.com/event/dirty-yachtin-scoundrels-crescent-ballroom-tickets/14408264",
    "source": "https://www.ticketweb.com/event/dirty-yachtin-scoundrels-crescent-ballroom-tickets/14408264",
    "added": "2026-11-29"
+  },
+  {
+   "id": "2026-12-11-vanburen-zulan",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "artist": "ZULAN",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43458320-zulan-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43458320-zulan-at-van-buren",
+   "added": "2026-11-15"
+  },
+  {
+   "id": "2026-12-11-walterwherehouse-ragie-ban",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "artist": "Ragie Ban",
+   "support": "",
+   "venue": "walterwherehouse",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43493566-ragie-ban-at-walter-wherehouse",
+   "source": "https://www.songkick.com/concerts/43493566-ragie-ban-at-walter-wherehouse",
+   "added": "2026-11-15"
   },
   {
    "id": "2026-12-12-vanburen-nimino",
