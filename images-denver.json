@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-07T10:45:56.665Z",
+ "updated": "2026-12-07T11:19:14.989Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -199,6 +199,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/f3/30/6cf33065-eb26-cd85-7cbd-6989855b8c0a/mzaf_6276803003098130536.plus.aac.p.m4a",
     "t": "Cali Girl"
+   }
+  },
+  "barry can t swim": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/6f/3b/4d6f3b76-ee77-d2e2-a332-075d9aa494c2/5054429203578.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1492752064,
+   "link": "https://music.apple.com/us/artist/barry-cant-swim/1492752064",
+   "checked": "2026-12-07",
+   "last": "2027-04-14",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/37/99/243799d9-bc06-a4a6-1d7e-1ef8432267b2/mzaf_15434262395916739292.plus.aac.p.m4a",
+    "t": "Kimpton"
    }
   },
   "beltran and red axes": {
@@ -1826,6 +1838,18 @@
    "none": true,
    "checked": "2026-11-21"
   },
+  "nelly and ashanti": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/35/2a/20/352a20e1-21d7-9442-0110-eb7087a00bc6/886449455560.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 351794,
+   "link": "https://music.apple.com/us/artist/nelly/351794",
+   "checked": "2026-12-07",
+   "last": "2027-06-01",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/b9/36/17b936fe-ca56-75c4-4f90-ef2008d12218/mzaf_17719600655641918614.plus.aac.p.m4a",
+    "t": "Body On Me (feat. Akon & Ashanti)"
+   }
+  },
   "neuromorphic let them burn": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/04/54/2a045407-ee9f-ac3f-4061-460b7b1bf725/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2538,6 +2562,18 @@
   "stella lefty": {
    "none": true,
    "checked": "2026-11-20"
+  },
+  "stick figure": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b9/2a/68/b92a68e7-f0ee-0417-cfd9-36ec79563376/859715635843_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 156507231,
+   "link": "https://music.apple.com/us/artist/stick-figure/156507231",
+   "checked": "2026-12-07",
+   "last": "2027-06-07",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e6/7b/5c/e67b5ca2-2d8e-0267-f459-e847291c46ee/mzaf_5668260027947617269.plus.aac.p.m4a",
+    "t": "Edge of the Ocean"
+   }
   },
   "strongboi": {
    "none": true,
@@ -4799,6 +4835,10 @@
    "img": "https://globehall.com/wp-content/uploads/2026/11/charley-crockett.jpeg",
    "src": "venue"
   },
+  "2027-04-14-redrocks-barry-can-t-swim": {
+   "none": true,
+   "checked": "2026-12-07"
+  },
   "2027-04-16-boettcher-colorado-symphony--berlioz-symphonie-fantastique---poulenc-gloria-with-eun-sun-kim": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-13-Berlioz-720x400-2.jpg",
    "src": "venue"
@@ -5027,9 +5067,17 @@
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/09/29073110/a-perfect-circle-tickets_05-27-27_18_6abae6492a377.png",
    "src": "venue"
   },
+  "2027-06-01-redrocks-nelly---ashanti": {
+   "none": true,
+   "checked": "2026-12-07"
+  },
   "2027-06-03-redrocks-hermanos-guti-rrez": {
    "none": true,
    "checked": "2026-12-03"
+  },
+  "2027-06-07-redrocks-stick-figure": {
+   "none": true,
+   "checked": "2026-12-07"
   }
  },
  "generic": [
