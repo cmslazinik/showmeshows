@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T11:18:14Z",
+ "updated": "2026-12-07T11:18:24Z",
  "note": "Denver-area listings, refreshed every morning by a scheduled task.",
  "lastDeep": "2026-11-21",
  "shows": [
@@ -10212,6 +10212,19 @@
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar"
   },
   {
+   "id": "2027-04-14-redrocks-barry-can-t-swim",
+   "date": "2027-04-14",
+   "time": "",
+   "artist": "Barry Can't Swim",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1700595/barry-can-t-swim-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-04-14-globehall-charley-crockett",
    "date": "2027-04-14",
    "time": "20:00",
@@ -10938,6 +10951,19 @@
    "added": "2026-11-29"
   },
   {
+   "id": "2027-06-01-redrocks-nelly---ashanti",
+   "date": "2027-06-01",
+   "time": "",
+   "artist": "Nelly & Ashanti",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Hip-Hop/Rap",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1698248/nelly---ashanti-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-06-03-redrocks-hermanos-guti-rrez",
    "date": "2027-06-03",
    "time": "",
@@ -10949,6 +10975,19 @@
    "tickets": "https://www.redrocksonline.com/events",
    "source": "https://www.redrocksonline.com/events",
    "added": "2026-12-03"
+  },
+  {
+   "id": "2027-06-07-redrocks-stick-figure",
+   "date": "2027-06-07",
+   "time": "",
+   "artist": "Stick Figure",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Reggae/Ska",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1651189/stick-figure-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-07"
   }
  ]
 }
