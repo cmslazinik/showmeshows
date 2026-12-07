@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T10:34:43Z",
+ "updated": "2026-12-07T10:37:55Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -3237,6 +3237,20 @@
    "added": "2026-11-10"
   },
   {
+   "id": "2026-12-09-bluestrawberry-gerard-erker-and-neil-salsich--from-the-mighty-pines-",
+   "date": "2026-12-09",
+   "time": "19:30",
+   "artist": "Gerard Erker and Neil Salsich (from The Mighty Pines)",
+   "support": "",
+   "venue": "bluestrawberry",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=55956",
+   "source": "https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=55956",
+   "priceRange": "$20",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2026-12-09-bob-matt--the-rattlesnake--lesch-trio",
    "date": "2026-12-09",
    "time": "20:00",
@@ -3296,6 +3310,19 @@
    "tickets": "https://www.metrotix.com/events/detail/the-mildred-thimes-foundation-its-a-holly-jazzy-christmas-2026",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
    "added": "2026-11-11"
+  },
+  {
+   "id": "2026-12-10-sinkhole-unfleshing",
+   "date": "2026-12-10",
+   "time": "",
+   "artist": "Unfleshing",
+   "support": "Anagnorisis, Plaguewielder, Nolia",
+   "venue": "sinkhole",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43553499-unfleshing-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43553499-unfleshing-at-sinkhole",
+   "added": "2026-12-07"
   },
   {
    "id": "2026-12-10-bob-phil---co",
@@ -3583,6 +3610,19 @@
    "source": "https://www.songkick.com/concerts/43395315-voodoo-glow-skulls-at-red-flag"
   },
   {
+   "id": "2026-12-12-powell-disney-in-concert",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Disney in Concert",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
+   "source": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2026-12-12-bob-all-roostered-up",
    "date": "2026-12-12",
    "time": "12:00",
@@ -3699,18 +3739,30 @@
    "added": "2026-11-23"
   },
   {
-   "id": "2026-12-13-pageant-dexter-and-the-moonrocks",
+   "id": "2026-12-13-fox-love-actually-in-concert",
    "date": "2026-12-13",
-   "time": "20:00",
-   "artist": "Dexter and The Moonrocks",
+   "time": "",
+   "artist": "Love Actually In Concert",
    "support": "",
-   "venue": "pageant",
-   "genre": "Country",
+   "venue": "fox",
+   "genre": "Classical/Orchestra",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43270298-dexter-and-the-moonrocks-at-pageant",
-   "source": "https://www.thepageant.com/event/dexter-and-the-moonrocks-121326/",
-   "status": "soldout",
-   "ages": "All ages"
+   "tickets": "https://fabulousfox.evenue.net/events/FOX13DEC26",
+   "source": "https://www.fabulousfox.com/events",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "2026-12-13-powell-disney-in-concert",
+   "date": "2026-12-13",
+   "time": "",
+   "artist": "Disney in Concert",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
+   "source": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
+   "added": "2026-12-07"
   },
   {
    "id": "2026-12-13-powell-the-muppet-christmas-carol-in-concert--st--louis-symphony-orchestra-",
@@ -3793,6 +3845,20 @@
    "tickets": "https://www.songkick.com/concerts/43500628-ill-nino-at-pops-old-location",
    "source": "https://www.songkick.com/concerts/43500628-ill-nino-at-pops-old-location",
    "added": "2026-11-10"
+  },
+  {
+   "id": "2026-12-13-pageant-dexter-and-the-moonrocks",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "artist": "Dexter and The Moonrocks",
+   "support": "",
+   "venue": "pageant",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43270298-dexter-and-the-moonrocks-at-pageant",
+   "source": "https://www.thepageant.com/event/dexter-and-the-moonrocks-121326/",
+   "status": "soldout",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-13-offbroadway-colour-revolt",
@@ -3921,6 +3987,19 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre",
    "source": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre"
+  },
+  {
+   "id": "2026-12-16-pops-the-spill-canvas",
+   "date": "2026-12-16",
+   "time": "",
+   "artist": "The Spill Canvas",
+   "support": "",
+   "venue": "pops",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
+   "source": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
+   "added": "2026-12-07"
   },
   {
    "id": "2026-12-16-bob-emily-wallace",
@@ -4102,20 +4181,6 @@
    "source": "https://www.offbroadwaystl.com/shows"
   },
   {
-   "id": "2026-12-18-pageant-el-monstero",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "artist": "El Monstero",
-   "support": "",
-   "venue": "pageant",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43444844-el-monstero-at-pageant",
-   "source": "https://www.thepageant.com/event/el-monstero-121826/",
-   "status": "soldout",
-   "ages": "All ages"
-  },
-  {
    "id": "2026-12-18-pops-jump--america-s-van-halen-",
    "date": "2026-12-18",
    "time": "",
@@ -4167,6 +4232,19 @@
    "onSale": "2026-11-16"
   },
   {
+   "id": "2026-12-18-familyarena-4-20--a-tribute-to-crosby-stills-nash-young",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "4+20: A Tribute to Crosby Stills Nash Young",
+   "support": "",
+   "venue": "familyarena",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://familyarena.com/event/420-a-tribute-to-crosby-stills-nash-young/",
+   "source": "https://www.familyarena.com/events",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2026-12-18-powell-slso-mercy-holiday-celebration-with-norm-lewis",
    "date": "2026-12-18",
    "time": "19:30",
@@ -4178,6 +4256,20 @@
    "tickets": "https://slso.org/get-tickets/event-calendar/",
    "source": "https://slso.org/press-261110-holiday-concerts-26/",
    "added": "2026-11-10"
+  },
+  {
+   "id": "2026-12-18-pageant-el-monstero",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "artist": "El Monstero",
+   "support": "",
+   "venue": "pageant",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43444844-el-monstero-at-pageant",
+   "source": "https://www.thepageant.com/event/el-monstero-121826/",
+   "status": "soldout",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-18-duck-blackwater--64",
@@ -4293,7 +4385,8 @@
    "genre": "Cover/Tribute",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43444847-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444847-el-monstero-at-pageant"
+   "source": "https://www.songkick.com/concerts/43444847-el-monstero-at-pageant",
+   "status": "soldout"
   },
   {
    "id": "2026-12-19-factory-jon-pardi",
@@ -4648,6 +4741,20 @@
    "source": "https://www.thepageant.com/calendar/?sf_paged=5"
   },
   {
+   "id": "2026-12-26-bluestrawberry-twangkeys-and-friend--almost-new-year-s-eve-classic-rock-show",
+   "date": "2026-12-26",
+   "time": "19:30",
+   "artist": "TwangKeys and Friend: Almost New Year's Eve Classic Rock Show",
+   "support": "",
+   "venue": "bluestrawberry",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=55966",
+   "source": "https://www.stlouis-mo.gov/events/eventdetails.cfm?Event_ID=55966",
+   "priceRange": "$20",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2026-12-26-wildey-breakfast-in-america",
    "date": "2026-12-26",
    "time": "20:00",
@@ -4696,6 +4803,19 @@
    "price": "Ticketed",
    "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=901",
    "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre"
+  },
+  {
+   "id": "2026-12-30-enterprise-trans-siberian-orchestra",
+   "date": "2026-12-30",
+   "time": "",
+   "artist": "Trans-Siberian Orchestra",
+   "support": "",
+   "venue": "enterprise",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/venue/49678?attractionId=780815",
+   "source": "https://www.enterprisecenter.com/events",
+   "added": "2026-12-07"
   },
   {
    "id": "2026-12-31-factory-ninajirachi",
@@ -4886,6 +5006,19 @@
    "source": "https://www.thepageant.com/calendar/?sf_paged=5"
   },
   {
+   "id": "2027-01-09-fox-the-temptations-farewell-tour",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "The Temptations Farewell Tour",
+   "support": "The Spinners",
+   "venue": "fox",
+   "genre": "R&B/Soul",
+   "price": "Ticketed",
+   "tickets": "https://fabulousfox.evenue.net/events/FOX09JAN27",
+   "source": "https://www.fabulousfox.com/events",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-01-09-jazzstl-yellowjackets",
    "date": "2027-01-09",
    "time": "19:30",
@@ -4947,6 +5080,20 @@
    "tickets": "https://www.etix.com/ticket/p/57356840/bootygroove-fthazard-to-ya-booty-the-grooveliner-stlouis-old-rock-house?partner_id=100",
    "source": "https://oldrockhouse.com/concert-calendar/",
    "ages": "All ages"
+  },
+  {
+   "id": "2027-01-15-ballpark-the-band-perry",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "artist": "The Band Perry",
+   "support": "",
+   "venue": "ballpark",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43526321-band-perry-at-ballpark-village",
+   "source": "https://www.songkick.com/concerts/43526321-band-perry-at-ballpark-village",
+   "timeNote": "doors",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-01-16-pageant-the-phil-collins-experience",
@@ -5163,6 +5310,32 @@
    "source": "https://www.thepageant.com/calendar/?sf_paged=6"
   },
   {
+   "id": "2027-01-30-factory-neil-forever",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Neil Forever",
+   "support": "",
+   "venue": "factory",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/neil-forever-saint-louis-missouri-01-30-2027/event/2100656F41281F11",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "2027-01-30-offbroadway-kill-the-drummer---proof-of-concept--ep-release-show-",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Kill The Drummer (\"Proof Of Concept\" EP Release Show)",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/kill-the-drummer-proof-of-concept-ep-release-show-30-jan",
+   "source": "https://www.offbroadwaystl.com/",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-01-30-redflag-jurassic-party---raze-the-dead",
    "date": "2027-01-30",
    "time": "18:30",
@@ -5321,6 +5494,32 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/taylorville-a-tribute-to-taylor-swift-saint-louis-missouri-02-06-2027/event/2100653D1F4D7267",
    "source": "https://www.thefactorystl.com/events"
+  },
+  {
+   "id": "2027-02-06-offbroadway-lil-man-j---the-underdawg-tour-2027",
+   "date": "2027-02-06",
+   "time": "",
+   "artist": "Lil Man J – The Underdawg Tour 2027",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Hip-Hop/Rap",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/lil-man-j-06-feb",
+   "source": "https://www.offbroadwaystl.com/",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "2027-02-06-soulardmkt-marshmello",
+   "date": "2027-02-06",
+   "time": "",
+   "artist": "Marshmello",
+   "support": "",
+   "venue": "soulardmkt",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43522070-marshmello-at-soulard-market-park",
+   "source": "https://www.songkick.com/concerts/43522070-marshmello-at-soulard-market-park",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-02-06-soulardmkt-mardi-gras-bud-light-party-tent-featuring-chris-janson",
@@ -5805,6 +6004,19 @@
    "source": "https://www.thefactorystl.com/events"
   },
   {
+   "id": "2027-03-02-stifel-yo-yo-ma--dear-fellow-humans",
+   "date": "2027-03-02",
+   "time": "19:30",
+   "artist": "Yo-Yo Ma: Dear Fellow Humans",
+   "support": "",
+   "venue": "stifel",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006573D8D09B5C",
+   "source": "https://www.stifeltheatre.com/events",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-03-02-offbroadway-carissa-s-wierd",
    "date": "2027-03-02",
    "time": "20:00",
@@ -5830,6 +6042,20 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/slso-live-2",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
+  },
+  {
+   "id": "2027-03-04-offbroadway-amira-elfeky",
+   "date": "2027-03-04",
+   "time": "20:00",
+   "artist": "Amira Elfeky",
+   "support": "MY UPSIDE DOWN, Meghan Curtin",
+   "venue": "offbroadway",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43518876-amira-elfeky-at-off-broadway",
+   "source": "https://www.songkick.com/concerts/43518876-amira-elfeky-at-off-broadway",
+   "timeNote": "doors",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-03-05-sovereign-pigeons-playing-ping-pong",
@@ -5893,6 +6119,19 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/emmet-cohen-trio",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
+  },
+  {
+   "id": "2027-03-07-factory-twilight-in-concert",
+   "date": "2027-03-07",
+   "time": "",
+   "artist": "Twilight In Concert",
+   "support": "",
+   "venue": "factory",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/twilight-in-concert-saint-louis-missouri-03-07-2027/event/210065260B23620B",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-03-07-duck-deathbyromy",
@@ -6005,6 +6244,19 @@
    "tickets": "https://www.songkick.com/concerts/43499367-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
    "source": "https://www.songkick.com/concerts/43499367-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
    "added": "2026-11-11"
+  },
+  {
+   "id": "2027-03-12-factory-the-plot-in-you--world-tour-part-1",
+   "date": "2027-03-12",
+   "time": "",
+   "artist": "The Plot In You: World Tour Part 1",
+   "support": "",
+   "venue": "factory",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/the-plot-in-you-world-tour-saint-louis-missouri-03-12-2027/event/21006559315720F3",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-03-12-offbroadway-james-mcmurtry",
@@ -6276,6 +6528,20 @@
    "added": "2026-11-11"
   },
   {
+   "id": "2027-03-21-pageant-nails",
+   "date": "2027-03-21",
+   "time": "19:00",
+   "artist": "Nails",
+   "support": "200 Stab Wounds, Crossspitter",
+   "venue": "pageant",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.thepageant.com/calendar",
+   "source": "https://www.songkick.com/concerts/43549853-nails-at-pageant",
+   "timeNote": "doors",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-03-23-sheldon-denise-thimes",
    "date": "2027-03-23",
    "time": "09:00",
@@ -6315,6 +6581,20 @@
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
   },
   {
+   "id": "2027-03-24-pageant-chiodos",
+   "date": "2027-03-24",
+   "time": "19:00",
+   "artist": "Chiodos",
+   "support": "Hail the Sun, Emery, Buried In Spring",
+   "venue": "pageant",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.thepageant.com/calendar",
+   "source": "https://www.songkick.com/concerts/43523427-chiodos-at-pageant",
+   "timeNote": "doors",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-03-24-offbroadway-the-dollyrots",
    "date": "2027-03-24",
    "time": "20:00",
@@ -6351,6 +6631,19 @@
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-11-20",
    "ages": "All ages"
+  },
+  {
+   "id": "2027-03-26-factory-sullivan-king---anthems-of-the-afterlife-tour",
+   "date": "2027-03-26",
+   "time": "",
+   "artist": "Sullivan King – Anthems of the Afterlife Tour",
+   "support": "CELO",
+   "venue": "factory",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-saint-louis-missouri-03-26-2027/event/2100656B07085C4F",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-03-26-stifel-8ball---mjg",
@@ -6429,6 +6722,45 @@
    "ages": "All ages"
   },
   {
+   "id": "2027-03-31-factory-dylan-gossett---the-ramblin--tour-2027",
+   "date": "2027-03-31",
+   "time": "",
+   "artist": "Dylan Gossett – The Ramblin' Tour 2027",
+   "support": "Leon Majcen",
+   "venue": "factory",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/dylan-gossett-the-ramblin-tour-2027-saint-louis-missouri-03-31-2027/event/2100653E42D4C750",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "2027-03-31-stifel-nathaniel-rateliff---the-night-sweats---endless-horizon-tour",
+   "date": "2027-03-31",
+   "time": "20:00",
+   "artist": "Nathaniel Rateliff & The Night Sweats – Endless Horizon Tour",
+   "support": "",
+   "venue": "stifel",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656CAC0891B2",
+   "source": "https://www.stifeltheatre.com/events",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "2027-04-01-factory-lsdream",
+   "date": "2027-04-01",
+   "time": "",
+   "artist": "LSDREAM",
+   "support": "Know Good",
+   "venue": "factory",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/lsdream-saint-louis-missouri-04-01-2027/event/2100655F148E2399",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-04-02-parkwayucc-billy-lockett",
    "date": "2027-04-02",
    "time": "",
@@ -6440,6 +6772,33 @@
    "tickets": "https://www.songkick.com/concerts/43501707-billy-lockett-at-parkway-ucc-auditorium",
    "source": "https://www.songkick.com/concerts/43501707-billy-lockett-at-parkway-ucc-auditorium",
    "added": "2026-11-12"
+  },
+  {
+   "id": "2027-04-02-factory-gavin-adcock--the-day-i-hang-it-up-tour-2027",
+   "date": "2027-04-02",
+   "time": "",
+   "artist": "Gavin Adcock: The Day I Hang It Up Tour 2027",
+   "support": "Blake Whiten",
+   "venue": "factory",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07"
+  },
+  {
+   "id": "2027-04-02-hawthorn-sevendust",
+   "date": "2027-04-02",
+   "time": "18:00",
+   "artist": "Sevendust",
+   "support": "Drift Mothership, SOiL",
+   "venue": "hawthorn",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43526378-sevendust-at-hawthorn",
+   "source": "https://www.songkick.com/concerts/43526378-sevendust-at-hawthorn",
+   "timeNote": "doors",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-04-02-sheldon-livingston-taylor",
@@ -6581,6 +6940,19 @@
    "added": "2026-12-04"
   },
   {
+   "id": "2027-04-11-offbroadway-melrose-avenue---the-50-shades-of-g-day-tour",
+   "date": "2027-04-11",
+   "time": "",
+   "artist": "Melrose Avenue – The 50 Shades of G'Day Tour",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/melrose-avenue-the-50-shades-of-g-day-tour-11-apr",
+   "source": "https://www.offbroadwaystl.com/",
+   "added": "2026-12-07"
+  },
+  {
    "id": "2027-04-11-sinkhole-oscar-lindsey",
    "date": "2027-04-11",
    "time": "20:00",
@@ -6631,6 +7003,19 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/julian-lage",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
+  },
+  {
+   "id": "2027-04-17-offbroadway-tim-barry",
+   "date": "2027-04-17",
+   "time": "",
+   "artist": "Tim Barry",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/tim-barry-17-apr",
+   "source": "https://www.offbroadwaystl.com/",
+   "added": "2026-12-07"
   },
   {
    "id": "2027-04-18-pageant-the-interrupters",
@@ -6798,5 +7183,5 @@
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
   }
  ],
- "lastDeep": "2026-11-23"
+ "lastDeep": "2026-12-07"
 }
