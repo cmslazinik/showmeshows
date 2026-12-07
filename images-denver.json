@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-06T12:19:02.579Z",
+ "updated": "2026-12-07T10:45:56.665Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -341,10 +341,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "boulder philharmonic brass quintet": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "boulder philharmonic wind quintet": {
    "none": true,
    "checked": "2026-11-18"
@@ -591,12 +587,8 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-06",
+   "last": "2026-12-09",
    "pvNone": "2026-11-23"
-  },
-  "colorado children s chorale": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "colorado symphony": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/31/9b/c1319be9-8b93-c97c-7221-c2db3f97e804/mzi.ltdhdjhy.jpg/400x400bb.jpg",
@@ -605,14 +597,6 @@
    "checked": "2026-11-18",
    "last": "2026-12-11",
    "pvNone": "2026-11-24"
-  },
-  "colorado symphony and chorus": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/31/9b/c1319be9-8b93-c97c-7221-c2db3f97e804/mzi.ltdhdjhy.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/colorado-symphony/29769512",
-   "checked": "2026-11-18",
-   "last": "2026-12-06",
-   "pvNone": "2026-11-23"
   },
   "colorado symphony with yumi hwang williams": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/31/9b/c1319be9-8b93-c97c-7221-c2db3f97e804/mzi.ltdhdjhy.jpg/400x400bb.jpg",
@@ -683,11 +667,6 @@
   "crystal methyd and the enchanted forest": {
    "none": true,
    "checked": "2026-11-22"
-  },
-  "cu boulder college of music": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
   },
   "dalvin": {
    "none": true,
@@ -1004,17 +983,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "fetty wap": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/a6/7f/1c/a67f1c2e-6fcb-1bcd-2260-eb7f4b3d75c3/mzm.nopiamsw.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/fetty-wap/872900424",
-   "checked": "2026-11-17",
-   "last": "2026-12-06",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/31/56/3c3156f8-36a8-5910-fb48-e8142e8e2ac2/mzaf_9243840199591720063.plus.aac.p.m4a",
-    "t": "Pretty Thang"
-   }
-  },
   "finn o sullivan": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/32/63/41326350-5a7a-ec00-f0f8-a0200b726fd8/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1074,14 +1042,6 @@
    "link": "https://music.apple.com/us/artist/gifter/635267981",
    "checked": "2026-11-18",
    "last": "2026-12-11",
-   "pvNone": "2026-11-24"
-  },
-  "godhandusa": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/14/89/38/14893881-22a1-1301-f4f4-2aa8877a72a8/797885348722_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/godhandusa/1750735255",
-   "checked": "2026-11-17",
-   "last": "2026-12-06",
    "pvNone": "2026-11-24"
   },
   "good boy daisy": {
@@ -1244,17 +1204,6 @@
    "none": true,
    "checked": "2026-11-20"
   },
-  "home free": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/7e/af/9a7eaf66-4494-a08b-fc0d-12cc4f79787e/886444416108.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/home-free/266440748",
-   "checked": "2026-11-17",
-   "last": "2026-12-06",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/b4/fe/80b4fe3b-7aae-f9e4-27db-af13b4975ce9/mzaf_16093817629052072437.plus.aac.p.m4a",
-    "t": "Sea Shanty Medley"
-   }
-  },
   "hot freaks": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/73/3f/36/733f3686-e3f5-a4b2-7dbc-c3014231c86b/075679769763.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1276,10 +1225,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/38/0f/f1/380ff165-f30c-de89-0692-4db49cacebef/mzaf_7856368872492916207.plus.aac.p.m4a",
     "t": "Athens GA"
    }
-  },
-  "howland vk": {
-   "none": true,
-   "checked": "2026-11-21"
   },
   "hudson freeman": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/68/21/02/68210250-8904-f4bc-ee04-754ffaa2140a/823375477723_Cover.jpg/400x400bb.jpg",
@@ -1753,10 +1698,6 @@
    "none": true,
    "checked": "2026-11-22"
   },
-  "matt hansen": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "max gomez": {
    "none": true,
    "checked": "2026-11-19"
@@ -1854,10 +1795,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/93/3b/b0933b7e-76ee-69bd-0fdc-73f7fd7052aa/mzaf_5307471493160700837.plus.aac.p.m4a",
     "t": "Look at the Stars"
    }
-  },
-  "murdock junior": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "mustard plug": {
    "none": true,
@@ -2699,11 +2636,6 @@
     "t": "Self Aware"
    }
   },
-  "the annual spun out scratch showcase ft the gaslamp killer": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
-  },
   "the azar lawrence quartet": {
    "none": true,
    "checked": "2026-11-18"
@@ -2974,14 +2906,6 @@
     "t": "Kerosene"
    }
   },
-  "the wooten brothers feat victor wooten": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2b/d2/25/2bd22531-823b-50bc-849b-7b41ba70e564/859777804294_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-wooten-brothers/1705506057",
-   "checked": "2026-11-18",
-   "last": "2026-12-06",
-   "pvNone": "2026-11-24"
-  },
   "thievery corporation and colorado symphony": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/4e/1f/904e1fdf-86c9-a1c0-f837-6e04313b960d/192641417856_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3251,81 +3175,21 @@
   }
  },
  "shows": {
-  "2026-12-06-bluebird-the-wooten-brothers-feat--victor-wooten": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-boettcher-colorado-children-s-chorale--merry---bright": {
-   "img": "https://www.artscomplex.com/assets/img/default_thumb-dcfd8e96b8.jpg",
-   "src": "venue"
-  },
-  "2026-12-06-boettcher-colorado-symphony---chorus--a-classical-christmas": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-crescentgrange-boulder-philharmonic-brass-quintet--brass--beer---cheer": {
-   "img": "https://assets.getcuebox.com/cdn-cgi/image/format=jpeg,width=1200,height=630,fit=cover,gravity=auto/https://assets.getcuebox.com/LPSW5JKM/BRASS%20BEER%20&%20CHEER%20%2816%29_20261109T194211Z.png",
-   "src": "venue"
-  },
-  "2026-12-06-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-fillmore-fetty-wap": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-globehall-howland-vk": {
-   "img": "https://globehall.com/wp-content/uploads/2026/11/howland-vk-w-gaelen-crowfoot-chaos-contained-1.jpeg",
-   "src": "venue"
-  },
-  "2026-12-06-gothic-matt-hansen": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-larimer-murdock-junior": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-larumba-salsa-sundays-at-la-rumba": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20110415-105333-492202.jpg",
-   "src": "venue"
-  },
-  "2026-12-06-macky-cu-boulder-college-of-music--holiday-festival": {
-   "img": "https://cupresents.org/storage/header_image/cupresents/20d5ab648e9d40d518d9300e814811c662641b16.webp",
-   "src": "venue"
-  },
-  "2026-12-06-marquis-godhandusa": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-nocturne-the-steve-denny-quintet--songs-of-winter": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-otherside-the-annual-spun-out-scratch-showcase-ft--the-gaslamp-killer": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
-  "2026-12-06-paramount-home-free": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "2026-12-07-dazzle-christian-sands-trio--christmas-stories": {
    "img": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_e65183e438722dc0fb3c490c99849e3520c78ed7cf1394adb7e74e67ad2a73c2.jpg",
    "src": "venue"
   },
   "2026-12-07-fillmore-trippie-redd": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-07-mission-parker-mccollum---gavin-adcock": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-08-blackbox-sub-mission-electronic-tuesdays--vyla": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-08-bouldertheater-jim-james--solo-acoustic-": {
    "img": "https://www.jambase.com/wp-content/uploads/2026/06/jim-james-press-june-2026-clinch-1200x675.jpg",
@@ -3333,15 +3197,15 @@
   },
   "2026-12-08-fillmore-dragonforce": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-08-hidive-robber-robber": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-08-marquis-the-kilans": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-08-roxybroadway-dylan-hurwich": {
    "none": true,
@@ -3349,15 +3213,15 @@
   },
   "2026-12-09-ballarena-jonas-brothers": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-09-bouldertheater-father-john-misty--solo-": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-09-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-09-globehall-josie-edwards": {
    "img": "https://globehall.com/wp-content/uploads/2026/09/josie-edwards.jpeg",
@@ -3365,11 +3229,11 @@
   },
   "2026-12-09-hidive-creekbed-carter-hogan": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-09-ogden-night-lovell": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-09-roxybroadway-open-jazz-jam": {
    "none": true,
@@ -3377,15 +3241,15 @@
   },
   "2026-12-09-stampede-ladies-night---noche-sonidera": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-blackbox-boredomfighters-benefit--underbelly": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-cervantes-bttrfly-ft--eric--benny--bloom--dominic-lalli--adam-deitch--borahm-lee--hunter-roberts": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-dazzle-the-azar-lawrence-quartet--culminating-coltrane": {
    "img": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_31f41605a8d92440a6b7bdcf3757ec2e83817bdd4a2020ef2ac9109ea5608205.jpg",
@@ -3393,11 +3257,11 @@
   },
   "2026-12-10-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-foxboulder-reprise--a-phish-experience": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-globehall-tiny-little-tourists": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/tiny-little-tourists-w-wrestling-moves-flow-wolf-1.jpeg",
@@ -3405,43 +3269,43 @@
   },
   "2026-12-10-larimer-wolfie": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-lostlake-sosmula": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-marquis-baby-jane--us-": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-otherside-shift-ft--blurrd-vzn": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-paramount-clay-walker": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-10-trident-the-peasantry": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-blackbox-d-tre-ep-release-party": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-blackbox-philo--lounge-": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-boettcher-colorado-symphony--a-colorado-christmas": {
-   "none": true,
-   "checked": "2026-11-27"
+   "img": "https://coloradosymphony.org/app/uploads/2022/10/A-Colorado-Christmas-720x400-1.jpg",
+   "src": "venue"
   },
   "2026-12-11-cervantes-lespecial-presents--lespectacle": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-clubvinyl-3ballmty": {
    "img": "https://images.discotech.me/events/38275580/b8fb7435-655e-4ee4-8408-31a6d1e1f86c.jpg",
@@ -3449,19 +3313,19 @@
   },
   "2026-12-11-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-etown-rapidgrass": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-fillmore-beltran---red-axes": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-foxboulder-steely-dead": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-globehall-genevieve-artadi-ft--louis-cole---chiquita-magic": {
    "img": "https://globehall.com/wp-content/uploads/2026/08/genevieve-artadi-ft-louis-cole-chiquita-magic.jpeg",
@@ -3469,47 +3333,47 @@
   },
   "2026-12-11-grizzlyrose-robert-earl-keen": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-hidive-gifter": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-larimer-open-house-feat--maxinne": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-longmontmuseum-boulder-philharmonic-wind-quintet--winter--wind-erland": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-marquis-blood-of-lilith": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-mission-nimino": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-ogden-dennett": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-ophelias-reprise": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-oriental-the-samples---freddy-jones-band": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-otherside-cashmere-christmas": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-summit-spafford": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-11-swallowhill-chris-daniels---the-kings": {
    "img": "https://swallowhillmusic.org/wp-content/uploads/2026/07/21bab552-3233-4a95-b44d-8fac23793443.jpg",
@@ -3517,7 +3381,7 @@
   },
   "2026-12-11-trident-kevin-bang": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-12-blackbox-canvas": {
    "none": true,
@@ -3533,7 +3397,7 @@
   },
   "2026-12-12-boettcher-colorado-symphony--a-colorado-christmas": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-12-bouldertheater-ripe": {
    "img": "https://www.jambase.com/wp-content/uploads/2017/02/boulder-theater-boulder-theater-7007v.jpg",
@@ -3545,15 +3409,15 @@
   },
   "2026-12-12-cervantes-lespecial-presents--lespectacle": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-12-dairy-compass-resonance--sweeter-than-roses-with-taylor-raven": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-12-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-12-fillmore-don-broco---windwaker": {
    "none": true,
@@ -3581,7 +3445,7 @@
   },
   "2026-12-12-larimer-finn-o-sullivan": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-12-larimer-open-house-feat--kenyon": {
    "none": true,
@@ -3613,7 +3477,7 @@
   },
   "2026-12-12-oriental-depeche-mode--psychedelic-furs---new-order-tributes--dm101--heaven--low-life": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-12-otherside-chez": {
    "none": true,
@@ -3633,7 +3497,7 @@
   },
   "2026-12-12-trident-jazzetry": {
    "none": true,
-   "checked": "2026-11-27"
+   "checked": "2026-12-07"
   },
   "2026-12-13-boettcher-colorado-symphony--a-colorado-christmas": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY26-A-Colorado-Christmas-720x400-1.jpg",
