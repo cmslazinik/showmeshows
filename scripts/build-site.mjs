@@ -63,6 +63,8 @@ for (const f of fs.readdirSync(ROOT)) {
   if (f === "index.html" || f === "firebase-config.js" || f === "_headers" || f.endsWith(".json") || /^google[0-9a-f]+\.html$/.test(f)) fs.copyFileSync(f, path.join(OUT, f));
 }
 fs.cpSync("fonts", path.join(OUT, "fonts"), { recursive: true });
+// Instagram videos for Buffer to pick up (showmeshows.net/social/<name>.mp4). Not linked from the site.
+if (fs.existsSync("social")) fs.cpSync("social", path.join(OUT, "social"), { recursive: true });
 
 /* ---------- 2) pages ---------- */
 const CSS = `
@@ -214,5 +216,5 @@ write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
 ${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${now}</lastmod><changefreq>daily</changefreq><priority>${u.pri}</priority></url>`).join("\n")}
 </urlset>
 `);
-write("robots.txt", `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
+write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /social/\n\nSitemap: ${SITE}/sitemap.xml\n`);
 console.log(`Built ${pages} pages and a sitemap with ${urls.length} URLs.`);

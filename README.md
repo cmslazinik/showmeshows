@@ -60,3 +60,7 @@ Cloudflare's build command is `node scripts/build-site.mjs`. It copies the app i
 Chicago (added Dec 3, 2026): `venues-chi.json`, `listings-chi.json`, guide `updates/chi.md`, task "Show Me Shows Chicago update" (Tue/Sat, deep sweep Saturdays, 6:47 AM).
 
 Nashville (added Dec 8, 2026): `venues-nash.json`, `listings-nash.json`, guide `updates/nash.md`, task "Show Me Shows Nashville update" (Thu/Sun, deep sweep Sundays).
+
+## Instagram posts (Buffer)
+
+Videos for Instagram live in `social/` and are served at showmeshows.net/social/<name>.mp4 (hidden from Google). Claude uploads them to Buffer from that link and schedules the post on the Show Me Shows Instagram, after the owner approves the video and caption.
