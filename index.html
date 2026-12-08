@@ -68,7 +68,7 @@ nav.tabs a:hover:not([aria-current="page"]){border-color:var(--ink)}
 nav.tabs a.admin-tab{color:var(--blue)}
 
 main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;padding-top:24px;padding-bottom:60px}
-@media (max-width:900px){main.grid{grid-template-columns:1fr}}
+@media (max-width:900px){main.grid{grid-template-columns:minmax(0,1fr)}}
 
 /* Filters */
 .filters{display:flex;flex-direction:column;gap:10px;padding-bottom:16px;border-bottom:1px solid var(--line);margin-bottom:8px}
@@ -347,6 +347,96 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 .ck-acts{display:flex;gap:10px;justify-content:center;margin-top:18px;flex-wrap:wrap}
 @media (prefers-reduced-motion:reduce){.ck-big,.ck-badges .badge{animation:none}}
 @media (max-width:520px){.pp-title{font-size:34px}.pp-stats b{font-size:30px}.stamps{grid-template-columns:repeat(2,minmax(0,1fr))}.stamp-x .sv{font-size:18px}}
+
+/* ===== Dec 2026 design upgrades ===== */
+/* Genre colors */
+.pill.genre.gc{background:var(--g);border-color:var(--g);color:#0B0B0B;font-weight:600}
+#genre-chips .chip::before{content:"";display:inline-block;width:9px;height:9px;background:var(--g,transparent);border:1px solid var(--ink);margin-right:6px;vertical-align:-1px}
+/* Stamps on show cards */
+.stampb{display:inline-block;font-family:var(--font-display);font-size:14px;letter-spacing:.6px;text-transform:uppercase;line-height:1.15;padding:3px 8px 2px;border:2px solid currentColor;transform:rotate(-4deg);white-space:nowrap}
+.stampb.free{color:#3BB273}
+.stampb.new{background:var(--pink);color:var(--on-pink);border-color:var(--pink);transform:rotate(3deg)}
+.stampb.ages{color:var(--ink);border-style:dashed;transform:rotate(2deg)}
+.stampb.sold{background:var(--ink);color:var(--paper);border-color:var(--ink);transform:rotate(-6deg)}
+.stamps-r{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+@media (max-width:520px){.stamps-r{justify-content:flex-start}}
+/* Sticky dates */
+.day-label{position:sticky;top:12px;align-self:start;z-index:5}
+@media (max-width:520px){.day-label{top:0;z-index:25;background:var(--paper);margin:0 -20px;padding:8px 20px 6px;border-bottom:2px solid var(--ink)}.day{padding-top:0}}
+/* Tonight strip */
+#tonight-strip{min-width:0}
+#tonight-strip:empty{display:none}
+.tn{margin:0 0 18px}
+.tn-head{display:flex;align-items:baseline;gap:10px;margin:0 0 8px}
+.tn-head h2{font-family:var(--font-display);font-size:30px;text-transform:uppercase;margin:0;line-height:1}
+.tn-head h2 span{background:var(--pink);color:var(--on-pink);padding:0 .12em}
+.tn-head small{font-family:var(--font-type);font-size:13px;color:var(--muted)}
+.tn-row{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:10px 4px 14px;margin:0 -4px;scrollbar-width:thin}
+.tn-card{flex:0 0 190px;height:250px;position:relative;scroll-snap-align:start;border:2px solid var(--ink);overflow:hidden;background:#2a2925;color:#fff;text-decoration:none;transform:rotate(var(--r,0deg));box-shadow:4px 4px 0 var(--ink)}
+.tn-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.tn-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 35%,rgba(0,0,0,.88) 100%)}
+.tn-card .tape{position:absolute;top:-6px;left:50%;width:60px;height:16px;background:var(--tape);opacity:.85;transform:translateX(-50%) rotate(-4deg);z-index:2}
+.tn-info{position:absolute;left:10px;right:10px;bottom:10px;z-index:1;display:flex;flex-direction:column;gap:3px}
+.tn-info strong{font-family:var(--font-display);font-size:23px;line-height:1;text-transform:uppercase;overflow-wrap:anywhere}
+.tn-info span{font-family:var(--font-type);font-size:13px;line-height:1.25;opacity:.92}
+.tn-time{align-self:flex-start;background:var(--pink);color:#0B0B0B;font-family:var(--font-mono)!important;font-size:12px!important;padding:1px 6px;opacity:1!important}
+.tn-card.feat{border-color:var(--pink);box-shadow:4px 4px 0 var(--pink)}
+.tn-card:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
+@media (min-width:900px){.tn-card{flex-basis:205px;height:265px}}
+/* Calendar */
+#view-list.cal-mode .when, #view-list.cal-mode #when-dates, #view-list.cal-mode #f-sort, #view-list.cal-mode .sortl{display:none!important}
+.cal{margin-top:6px}
+.cal-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 10px}
+.cal-nav h2{font-family:var(--font-display);font-size:34px;text-transform:uppercase;margin:0;line-height:1}
+.cal-nav button{font-family:var(--font-display);font-size:22px;width:44px;height:40px;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
+.cal-nav button:disabled{opacity:.3;cursor:default}
+.cal-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.cal-dow{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;text-align:center;color:var(--muted);padding:2px 0}
+.cal-day{min-height:92px;border:2px solid var(--line);background:var(--card);padding:5px 6px;text-align:left;display:flex;flex-direction:column;gap:2px;color:var(--ink);font:inherit;cursor:pointer;position:relative;overflow:hidden}
+.cal-day:disabled{cursor:default}
+.cal-day.blank{visibility:hidden}
+.cal-day.past{opacity:.35}
+.cal-day .n{font-family:var(--font-display);font-size:22px;line-height:1}
+.cal-day .c{font-family:var(--font-mono);font-size:11px}
+.cal-day .who{font-size:12px;line-height:1.2;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;opacity:.9}
+.cal-day.h1{background:color-mix(in srgb,var(--pink) 14%,var(--card))}
+.cal-day.h2{background:color-mix(in srgb,var(--pink) 30%,var(--card))}
+.cal-day.h3{background:color-mix(in srgb,var(--pink) 52%,var(--card))}
+.cal-day.h4{background:var(--pink);color:var(--on-pink)}
+.cal-day.today{border-color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.cal-day.today .n::after{content:" TODAY";font-family:var(--font-mono);font-size:10px;vertical-align:4px}
+.cal-day:not(:disabled):hover{border-color:var(--ink)}
+.cal-key{display:flex;align-items:center;gap:6px;font-family:var(--font-mono);font-size:11px;color:var(--muted);margin-top:10px;flex-wrap:wrap}
+.cal-key i{display:inline-block;width:18px;height:12px;border:1px solid var(--line)}
+@media (max-width:520px){.cal-day{min-height:58px;padding:4px}.cal-day .who{display:none}.cal-day .n{font-size:18px}.cal-day .c{font-size:10px}.cal-day.today .n::after{content:""}.cal-nav h2{font-size:26px}}
+/* Mobile header + bottom bar */
+.bnav,.more-sheet{display:none}
+#list > .announced{margin:18px 0 0}
+@media (max-width:700px){
+  .when.chips{flex-wrap:nowrap;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .when.chips .chip{flex:none}
+  header.mast{padding:10px 0 10px;border-bottom-width:3px}
+  .mast-top{flex-wrap:nowrap;align-items:center;gap:10px}
+  .logo{font-size:clamp(26px,8.6vw,44px);white-space:nowrap;min-width:0}
+  .mast-right{align-items:flex-end;gap:0;flex:none}
+  .mast .tag{display:none}
+  .city-switch label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .city-switch select{font-size:16px;padding:5px 2px 4px 7px;max-width:128px}
+  nav.tabs{display:none}
+  main.grid{padding-top:14px}
+  body{padding-bottom:calc(66px + env(safe-area-inset-bottom))}
+  .bnav{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--paper);border-top:3px solid var(--ink);padding:3px 2px calc(3px + env(safe-area-inset-bottom))}
+  .bnav a,.bnav button{flex:1;display:flex;flex-direction:column;align-items:center;gap:1px;padding:6px 0 4px;font-family:var(--font-display);font-size:12px;letter-spacing:.4px;text-transform:uppercase;color:var(--ink);text-decoration:none;background:none;border:none;cursor:pointer;position:relative;min-width:0}
+  .bnav svg{width:23px;height:23px}
+  .bnav [aria-current="page"],.bnav button[aria-expanded="true"],.bnav button.cur{color:var(--pink)}
+  .bnav [aria-current="page"]::before,.bnav button.cur::before{content:"";position:absolute;top:-3px;left:22%;right:22%;height:3px;background:var(--pink)}
+  .bnav b{position:absolute;top:1px;left:calc(50% + 6px);font-family:var(--font-mono);font-size:10px;font-weight:600;background:var(--pink);color:var(--on-pink);padding:0 4px;line-height:15px}
+  .more-sheet:not(.hidden){display:grid;position:fixed;left:0;right:0;bottom:calc(60px + env(safe-area-inset-bottom));z-index:59;background:var(--card);border-top:3px solid var(--ink);padding:12px 14px 14px;grid-template-columns:1fr 1fr;gap:8px;box-shadow:0 -10px 30px rgba(0,0,0,.45)}
+  .more-sheet a{font-family:var(--font-display);font-size:20px;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:10px 10px 8px;border:2px solid var(--ink)}
+  .more-sheet a.wide{grid-column:1/-1;background:var(--pink);color:var(--on-pink);border-color:var(--pink)}
+  .more-sheet a.wide#more-admin{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .more-sheet a[aria-current="page"]{background:var(--ink);color:var(--paper)}
+}
 </style>
 </head>
 <body>
@@ -365,6 +455,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
       <a href="#week" data-view="week">This Week</a>
       <a href="#all" data-view="all">All Shows</a>
       <a href="#coming" data-view="coming">Coming Up</a>
+      <a href="#calendar" data-view="calendar">Calendar</a>
       <a href="#map" data-view="map">Map</a>
       <a href="#venues" data-view="venues">Venues</a>
       <a href="#reviews" data-view="reviews">Reviews</a>
@@ -380,6 +471,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   <section id="content" aria-live="polite">
     <!-- List views -->
     <div id="view-list">
+      <div id="tonight-strip"></div>
       <div class="filters" role="search">
         <div class="qwrap">
           <label for="q" class="hidden">Search</label>
@@ -577,7 +669,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   </section>
 
   <aside>
-    <div class="box pink">
+    <div class="box pink hidden" id="newsletter-box"><!-- hidden until the monthly email is switched on -->
       <h2>The monthly lineup</h2>
       <p>Once a month: the month's best shows and newly announced tours in your inbox. No spam, just shows.</p>
       <form id="sub-form" novalidate>
@@ -601,6 +693,25 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   </aside>
 </main>
 
+<nav class="bnav" aria-label="Quick sections">
+  <a href="#tonight" data-view="tonight"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Tonight</span></a>
+  <a href="#week" data-view="week"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square"/></svg><span>This week</span></a>
+  <a href="#calendar" data-view="calendar"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M3.5 10h17M8 3v4M16 3v4" stroke="currentColor" stroke-width="2.2"/></svg><span>Calendar</span></a>
+  <a href="#map" data-view="map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></svg><span>Map</span></a>
+  <a href="#saved" data-view="saved"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg><span>Saved</span><b id="bn-saved" class="hidden"></b></a>
+  <button type="button" id="bn-more" aria-expanded="false" aria-controls="more-sheet"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5" cy="12" r="2.1" fill="currentColor"/><circle cx="12" cy="12" r="2.1" fill="currentColor"/><circle cx="19" cy="12" r="2.1" fill="currentColor"/></svg><span>More</span></button>
+</nav>
+<div id="more-sheet" class="more-sheet hidden" aria-label="More sections">
+  <a href="#all" data-view="all">All shows</a>
+  <a href="#coming" data-view="coming">Coming up</a>
+  <a href="#new" data-view="new">Just announced</a>
+  <a href="#venues" data-view="venues">Venues</a>
+  <a href="#reviews" data-view="reviews">Reviews</a>
+  <a href="#passport" data-view="passport">Passport</a>
+  <a href="#submit" data-view="submit" class="wide">Submit a show</a>
+  <a href="#admin" data-view="admin" class="wide hidden" id="more-admin">Admin</a>
+</div>
+
 <footer><div class="wrap">Show Me Shows · <a href="/st-louis/">St. Louis, MO &amp; Metro East IL</a> · <a href="/chicago/">Chicago, IL</a> · <a href="/nashville/">Nashville, TN</a> · <a href="/denver/">Denver, CO</a> · <a href="/kansas-city/">Kansas City, MO/KS</a> · <a href="/phoenix/">Phoenix, AZ</a> · Venue guides and full show lists for each city at those links. Made for people who'd rather be at a show. · Bands, venues and sponsors: <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> · <a href="#" id="admin-link">Admin sign in</a></div></footer>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
@@ -614,6 +725,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 /* ---------- Data ---------- */
 const GENRES = ["Rock","Pop","Indie/Alt","Punk/Emo","Metal/Hardcore","Hip-Hop/Rap","R&B/Soul","Country","Americana/Folk/Bluegrass","Singer-Songwriter","Blues","Jazz","Funk/Jam","Reggae/Ska","Latin","Electronic/DJ","Classical/Orchestra","Gospel/Christian","Cover/Tribute","Other"];
 // Older genre names (from shows submitted before Nov 2026) map onto the current list
+const GENRE_COLOR={"Rock":"#E4572E","Pop":"#FF9BCB","Indie/Alt":"#A58BFF","Punk/Emo":"#FF4F9A","Metal/Hardcore":"#B9BEC7","Hip-Hop/Rap":"#3BB273","R&B/Soul":"#D08CFF","Country":"#F2B134","Americana/Folk/Bluegrass":"#C9A26B","Singer-Songwriter":"#EAD9A6","Blues":"#4C8DF0","Jazz":"#4FC3E0","Funk/Jam":"#F58B2E","Reggae/Ska":"#9CCC4A","Latin":"#FF6F61","Electronic/DJ":"#21E6C1","Classical/Orchestra":"#DCD3B5","Gospel/Christian":"#FFD166","Cover/Tribute":"#A8B0C0"};
 const OLD_GENRES = {"Indie/Punk":"Indie/Alt","Metal":"Metal/Hardcore","Country/Americana":"Country","Blues/Jazz/Funk":"Blues","Hip-Hop":"Hip-Hop/Rap","Latin/Roots":"Latin","Folk/Singer-Songwriter":"Singer-Songwriter","Electronic":"Electronic/DJ"};
 
 // Each city has its own listings/venues files, refreshed every morning by its own scheduled task.
@@ -874,7 +986,7 @@ function usualLabel(key){
 /* ---------- Saved shows (kept on this device only) ---------- */
 function savedIds(){ try{ return new Set(JSON.parse(localStorage.getItem("sms-saved")||"[]")); }catch(e){ return new Set(state._saved||[]); } }
 function setSaved(set){ state._saved=[...set]; try{ localStorage.setItem("sms-saved",JSON.stringify([...set])); }catch(e){} updateSavedCount(); }
-function updateSavedCount(){ const n=[...savedIds()].filter(id=>allShows().some(s=>s.id===id)).length; const e=$("#saved-n"); if(e) e.textContent = n ? " ("+n+")" : ""; }
+function updateSavedCount(){ const n=[...savedIds()].filter(id=>allShows().some(s=>s.id===id)).length; const e=$("#saved-n"); if(e) e.textContent = n ? " ("+n+")" : ""; const b=$("#bn-saved"); if(b){ b.textContent=n||""; b.classList.toggle("hidden",!n); } }
 function toggleSave(s,btn){
   const set=savedIds(); if (set.has(s.id)) set.delete(s.id); else set.add(s.id); setSaved(set);
   const on=set.has(s.id); btn.setAttribute("aria-pressed",on?"true":"false"); btn.textContent = on ? "♥ Saved" : "♡ Save";
@@ -1257,6 +1369,16 @@ async function sharePassport(btn){
   }catch(e){ btn._file=null; btn.textContent="Couldn't make it. Try again"; setTimeout(()=>btn.textContent=old,2600); }
 }
 const STATUS={soldout:"Sold out",cancelled:"Cancelled",postponed:"Postponed"};
+function allAges(s){ return /all ?ages/i.test(s.ages||""); }
+function justAdded(s){ return !!(s.added && s.added>=addDays(TODAY,-3) && s.added<=TODAY); }
+function stampsEl(s,st){
+  const k=[];
+  if (st==="soldout") k.push(el("span",{class:"stampb sold",text:"Sold out"}));
+  if (s.price==="Free" && st!=="cancelled") k.push(el("span",{class:"stampb free",text:"Free"}));
+  if (justAdded(s) && st!=="cancelled") k.push(el("span",{class:"stampb new",text:"Just added"}));
+  if (allAges(s)) k.push(el("span",{class:"stampb ages",text:"All ages"}));
+  return k.length ? el("div",{class:"stamps-r"},...k) : null;
+}
 function showCard(s){
   const url = safeUrl(s.tickets || s.url);
   const t = fmtTime(s.time);
@@ -1269,7 +1391,7 @@ function showCard(s){
     thumbEl(s,pic),
     el("div",{},
       el("div",{class:"artist-row"}, el("h3",{class:"artist",text:s.artist}), pv ? sndBtn(s,pv) : null),
-      st ? el("span",{class:"pill status "+st,text:STATUS[st]}) : null,
+      st && st!=="soldout" ? el("span",{class:"pill status "+st,text:STATUS[st]}) : null,
       s.support ? el("p",{class:"support",text:"with "+s.support}) : null,
       el("div",{class:"meta"},
         t ? el("span",{class:"time",text: s.timeNote? t+" "+s.timeNote : t})
@@ -1280,8 +1402,8 @@ function showCard(s){
         milesTo(s.v)!=null ? el("span",{class:"dist",text:milesTo(s.v).toFixed(1)+" mi"}) : null,
         vr.count ? el("a",{class:"stars-link",href:"#reviews",onclick:()=>{state.reviewVenue=s.v.key;},text:"★ "+vr.avg.toFixed(1)+" ("+vr.count+")","aria-label":s.v.name+" rated "+vr.avg.toFixed(1)+" out of 5 from "+vr.count+" reviews"}) : null
       ),
-      (s.ages||s.priceRange) ? el("div",{class:"meta2"},
-        s.ages ? el("span",{class:"pill ages",text:s.ages}) : null,
+      ((s.ages&&!allAges(s))||s.priceRange) ? el("div",{class:"meta2"},
+        s.ages&&!allAges(s) ? el("span",{class:"pill ages",text:s.ages}) : null,
         s.priceRange && s.price!=="Free" ? el("span",{class:"price",text:s.priceRange}) : null) : null,
       checkinEl(s),
       el("div",{class:"acts"},
@@ -1300,8 +1422,8 @@ function showCard(s){
       )
     ),
     el("div",{class:"side-tags"},
-      el("span",{class:"pill genre",text:s.genre}),
-      s.price==="Free" ? el("span",{class:"pill free",text:"Free"}) : null,
+      stampsEl(s,st),
+      el("span",{class:"pill genre"+(GENRE_COLOR[s.genre]?" gc":""),style:GENRE_COLOR[s.genre]?"--g:"+GENRE_COLOR[s.genre]:null,text:s.genre}),
       onSaleLabel(s) ? el("span",{class:"pill onsale",text:onSaleLabel(s)}) : null,
       st==="cancelled" ? null : url ? el("a",{class:"btn small tix",href:url,target:"_blank",rel:"noopener",text:s.price==="Free"||st==="soldout"?"Event info ↗":onSaleLabel(s)?"Ticket info ↗":"Get tickets ↗"}) : el("span",{class:"note",text:"Ticket link coming soon"})
     )
@@ -1309,6 +1431,8 @@ function showCard(s){
 }
 function renderList(){
   const range = state.view;
+  renderStrip(range);
+  if (range==="calendar"){ renderAnnounced(range); $("#new-head").classList.add("hidden"); syncFilterUI(); updateSearchUrl(); renderCalendar(filtered("calendar")); return; }
   const shows = filtered(range);
   const wl = ["tonight","week","all","coming"].includes(range) ? whenLabel() : "";
   const label = wl ? wl : range==="saved" ? "saved on this device" : range==="tonight" ? "tonight" : range==="week" ? "in the next 7 days" : range==="new" ? "announced in the last 2 weeks" : range==="coming" ? "announced for "+shortMonth(addDays(TODAY,NEAR_DAYS+1))+" – "+shortMonth(addDays(TODAY,FAR_DAYS)) : "in the next 6 weeks";
@@ -1381,7 +1505,76 @@ function renderList(){
       el("div",{class:"shows"}, list.map(showCard))
     ));
   }
+  // On phones, put "Just announced" after the first day so a show is on the first screen
+  const ann=$("#announced .announced"), firstDay=box.querySelector(".day");
+  if (ann && firstDay && window.matchMedia("(max-width:700px)").matches) firstDay.after(ann);
 }
+
+/* ---------- Tonight strip ---------- */
+function stripScore(s){ const cap=(s.v&&s.v.cap)||150; return (s.featured?1e6:0)+(pvOf(s)?50:0)+Math.log10(cap+10)*100; }
+function renderStrip(range){
+  const box=$("#tonight-strip"); if (!box) return; box.replaceChildren();
+  if (!["week","all"].includes(range) || anySearch()) return;
+  const pick=(f,t)=>allShows().filter(s=>s.date>=f && s.date<=t && s.status!=="cancelled").map(s=>({s,pic:picOf(s)})).filter(x=>x.pic)
+    .sort((a,b)=>stripScore(b.s)-stripScore(a.s)).slice(0,12);
+  const hour=new Date().getHours(), tm=addDays(TODAY,1);
+  let label="Tonight", items=pick(TODAY,TODAY), total=allShows().filter(s=>s.date===TODAY).length, sub="tonight";
+  if (items.length<3 || hour>=23){ const more=pick(tm,tm); if (more.length>=3){ label="Tomorrow"; items=more; sub="tomorrow"; total=allShows().filter(s=>s.date===tm).length; } }
+  if (items.length<3){ items=pick(TODAY,addDays(TODAY,6)); label="This week"; sub="this week"; total=allShows().filter(s=>s.date<=addDays(TODAY,6)).length; }
+  if (items.length<3) return;
+  const multiDay=label==="This week";
+  const row=el("div",{class:"tn-row"}, items.map(({s,pic},i)=>{
+    const t=fmtTime(s.time);
+    return el("a",{class:"tn-card"+(s.featured?" feat":""),href:"#show-"+encodeURIComponent(s.id),style:"--r:"+(hashRot(s.id,1.6)).toFixed(2)+"deg",
+      "aria-label":s.artist+", "+(t||"time TBA")+" at "+s.v.name,
+      onclick:e=>{ const card=document.querySelector('#list .show[data-id="'+CSS.escape(s.id)+'"]');
+        if (card){ e.preventDefault(); card.classList.remove("flash"); void card.offsetWidth; card.classList.add("flash"); card.scrollIntoView({behavior:"smooth",block:"center"}); setTimeout(()=>card.classList.remove("flash"),2600); } }},
+      el("img",{src:pic.img,alt:"",loading:i<3?"eager":"lazy",referrerpolicy:"no-referrer",onerror:e=>{ const a=e.currentTarget.closest(".tn-card"); if(a) a.remove(); }}),
+      el("span",{class:"tape","aria-hidden":"true"}),
+      el("div",{class:"tn-info"}, el("span",{class:"tn-time",text:(multiDay?parseISO(s.date).toLocaleDateString("en-US",{weekday:"short"})+" ":"")+(t||(multiDay?"":"Tonight"))}), el("strong",{text:s.artist}), el("span",{text:s.v.name})));
+  }));
+  box.append(el("section",{class:"tn","aria-label":label+" picks"},
+    el("div",{class:"tn-head"}, el("h2",{}, el("span",{text:label})), el("small",{text:(multiDay?"Top picks · ":"")+total+" shows "+sub+" · swipe →"})),
+    row));
+}
+
+/* ---------- Month calendar ---------- */
+function renderCalendar(shows){
+  const box=$("#list"); box.replaceChildren();
+  const byDay=new Map(); for (const s of shows){ if(!byDay.has(s.date)) byDay.set(s.date,[]); byDay.get(s.date).push(s); }
+  const first=TODAY.slice(0,7), last=(shows.length? shows.reduce((m,s)=>s.date>m?s.date:m,TODAY):TODAY).slice(0,7);
+  if (!state.calMonth || state.calMonth<first) state.calMonth=first;
+  if (state.calMonth>last) state.calMonth=last<first?first:last;
+  const ym=state.calMonth, [Y,M]=ym.split("-").map(Number);
+  const d1=new Date(Y,M-1,1), days=new Date(Y,M,0).getDate(), lead=d1.getDay();
+  const monthShows=shows.filter(s=>s.date.startsWith(ym));
+  const counts=[...byDay.entries()].filter(([d])=>d.startsWith(ym)).map(([,l])=>l.length);
+  const max=Math.max(1,...counts);
+  const lvl=n=>!n?0:n>=max*0.8?4:n>=max*0.55?3:n>=max*0.3?2:1;
+  const shift=k=>{ const d=new Date(Y,M-1+k,1); state.calMonth=d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0"); renderList(); };
+  const title=d1.toLocaleDateString("en-US",{month:"long",year:"numeric"});
+  $("#count").textContent=monthShows.length+(monthShows.length===1?" show":" shows")+" in "+d1.toLocaleDateString("en-US",{month:"long"})+(activeFilterCount()||state.q.trim()?" that match":"")+". Tap a day to see its shows.";
+  const grid=el("div",{class:"cal-grid",role:"grid","aria-label":title}, ["Sun","Mon","Tue","Wed","Thu","Fri","Sat"].map(w=>el("div",{class:"cal-dow",text:w})));
+  for (let i=0;i<lead;i++) grid.append(el("div",{class:"cal-day blank","aria-hidden":"true"}));
+  for (let d=1; d<=days; d++){
+    const iso=ym+"-"+String(d).padStart(2,"0"), list=byDay.get(iso)||[], n=list.length, past=iso<TODAY;
+    const top=[...list].sort((a,b)=>stripScore(b)-stripScore(a)).slice(0,2).map(s=>s.artist).join(" · ");
+    grid.append(el("button",{type:"button",class:"cal-day h"+lvl(n)+(past?" past":"")+(iso===TODAY?" today":""),disabled:!n||past,
+      "aria-label":parseISO(iso).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric"})+": "+(n?n+(n===1?" show":" shows"):"no shows listed"),
+      onclick:()=>{ state.when="dates"; state.wFrom=iso; state.wTo=iso; location.hash="all"; window.scrollTo(0,0); }},
+      el("span",{class:"n",text:String(d)}), n&&!past ? el("span",{class:"c",text:n+(n===1?" show":" shows")}) : null, n&&!past ? el("span",{class:"who",text:top}) : null));
+  }
+  box.append(el("section",{class:"cal","aria-label":"Show calendar"},
+    el("div",{class:"cal-nav"},
+      el("button",{type:"button","aria-label":"Previous month",disabled:ym<=first,onclick:()=>shift(-1),text:"‹"}),
+      el("h2",{text:title}),
+      el("button",{type:"button","aria-label":"Next month",disabled:ym>=last,onclick:()=>shift(1),text:"›"})),
+    grid,
+    el("div",{class:"cal-key","aria-hidden":"true"},"Quiet", el("i",{class:"cal-day h1",style:"min-height:0;padding:0"}), el("i",{class:"cal-day h2",style:"min-height:0;padding:0"}), el("i",{class:"cal-day h3",style:"min-height:0;padding:0"}), el("i",{class:"cal-day h4",style:"min-height:0;padding:0"}),"Busy")));
+}
+
+/* ---------- Bottom bar "More" ---------- */
+function closeMore(){ const m=$("#more-sheet"); if (m && !m.classList.contains("hidden")){ m.classList.add("hidden"); $("#bn-more").setAttribute("aria-expanded","false"); } }
 function shortMonth(iso){ return parseISO(iso).toLocaleDateString("en-US",{month:"short",year:"numeric"}); }
 function datedShowCard(s){ const c=showCard(s); c.querySelector(".meta").prepend(el("span",{class:"date",text:shortDate(s.date)})); return c; }
 function renderAnnounced(range){
@@ -1402,7 +1595,7 @@ function renderAnnounced(range){
 function buildChips(){
   const box = $("#genre-chips");
   for (const g of GENRES.filter(g=>g!=="Other")){
-    box.append(el("button",{type:"button",class:"chip","aria-pressed":"false",text:g,onclick:(e)=>{
+    box.append(el("button",{type:"button",class:"chip","aria-pressed":"false",style:GENRE_COLOR[g]?"--g:"+GENRE_COLOR[g]:null,text:g,onclick:(e)=>{
       if (state.genres.has(g)) state.genres.delete(g); else state.genres.add(g);
       renderList();
     }}));
@@ -1595,7 +1788,7 @@ function renderVenuePage(){
 }
 
 /* ---------- Search & filter controls ---------- */
-const LIST_VIEWS=["tonight","week","all","coming","new","saved"];
+const LIST_VIEWS=["tonight","week","all","coming","new","saved","calendar"];
 function activeFilterCount(){ return (state.area?1:0)+(state.type?1:0)+(state.price?1:0)+(state.tod?1:0)+(state.dist?1:0)+state.genres.size; }
 function anySearch(){ return !!(state.q.trim()||state.when||activeFilterCount()||state.sort!=="date"); }
 function syncFilterUI(){
@@ -1725,7 +1918,7 @@ function wireSearch(){
 }
 
 /* ---------- Views & routing ---------- */
-const VIEWS=["tonight","week","all","coming","new","saved","passport","map","venues","reviews","submit","admin"];
+const VIEWS=["tonight","week","all","coming","new","saved","calendar","passport","map","venues","reviews","submit","admin"];
 function setView(v){
   if (typeof v==="string" && v.includes("?")){ const i=v.indexOf("?"), qs=v.slice(i+1); v=v.slice(0,i); if (CITIES[v]) { useCity(v); v="week"; } if (LIST_VIEWS.includes(v)||v==="") applySearchParams(qs); }
   if (typeof v==="string" && CITIES[v]){ if (v!==state.city){ useCity(v); if(LCLUSTER){ LMAP.removeLayer(LCLUSTER); LCLUSTER=null; } } v="week"; }
@@ -1740,8 +1933,11 @@ function setView(v){
   if (v==="admin" && !state.isOwner) v="week";
   state.view=v;
   const tab = v==="venue" ? "venues" : v;
-  document.querySelectorAll("nav.tabs a").forEach(a=>{ if(a.dataset.view===tab) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
-  const list = ["tonight","week","all","coming","new","saved"].includes(v);
+  document.querySelectorAll("nav.tabs a, .bnav a, .more-sheet a").forEach(a=>{ if(a.dataset.view===tab) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
+  $("#bn-more").classList.toggle("cur", [...document.querySelectorAll(".more-sheet a")].some(a=>a.dataset.view===tab));
+  closeMore();
+  const list = LIST_VIEWS.includes(v);
+  $("#view-list").classList.toggle("cal-mode", v==="calendar");
   $("#view-list").classList.toggle("hidden",!list);
   $("#view-map").classList.toggle("hidden",v!=="map");
   $("#view-venues").classList.toggle("hidden",v!=="venues");
@@ -1762,7 +1958,7 @@ function afterRender(v){
 function render(){ sndStop();
   const v=state.view;
   updateSavedCount(); ppCount();
-  if (["tonight","week","all","coming","new","saved"].includes(v)) renderList();
+  if (LIST_VIEWS.includes(v)) renderList();
   else if (v==="map") renderMap();
   else if (v==="venues") renderVenues();
   else if (v==="venue") renderVenuePage();
@@ -1774,6 +1970,10 @@ function render(){ sndStop();
 window.addEventListener("hashchange",()=>setView(location.hash.slice(1)));
 
 wireSearch();
+$("#bn-more").addEventListener("click",e=>{ e.stopPropagation(); const m=$("#more-sheet"), open=m.classList.toggle("hidden"); $("#bn-more").setAttribute("aria-expanded",open?"false":"true"); });
+document.addEventListener("click",e=>{ if (!e.target.closest("#more-sheet,#bn-more")) closeMore(); });
+document.addEventListener("keydown",e=>{ if (e.key==="Escape") closeMore(); });
+$("#more-sheet").addEventListener("click",e=>{ if (e.target.closest("a")) closeMore(); });
 $("#city-pick").addEventListener("change",e=>{ const val=e.target.value; setTimeout(()=>{
   useCity(val); if (LCLUSTER){ LMAP.removeLayer(LCLUSTER); LCLUSTER=null; }
   if (location.hash.slice(1)===val) render(); else location.hash = val;
@@ -1815,7 +2015,7 @@ async function initDb(){
     state.uid=u.uid;
     state.isOwner=false;
     if (!u.isAnonymous){ try{ state.isOwner=(await state.db.doc("admins/"+u.uid).get()).exists; }catch(e){} }
-    $("#admin-tab").classList.toggle("hidden",!state.isOwner);
+    $("#admin-tab").classList.toggle("hidden",!state.isOwner); $("#more-admin").classList.toggle("hidden",!state.isOwner);
     $("#admin-link").textContent = u.isAnonymous ? "Admin sign in" : (state.isOwner ? "Sign out" : "Sign out (not an admin)");
     if (!started){ started=true; subscribePublic(); }
     subscribeUser();
