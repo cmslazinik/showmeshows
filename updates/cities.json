@@ -1,5 +1,5 @@
 {
- "note": "Every city on Show Me Shows. The update tasks and the morning health check read this. Each city's task is triggered daily; run_days says which days it actually updates (other days it stops at once). max_age_hours = how stale the listings file may get before the health check raises an alarm. extra_deep_date (optional) = a one-off date when the city runs a full deep sweep even if it is not a run day or deep day.",
+ "note": "Every city on Show Me Shows. The update tasks and the morning health check read this. Each city's task is triggered daily; run_days says which days it actually updates (other days it stops at once). max_age_hours = how stale the listings file may get before the health check raises an alarm. extra_deep_date (optional) = a one-off date when the city runs a full deep sweep even if it is not a run day or deep day. run_time = when the scheduled task fires each day, in Central time (America/Chicago); the admin status panel uses it to show the next run.",
  "cities": [
   {
    "key": "stl",
@@ -19,7 +19,8 @@
     "Wed",
     "Fri",
     "Sat"
-   ]
+   ],
+   "run_time": "04:33"
   },
   {
    "key": "denver",
@@ -38,7 +39,8 @@
     "Mon",
     "Thu"
    ],
-   "extra_deep_date": "2026-11-21"
+   "extra_deep_date": "2026-11-21",
+   "run_time": "05:17"
   },
   {
    "key": "kc",
@@ -56,7 +58,8 @@
    "run_days": [
     "Tue",
     "Fri"
-   ]
+   ],
+   "run_time": "05:47"
   },
   {
    "key": "phx",
@@ -74,7 +77,8 @@
    "run_days": [
     "Sun",
     "Wed"
-   ]
+   ],
+   "run_time": "06:17"
   },
   {
    "key": "chi",
@@ -92,7 +96,8 @@
    "run_days": [
     "Tue",
     "Sat"
-   ]
+   ],
+   "run_time": "06:47"
   },
   {
    "key": "nash",
@@ -110,7 +115,8 @@
    "run_days": [
     "Thu",
     "Sun"
-   ]
+   ],
+   "run_time": "03:53"
   }
  ]
 }

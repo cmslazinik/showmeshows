@@ -144,6 +144,15 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .snd-cap{font-family:var(--font-type);font-size:12.5px;color:var(--muted);margin:3px 0 0}
 .photo-prev{display:flex;align-items:center;gap:12px;margin:6px 0 4px}
 .photo-prev img{width:72px;height:72px;object-fit:cover;border:2px solid var(--ink)}
+.st-sum{font-family:var(--font-mono);font-size:13px;padding:10px 12px;border:2px solid var(--ink);margin-bottom:10px}
+.st-sum.ok{background:var(--card)} .st-sum.bad{background:var(--pink);color:var(--on-pink)}
+.st-wrap{overflow-x:auto;margin-bottom:8px}
+.st-table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
+.st-table th{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px}
+.st-table td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
+.st-dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;border:1.5px solid var(--ink)}
+.st-dot.ok{background:#3BB273} .st-dot.late{background:#F2B134} .st-dot.bad{background:var(--pink)}
+.st-links{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 18px}
 .adm-pic{width:64px;height:64px;object-fit:cover;border:2px solid var(--ink);float:left;margin:0 12px 6px 0}
 @media (max-width:520px){.show.has-pic{grid-template-columns:62px minmax(0,1fr);column-gap:12px}.thumb{width:62px;height:62px}.show.has-pic .side-tags{grid-column:1/-1}.show.has-banner{grid-template-columns:minmax(0,1fr)}.show.has-banner .thumb{width:100%;height:auto}.show.has-pic:not(.has-banner) .acts{margin-left:-74px;width:calc(100% + 74px)}}
 .pill{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;padding:3px 7px;border:1.5px solid var(--ink);white-space:nowrap}
@@ -542,6 +551,8 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
     <div id="view-admin" class="hidden">
       <h2 class="page-title">Admin</h2>
       <p class="lede">Only you see this tab. Approve submissions to put them on the calendar, feature shows you want at the top, remove reviews that break the rules, and copy the monthly email.</p>
+      <h3>Site status</h3>
+      <div id="adm-status"><p class="note">Loading…</p></div>
       <h3>Waiting for review</h3>
       <div id="adm-pending"><p class="note">Loading…</p></div>
       <h3>Approved listings</h3>
@@ -646,7 +657,7 @@ async function loadCity(key){
   DATA[key] = { VENUES:(v && typeof v==="object") ? v : {},
     IMAGES:{artists:(im&&im.artists&&typeof im.artists==="object")?im.artists:{}, shows:(im&&im.shows&&typeof im.shows==="object")?im.shows:{}},
     CURATED:(l && Array.isArray(l.shows)) ? l.shows.filter(s=>s && typeof s.artist==="string" && /^\d{4}-\d{2}-\d{2}$/.test(s.date||"")) : [],
-    UPDATED:(l && l.updated) || "" };
+    UPDATED:(l && l.updated) || "", LASTDEEP:(l && l.lastDeep) || "", IMGUPDATED:(im && im.updated) || "" };
 }
 async function loadData(){
   await Promise.all(Object.keys(CITIES).map(loadCity));
@@ -2068,8 +2079,69 @@ function renderPhotoReports(){
   for (const k of keys) bl.append(el("div",{class:"admin-item"}, el("span",{text:(k.startsWith("a:")?"Band: ":"Show: ")+k.slice(2)}), " ",
     el("button",{class:"btn small ghost",type:"button",text:"Unblock",onclick:async e=>{ e.currentTarget.disabled=true; try{ await setImageBlock(k,false); }catch(err){ e.currentTarget.disabled=false; } }})));
 }
+/* ---------- Admin: site status ---------- */
+const CT_TZ="America/Chicago";
+function ctParts(d){ const o={}; for (const p of new Intl.DateTimeFormat("en-US",{timeZone:CT_TZ,weekday:"short",year:"numeric",month:"2-digit",day:"2-digit",hour:"2-digit",minute:"2-digit",hourCycle:"h23"}).formatToParts(d)) o[p.type]=p.value; return o; }
+function ago(iso){ const t=Date.parse(iso); if(isNaN(t)) return "never"; const h=(Date.now()-t)/36e5;
+  if (h<1) return Math.max(1,Math.round(h*60))+" min ago"; if (h<36) return Math.round(h)+" hr ago"; return Math.round(h/24)+" days ago"; }
+function fmt12(hm){ const [h,m]=hm.split(":").map(Number); return ((h%12)||12)+":"+String(m).padStart(2,"0")+(h<12?" AM":" PM"); }
+function nextRun(c){
+  if (!c.run_time || !Array.isArray(c.run_days)) return "";
+  const now=new Date(), nowP=ctParts(now), nowHM=nowP.hour+":"+nowP.minute;
+  for (let i=0;i<8;i++){
+    const p=ctParts(new Date(now.getTime()+i*864e5)), ymd=p.year+"-"+p.month+"-"+p.day;
+    if (i===0 && nowHM>=c.run_time) continue;
+    if (c.run_days.includes(p.weekday) || c.extra_deep_date===ymd){
+      const deep = c.extra_deep_date===ymd || (c.deep_day||"").startsWith(p.weekday);
+      return (i===0?"Today":i===1?"Tomorrow":p.weekday)+" "+fmt12(c.run_time)+(deep?" · big sweep":"");
+    }
+  }
+  return "";
+}
+async function renderStatus(){
+  const box=$("#adm-status"); if (!box) return;
+  const get=f=>fetch(f,{cache:"no-store"}).then(r=>r.ok?r.json():null).catch(()=>null);
+  const [cfg,build]=await Promise.all([get("updates/cities.json").then(x=>x||get("cities.json")),get("build.json")]);
+  const list=(cfg&&cfg.cities)||Object.keys(CITIES).map(k=>({key:k,name:CITIES[k].name,max_age_hours:110}));
+  const rows=[], problems=[];
+  let total=0;
+  for (const c of list){
+    const d=DATA[c.key]; if (!d) continue;
+    const up=d.CURATED.filter(s=>s.date>=TODAY);
+    const keepIM=IMAGES; IMAGES=d.IMAGES; let withPic=0; try{ withPic=up.filter(s=>picOf(s)).length; } finally { IMAGES=keepIM; }
+    total+=up.length;
+    const ageH=(Date.now()-Date.parse(d.UPDATED))/36e5, max=c.max_age_hours||110;
+    let lvl="ok", note="On schedule";
+    if (!d.UPDATED || isNaN(ageH)) { lvl="bad"; note="Never updated"; }
+    else if (ageH>max){ lvl="bad"; note="Overdue"; }
+    else if (ageH>max*0.8){ lvl="late"; note="Due soon"; }
+    if (up.length<(c.min_shows||0) && lvl!=="bad"){ lvl="late"; note+=" · few shows"; }
+    if (lvl==="bad") problems.push((c.name||c.key)+": "+note.toLowerCase());
+    rows.push(el("tr",{},
+      el("td",{}, el("span",{class:"st-dot "+lvl,"aria-hidden":"true"}), el("strong",{text:c.name||CITIES[c.key].name}), el("br"), el("span",{class:"note",text:note})),
+      el("td",{text:up.length.toLocaleString("en-US")}),
+      el("td",{}, d.UPDATED?ago(d.UPDATED):"never", d.LASTDEEP? el("br"):null, d.LASTDEEP? el("span",{class:"note",text:"Big sweep "+d.LASTDEEP.slice(5).replace("-","/")}):null),
+      el("td",{}, (up.length?Math.round(withPic/up.length*100):0)+"% have a photo", el("br"), el("span",{class:"note",text:"Checked "+(d.IMGUPDATED?ago(d.IMGUPDATED):"not yet")})),
+      el("td",{text:nextRun(c)||"—"})
+    ));
+  }
+  const sum=el("div",{class:"st-sum "+(problems.length?"bad":"ok")},
+    problems.length ? "Needs a look: "+problems.join("; ")+". The health check will also email you."
+      : "All good. "+total.toLocaleString("en-US")+" upcoming shows across "+rows.length+" cities.",
+    build&&build.built ? el("span",{text:" Site last rebuilt "+ago(build.built)+"."}):null);
+  const table=el("div",{class:"st-wrap"}, el("table",{class:"st-table"},
+    el("thead",{}, el("tr",{}, ...["City","Upcoming","Last update","Band photos","Next update"].map(t=>el("th",{text:t})))),
+    el("tbody",{}, ...rows)));
+  const links=el("div",{class:"st-links"},
+    el("a",{class:"btn small ghost",href:"https://claude.ai/code/routines",target:"_blank",rel:"noopener",text:"Scheduled updates ↗"}),
+    el("a",{class:"btn small ghost",href:"https://github.com/cmslazinik/showmeshows/actions",target:"_blank",rel:"noopener",text:"Photo runs ↗"}),
+    el("a",{class:"btn small ghost",href:"https://dash.cloudflare.com/",target:"_blank",rel:"noopener",text:"Cloudflare ↗"}),
+    el("a",{class:"btn small ghost",href:"https://publish.buffer.com/",target:"_blank",rel:"noopener",text:"Instagram queue (Buffer) ↗"}));
+  box.replaceChildren(sum, table, el("p",{class:"note",text:"Times are Central. Each city updates on its own days; on other days its task checks in and stops. Band photos are found automatically after every update."}), links);
+}
 function renderAdmin(){
   if (!state.isOwner) return;
+  renderStatus();
   const pend=$("#adm-pending"); pend.replaceChildren();
   const pending=[]; for(const s of state.allSubmissions) for(const it of s.items) if(it.status==="pending") pending.push({uid:s.uid,it});
   if (!pending.length) pend.append(el("p",{class:"note",text:"Nothing waiting. New submissions show up here."}));

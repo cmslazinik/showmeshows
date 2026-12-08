@@ -209,6 +209,11 @@ ${vs.length ? `<ul class="shows">${vs.map(s => showLi({ ...s, artist: s.artist }
   }
 }
 
+/* build stamp for the admin status panel */
+fs.mkdirSync(path.join(OUT, "updates"), { recursive: true });
+fs.copyFileSync("updates/cities.json", path.join(OUT, "updates", "cities.json"));
+fs.writeFileSync(path.join(OUT, "build.json"), JSON.stringify({ built: new Date().toISOString(), commit: process.env.WORKERS_CI_COMMIT_SHA || "" }) + "\n");
+
 /* ---------- 3) sitemap + robots ---------- */
 const now = new Date().toISOString().slice(0, 10);
 write("sitemap.xml", `<?xml version="1.0" encoding="UTF-8"?>
