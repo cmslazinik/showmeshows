@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-07T10:48:00.394Z",
+ "updated": "2026-12-08T11:55:30.160Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -20,17 +20,6 @@
   "amerifloyd": {
    "none": true,
    "checked": "2026-11-17"
-  },
-  "amy grant michael w smith and cece winans": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/amy-grant/94363",
-   "checked": "2026-11-20",
-   "last": "2026-12-07",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ce/54/24/ce5424cb-102f-1189-be0c-a7ecaca2dc42/mzaf_1592788797784282092.plus.aac.p.m4a",
-    "t": "Hark! The Herald Angels Sing"
-   }
   },
   "an irish celebration": {
    "none": true,
@@ -729,6 +718,18 @@
     "t": "Show Me the Money"
    }
   },
+  "phoebe bridgers": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/39/91/4f/39914f60-e9aa-4ae9-3962-44b0a5e5d570/656605150062.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 697833299,
+   "link": "https://music.apple.com/us/artist/phoebe-bridgers/697833299",
+   "checked": "2026-12-08",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/88/0d/3c/880d3c6d-70f6-4628-a1dc-5b07ef90421c/mzaf_7359776133976251843.plus.aac.p.m4a",
+    "t": "Motion Sickness"
+   }
+  },
   "pink martini": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/4c/1c/9f/4c1c9f60-dc81-2793-f4d7-a3c2efb94c86/886446154404.jpg/400x400bb.jpg",
    "src": "apple",
@@ -794,10 +795,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/02/66/ea02666e-2809-1882-b832-abd82ca94884/mzaf_17386059434550431258.plus.aac.p.m4a",
     "t": "In My Arms Instead"
    }
-  },
-  "rat tally": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "reggaeton rave": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/18/67/a3/1867a3a6-1dc6-ebf8-8e79-ed1fcdbb51a2/artwork.jpg/400x400bb.jpg",
@@ -1235,18 +1232,6 @@
   }
  },
  "shows": {
-  "2026-12-07-blueroomkc-monday-night-jam-session--chris-hazelton": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885626%252F2197883838193%252F1%252Foriginal.20261015-175221%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Dc85e07b8b1e99e36f834ab50752412db&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-07-minibarkc-rat-tally": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-07-tmobilecenter-amy-grant--michael-w--smith---cece-winans--christmas-together": {
-   "img": "https://www.t-mobilecenter.com/assets/img/default-thumb-5a92f0ec11.jpg",
-   "src": "venue"
-  },
   "2026-12-08-kauffman-kansas-city-jazz-orchestra--a-charlie-brown-christmas": {
    "none": true,
    "checked": "2026-11-30"
@@ -1750,6 +1735,10 @@
   "2027-02-26-kcuptown-wheeler-walker--jr-": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-02-26-tmobilecenter-phoebe-bridgers": {
+   "img": "https://www.t-mobilecenter.com/assets/img/default-thumb-5a92f0ec11.jpg",
+   "src": "venue"
   },
   "2027-02-27-midwesttrust-chicken-wire-empire": {
    "none": true,

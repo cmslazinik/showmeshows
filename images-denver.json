@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-07T11:19:14.989Z",
+ "updated": "2026-12-08T11:55:19.196Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -540,10 +540,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/6f/17/a06f1799-4e94-02d4-db8d-60d10feab495/mzaf_3913032410654580171.plus.aac.p.m4a",
     "t": "Good News Of Great Joy"
    }
-  },
-  "christian sands trio": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "cid": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bb/7f/1a/bb7f1acf-126a-a9f4-f441-4295251fcdad/075679905796.jpg/400x400bb.jpg",
@@ -2010,14 +2006,6 @@
     "t": "the breeze"
    }
   },
-  "parker mccollum and gavin adcock": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1a/c5/ed/1ac5ed67-d951-6cab-1b74-f3d4172af347/21UMGIM44767.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/parker-mccollum/733165597",
-   "checked": "2026-11-18",
-   "last": "2026-12-07",
-   "pvNone": "2026-11-24"
-  },
   "patema": {
    "none": true,
    "checked": "2026-11-19"
@@ -3017,17 +3005,6 @@
    "last": "2027-03-09",
    "pvNone": "2026-11-25"
   },
-  "trippie redd": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/7c/00/e47c0068-6ea8-b5c9-eaa1-106869295361/196922826320_Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/trippie-redd/1203172438",
-   "checked": "2026-11-17",
-   "last": "2026-12-07",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/08/6c/9e/086c9e33-e0cf-b2d2-ef78-feac673e60ab/mzaf_6906406477353909040.plus.aac.p.m4a",
-    "t": "Excitement"
-   }
-  },
   "trivium": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/52/34/145234ba-2cca-ca87-4b82-c13ef5b9236f/mzi.bdcewbho.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3211,18 +3188,6 @@
   }
  },
  "shows": {
-  "2026-12-07-dazzle-christian-sands-trio--christmas-stories": {
-   "img": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_e65183e438722dc0fb3c490c99849e3520c78ed7cf1394adb7e74e67ad2a73c2.jpg",
-   "src": "venue"
-  },
-  "2026-12-07-fillmore-trippie-redd": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-07-mission-parker-mccollum---gavin-adcock": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-08-blackbox-sub-mission-electronic-tuesdays--vyla": {
    "none": true,
    "checked": "2026-12-07"
@@ -3421,15 +3386,15 @@
   },
   "2026-12-12-blackbox-canvas": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-blackbox-darkoe--bassik-x-willyb--lounge-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-bluebird-the-rock-and-roll-playhouse": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-boettcher-colorado-symphony--a-colorado-christmas": {
    "none": true,
@@ -3457,11 +3422,11 @@
   },
   "2026-12-12-fillmore-don-broco---windwaker": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-foxboulder-big-richard": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-fumcboulder-boulder-philharmonic--the-new-four-seasons---vivaldi-recomposed": {
    "img": "https://assets.getcuebox.com/cdn-cgi/image/format=jpeg,width=1200,height=630,fit=cover,gravity=auto/https://assets.getcuebox.com/LPSW5JKM/33_20261105T212152Z.jpg",
@@ -3473,11 +3438,11 @@
   },
   "2026-12-12-gothic-railbenders": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-hidive-deathchant": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-larimer-finn-o-sullivan": {
    "none": true,
@@ -3485,31 +3450,31 @@
   },
   "2026-12-12-larimer-open-house-feat--kenyon": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-lostlake-clementine": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-marquis-naethan-apollo": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-mission-lyny": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-nocturne-gabriel-mervine-quintet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-ogden-zulan": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-ophelias-reprise": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-oriental-depeche-mode--psychedelic-furs---new-order-tributes--dm101--heaven--low-life": {
    "none": true,
@@ -3517,11 +3482,11 @@
   },
   "2026-12-12-otherside-chez": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-summit-drop-dead-gorgeous": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-12-swallowhill-the-okee-dokee-brothers": {
    "img": "https://swallowhillmusic.org/wp-content/uploads/2026/09/16339425-b8a4-4901-bc60-8993d11705bd.jpg",
@@ -3545,15 +3510,15 @@
   },
   "2026-12-13-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-13-globehall-big-ol--pig": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-13-larimer-mercy-club": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-13-larumba-salsa-sundays-at-la-rumba": {
    "img": "https://images.sk-static.com/images/media/img/col6/20110415-105333-492202.jpg",
@@ -3561,51 +3526,51 @@
   },
   "2026-12-13-mission-trivium": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-13-nocturne-the-steve-denny-quintet--songs-of-winter": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-13-ogden-dead-poet-society": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-13-summit-miss-may-i-x-born-of-osiris": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-14-dairy-boco-flamenco-presents-flamenco-jazz-with-alicia-cami-a": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-15-blackbox-sub-mission-electronic-tuesdays--sprouted": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-15-larimer-milk---bone": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-15-lostlake-mother-soki": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-16-boettcher-john-denver---a-rocky-mountain-christmas-with-the-colorado-symphony": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/John-Denver-Holiday-720x400-1.jpg",
    "src": "venue"
   },
   "2026-12-16-bouldertheater-face-vocal-band": {
-   "none": true,
-   "checked": "2026-11-28"
+   "img": "https://www.jambase.com/wp-content/uploads/2017/02/boulder-theater-boulder-theater-7007v.jpg",
+   "src": "venue"
   },
   "2026-12-16-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-16-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-16-roxybroadway-open-jazz-jam": {
    "none": true,
@@ -3617,7 +3582,7 @@
   },
   "2026-12-17-blackbox-purple-mammoth-sound-takeover--ghast--lounge-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-17-boettcher-colorado-symphony--holiday-brass": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/Holiday-Brass-720x400-3.jpg",
@@ -3625,15 +3590,15 @@
   },
   "2026-12-17-cervantes-the-grouch---eligh-ft--amp-live": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-17-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-17-etown-jason-carter-band": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-17-globehall-an-evening-with-patterson-hood--of-drive-by-truckers-": {
    "img": "https://globehall.com/wp-content/uploads/2026/09/an-evening-with-patterson-hood-of-drive-by-truckers.jpeg",
@@ -3641,39 +3606,39 @@
   },
   "2026-12-17-larimer-sry4u": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-17-mission-dexter-and-the-moonrocks": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-17-otherside-shift-ft--lucid-vision---midicinal": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-blackbox-ferdadubz-collective--ferda---friends--lounge-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-blackbox-the-black-box---recon-present--dlr---mc-gusto": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-bluebird-atomga": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-cervantes-billy-failing-s-holiday-sleigh-ride": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-foxboulder-the-grouch": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-globehall-the-sonic-souls": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/the-sonic-souls-w-fresh-fruit-after-lilith.jpeg",
@@ -3685,7 +3650,7 @@
   },
   "2026-12-18-larimer-open-house-feat--oliver-blank": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-littlebear-young---dead": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1171559298%252F2163506328413%252F1%252Foriginal.20251122-180426%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Dbcc80d87c947d799330d9b782801d2ff&w=940&q=75",
@@ -3693,27 +3658,27 @@
   },
   "2026-12-18-lostlake-low-key-genius": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-marquis-public-opinion": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-nocturne-nocturne-holiday-sessions--peter-sommer-septet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-ogden-canabliss": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-oriental-neuromorphic---let-them-burn": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-summit-blade-rave": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-18-swallowhill-max-gomez": {
    "img": "https://swallowhillmusic.org/wp-content/uploads/2026/06/78e11083-275f-4324-9ca1-6ed429889377.jpg",
@@ -3721,15 +3686,15 @@
   },
   "2026-12-18-trident-rad-solstice-disco": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-blackbox-submorphics": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-bluebird-bleakheart": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-boettcher-colorado-symphony--too-hot-to-handel---a-gospel-messiah": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/Too-Hot-to-Handel-720x400-1.jpg",
@@ -3737,27 +3702,27 @@
   },
   "2026-12-19-bouldertheater-dead-floyd": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-cervantes-billy-failing-s-holiday-sleigh-ride": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-dairy-rocky-mountain-revels--a-scottish-christmas-revels": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-etown-6th-annual-winter-s-eve-holiday-show": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-fillmore-tech-n9ne": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-globehall-autumn-lies": {
    "img": "https://globehall.com/wp-content/uploads/2026/09/autumn-lies-w-barre-chord-bangers-last-nerve-death-save-1.jpeg",
@@ -3765,43 +3730,43 @@
   },
   "2026-12-19-marquis-drag-the-river": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-mission-ahee": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-nocturne-nocturne-holiday-sessions--peter-sommer-septet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-ogden-buffalo-traffic-jam": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-ophelias-izcalli": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-oriental-denver-rock-orchestra--holiday-rock-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-paramount-face-vocal-band": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-summit-breathe-carolina": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-19-trident-cassidy-s-hammer": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-20-bluebird-jd-mcpherson": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-20-boettcher-colorado-symphony--too-hot-to-handel---a-gospel-messiah": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/Too-Hot-to-Handel-720x400-1.jpg",
@@ -3809,15 +3774,15 @@
   },
   "2026-12-20-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-20-globehall-karly-s-basement": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-20-larimer-brimco": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-20-larumba-salsa-sundays-at-la-rumba": {
    "img": "https://images.sk-static.com/images/media/img/col6/20110415-105333-492202.jpg",
@@ -3825,11 +3790,11 @@
   },
   "2026-12-20-nocturne-nocturne-holiday-sessions--peter-sommer-septet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-20-ogden-buffalo-traffic-jam": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-20-stampede-dalvin": {
    "img": "https://i.ticketweb.com/i/00/13/09/77/34_Edp.jpg?v=7",
@@ -3841,27 +3806,27 @@
   },
   "2026-12-22-boettcher-disney-s-the-muppet-christmas-carol-in-concert---colorado-symphony": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-22-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-22-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-23-boettcher-disney-s-the-muppet-christmas-carol-in-concert---colorado-symphony": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-23-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-23-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-23-roxybroadway-open-jazz-jam": {
    "none": true,
@@ -3873,11 +3838,11 @@
   },
   "2026-12-24-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-26-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-26-littlebear-jakarta-feat--isaac-points": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1189925385%252F2163506328413%252F1%252Foriginal.20260730-004613%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Da57af5bce05caa31c49b222f304165c3&w=940&q=75",
@@ -3885,15 +3850,15 @@
   },
   "2026-12-26-nocturne-the-powell-brothers-honor-coltrane-and-miles--jonathan-powell-quintet-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-26-ogden-sidequest": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-27-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-27-larumba-salsa-sundays-at-la-rumba": {
    "img": "https://images.sk-static.com/images/media/img/col6/20110415-105333-492202.jpg",
@@ -3901,11 +3866,11 @@
   },
   "2026-12-27-nocturne-drew-s-blues-and-boogaloos-feat--derek-banach": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-30-bouldertheater-the-infamous-stringdusters": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-30-dazzle-otis-taylor": {
    "img": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_8eb7cf8eb29590919d5e7b536788852299aaf249e75ec7dbae9b76da7fae9875.jpg",
@@ -3913,7 +3878,7 @@
   },
   "2026-12-30-ogden-umphrey-s-mcgee": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-30-otherside-deadphish-orchestra": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/deadphish-orchestra-w-rado-wednesday-12-30.jpeg",
@@ -3925,7 +3890,7 @@
   },
   "2026-12-31-bouldertheater-the-infamous-stringdusters": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-31-cervantes-neal-francis": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/neal-francis-w-gold-leader-san-leandro.jpeg",
@@ -3933,7 +3898,7 @@
   },
   "2026-12-31-fillmore-the-polish-ambassador": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-31-globehall-silas-herman---the-tone-unit": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/silas-herman-the-tone-unit-w-high-country-hustle.jpeg",
@@ -3945,11 +3910,11 @@
   },
   "2026-12-31-mission-pretty-lights": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-31-ogden-umphrey-s-mcgee": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2026-12-31-otherside-deadphish-orchestra": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/deadphish-orchestra-w-rado-wednesday-12-30.jpeg",
@@ -3957,11 +3922,11 @@
   },
   "2027-01-01-mission-pretty-lights": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-01-ogden-umphrey-s-mcgee": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-02-cervantes-itchy-o": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/itchy-o-w-legs-the-band.jpeg",
@@ -3973,7 +3938,7 @@
   },
   "2027-01-02-mission-pretty-lights": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-03-boettcher-colorado-symphony--an-evening-of-mozart--christopher-dragon--cond---yumi-hwang-williams--basil-vendryes-": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/2627-an-afternoon-of-mozart-720x400-1.jpg",
@@ -3985,7 +3950,7 @@
   },
   "2027-01-07-ogden-the-disco-biscuits": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-07-otherside-shift-ft--barnacle-boi": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-barnacle-boi-w-von-storm-kalibvr-b2b-lil-rocketman-enokalypse-b2b-imperivm-wrcktngl-hoodiemane.jpeg",
@@ -3993,7 +3958,7 @@
   },
   "2027-01-08-bluebird-patema": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-08-cervantes-denver-comes-alive--late-set--ft--eric-krasno--george-porter-jr--ivan-neville---more": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/denver-comes-alive-ft-eric-krasno-george-porter-jr-ivan-neville-more-w-mtn-lion-dj-logic-late-set-friday-1-8.jpeg",
@@ -4001,7 +3966,7 @@
   },
   "2027-01-08-ogden-the-disco-biscuits": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-08-otherside-2000-s-rave": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/2000s-rave.jpeg",
@@ -4013,7 +3978,7 @@
   },
   "2027-01-09-ogden-the-disco-biscuits": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-09-otherside-easy-jim--grateful-dead-tribute-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/easy-jim-grateful-dead-tribute-w-breadbox-jerry-garcia-band-tribute.jpeg",
@@ -4025,7 +3990,7 @@
   },
   "2027-01-13-paramount-the-temptations": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-14-cervantes-shift-ft--savej": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/shift-ft-savej-w-lily-fangz-morillo-saucy-feather.jpeg",
@@ -4041,11 +4006,11 @@
   },
   "2027-01-14-paramount-hairball": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-15-boettcher-colorado-symphony": {
-   "none": true,
-   "checked": "2026-11-28"
+   "img": "https://www.jambase.com/wp-content/uploads/2015/06/colorado-symphony-profile-1200x675.jpg",
+   "src": "venue"
   },
   "2027-01-15-cervantes-yonder-mountain-string-band": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/yonder-mountain-string-band-w-remedy-tree-friday-1-15-1.jpeg",
@@ -4053,15 +4018,15 @@
   },
   "2027-01-15-fillmore-railroad-earth": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-15-mission--aszewo": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-15-ogden-motifv": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-15-otherside-other-brothers--allman-brothers-band-tribute-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/other-brothers-allman-brothers-band-tribute-w-taylor-scott-band-vinyl-release-show.jpeg",
@@ -4077,15 +4042,15 @@
   },
   "2027-01-16-gothic-mustard-plug": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-16-mission-effin": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-16-ogden-fruition": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-16-otherside-squash": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/squash-w-huck-n-pray-bluehouse.jpeg",
@@ -4093,11 +4058,11 @@
   },
   "2027-01-17-mission-ian-asher": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-17-ogden-portugal--the-man": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-21-larimer-dev": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/dev.jpeg",
@@ -4105,7 +4070,7 @@
   },
   "2027-01-22-bluebird-the-lone-bellow": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-22-cervantes-lotus": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/lotus-w-michael-wilbur-of-moon-hooch-mike-greenfield-late-set-friday-1-22.jpeg",
@@ -4113,15 +4078,15 @@
   },
   "2027-01-22-mission-wonkywilla": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-22-paramount-patty-griffin-and-rickie-lee-jones": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-23-bluebird-a-brother-s-fountain": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-23-cervantes-lotus": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/lotus-w-michael-wilbur-of-moon-hooch-mike-greenfield-late-set-friday-1-22.jpeg",
@@ -4133,11 +4098,11 @@
   },
   "2027-01-23-mission-greensky-bluegrass": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-23-ogden-skysia": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-23-otherside-rally--round-the-family--ratm-tribute----amnesiacs--radiohead-tribute-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/rally-round-the-family-rage-against-the-machine-tribute-amnesiacs-radiohead-tribute-w-apostles-of-fire-black-sabbath-1.jpeg",
@@ -4149,7 +4114,7 @@
   },
   "2027-01-24-ogden-smith---myers": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-28-otherside-shift-ft--black-wolf---oomah": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-black-wolf-oomah-w-wes-empress.jpeg",
@@ -4157,7 +4122,7 @@
   },
   "2027-01-29-bellco-cristian-castro": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-29-cervantes-paul-wall": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/06/paul-wall-w-special-guests.jpg",
@@ -4165,7 +4130,7 @@
   },
   "2027-01-29-fillmore-dark-star-orchestra": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-29-larimer-robby-east": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/robby-east-w-hayyoo-elysium.jpeg",
@@ -4173,11 +4138,11 @@
   },
   "2027-01-29-mission-sts9": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-29-ogden-jason-ross": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-29-otherside-dave-watts--annual-birthday-jam": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/dave-watts-annual-birthday-jam-ft-wattsananda-league-of-sound-disciples-w-ethno-dj-sleepy.jpeg",
@@ -4185,11 +4150,11 @@
   },
   "2027-01-30-fillmore-dark-star-orchestra": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-30-mission-sts9": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-01-30-otherside-papajay": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/papajay.jpeg",
@@ -4205,15 +4170,15 @@
   },
   "2027-02-03-ballarena-don-omar": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-03-paramount-jesse-cook": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-04-bluebird-jess-williamson": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-04-otherside-shift-ft--gunpoint": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-gunpoint-w-zondo.jpeg",
@@ -4225,7 +4190,7 @@
   },
   "2027-02-05-mission-lumasi-and-chmura": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-05-otherside-satsang": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/satsang.jpeg",
@@ -4233,11 +4198,11 @@
   },
   "2027-02-06-bluebird-aj-lee-and-blue-summit": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-06-bouldertheater-richard-thompson": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-06-cervantes-crawdad-sniper": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/08/crawdad-sniper-w-flintwick-fika-manfish-crawdad-trip-hop.jpeg",
@@ -4245,11 +4210,11 @@
   },
   "2027-02-06-mission-the-hip-abduction---johnny-cosmic": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-06-ogden-mike-love": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-06-otherside-untz-is-dead--15th-annual-bob-marley-birthday-celebration-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/untz-is-dead-ft-allen-aucoin-dylan-teifer-elie-herzog-fleeb-thomas-and-wake-up-live-a-bob-marley-tribute.jpeg",
@@ -4257,7 +4222,7 @@
   },
   "2027-02-10-paramount-daughtry": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-11-cervantes-shift-ft--atyya": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-atyya-w-furtha-radiate-love-surprise-special-guest.jpeg",
@@ -4269,7 +4234,7 @@
   },
   "2027-02-12-bouldertheater-little-stranger": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-12-cervantes-duffrey": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/duffrey-w-russ-liquid-kuhlin-dj-rewild-duffrey-opening-beats-set-friday-2-12.jpeg",
@@ -4277,27 +4242,27 @@
   },
   "2027-02-12-gothic-la-roux": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-12-mission-kream": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-12-ogden-shakedown-street": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-12-otherside-ballyhoo-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-13-bellco-la-fiera-de-ojinaga": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-13-bluebird-the-sheepdogs": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-13-cervantes-duffrey": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/duffrey-w-russ-liquid-kuhlin-dj-rewild-duffrey-opening-beats-set-friday-2-12.jpeg",
@@ -4305,7 +4270,7 @@
   },
   "2027-02-13-fillmore-stella-lefty": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-13-globehall-not-a-toy": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/not-a-toy.jpeg",
@@ -4313,15 +4278,15 @@
   },
   "2027-02-13-gothic-rare-americans": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-13-mission-sodown": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-13-ogden-cid": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-15-larimer-paris-jackson": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/paris-jackson-w-identity-crisis.jpeg",
@@ -4333,7 +4298,7 @@
   },
   "2027-02-18-bluebird-north-mississippi-allstars": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-18-cervantes-shift-ft--black-carl-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-black-carl.jpeg",
@@ -4341,15 +4306,15 @@
   },
   "2027-02-18-gothic-public-image-ltd--pil-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-18-mission-dylan-scott": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-19-bluebird-l-a-b": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-19-cervantes-squeaky-feet---dizgo": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/squeaky-feet-dizgo-w-big-shrimp.jpeg",
@@ -4357,11 +4322,11 @@
   },
   "2027-02-19-mission-interplanetary-criminal": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-20-bluebird-teenage-wrist": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-20-cervantes-high-step-society": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/06/high-step-society-w-special-guests.jpg",
@@ -4369,7 +4334,7 @@
   },
   "2027-02-20-fillmore-polyphia": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-20-globehall-baileyrp": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/baileyrp-w-ashmoor.jpeg",
@@ -4377,47 +4342,47 @@
   },
   "2027-02-20-gothic-sam-bush": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-20-mission-caspa": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-20-ogden-tophouse": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-21-boettcher-colorado-symphony--peter-and-the-wolf": {
-   "none": true,
-   "checked": "2026-11-28"
+   "img": "https://www.jambase.com/wp-content/uploads/2015/06/colorado-symphony-profile-1200x675.jpg",
+   "src": "venue"
   },
   "2027-02-21-ogden-twin-temple": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-22-bluebird-marian-hill": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-23-bluebird-asaf-avidan": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-23-bouldertheater-the-high-kings": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-24-mission-bethel-music": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-24-moesenglewood-big-d-and-the-kids-table": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-25-bluebird-1tbsp": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-25-cervantes-sam-burchfield": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/sam-burchfield.jpeg",
@@ -4429,27 +4394,27 @@
   },
   "2027-02-26-mission-the-movement---collie-buddz": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-26-ogden-sippy": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-27-bellco-los-tigres-del-norte": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-27-bluebird-eddie-9v": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-27-fillmore-grace-potter": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-27-mission-clay-street-unit---49-winchester": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-27-otherside-casey-club": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/casey-club.jpeg",
@@ -4457,11 +4422,11 @@
   },
   "2027-02-28-bouldertheater-los-lobos": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-28-mission-chelsea-cutler": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-02-28-otherside-comehelpglo": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/comehelpglo-1.jpeg",
@@ -4469,15 +4434,15 @@
   },
   "2027-03-01-bluebird-strongboi": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-02-paramount-blue--yster-cult-and-uriah-heep": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-03-fillmore-ashe": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-03-globehall-hot-freaks": {
    "img": "https://globehall.com/wp-content/uploads/2026/09/hot-freaks.jpeg",
@@ -4489,7 +4454,7 @@
   },
   "2027-03-04-paramount-flans": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-05-cervantes-oteil---friends-ft--steve-kimock--jason-crosby--lamar-williams-jr---johnny-kimock---tom-guarna": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/oteil-friends-ft-steve-kimock-jason-crosby-lamar-williams-jr-johnny-kimock-tom-guarna-friday-3-5.jpeg",
@@ -4497,7 +4462,7 @@
   },
   "2027-03-05-ogden-sylvan-esso": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-05-otherside-damn-right----ben-silver": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/damn-right-ben-silver-1.jpeg",
@@ -4505,7 +4470,7 @@
   },
   "2027-03-06-bluebird-valley": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-06-cervantes-oteil---friends-ft--steve-kimock--jason-crosby--lamar-williams-jr---johnny-kimock---tom-guarna": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/oteil-friends-ft-steve-kimock-jason-crosby-lamar-williams-jr-johnny-kimock-tom-guarna-friday-3-5.jpeg",
@@ -4513,19 +4478,19 @@
   },
   "2027-03-06-gothic-mc4d": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-06-mission-blue-october": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-06-ogden-sylvan-esso": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-09-fillmore-clutch": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-09-globehall-tommy-lefroy": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/tommy-lefroy-w-horsepower.jpeg",
@@ -4533,7 +4498,7 @@
   },
   "2027-03-09-gothic-noah-rinker": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-09-larimer-trever-m--keith---lilly-hiatt": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/lilly-hiatt-trever-m-keith.jpeg",
@@ -4541,19 +4506,19 @@
   },
   "2027-03-10-gothic-caroline-rose": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-11-bluebird-bo-staloch": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-11-paramount-julieta-venegas": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-12-bluebird-hans-williams": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-12-boettcher-colorado-symphony--beethoven-s-fifth---emperor-concerto-with-kahane---oundjian": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-11-Beethoven-5-720x400-2.jpg",
@@ -4561,7 +4526,7 @@
   },
   "2027-03-12-mission-hamdi": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-12-otherside-habitaat": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/habitaat-w-nyrus-shanila-breathwork-dj-set.jpeg",
@@ -4573,15 +4538,15 @@
   },
   "2027-03-13-gothic-rayland-baxter": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-13-mission-heyz": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-14-bluebird-vincent-lima": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-14-boettcher-colorado-symphony--beethoven-s-fifth---emperor-concerto-with-kahane---oundjian": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-11-Beethoven-5-720x400-2.jpg",
@@ -4589,23 +4554,23 @@
   },
   "2027-03-14-gothic-the-lemonheads": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-15-bluebird-danielle-ponder": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-15-gothic-death-from-above-1979": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-16-mission-the-plot-in-you": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-17-bluebird-pivot-gang": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-17-cervantes-m-a": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/mya.jpeg",
@@ -4613,7 +4578,7 @@
   },
   "2027-03-17-gothic-haken": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-19-otherside-grieves": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/grieves-w-horrorshow-the-street-sweepers.jpeg",
@@ -4621,7 +4586,7 @@
   },
   "2027-03-20-bluebird-temper-city": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-20-globehall-joe-pug": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/joe-pug.jpeg",
@@ -4629,19 +4594,19 @@
   },
   "2027-03-20-gothic-ruby-waters": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-20-ogden-grateful-shred": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-22-ballarena-staind": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-24-paramount-akira-yamaoka": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-24-redrocks-porter-robinson-b2b-ninajirachi": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/11184009/uploadedimage_6af503f131b87.jpg",
@@ -4649,7 +4614,7 @@
   },
   "2027-03-25-ballarena-hans-zimmer": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-25-cervantes-keenan-trevon": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/keenan-trevon.jpeg",
@@ -4661,7 +4626,7 @@
   },
   "2027-03-26-bouldertheater-moe-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-26-redrocks-kai-wachi": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/09101209/kai-wachi-tickets_03-26-27_18_6af10f9c350d4.png",
@@ -4669,11 +4634,11 @@
   },
   "2027-03-27-bluebird-the-last-revel": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-27-bouldertheater-moe-": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-27-cervantes-yheti-b2b-toadface": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/yheti-b2b-toadface-w-ooga-dank-frank-quartzzion-1.jpeg",
@@ -4685,11 +4650,11 @@
   },
   "2027-03-28-bouldertheater-julian-lage": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-30-ballarena-greta-van-fleet": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-30-globehall-radio-free-alice": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/radio-free-alice.jpeg",
@@ -4697,7 +4662,7 @@
   },
   "2027-03-31-ballarena-feid": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-03-31-globehall-sadurn": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/sadurn.jpeg",
@@ -4705,19 +4670,19 @@
   },
   "2027-04-01-bluebird-dan-reeder": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-04-01-otherside-almost-a-m-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/almost-a-m-w-moony.jpeg",
    "src": "venue"
   },
   "2027-04-02-boettcher-colorado-symphony-with-yumi-hwang-williams": {
-   "none": true,
-   "checked": "2026-11-28"
+   "img": "https://www.jambase.com/wp-content/uploads/2015/06/colorado-symphony-profile-1200x675.jpg",
+   "src": "venue"
   },
   "2027-04-02-ogden-saxsquatch---bridge-band": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-04-02-redrocks-nora-en-pure-presents-purified-red-rocks": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/27100619/nora-en-pure-tickets_04-02-27_18_6adf836a3ea57.jpg",
@@ -4733,7 +4698,7 @@
   },
   "2027-04-03-gothic-jersey": {
    "none": true,
-   "checked": "2026-11-28"
+   "checked": "2026-12-08"
   },
   "2027-04-03-otherside-islandman": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/islandman.jpeg",

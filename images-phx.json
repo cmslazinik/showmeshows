@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-07T10:54:15.395Z",
+ "updated": "2026-12-08T11:55:30.167Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -1146,10 +1146,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "irish christmas in america": {
-   "none": true,
-   "checked": "2026-12-06"
-  },
   "iron maiden": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2f/8a/c3/2f8ac34f-9e53-e4d3-c0be-195dee1a44ff/0881034134462.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1304,17 +1300,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/be/1d/5ebe1da7-28b2-398d-280d-211005d89037/mzaf_7167288071334600998.plus.aac.p.m4a",
     "t": "Woman To Blame"
-   }
-  },
-  "lauren alaina": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/6e/7d/46/6e7d463a-4030-aef3-abc9-93fe763aa9c0/21UMGIM52812.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/lauren-alaina/425028816",
-   "checked": "2026-11-17",
-   "last": "2026-12-07",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ac/93/dd/ac93ddcd-e212-b0a1-24bd-d770394ecbe4/mzaf_7001263480536860458.plus.aac.p.m4a",
-    "t": "All My Exes (feat. Chase Matthew)"
    }
   },
   "lazy summer": {
@@ -1966,18 +1951,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "savage master": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/9f/a8/d8/9fa8d893-a7c2-a3b5-6db9-13d43de53479/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1087959517,
-   "link": "https://music.apple.com/us/artist/savage-master/1087959517",
-   "checked": "2026-12-06",
-   "last": "2026-12-07",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d3/98/03/d3980335-319e-80e1-43a3-43a9d8394043/mzaf_2255606042031431780.plus.aac.p.m4a",
-    "t": "Hunt at Night"
-   }
-  },
   "saxsquatch": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/97/65/47976507-4d37-caee-6f79-9159a4bd995a/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2025,10 +1998,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8d/ab/de/8dabde48-0af5-49c4-8d0e-62f0c4ef6b0d/mzaf_16010644468340317406.plus.aac.p.m4a",
     "t": "SHAPESHIFTER (feat. Tia Wood)"
    }
-  },
-  "sosmula": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "soul junkies": {
    "none": true,
@@ -2354,17 +2323,6 @@
     "t": "Into Your Arms"
    }
   },
-  "the lucky devils": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/5c/74/97/5c7497db-113d-a27d-af92-efa1cf219bc8/13448.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-lucky-devils/202617433",
-   "checked": "2026-11-17",
-   "last": "2026-12-07",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview124/v4/7b/a8/72/7ba872c9-18c0-a84f-ff1e-1970ba8d89c2/mzaf_11181264741125308200.plus.aac.p.m4a",
-    "t": "I'm Goin' Home"
-   }
-  },
   "the milk carton kids": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/6e/60/dd6e60cd-282a-b2ce-b481-f97eaa04bcbe/194491216115.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2604,17 +2562,6 @@
     "t": "Metamodernity"
    }
   },
-  "varkan": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/44/2e/4c442e0f-d3df-f1c3-18c9-ddb286bd366c/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/varkan/1447299286",
-   "checked": "2026-11-17",
-   "last": "2026-12-07",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f0/79/6b/f0796b84-4963-3180-f903-3f8b2e3013bd/mzaf_1367116789392821377.plus.aac.p.m4a",
-    "t": "Filthy Human Race"
-   }
-  },
   "venna": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/ee/4b/60ee4be2-19c1-8f6d-1d4b-8e054d7221a5/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2781,30 +2728,6 @@
  },
  "shows": {
   "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-07-celebrityphx-lauren-alaina": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-07-lastexit-savage-master": {
-   "none": true,
-   "checked": "2026-12-06"
-  },
-  "2026-12-07-lastexit-varkan": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-07-mimtheater-irish-christmas-in-america": {
-   "img": "https://s.americanarenas.com/media/american-arenas.png",
-   "src": "venue"
-  },
-  "2026-12-07-rhythmroom-the-lucky-devils": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-07-valleybar-sosmula": {
    "none": true,
    "checked": "2026-12-07"
   },
