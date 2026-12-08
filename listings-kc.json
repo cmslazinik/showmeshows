@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T11:50:32Z",
+ "updated": "2026-12-08T11:48:43Z",
  "note": "Kansas City listings. Refreshed by the Kansas City scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -3821,6 +3821,19 @@
    "price": "Ticketed",
    "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
    "source": "https://songkick.com/venues/631-uptown-theater/calendar"
+  },
+  {
+   "id": "2027-02-26-tmobilecenter-phoebe-bridgers",
+   "date": "2027-02-26",
+   "time": "",
+   "artist": "Phoebe Bridgers",
+   "support": "",
+   "venue": "tmobilecenter",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1690482/phoebe-bridgers-tickets",
+   "source": "https://www.t-mobilecenter.com/events",
+   "added": "2026-12-08"
   },
   {
    "id": "2027-02-27-midwesttrust-chicken-wire-empire",
