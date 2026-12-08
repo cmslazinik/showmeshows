@@ -311,7 +311,7 @@ export async function main() {
   console.log(`Looked up ${lookups} bands, found pictures for ${found}. ${retried} will be retried next run.`);
 }
 function cityAreas(key) {
-  return { stl: ["City", "County", "St. Charles", "Metro East"], denver: ["Denver", "Boulder", "Suburbs", "Foothills"], kc: ["KCMO", "Northland", "Kansas Side", "Lawrence"], phx: ["Phoenix", "East Valley", "Scottsdale", "West Valley"], chi: ["Downtown", "North Side", "Northwest Side", "South Side", "Chicago Suburbs"] }[key] || [];
+  return { stl: ["City", "County", "St. Charles", "Metro East"], denver: ["Denver", "Boulder", "Suburbs", "Foothills"], kc: ["KCMO", "Northland", "Kansas Side", "Lawrence"], phx: ["Phoenix", "East Valley", "Scottsdale", "West Valley"], chi: ["Downtown", "North Side", "Northwest Side", "South Side", "Chicago Suburbs"], nash: ["Downtown Nashville", "Midtown", "East Nashville", "Nashville Suburbs"] }[key] || [];
 }
 function sortKeys(o) { const r = { note: o.note, updated: o.updated, artists: {}, shows: {}, generic: o.generic || [] };
   for (const k of Object.keys(o.artists).sort()) r.artists[k] = o.artists[k];

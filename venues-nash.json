@@ -1,0 +1,412 @@
+{
+  "ryman": {
+    "name": "Ryman Auditorium",
+    "addr": "116 Rep. John Lewis Way N, Nashville, TN",
+    "hood": "Downtown",
+    "area": "Downtown Nashville",
+    "type": "Theater",
+    "lat": 36.1612,
+    "lon": -86.7785,
+    "cap": 2362
+  },
+  "bridgestonearena": {
+    "name": "Bridgestone Arena",
+    "addr": "501 Broadway, Nashville, TN",
+    "hood": "Downtown",
+    "area": "Downtown Nashville",
+    "type": "Arena",
+    "lat": 36.1592,
+    "lon": -86.7785,
+    "cap": 19000
+  },
+  "nissanstadium": {
+    "name": "Nissan Stadium",
+    "addr": "1 Titans Way, Nashville, TN",
+    "hood": "East Bank",
+    "area": "Downtown Nashville",
+    "type": "Arena",
+    "lat": 36.1665,
+    "lon": -86.7713,
+    "cap": 69000
+  },
+  "ascendamph": {
+    "name": "Ascend Amphitheater",
+    "addr": "310 1st Ave S, Nashville, TN",
+    "hood": "SoBro",
+    "area": "Downtown Nashville",
+    "type": "Arena",
+    "lat": 36.159,
+    "lon": -86.7737,
+    "cap": 6800
+  },
+  "schermerhorn": {
+    "name": "Schermerhorn Symphony Center",
+    "addr": "1 Symphony Pl, Nashville, TN",
+    "hood": "SoBro",
+    "area": "Downtown Nashville",
+    "type": "Theater",
+    "lat": 36.1595,
+    "lon": -86.776,
+    "cap": 1844
+  },
+  "tpac": {
+    "name": "TPAC (Tennessee Performing Arts Center)",
+    "addr": "505 Deaderick St, Nashville, TN",
+    "hood": "Downtown",
+    "area": "Downtown Nashville",
+    "type": "Theater",
+    "lat": 36.1658,
+    "lon": -86.782,
+    "cap": 2472
+  },
+  "cmatheater": {
+    "name": "CMA Theater at the Country Music Hall of Fame",
+    "addr": "224 Rep. John Lewis Way S, Nashville, TN",
+    "hood": "SoBro",
+    "area": "Downtown Nashville",
+    "type": "Theater",
+    "lat": 36.1582,
+    "lon": -86.776,
+    "cap": 776
+  },
+  "municipalnash": {
+    "name": "Nashville Municipal Auditorium",
+    "addr": "417 4th Ave N, Nashville, TN",
+    "hood": "Downtown",
+    "area": "Downtown Nashville",
+    "type": "Arena",
+    "lat": 36.168,
+    "lon": -86.783,
+    "cap": 9600
+  },
+  "pinnaclenash": {
+    "name": "The Pinnacle",
+    "addr": "501 Broadway (Fifth + Broadway), Nashville, TN",
+    "hood": "Downtown",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.1605,
+    "lon": -86.7782,
+    "cap": 1500
+  },
+  "brooklynbowlnash": {
+    "name": "Brooklyn Bowl Nashville",
+    "addr": "925 3rd Ave N, Nashville, TN",
+    "hood": "Germantown",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.1757,
+    "lon": -86.786,
+    "cap": 1200
+  },
+  "marathonmw": {
+    "name": "Marathon Music Works",
+    "addr": "1402 Clinton St, Nashville, TN",
+    "hood": "Marathon Village",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.1695,
+    "lon": -86.8037,
+    "cap": 1800
+  },
+  "canneryhall": {
+    "name": "Cannery Hall",
+    "addr": "1 Cannery Row, Nashville, TN",
+    "hood": "The Gulch",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.1527,
+    "lon": -86.7853,
+    "cap": 1000
+  },
+  "thirdlindsley": {
+    "name": "3rd and Lindsley",
+    "addr": "818 3rd Ave S, Nashville, TN",
+    "hood": "SoBro",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.1513,
+    "lon": -86.7724,
+    "cap": 650
+  },
+  "citywinerynash": {
+    "name": "City Winery Nashville",
+    "addr": "609 Lafayette St, Nashville, TN",
+    "hood": "SoBro",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.1527,
+    "lon": -86.779,
+    "cap": 300
+  },
+  "blueroomtmr": {
+    "name": "The Blue Room at Third Man Records",
+    "addr": "623 7th Ave S, Nashville, TN",
+    "hood": "SoBro",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.153,
+    "lon": -86.78,
+    "cap": 250
+  },
+  "listeningroom": {
+    "name": "The Listening Room Cafe",
+    "addr": "618 4th Ave S, Nashville, TN",
+    "hood": "SoBro",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.153,
+    "lon": -86.774,
+    "cap": 250
+  },
+  "stationinn": {
+    "name": "The Station Inn",
+    "addr": "402 12th Ave S, Nashville, TN",
+    "hood": "The Gulch",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1517,
+    "lon": -86.7845,
+    "cap": 200
+  },
+  "rudysjazz": {
+    "name": "Rudy's Jazz Room",
+    "addr": "809 Gleaves St, Nashville, TN",
+    "hood": "The Gulch",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1508,
+    "lon": -86.7835,
+    "cap": 100
+  },
+  "robertsww": {
+    "name": "Robert's Western World",
+    "addr": "416 Broadway, Nashville, TN",
+    "hood": "Lower Broadway",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1612,
+    "lon": -86.7769,
+    "cap": 200
+  },
+  "tootsies": {
+    "name": "Tootsie's Orchid Lounge",
+    "addr": "422 Broadway, Nashville, TN",
+    "hood": "Lower Broadway",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1611,
+    "lon": -86.7772,
+    "cap": 300
+  },
+  "laylas": {
+    "name": "Layla's Honky Tonk",
+    "addr": "418 Broadway, Nashville, TN",
+    "hood": "Lower Broadway",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1612,
+    "lon": -86.777,
+    "cap": 150
+  },
+  "olered": {
+    "name": "Ole Red Nashville",
+    "addr": "300 Broadway, Nashville, TN",
+    "hood": "Lower Broadway",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1606,
+    "lon": -86.7759,
+    "cap": 1000
+  },
+  "acmefeed": {
+    "name": "Acme Feed & Seed",
+    "addr": "101 Broadway, Nashville, TN",
+    "hood": "Lower Broadway",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.162,
+    "lon": -86.7752,
+    "cap": 500
+  },
+  "wildhorse": {
+    "name": "Wildhorse Saloon",
+    "addr": "120 2nd Ave N, Nashville, TN",
+    "hood": "Downtown",
+    "area": "Downtown Nashville",
+    "type": "Club",
+    "lat": 36.1626,
+    "lon": -86.7752,
+    "cap": 2000
+  },
+  "skullsrainbow": {
+    "name": "Skull's Rainbow Room",
+    "addr": "222 Printers Alley, Nashville, TN",
+    "hood": "Printers Alley",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.164,
+    "lon": -86.779,
+    "cap": 120
+  },
+  "bourbonstblues": {
+    "name": "Bourbon Street Blues & Boogie Bar",
+    "addr": "220 Printers Alley, Nashville, TN",
+    "hood": "Printers Alley",
+    "area": "Downtown Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1641,
+    "lon": -86.779,
+    "cap": 200
+  },
+  "analognash": {
+    "name": "Analog at Hutton Hotel",
+    "addr": "1808 West End Ave, Nashville, TN",
+    "hood": "Midtown",
+    "area": "Midtown",
+    "type": "Club",
+    "lat": 36.1527,
+    "lon": -86.7975,
+    "cap": 250
+  },
+  "bluebirdcafe": {
+    "name": "The Bluebird Cafe",
+    "addr": "4104 Hillsboro Pike, Nashville, TN",
+    "hood": "Green Hills",
+    "area": "Midtown",
+    "type": "Bar/Restaurant",
+    "lat": 36.1022,
+    "lon": -86.8166,
+    "cap": 90
+  },
+  "exitin": {
+    "name": "Exit/In",
+    "addr": "2208 Elliston Pl, Nashville, TN",
+    "hood": "Elliston Place",
+    "area": "Midtown",
+    "type": "Club",
+    "lat": 36.15,
+    "lon": -86.8053,
+    "cap": 500
+  },
+  "theendnash": {
+    "name": "The End",
+    "addr": "2219 Elliston Pl, Nashville, TN",
+    "hood": "Elliston Place",
+    "area": "Midtown",
+    "type": "Club",
+    "lat": 36.1503,
+    "lon": -86.8059,
+    "cap": 150
+  },
+  "basementnash": {
+    "name": "The Basement",
+    "addr": "1604 8th Ave S, Nashville, TN",
+    "hood": "Edgehill",
+    "area": "Midtown",
+    "type": "Club",
+    "lat": 36.1388,
+    "lon": -86.7804,
+    "cap": 150
+  },
+  "springwater": {
+    "name": "Springwater Supper Club & Lounge",
+    "addr": "115 27th Ave N, Nashville, TN",
+    "hood": "Midtown",
+    "area": "Midtown",
+    "type": "Bar/Restaurant",
+    "lat": 36.153,
+    "lon": -86.813,
+    "cap": 100
+  },
+  "geodispark": {
+    "name": "GEODIS Park",
+    "addr": "501 Benton Ave, Nashville, TN",
+    "hood": "Wedgewood-Houston",
+    "area": "Midtown",
+    "type": "Arena",
+    "lat": 36.1301,
+    "lon": -86.7655,
+    "cap": 30000
+  },
+  "basementeast": {
+    "name": "The Basement East",
+    "addr": "917 Woodland St, Nashville, TN",
+    "hood": "East Nashville",
+    "area": "East Nashville",
+    "type": "Club",
+    "lat": 36.1771,
+    "lon": -86.7531,
+    "cap": 400
+  },
+  "fivespot": {
+    "name": "The 5 Spot",
+    "addr": "1006 Forrest Ave, Nashville, TN",
+    "hood": "Five Points",
+    "area": "East Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1785,
+    "lon": -86.7507,
+    "cap": 150
+  },
+  "cobranash": {
+    "name": "The Cobra",
+    "addr": "2511 Gallatin Ave, Nashville, TN",
+    "hood": "East Nashville",
+    "area": "East Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.1955,
+    "lon": -86.7405,
+    "cap": 200
+  },
+  "eastsidebowl": {
+    "name": "Eastside Bowl",
+    "addr": "1520 Gallatin Pike N, Madison, TN",
+    "hood": "Madison",
+    "area": "East Nashville",
+    "type": "Club",
+    "lat": 36.255,
+    "lon": -86.714,
+    "cap": 800
+  },
+  "deesmadison": {
+    "name": "Dee's Country Cocktail Lounge",
+    "addr": "102 E Palestine Ave, Madison, TN",
+    "hood": "Madison",
+    "area": "East Nashville",
+    "type": "Bar/Restaurant",
+    "lat": 36.2603,
+    "lon": -86.7154,
+    "cap": 100
+  },
+  "grandoleopry": {
+    "name": "Grand Ole Opry House",
+    "addr": "2804 Opryland Dr, Nashville, TN",
+    "hood": "Music Valley",
+    "area": "Nashville Suburbs",
+    "type": "Theater",
+    "lat": 36.2069,
+    "lon": -86.6922,
+    "cap": 4400
+  },
+  "firstbankamph": {
+    "name": "FirstBank Amphitheater",
+    "addr": "1575 Lewisburg Pike, Franklin, TN",
+    "hood": "Franklin",
+    "area": "Nashville Suburbs",
+    "type": "Arena",
+    "lat": 35.892,
+    "lon": -86.866,
+    "cap": 4500
+  },
+  "franklintheatre": {
+    "name": "The Franklin Theatre",
+    "addr": "419 Main St, Franklin, TN",
+    "hood": "Franklin",
+    "area": "Nashville Suburbs",
+    "type": "Theater",
+    "lat": 35.925,
+    "lon": -86.8687,
+    "cap": 300
+  }
+}

@@ -93,6 +93,24 @@
     "Tue",
     "Sat"
    ]
+  },
+  {
+   "key": "nash",
+   "name": "Nashville",
+   "guide": "updates/nash.md",
+   "listings": "listings-nash.json",
+   "venues": "venues-nash.json",
+   "timezone": "America/Chicago",
+   "schedule": "Thu/Sun",
+   "deep_day": "Sunday",
+   "commit_prefix": "Nashville listings update",
+   "task_id": "",
+   "min_shows": 30,
+   "max_age_hours": 110,
+   "run_days": [
+    "Thu",
+    "Sun"
+   ]
   }
  ]
 }

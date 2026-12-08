@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="canonical" href="https://showmeshows.net/">
-<meta name="description" content="Every live music show in St. Louis, Chicago, Denver, Kansas City and Phoenix, updated every morning. Times, ticket links, maps and venue reviews.">
+<meta name="description" content="Every live music show in St. Louis, Chicago, Nashville, Denver, Kansas City and Phoenix, updated every morning. Times, ticket links, maps and venue reviews.">
 <meta property="og:title" content="Show Me Shows: live music, every night">
-<meta property="og:description" content="Every live show in St. Louis, Chicago, Denver, Kansas City and Phoenix, with times and ticket links.">
-<title>Show Me Shows: live music tonight in St. Louis, Chicago, Denver, Kansas City &amp; Phoenix</title>
+<meta property="og:description" content="Every live show in St. Louis, Chicago, Nashville, Denver, Kansas City and Phoenix, with times and ticket links.">
+<title>Show Me Shows: live music tonight in St. Louis, Chicago, Nashville, Denver, Kansas City &amp; Phoenix</title>
 <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/special-elite-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -347,7 +347,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
       <h1 class="logo">Show Me <span>Shows</span></h1>
       <div class="mast-right">
         <div class="city-switch"><label for="city-pick">City</label>
-          <select id="city-pick"><option value="stl">St. Louis</option><option value="chi">Chicago</option><option value="denver">Denver</option><option value="kc">Kansas City</option><option value="phx">Phoenix</option></select></div>
+          <select id="city-pick"><option value="stl">St. Louis</option><option value="chi">Chicago</option><option value="nash">Nashville</option><option value="denver">Denver</option><option value="kc">Kansas City</option><option value="phx">Phoenix</option></select></div>
         <p class="tag"><strong id="today-line"><script>document.currentScript.parentNode.textContent=new Date().toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})</script></strong><span id="city-tag">Every live show in St. Louis &amp; the Metro East: clubs, bars, breweries, theaters, arenas, festivals.</span></p>
       </div>
     </div>
@@ -590,7 +590,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   </aside>
 </main>
 
-<footer><div class="wrap">Show Me Shows · <a href="/st-louis/">St. Louis, MO &amp; Metro East IL</a> · <a href="/chicago/">Chicago, IL</a> · <a href="/denver/">Denver, CO</a> · <a href="/kansas-city/">Kansas City, MO/KS</a> · <a href="/phoenix/">Phoenix, AZ</a> · Venue guides and full show lists for each city at those links. Made for people who'd rather be at a show. · Bands, venues and sponsors: <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> · <a href="#" id="admin-link">Admin sign in</a></div></footer>
+<footer><div class="wrap">Show Me Shows · <a href="/st-louis/">St. Louis, MO &amp; Metro East IL</a> · <a href="/chicago/">Chicago, IL</a> · <a href="/nashville/">Nashville, TN</a> · <a href="/denver/">Denver, CO</a> · <a href="/kansas-city/">Kansas City, MO/KS</a> · <a href="/phoenix/">Phoenix, AZ</a> · Venue guides and full show lists for each city at those links. Made for people who'd rather be at a show. · Bands, venues and sponsors: <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> · <a href="#" id="admin-link">Admin sign in</a></div></footer>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
@@ -626,7 +626,11 @@ const CITIES = {
   chi: { name:"Chicago", files:["venues-chi.json","listings-chi.json"],
     tag:"Every live show in Chicago and the suburbs: dive bars, jazz and blues clubs, theaters, arenas, festivals.",
     areas:["Downtown","North Side","Northwest Side","South Side","Chicago Suburbs"], areaLabel:{"Downtown":"Loop, River North & West Loop","Northwest Side":"Northwest Side (Wicker Park, Logan Sq)","South Side":"South Side (Pilsen & south)","Chicago Suburbs":"Suburbs (Rosemont, Evanston & more)"},
-    bounds:[[41.85,-87.72],[41.97,-87.62]], center:[41.90,-87.66], tz:"America/Chicago" }
+    bounds:[[41.85,-87.72],[41.97,-87.62]], center:[41.90,-87.66], tz:"America/Chicago" },
+  nash: { name:"Nashville", files:["venues-nash.json","listings-nash.json"],
+    tag:"Every live show in Nashville: Lower Broadway honky-tonks, listening rooms, the Ryman, clubs, arenas and the Opry.",
+    areas:["Downtown Nashville","Midtown","East Nashville","Nashville Suburbs"], areaLabel:{"Downtown Nashville":"Downtown, Broadway & the Gulch","Midtown":"Midtown, Green Hills & 8th Ave","East Nashville":"East Nashville & Madison","Nashville Suburbs":"Opryland & suburbs (Franklin)"},
+    bounds:[[36.13,-86.82],[36.19,-86.74]], center:[36.16,-86.78], tz:"America/Chicago" }
 };
 const CITY_OF_AREA = {}; for (const [k,c] of Object.entries(CITIES)) for (const a of c.areas) CITY_OF_AREA[a]=k;
 const DATA = {};
