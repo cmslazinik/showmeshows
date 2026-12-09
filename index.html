@@ -352,11 +352,15 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 /* Venue addresses */
 .addr-box{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start;margin:12px 0 6px;padding:12px 14px;border:2px solid var(--ink);background:var(--card);max-width:620px}
 .addr-ic{width:22px;height:22px;margin-top:3px;color:var(--pink)}
-.addr-text{font-style:normal;font-family:var(--font-body);font-size:19px;font-weight:600;line-height:1.35;user-select:all;-webkit-user-select:all}
+.addr-text{font-style:normal;font-family:var(--font-type);font-size:22px;letter-spacing:.2px;line-height:1.3;user-select:all;-webkit-user-select:all}
+@media (max-width:520px){.addr-text{font-size:19px}}
+.vpage-head{display:flex;gap:16px;align-items:center}
+.vbadge{width:72px;height:72px;flex:none;border:2px solid var(--ink);background:#fff;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.vbadge img{max-width:100%;max-height:100%;object-fit:contain}
 .addr-btns{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
 .addr-btns .btn.done,.copy-mini.done{background:#3BB273;border-color:#3BB273;color:#0B0B0B}
 .vaddr-line{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}
-.vaddr-t{font-size:14px;user-select:all;-webkit-user-select:all}
+.vaddr-t{font-family:var(--font-type);font-size:15px;user-select:all;-webkit-user-select:all}
 .copy-mini{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;padding:1px 6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .copy-mini:hover{background:var(--ink);color:var(--paper)}
 /* ===== Dec 2026 design upgrades ===== */
@@ -1773,7 +1777,7 @@ function renderVenuePage(){
   const v=findVenue(state.venueKey);
   if (!v){ box.append(el("p",{class:"empty",text:"We couldn't find that venue."}), el("a",{href:"#venues",text:"← All venues"})); return; }
   const ci=colorIdx(v.key), logo=venueLogo(v);
-  const badge=el("div",{class:"vbadge"+(logo?"":" c"+ci),"aria-hidden":"true"}, logo ? el("img",{src:logo,alt:""}) : initials(v.name));
+  const badge= logo ? el("div",{class:"vbadge","aria-hidden":"true"}, el("img",{src:logo,alt:"",onerror:e=>e.currentTarget.parentNode.remove()})) : null;
   const r=venueRating(v.key);
   const shows=allShows().filter(s=>s.v.key===v.key);
   box.append(
