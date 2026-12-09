@@ -478,7 +478,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
       <a href="#all" data-view="all">All Shows</a>
       <a href="#coming" data-view="coming">Coming Up</a>
       <a href="#calendar" data-view="calendar">Calendar</a>
-      <a href="#family" data-view="family">Family</a>
+      <a href="#family" data-view="family" class="hidden">Family</a>
       <a href="#map" data-view="map">Map</a>
       <a href="#venues" data-view="venues">Venues</a>
       <a href="#reviews" data-view="reviews">Reviews</a>
@@ -733,7 +733,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   <a href="#all" data-view="all">All shows</a>
   <a href="#coming" data-view="coming">Coming up</a>
   <a href="#new" data-view="new">Just announced</a>
-  <a href="#family" data-view="family">Family</a>
+  <a href="#family" data-view="family" class="hidden">Family</a>
   <a href="#venues" data-view="venues">Venues</a>
   <a href="#reviews" data-view="reviews">Reviews</a>
   <a href="#passport" data-view="passport">Passport</a>
@@ -1988,6 +1988,7 @@ function setView(v){
   if (typeof v==="string" && v.startsWith("venue-")){ state.venueKey=v.slice(6); v="venue"; }
   else if (!VIEWS.includes(v)) v="week";
   if (v==="admin" && !state.isOwner) v="week";
+  if (v==="family" && !hasFamily()) v="week";
   state.view=v;
   const tab = v==="venue" ? "venues" : v;
   document.querySelectorAll("nav.tabs a, .bnav a, .more-sheet a").forEach(a=>{ if(a.dataset.view===tab) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
@@ -2014,9 +2015,12 @@ function afterRender(v){
     if (card){ card.classList.add("flash"); setTimeout(()=>card.scrollIntoView({block:"center"}),50); } else window.scrollTo(0,0);
   } else if (v==="venue") window.scrollTo(0,0);
 }
+function hasFamily(){ const far=addDays(TODAY,FAR_DAYS); return allShows().some(s=>s.family===true && s.date<=far); }
+function updateFamilyTab(){ const on=hasFamily(); document.querySelectorAll('nav.tabs a[data-view="family"], .more-sheet a[data-view="family"]').forEach(a=>a.classList.toggle("hidden",!on)); }
 function render(){ sndStop();
   const v=state.view;
-  updateSavedCount(); ppCount();
+  updateSavedCount(); ppCount(); updateFamilyTab();
+  if (v==="family" && !hasFamily()){ location.hash="week"; return; }
   if (LIST_VIEWS.includes(v)) renderList();
   else if (v==="map") renderMap();
   else if (v==="venues") renderVenues();
