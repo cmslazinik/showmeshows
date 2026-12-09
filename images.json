@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-08T11:49:04.082Z",
+ "updated": "2026-12-09T10:35:07.449Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -90,17 +90,6 @@
     "t": "Will You Love Me When I’m Dead"
    }
   },
-  "andrew dahle": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f0/ab/9f/f0ab9f9d-893e-edea-8255-e77c4d1bcebf/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/andrew-dahle/1465014984",
-   "checked": "2026-11-17",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/0d/75/33/0d753396-ef8f-8c55-e41c-3f11f9a9db31/mzaf_6569405110169528653.plus.aac.p.m4a",
-    "t": "Fell in Love in a Dive Bar"
-   }
-  },
   "andrew mcmahon": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/da/3d/c4da3dd5-5feb-f625-31fd-9fa687ef3eb2/0.jpg/400x400bb.jpg",
    "src": "apple",
@@ -131,10 +120,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/1a/76/b61a76de-3d69-e1c2-f90c-3009cad769c3/mzaf_11317308892428436865.plus.aac.p.m4a",
     "t": "Jail Cell"
    }
-  },
-  "aurorawave": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "avi avital": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/02/c2/18/02c21872-4afc-b495-658f-63c3fe7cd223/00028947940203.rgb.jpg/400x400bb.jpg",
@@ -2171,14 +2156,6 @@
   }
  },
  "shows": {
-  "2026-12-08-bob-andrew-dahle": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-08-duck-aurorawave": {
-   "img": "https://blueberryhill.com/wp-content/uploads/2026/09/120826_AURORAWAVE_Square.jpg",
-   "src": "venue"
-  },
   "2026-12-09-bluestrawberry-gerard-erker-and-neil-salsich--from-the-mighty-pines-": {
    "none": true,
    "checked": "2026-12-07"

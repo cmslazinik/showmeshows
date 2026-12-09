@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-08T12:49:29.056Z",
+ "updated": "2026-12-09T10:35:51.426Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -17,10 +17,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/a5/a0/73a5a0d3-d7f0-c8f9-c06f-ce73e02fdcae/mzaf_9379163292005781973.plus.aac.p.m4a",
     "t": "Girl"
    }
-  },
-  "a chanticleer christmas": {
-   "none": true,
-   "checked": "2026-12-05"
   },
   "adrian sherwood": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/07/a9/bb/07a9bbe6-79d4-b05d-a723-0cd06c50b0a9/5060263720454.jpg/400x400bb.jpg",
@@ -686,18 +682,6 @@
     "t": "Hurts Like Hell"
    }
   },
-  "chicago cellar boys": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ee/b3/4d/eeb34d50-4e9f-e4f1-2cd5-fc92e93f2b8e/620953621222_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1514859801,
-   "link": "https://music.apple.com/us/artist/chicago-cellar-boys/1514859801",
-   "checked": "2026-12-04",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/e7/3a/14/e73a1421-aaf9-e6d5-0606-db56f8497bbc/mzaf_1871897396042533444.plus.aac.p.m4a",
-    "t": "Hot Lips"
-   }
-  },
   "chicago symphony orchestra brass": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/d2/5f/1a/mzi.hzbcxiot.jpg/400x400bb.jpg",
    "src": "apple",
@@ -724,10 +708,6 @@
    "pvNone": "2026-12-06"
   },
   "chris farren": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "chris simpson": {
    "none": true,
    "checked": "2026-12-05"
   },
@@ -908,18 +888,6 @@
   "daft punk night": {
    "none": true,
    "checked": "2026-12-05"
-  },
-  "daine": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/fd/21/53/fd2153d2-ecdf-0ec1-f11f-cf6c7e26c82b/5054197442360.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1512838237,
-   "link": "https://music.apple.com/us/artist/daine/1512838237",
-   "checked": "2026-12-04",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/0e/4f/cb0e4f6c-9385-fff5-0472-fcd6a98006fb/mzaf_15420028311847338167.plus.aac.p.m4a",
-    "t": "PQC"
-   }
   },
   "dan carney": {
    "none": true,
@@ -1496,18 +1464,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/87/c5/0987c576-f24c-f352-356f-fcdf0a7d26e2/mzaf_5831471360541552541.plus.aac.p.m4a",
     "t": "Is This What I’m Made Of"
-   }
-  },
-  "genre is death": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fe/c9/c0/fec9c0e1-7366-6d94-e27e-531aea9e7cd3/ticket.bddnurmx.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1738312864,
-   "link": "https://music.apple.com/us/artist/genre-is-death/1738312864",
-   "checked": "2026-12-04",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/09/14/c2/0914c27c-0a26-883a-6849-7c3df4c2f882/mzaf_12237467758374545422.plus.aac.p.m4a",
-    "t": "Attractive People"
    }
   },
   "girl ultra": {
@@ -2326,7 +2282,7 @@
    "appleId": 393068687,
    "link": "https://music.apple.com/us/artist/lord-huron/393068687",
    "checked": "2026-12-04",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/b4/f3/64b4f3e5-d4f9-ec10-e6af-b6c26bde9b47/mzaf_8621887946764980860.plus.aac.p.m4a",
     "t": "The Night We Met"
@@ -3109,18 +3065,6 @@
     "t": "No One Knows"
    }
   },
-  "rad payoff": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/ac/00/d7/ac00d78b-c80e-1d62-3b00-6b8b552cd5d2/0.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1082560880,
-   "link": "https://music.apple.com/us/artist/rad-payoff/1082560880",
-   "checked": "2026-12-04",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music49/v4/d2/72/e7/d272e7f1-3b6a-e3de-e257-cfc391b59e4c/mzaf_6069773581124332988.plus.aac.p.m4a",
-    "t": "The Skim"
-   }
-  },
   "radio free alice": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/ed/6e/07ed6e4c-5ad1-462a-7d81-5f3f72b168ea/075679560346.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3446,18 +3390,6 @@
    "none": true,
    "checked": "2026-12-05"
   },
-  "senses fail": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/48/f7/3e48f7e9-5dcb-b7ad-abb5-34b2591cd6ac/193483995694.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 15138873,
-   "link": "https://music.apple.com/us/artist/senses-fail/15138873",
-   "checked": "2026-12-04",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dc/ca/bf/dccabfbb-84e3-28cc-9ec1-57c91afe0797/mzaf_6063174356444259435.plus.aac.p.m4a",
-    "t": "Buried a Lie"
-   }
-  },
   "shadow of intent": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/00/fd/4300fdb3-9713-4ff9-74f3-01fc0f997b6b/859720290785_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3481,10 +3413,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/30/47/3f/30473ff5-f7f7-0fbc-9f57-5d55ba64e07e/mzaf_12225654296742680017.plus.aac.p.m4a",
     "t": "Ritüel"
    }
-  },
-  "sheer mag": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "shemekia copeland": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/40/0b/37/400b378d-c425-0c4c-797b-82ffcd0debf0/810020505610.png/400x400bb.jpg",
@@ -3521,10 +3449,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/2a/bc/1a/2abc1ac6-1f3d-031b-bce1-ca42faad5578/mzaf_13630856246926889619.plus.aac.p.m4a",
     "t": "Callin' To Karma"
    }
-  },
-  "slightly stoopid": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "snail mail": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/f0/b8/e3f0b8b0-88c4-58df-a148-d4714d4fe7dc/744861117957.png/400x400bb.jpg",
@@ -4408,10 +4332,6 @@
    "last": "2026-12-15",
    "pvNone": "2026-12-05"
   },
-  "wilco": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "wild horses": {
    "none": true,
    "checked": "2026-12-06"
@@ -4480,10 +4400,6 @@
     "t": "Ivy"
    }
   },
-  "xyta voidtheory make like marigold": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
   "ye dry": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ef/94/6a/ef946aea-bed9-617c-6812-3e59e05d12e6/886449785476.jpg/400x400bb.jpg",
    "src": "apple",
@@ -4538,58 +4454,6 @@
   }
  },
  "shows": {
-  "2026-12-08-aragon-slightly-stoopid": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-08-beatkitchen-chris-simpson": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-08-chicagotheatre-lord-huron": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-08-emptybottle-genre-is-death": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-08-greenmill-chicago-cellar-boys": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-08-hobchicago-senses-fail": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-08-lincolnhall-daine": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-08-2026-daine-1.png",
-   "src": "venue"
-  },
-  "2026-12-08-schubas-daine": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-08-schubas-xyta--voidtheory--make-like-marigold": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/11/12-08-2026-schubas-high-five-1.png",
-   "src": "venue"
-  },
-  "2026-12-08-sleepingvillage-rad-payoff": {
-   "img": "https://sleeping-village.com/wp-content/uploads/2023/03/SleepingVillageinAvondale.jpeg",
-   "src": "venue"
-  },
-  "2026-12-08-subterranean-sheer-mag": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-08-symphonycenter-a-chanticleer-christmas": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-08-thaliahall-wilco": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "2026-12-09-aragon-interpol": {
    "none": true,
    "checked": "2026-12-04"

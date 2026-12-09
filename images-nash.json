@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-08T18:25:37.269Z",
+ "updated": "2026-12-09T10:37:51.089Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -147,18 +147,6 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "etta britt": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/63/ad/1c/63ad1c53-7504-51c7-50f1-0e3fe3746367/888295042864.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 192769808,
-   "link": "https://music.apple.com/us/artist/etta-britt/192769808",
-   "checked": "2026-12-08",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/70/41/53/70415317-e08f-affb-2dca-a2415ab782c5/mzaf_6446325089560194667.plus.aac.p.m4a",
-    "t": "Lie No Better"
-   }
-  },
   "evan bartels": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d6/53/36/d65336d3-65ff-9975-d519-db4547179e9d/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -179,18 +167,6 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "gabby barrett": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4c/24/a3/4c24a36c-cbba-2c19-86ed-1b2df12e8730/093624893301.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 623856508,
-   "link": "https://music.apple.com/us/artist/gabby-barrett/623856508",
-   "checked": "2026-12-08",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/0a/a6/3a0aa6ef-0552-9626-f454-a024ca6cd8f2/mzaf_4764366841940978034.plus.aac.p.m4a",
-    "t": "I Hope"
-   }
-  },
   "good vibes only holiday celebration 2026": {
    "none": true,
    "checked": "2026-12-08",
@@ -203,6 +179,15 @@
   "grand ole opry": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "harlem": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3e/f3/d0/3ef3d0d2-39a7-16d6-3b61-558a9f15f6ae/0724352507054_1500x1500_300dpi.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1438579071,
+   "link": "https://music.apple.com/us/artist/harlem/1438579071",
+   "checked": "2026-12-09",
+   "last": "2026-12-23",
+   "pvNone": "2026-12-09"
   },
   "heidi burson": {
    "none": true,
@@ -223,6 +208,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/d6/31/23d63159-7329-18aa-4afe-bf43fe882ff4/mzaf_7619270412941785869.plus.aac.p.m4a",
     "t": "In Color"
    }
+  },
+  "jeff batson": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "jo dee messina": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/20/3f/62203f4a-a43c-ad5d-b83f-782f9134275b/715187879027.png/400x400bb.jpg",
@@ -252,6 +241,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "john oliver live": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
   "john r miller": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a2/19/e9/a219e9a4-6681-92cc-7124-971f0134c67d/20CRGIM25348.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -264,17 +257,9 @@
     "t": "Shenandoah Shakedown"
    }
   },
-  "joseph gallant": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/6c/41/4a/6c414ab1-e423-59aa-f5b3-5f0667546666/197368831879_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1399685198,
-   "link": "https://music.apple.com/us/artist/joseph-gallant/1399685198",
-   "checked": "2026-12-08",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/1d/a4/c1/1da4c1c1-4014-f7cf-082c-4fc6d5ed5f42/mzaf_14852813733688204553.plus.aac.p.m4a",
-    "t": "Better Buzz"
-   }
+  "joseph gallant and chad michael jervis": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "josiah and the bonnevilles": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/eb/8d/b6eb8d6b-fa33-a887-251d-dee26c37cb34/25CRGIM53100.rgb.jpg/400x400bb.jpg",
@@ -300,28 +285,16 @@
     "t": "Eighteen Wheels And A Dozen Roses"
    }
   },
-  "kingdom of giants": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/ba/c1/b5/mzi.fdonknuj.jpg/400x400bb.jpg",
+  "lady a": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8f/60/92/8f6092a6-8efb-c71b-20d1-81da6be2a716/13UABIM57670.rgb.jpg/400x400bb.jpg",
    "src": "apple",
-   "appleId": 416846306,
-   "link": "https://music.apple.com/us/artist/kingdom-of-giants/416846306",
-   "checked": "2026-12-08",
-   "last": "2026-12-08",
+   "appleId": 215542909,
+   "link": "https://music.apple.com/us/artist/lady-a/215542909",
+   "checked": "2026-12-09",
+   "last": "2026-12-21",
    "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/58/57/77585774-51aa-2916-b021-8053dc83b014/mzaf_14492188586349887814.plus.aac.p.m4a",
-    "t": "Respawn"
-   }
-  },
-  "kut klose": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/12/1b/4a/121b4a5b-b1e6-5e2f-4e22-68f8bec97f50/mzi.fhbfogwx.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 153124,
-   "link": "https://music.apple.com/us/artist/kut-klose/153124",
-   "checked": "2026-12-08",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/18/72/c0/1872c0e8-23c6-619d-0a81-28d70f94ea2f/mzaf_10301761096230848941.plus.aac.p.m4a",
-    "t": "Get Up On It"
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/bf/e6/5ebfe6d2-5cce-c801-11cf-5e885a6a2adf/mzaf_7332504426986884692.plus.aac.p.m4a",
+    "t": "Need You Now"
    }
   },
   "late night thoughts": {
@@ -346,15 +319,39 @@
    "appleId": 513770,
    "link": "https://music.apple.com/us/artist/little-big-town/513770",
    "checked": "2026-12-08",
-   "last": "2026-12-08",
+   "last": "2026-12-09",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/89/3e/17893eb6-a144-2a45-5629-57854edddb40/mzaf_16119163813405592583.plus.aac.p.m4a",
     "t": "Girl Crush"
    }
   },
+  "michael w smith": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/45/30/mzi.vacafnpf.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 824592,
+   "link": "https://music.apple.com/us/artist/michael-w-smith/824592",
+   "checked": "2026-12-09",
+   "last": "2026-12-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/54/03/d354032c-6698-0889-4f46-2d5488b2b0fe/mzaf_1792878480706338366.plus.aac.p.m4a",
+    "t": "Awesome God"
+   }
+  },
   "mike farris": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "nappy roots": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/65/89/006589bf-7cfd-defd-8357-f84113db2286/mzi.kuwiutpe.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 885525,
+   "link": "https://music.apple.com/us/artist/nappy-roots/885525",
+   "checked": "2026-12-09",
+   "last": "2026-12-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/bc/28/55bc2811-1256-d6d5-bff3-3a7d79b80672/mzaf_6591717770827410081.plus.aac.p.m4a",
+    "t": "Po' Folks (feat. Anthony Hamilton) [New Version]"
+   }
   },
   "nashville symphony": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/48/ef/dc/mzi.dxevwwpc.jpg/400x400bb.jpg",
@@ -384,6 +381,18 @@
     "t": "Silent Treatment"
    }
   },
+  "old crow medicine show": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9f/ee/13/mzi.upwwipyn.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 5253595,
+   "link": "https://music.apple.com/us/artist/old-crow-medicine-show/5253595",
+   "checked": "2026-12-09",
+   "last": "2026-12-30",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/32/03/9732034d-bc5e-b1e1-a608-5f7f607fc53d/mzaf_11009104696925653725.plus.aac.p.m4a",
+    "t": "Wagon Wheel"
+   }
+  },
   "pentatonix": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/f7/88/0f/f7880fb0-8087-de0f-c9b3-821a5d3733d7/886444686716.jpg/400x400bb.jpg",
    "src": "apple",
@@ -397,10 +406,6 @@
    }
   },
   "pure prairie league": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "ricky skaggs and kentucky thunder": {
    "none": true,
    "checked": "2026-12-08"
   },
@@ -419,6 +424,10 @@
   "samantha fish and cedric burnside": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "sarah potenza": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "sasha alex sloan": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/78/f6/5f/78f65f19-4509-8d10-657d-aad0e5038a6b/886447275481.jpg/400x400bb.jpg",
@@ -484,6 +493,62 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "steve earle": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/46/cd/cf/mzi.loasqxab.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 71239,
+   "link": "https://music.apple.com/us/artist/steve-earle/71239",
+   "checked": "2026-12-09",
+   "last": "2026-12-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/9c/7d/139c7dce-7dd1-068c-cc2c-e9f86919d4c6/mzaf_9855624097445486382.plus.aac.p.m4a",
+    "t": "Copperhead Road"
+   }
+  },
+  "steven curtis chapman": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/83/4f/b6/834fb6ec-5da4-6528-9487-20871555ca92/886444167833.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 494115,
+   "link": "https://music.apple.com/us/artist/steven-curtis-chapman/494115",
+   "checked": "2026-12-09",
+   "last": "2026-12-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/b4/f6/eab4f66c-32d9-6f2f-ce8e-915afa00ed2f/mzaf_2907082882797511281.plus.aac.p.m4a",
+    "t": "I Will Be Here"
+   }
+  },
+  "tabitha fair": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
+  "tasha layton": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/26/91/aa269155-0208-6354-4c0b-b4e3f32cc71e/810539025272.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 991916276,
+   "link": "https://music.apple.com/us/artist/tasha-layton/991916276",
+   "checked": "2026-12-09",
+   "last": "2026-12-22",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/39/21/db392140-6474-cbd5-c6f7-7be4effa1c72/mzaf_12359419658160854461.plus.aac.p.m4a",
+    "t": "Look What You've Done"
+   }
+  },
+  "the babys": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
+  "the gatlin brothers": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/35/8d/mzi.krtglxur.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 505061,
+   "link": "https://music.apple.com/us/artist/the-gatlin-brothers/505061",
+   "checked": "2026-12-09",
+   "last": "2026-12-25",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/60/0d/c3600dc4-b9fa-8bcb-4a54-c73ad6843e82/mzaf_14496938813072957411.plus.aac.p.m4a",
+    "t": "I'll Fly Away"
+   }
+  },
   "thee sinseers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/d1/43/a3d1432c-cb3a-137e-8eb7-6d1088082feb/65692.jpg/400x400bb.jpg",
    "src": "apple",
@@ -520,9 +585,17 @@
     "t": "Little Drummer Boy (What Can I Give) [Live]"
    }
   },
+  "toy factory project": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
   "turnover": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "ty herndon and payton rae": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "vincent antone": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/2b/3f/e32b3f64-2f0f-5813-e3df-6f4538438b07/artwork.jpg/400x400bb.jpg",
@@ -558,42 +631,6 @@
   }
  },
  "shows": {
-  "2026-12-08-analognash-joseph-gallant": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-08-basementnash-new-faces-night": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-08-bluebirdcafe-gabby-barrett": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-08-citywinerynash-kut-klose": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-08-exitin-kingdom-of-giants": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-08-grandoleopry-grand-ole-opry": {
-   "img": "https://www.opry.com/assets/img/GOO_Opry100_AXS_General_678x399-c290ab053c.jpg",
-   "src": "venue"
-  },
-  "2026-12-08-ryman-little-big-town": {
-   "img": "https://images.discovery-prod.axs.com/2026/07/uploadedimage_6a4e74edb492c.jpg",
-   "src": "venue"
-  },
-  "2026-12-08-schermerhorn-ricky-skaggs-and-kentucky-thunder": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-08-thirdlindsley-etta-britt": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "2026-12-09-basementeast-ben-chapman-s-peach-jam-2026": {
    "none": true,
    "checked": "2026-12-08"

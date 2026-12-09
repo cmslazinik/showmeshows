@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-08T11:55:30.167Z",
+ "updated": "2026-12-09T10:35:51.418Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -894,17 +894,6 @@
     "t": "Not My Job"
    }
   },
-  "foreign hands": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4c/1c/90/4c1c9096-d07d-8619-567d-44b220799eec/702338873973_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/foreign-hands/1151919772",
-   "checked": "2026-11-17",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/d8/95/c2/d895c2e7-7ed7-bede-06ce-afef301610f2/mzaf_8968174620493719491.plus.aac.p.m4a",
-    "t": "Chlorine Tears"
-   }
-  },
   "frank turner and the sleeping souls": {
    "none": true,
    "checked": "2026-11-18"
@@ -1498,10 +1487,6 @@
     "t": "Look into My Eyes (feat. Moglii)"
    }
   },
-  "matt hansen": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "mc4d": {
    "none": true,
    "checked": "2026-11-18"
@@ -2022,17 +2007,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "storm large": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/7b/fa/c1/7bfac1fd-d8ec-7f03-2444-36d8f8442246/mzi.vnhhieif.tif/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/storm-large/258308963",
-   "checked": "2026-11-17",
-   "last": "2026-12-08",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/79/3a/ce/793acecc-b4a5-c95b-9ae9-50bcf86a65f5/mzaf_15537298513316555545.plus.aac.p.m4a",
-    "t": "Eight Miles Wide"
-   }
-  },
   "strike": {
    "none": true,
    "checked": "2026-11-17"
@@ -2344,10 +2318,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/5e/fb/365efb06-abcb-27e9-d4db-e2ef62c6bd90/mzaf_9885174987608361508.plus.aac.p.m4a",
     "t": "No Children"
    }
-  },
-  "the olllam": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "the palms": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/75/a0/b9/75a0b93e-fc3b-a48f-5a81-538464f7d03c/881453743337_cover.jpg/400x400bb.jpg",
@@ -2731,22 +2701,6 @@
    "none": true,
    "checked": "2026-12-07"
   },
-  "2026-12-08-mimtheater-storm-large": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-08-rebellounge-foreign-hands": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-08-valleybar-the-olllam": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20131211-124736-906319.jpg",
-   "src": "venue"
-  },
-  "2026-12-08-vanburen-matt-hansen": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-09-crescentballroom-the-barflies": {
    "none": true,
    "checked": "2026-12-07"
@@ -2801,7 +2755,7 @@
   },
   "2026-12-11-crescentballroom-dirty-yachtin--scoundrels": {
    "none": true,
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   "2026-12-11-desertdiamond-ugly-sweater-holiday-party--sublime--slightly-stoopid--codefendants": {
    "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/UglySweater_DDA_1920x1080_EF66D227-C790-F9CD-900C04A44FC8A31A_ef677cd4-945d-9cff-fc7d72f58ddb68ee.jpg",
@@ -2825,7 +2779,7 @@
   },
   "2026-12-11-valleybar-earthsurfaceopen": {
    "none": true,
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   "2026-12-11-vanburen-zulan": {
    "none": true,
@@ -2845,7 +2799,7 @@
   },
   "2026-12-12-crescentballroom-jaripeo-night-presents--noche-tribalera": {
    "none": true,
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   "2026-12-12-ninthjackson-arizona-hip-hop-festival": {
    "none": true,
@@ -3061,7 +3015,7 @@
   },
   "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends": {
    "none": true,
-   "checked": "2026-11-29"
+   "checked": "2026-12-09"
   },
   "2026-12-31-rebellounge-spin-lizzy": {
    "none": true,
