@@ -42,3 +42,10 @@ Bridgestone Arena, Nissan Stadium, GEODIS Park, Ascend Amphitheater, FirstBank A
 - Classical/Orchestra: Nashville Symphony at the Schermerhorn, TPAC (Nashville Opera, ballet).
 - Hip-Hop/Rap, R&B/Soul, Electronic/DJ: Brooklyn Bowl, Marathon Music Works, Cannery Hall, The Pinnacle, Bridgestone Arena.
 - Gospel/Christian: Ryman, Bridgestone Arena, Municipal Auditorium (Nashville is a major Christian music hub; check Christian tour stops).
+
+## Family sources (kids & family shows)
+- Nashville Symphony family series and holiday family concerts (Schermerhorn)
+- Nashville Children's Theatre; TPAC family shows; Nashville Ballet Nutcracker (TPAC)
+- Grand Ole Opry and Ryman family-friendly matinees; Bridgestone Arena family tours (Disney on Ice, etc.)
+- Nashville Public Library kids' concerts and puppet shows (Wishing Chair Productions)
+- Family event calendars: Ticketmaster "Family" category for Nashville, Nashville Parent, Macaroni KID Nashville

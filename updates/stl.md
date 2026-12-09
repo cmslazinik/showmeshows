@@ -39,3 +39,10 @@ Enterprise Center, Hollywood Casino Amphitheatre, Chaifetz Arena, Family Arena, 
 - Jazz: Jazz St. Louis, BB's, Evangeline's, The Dark Room, Sheldon.
 - Americana/Folk, Singer-Songwriter: Focal Point, Off Broadway, Blue Strawberry, City Winery.
 - Electronic/DJ: Mississippi Underground, RYSE, Atomic by Jamo, Ava Garden Bar.
+
+## Family sources (kids & family shows)
+- Saint Louis Symphony Orchestra family concerts and holiday family shows (Powell Hall)
+- The Fabulous Fox family shows and touring kids' productions; Stifel Theatre family tours (Disney on Ice is at Enterprise Center)
+- Metro Theater Company (children's theater); The Muny (summer musicals, all ages)
+- St. Louis County Library and St. Louis Public Library kids' concerts; Saint Louis Zoo and Missouri Botanical Garden family concerts (seasonal)
+- Family event calendars: Ticketmaster "Family" category for St. Louis, Explore St. Louis events, Macaroni KID St. Louis

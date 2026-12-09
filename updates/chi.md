@@ -37,3 +37,10 @@ United Center, Allstate Arena, Wintrust Arena, The Salt Shed, Aragon, Riviera, C
 - Hip-Hop/Rap, R&B/Soul: House of Blues, Concord Music Hall, Thalia Hall, United Center, Salt Shed.
 - Latin: Aragon, Thalia Hall, Rosemont Theatre, Allstate Arena.
 - Gospel/Christian: United Center, Allstate Arena, Rosemont Theatre, church concert series.
+
+## Family sources (kids & family shows)
+- Chicago Symphony Orchestra "CSO for Kids" and family matinees; Chicago Philharmonic family concerts
+- Old Town School of Folk Music family concerts (Wiggleworms, Saturday family shows)
+- Chicago Children's Theatre; Lifeline Theatre KidSeries; Navy Pier Chicago Shakespeare family shows
+- Disney/movie-in-concert and touring family shows at the Chicago Theatre, Auditorium Theatre, Rosemont Theatre, Allstate Arena, United Center
+- Family event calendars: Ticketmaster "Family" category for Chicago, Chicago Parent, Macaroni KID Chicago

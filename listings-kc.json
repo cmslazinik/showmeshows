@@ -2515,7 +2515,8 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1556423/hip-hop-nutcracker-tickets",
    "source": "https://www.midlandkc.com/events",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "family": true
   },
   {
    "id": "2026-12-17-kauffman-kansas-city-symphony--christmas-festival",
@@ -2719,7 +2720,8 @@
    "price": "Ticketed",
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "family": true
   },
   {
    "id": "2026-12-24-kauffman-kansas-city-symphony--the-polar-express-in-concert",
@@ -2732,7 +2734,8 @@
    "price": "Ticketed",
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "family": true
   },
   {
    "id": "2026-12-26-blueroomkc-tetsuya-nishiyama-trio",
@@ -3208,7 +3211,8 @@
    "genre": "Classical/Orchestra",
    "price": "Ticketed",
    "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/"
+   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/",
+   "family": true
   },
   {
    "id": "2027-01-28-granadalawrence-casey-donahew",
@@ -3234,7 +3238,8 @@
    "genre": "Classical/Orchestra",
    "price": "Ticketed",
    "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/"
+   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/",
+   "family": true
   },
   {
    "id": "2027-01-29-kauffman-marty-stuart-and-his-fabulous-superlatives",
@@ -3284,7 +3289,8 @@
    "genre": "Other",
    "price": "Ticketed",
    "tickets": "https://www.jccc.edu/midwest-trust-center/events/",
-   "source": "https://www.jccc.edu/midwest-trust-center/events/"
+   "source": "https://www.jccc.edu/midwest-trust-center/events/",
+   "family": true
   },
   {
    "id": "2027-01-30-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert",
@@ -3296,7 +3302,8 @@
    "genre": "Classical/Orchestra",
    "price": "Ticketed",
    "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/"
+   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/",
+   "family": true
   },
   {
    "id": "2027-01-30-kauffman-twilight-in-concert",
@@ -3361,7 +3368,8 @@
    "genre": "Classical/Orchestra",
    "price": "Ticketed",
    "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/"
+   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/",
+   "family": true
   },
   {
    "id": "2027-01-31-midwesttrust-cantus--simple-gifts",
@@ -4887,7 +4895,8 @@
    "genre": "Other",
    "price": "Ticketed",
    "tickets": "https://www.jccc.edu/midwest-trust-center/events/",
-   "source": "https://www.jccc.edu/midwest-trust-center/events/"
+   "source": "https://www.jccc.edu/midwest-trust-center/events/",
+   "family": true
   },
   {
    "id": "2027-05-08-kauffman-kansas-city-symphony--songs-of-the-sea--britten---vaughan-williams",

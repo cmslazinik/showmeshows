@@ -64,3 +64,7 @@ Nashville (added Dec 8, 2026): `venues-nash.json`, `listings-nash.json`, guide `
 ## Instagram posts (Buffer)
 
 Videos for Instagram live in `social/` and are served at showmeshows.net/social/<name>.mp4 (hidden from Google). Claude uploads them to Buffer from that link and schedules the post on the Show Me Shows Instagram, after the owner approves the video and caption.
+
+## Family & kids
+
+Shows with `"family": true` appear on the Family tab (showmeshows.net/#family). The city updates tag shows billed for kids or families and check each city's family sources (listed in `updates/<city>.md`). Non-music family events (puppet shows, children's theater, circus, magic) are allowed only when tagged family, with genre "Kids & Family".

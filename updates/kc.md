@@ -33,3 +33,10 @@ T-Mobile Center, The Midland, Uptown, Kauffman Center / Kansas City Symphony sea
 - Hip-Hop/Rap, R&B/Soul: The Truman, Midland, T-Mobile Center, Uptown, 18th & Vine venues.
 - Latin, Reggae/Ska: Westside venues, recordBar, Riot Room.
 - Gospel/Christian: T-Mobile Center, Cable Dahmer Arena, church concert series.
+
+## Family sources (kids & family shows)
+- Kansas City Symphony family series, holiday and film-in-concert (Kauffman Center); Kansas City Ballet Nutcracker
+- The Coterie Theatre (children's theater at Crown Center); Kauffman Center family shows; Midwest Trust Center Kids Jam (Overland Park)
+- Disney/movie-in-concert and family tours at T-Mobile Center, Starlight Theatre (summer), the Midland
+- Kansas City Public Library and Johnson County Library kids' concerts
+- Family event calendars: Ticketmaster "Family" category for Kansas City, KC Parent, Macaroni KID Kansas City
