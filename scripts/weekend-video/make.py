@@ -46,6 +46,15 @@ def weekend(today):
     sun = fri + dt.timedelta(days=2)
     return fri, start, sun
 
+def handles():
+    """Instagram handles for artists, kept in social/handles.json as {"artists": {"<lowercase name>": "handle"}}."""
+    h = load(os.path.join("social", "handles.json"), {"artists": {}})
+    return {k.lower(): v.lstrip("@") for k, v in (h.get("artists") or {}).items() if v}
+
+def ig(h):
+    h = (h or "").strip().lstrip("@")
+    return f" (@{h})" if re.fullmatch(r"[A-Za-z0-9._]{1,30}", h) else ""
+
 def pick_shows(key, today):
     c = CITIES[key]; lf, vf, imf = c["files"]
     shows = load(lf, {"shows": []})["shows"]; venues = load(vf, {}); imgs = load(imf, {"shows": {}, "artists": {}})
@@ -80,6 +89,7 @@ def pick_shows(key, today):
 def build(key, today):
     c = CITIES[key]
     fri, start, sun, wk, picks, free, cheap, nven, venues = pick_shows(key, today)
+    H = handles()
     if len(wk) < 3 or len(picks) < 3:
         return None
     mon = lambda d: d.strftime("%b")
@@ -92,12 +102,14 @@ def build(key, today):
         "city": c["name"], "range": rng, "stamp": rng.upper(),
         "picks": [{"day": dt.date.fromisoformat(s["date"]).strftime("%a, %b ") + str(int(s["date"][8:])),
                    "time": fmt_time(s.get("time")), "artist": s["artist"],
-                   "venue": venues.get(s.get("venue"), {}).get("name", s.get("venue", ""))} for s in picks],
+                   "venue": venues.get(s.get("venue"), {}).get("name", s.get("venue", "")),
+                   "venue_key": s.get("venue"), "venue_ig": venues.get(s.get("venue"), {}).get("ig", ""),
+                   "artist_ig": H.get(s["artist"].lower(), "")} for s in picks],
         "total": len(wk), "extra": " · ".join(extra_bits) + ". Every genre.",
         "tagline": f"Every live show in {c['name']}, with times and tickets. Free, updated all week.",
         "url": f"SHOWMESHOWS.NET/{c['slug'].upper()}",
     }
-    lines = "\n".join(f"• {p['day']}: {p['artist']} at {p['venue']}" for p in data["picks"])
+    lines = "\n".join(f"• {p['day']}: {p['artist']}{ig(p['artist_ig'])} at {p['venue']}{ig(p['venue_ig'])}" for p in data["picks"])
     caption = (f"This weekend in {c['name']} 🎸 {len(wk)} live shows {rng}. A few we'd go to:\n\n{lines}\n\n"
                f"Every show, with times and tickets: link in bio → showmeshows.net/{c['slug']}\n\n"
                f"#livemusic #concerts #showmeshows {c['tags']}")

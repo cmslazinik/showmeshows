@@ -19,7 +19,8 @@
     "lat": 38.6268,
     "lon": -90.2026,
     "lab": "s",
-    "transit": "Civic Center MetroLink (across the street)"
+    "transit": "Civic Center MetroLink (across the street)",
+    "ig": "enterprise_cntr"
   },
   "orh": {
     "name": "Old Rock House",
@@ -49,7 +50,8 @@
     "type": "Theater",
     "lat": 38.6391,
     "lon": -90.2331,
-    "transit": "Grand MetroLink (about 10–15 min walk)"
+    "transit": "Grand MetroLink (about 10–15 min walk)",
+    "ig": "sheldonstl"
   },
   "pageant": {
     "name": "The Pageant",
