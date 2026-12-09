@@ -1,0 +1,82 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Anton;src:url(../../fonts/anton-400.woff2)}
+@font-face{font-family:SE;src:url(../../fonts/special-elite-400.woff2)}
+@font-face{font-family:Arch;src:url(../../fonts/archivo-700.woff2);font-weight:700}
+html,body{margin:0;background:#0B0B0B}
+#st{position:relative;width:1080px;height:1350px;overflow:hidden;background:#0B0B0B;color:#F2EFE6}
+.a{position:absolute;will-change:transform,opacity}
+.big{font-family:Anton;line-height:.92;letter-spacing:1px;text-transform:uppercase}
+.type{font-family:SE}
+.tape{position:absolute;width:150px;height:38px;background:#D9D2B6;opacity:.9}
+.stamp{font-family:Anton;background:#FF3D8B;color:#0B0B0B;padding:18px 36px;letter-spacing:1px;white-space:nowrap}
+.row{position:absolute;left:80px;width:920px;border:5px solid #F2EFE6;background:#121211;box-sizing:border-box;padding:26px 30px 24px}
+.row .d{font-family:SE;font-size:34px;color:#A9A497}
+.row .d b{background:#F2EFE6;color:#0B0B0B;font-weight:normal;padding:0 10px;margin-left:10px}
+.row .n{font-family:Anton;text-transform:uppercase;font-size:76px;line-height:.98;margin:10px 0 8px;overflow-wrap:anywhere}
+.row .v{font-family:SE;font-size:32px;text-decoration:underline}
+#grain{position:absolute;inset:-40px;pointer-events:none;opacity:.16;mix-blend-mode:screen}
+</style></head><body><div id="st">
+<svg id="grain" width="1160" height="1430"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -.55"/></filter><rect width="100%" height="100%" filter="url(#n)"/></svg>
+<div id="A" class="a" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="type a" id="a0" style="left:90px;top:230px;font-size:42px;color:#A9A497"></div>
+  <div class="big a" id="a1" style="left:70px;top:310px;font-size:170px">This weekend</div>
+  <div class="big a" id="a2" style="left:70px;top:480px;font-size:110px">in</div>
+  <div class="big a" id="a3" style="left:62px;top:590px;color:#FF3D8B"></div>
+  <div class="stamp a" id="a4" style="left:560px;top:1010px;font-size:70px"></div>
+  <div class="tape a" id="at" style="left:820px;top:990px;transform:rotate(10deg)"></div>
+</div>
+<div id="B" class="a" style="left:0;top:0;width:1080px;height:1350px"><div class="big a" id="bh" style="left:80px;top:120px;font-size:96px">Don't <span style="color:#FF3D8B">miss</span></div></div>
+<div id="C" class="a" style="left:0;top:0;width:1080px;height:1350px"><div class="big a" id="ch" style="left:80px;top:120px;font-size:96px">Also <span style="color:#FF3D8B">worth it</span></div></div>
+<div id="D" class="a" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="type a" id="d0" style="left:90px;top:300px;font-size:42px;color:#A9A497">// and that's not all</div>
+  <div class="big a" id="dnum" style="left:76px;top:370px;font-size:330px;color:#FF3D8B">0</div>
+  <div class="big a" id="d1" style="left:80px;top:700px;font-size:120px">shows this weekend</div>
+  <div class="type a" id="d2" style="left:84px;top:900px;font-size:46px;width:920px;line-height:1.45"></div>
+</div>
+<div id="E" class="a" style="left:0;top:0;width:1080px;height:1350px">
+  <div class="big a" id="e1" style="left:80px;top:230px;font-size:230px">Show me</div>
+  <div class="big a" id="e2" style="left:80px;top:440px;font-size:230px;color:#FF3D8B">shows</div>
+  <div class="type a" id="e3" style="left:86px;top:700px;font-size:44px;width:920px;line-height:1.45"></div>
+  <div class="stamp a" id="e4" style="left:60px;top:1010px;font-size:66px;padding:16px 30px"></div>
+</div>
+</div>
+<script>
+const D=window.DATA;
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), p=(t,s,d)=>cl((t-s)/d), out=x=>1-Math.pow(1-x,3);
+function slam(e,t,s,rot=0,from=1.6){const k=p(t,s,.22);e.style.opacity=k>0?1:0;e.style.transform=`scale(${from+(1-from)*out(k)}) rotate(${rot}deg)`;e.style.transformOrigin="left center";}
+function typeOn(e,txt,t,s,cps=34){const n=Math.floor(cl((t-s)*cps,0,txt.length));e.textContent=txt.slice(0,n)+(t>s&&n<txt.length?"▌":"");}
+function scene(id,a,b,t){const e=$(id),on=t>=a&&t<b+.05;e.style.opacity=on?1:0;if(!on)return false;const ki=p(t,a,.3),ko=p(t,b-.35,.35);e.style.transform=`translateY(${(1-out(ki))*1350-out(ko)*1350}px)`;return true;}
+// fill
+$("a0").textContent="// "+D.range.toLowerCase();
+$("a3").textContent=D.city; $("a3").style.fontSize=Math.min(300, Math.floor(940/(D.city.length*0.47)))+"px";
+$("a4").textContent=D.stamp;
+$("e3").textContent=D.tagline;
+$("e4").textContent=D.url;
+const rows=[];
+D.picks.forEach((s,i)=>{
+  const r=document.createElement("div"); r.className="row a";
+  const slot=i%3; r.style.top=(300+slot*320)+"px"; r.style.transform="rotate("+[-1.2,0.9,-0.6][slot]+"deg)";
+  r.innerHTML=`<div class="d">${s.day}${s.time?`<b>${s.time}</b>`:""}</div><div class="n"></div><div class="v"></div>`;
+  r.querySelector(".n").textContent=s.artist; r.querySelector(".v").textContent=s.venue;
+  if (s.artist.length>26) r.querySelector(".n").style.fontSize="58px";
+  (i<3?$("B"):$("C")).appendChild(r); rows.push(r);
+});
+const hasC=D.picks.length>3;
+const T=hasC?{B:[3.2,7.6],C:[7.6,12.0],D:[12.0,15.0],E:15.0,END:18.5}:{B:[3.2,7.6],C:[99,99],D:[7.6,10.6],E:10.6,END:14.1};
+window.DUR=T.END;
+window.setT=function(t,frame){
+  $("grain").style.transform=`translate(${(frame*37%40)-20}px,${(frame*53%40)-20}px)`;
+  const A=$("A"), ax=p(t,2.85,.35); A.style.opacity=t<3.2?1:0; A.style.transform=`translateY(${-out(ax)*1350}px)`;
+  $("a0").style.opacity=p(t,.05,.2); slam($("a1"),t,.3,-1,1.5); slam($("a2"),t,.65,0,1.5); slam($("a3"),t,.9,-2,2.0);
+  const sk=p(t,1.7,.2); $("a4").style.opacity=sk>0?1:0; $("a4").style.transform=`scale(${2.2-1.2*out(sk)}) rotate(-5deg)`; $("at").style.opacity=p(t,1.95,.05);
+  if (scene("B",T.B[0],T.B[1],t)){ slam($("bh"),t,T.B[0]+.25,-1,1.5); rows.slice(0,3).forEach((r,i)=>{const k=p(t,T.B[0]+.6+i*.45,.25); r.style.opacity=k; r.style.marginLeft=((1-out(k))*140)+"px";}); }
+  if (hasC && scene("C",T.C[0],T.C[1],t)){ slam($("ch"),t,T.C[0]+.25,-1,1.5); rows.slice(3).forEach((r,i)=>{const k=p(t,T.C[0]+.6+i*.45,.25); r.style.opacity=k; r.style.marginLeft=((1-out(k))*140)+"px";}); }
+  if (scene("D",T.D[0],T.D[1],t)){ $("d0").style.opacity=p(t,T.D[0]+.2,.2); const nk=out(p(t,T.D[0]+.3,1.2)); $("dnum").textContent=Math.round(nk*D.total);
+    slam($("d1"),t,T.D[0]+.6,-1,1.5); typeOn($("d2"),D.extra,t,T.D[0]+1.3); }
+  const E=$("E"); const eOn=t>=T.E; E.style.opacity=eOn?1:0;
+  if (eOn){ const ek=p(t,T.E,.3); E.style.transform=`translateY(${(1-out(ek))*1350}px)`; slam($("e1"),t,T.E+.25,-2,1.5); slam($("e2"),t,T.E+.55,1,1.5);
+    typeOn($("e3"),D.tagline,t,T.E+.9,48); const s2=p(t,T.E+2.3,.2); $("e4").style.opacity=s2>0?1:0; $("e4").style.transform=`scale(${2.2-1.2*out(s2)}) rotate(-3deg)`; }
+};
+window.setT(0,0);
+</script></body></html>

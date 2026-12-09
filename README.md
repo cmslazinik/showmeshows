@@ -64,3 +64,7 @@ Nashville (added Dec 8, 2026): `venues-nash.json`, `listings-nash.json`, guide `
 ## Instagram posts (Buffer)
 
 Videos for Instagram live in `social/` and are served at showmeshows.net/social/<name>.mp4 (hidden from Google). Claude uploads them to Buffer from that link and schedules the post on the Show Me Shows Instagram, after the owner approves the video and caption.
+
+## Weekly "This weekend" Instagram drafts
+
+`python3 scripts/weekend-video/make.py <city>` picks six shows for the coming weekend (spread over Fri–Sun, one per venue, bigger rooms and shows with photos first) and renders `social/weekend-<city>-<friday>.mp4` plus a `.json` with the caption. The video is text and design only: no photos. A weekly scheduled task runs it, uploads the video to Buffer as a draft, and sends it to the owner to approve before anything is scheduled.
