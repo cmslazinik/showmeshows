@@ -54,7 +54,13 @@ const DOW = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "
 const MON = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 function longDate(iso) { const d = new Date(iso + "T12:00:00Z"); return `${DOW[d.getUTCDay()]}, ${MON[d.getUTCMonth()]} ${d.getUTCDate()}`; }
 function fmtTime(t) { if (!t) return ""; let [h, m] = t.split(":").map(Number); const ap = h >= 12 ? "PM" : "AM"; h = h % 12 || 12; return m ? `${h}:${String(m).padStart(2, "0")} ${ap}` : `${h} ${ap}`; }
-function splitAddr(addr, fallbackCity) { const parts = String(addr || "").split(",").map(s => s.trim()).filter(Boolean); return parts.length >= 2 ? { street: parts.slice(0, -1).join(", "), locality: parts[parts.length - 1] } : { street: parts[0] || "", locality: fallbackCity }; }
+function splitAddr(addr, fallbackCity) {
+  const parts = String(addr || "").split(",").map(s => s.trim()).filter(Boolean);
+  let region = "", postal = "";
+  const m = parts.length ? parts[parts.length - 1].match(/^([A-Z]{2})(?:\s+(\d{5}))?$/) : null;
+  if (m && parts.length >= 3) { region = m[1]; postal = m[2] || ""; parts.pop(); }
+  return parts.length >= 2 ? { street: parts.slice(0, -1).join(", "), locality: parts[parts.length - 1], region, postal } : { street: parts[0] || "", locality: fallbackCity, region, postal };
+}
 
 /* ---------- 1) copy the app ---------- */
 fs.rmSync(OUT, { recursive: true, force: true });
@@ -104,7 +110,7 @@ footer{margin-top:40px;border-top:2px dashed var(--line);padding-top:14px;font-f
 @media (max-width:560px){.vlist{columns:1}ul.shows li{grid-template-columns:1fr}.t{grid-row:auto;justify-self:start}}
 `;
 
-function page({ title, desc, canonical, body, jsonld = [] }) {
+function page({ title, desc, canonical, body, jsonld = [], ogImage = "" }) {
   return `<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -113,7 +119,7 @@ function page({ title, desc, canonical, body, jsonld = [] }) {
 <link rel="canonical" href="${canonical}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Show Me Shows">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}">
-<meta name="theme-color" content="#0B0B0B">
+${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ""}<meta name="theme-color" content="#0B0B0B">
 <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
@@ -137,14 +143,15 @@ function eventLd(s, v, c, img) {
     startDate: start,
     eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     eventStatus: s.status === "cancelled" ? "https://schema.org/EventCancelled" : s.status === "postponed" ? "https://schema.org/EventPostponed" : "https://schema.org/EventScheduled",
-    location: { "@type": "MusicVenue", name: v.name, address: { "@type": "PostalAddress", streetAddress: loc.street, addressLocality: loc.locality, addressRegion: c.region[v.area] || c.defRegion, addressCountry: "US" } },
+    location: { "@type": "MusicVenue", name: v.name, address: { "@type": "PostalAddress", streetAddress: loc.street, addressLocality: loc.locality, addressRegion: loc.region || c.region[v.area] || c.defRegion, ...(loc.postal ? { postalCode: loc.postal } : {}), addressCountry: "US" } },
     performer: [{ "@type": "MusicGroup", name: s.artist }].concat(s.support ? String(s.support).split(/\s*(?:,|&|\band\b)\s*/).filter(x => x && x.length < 60).slice(0, 3).map(n => ({ "@type": "MusicGroup", name: n })) : []),
-    url: `${SITE}/${c.slug}/${v.slug}/`,
+    url: s._url ? SITE + s._url : `${SITE}/${c.slug}/${v.slug}/`,
   };
   if (typeof v.lat === "number") ev.location.geo = { "@type": "GeoCoordinates", latitude: v.lat, longitude: v.lon };
   if (img) ev.image = [img];
   const tix = safeUrl(s.tickets);
-  if (tix || s.price === "Free") ev.offers = { "@type": "Offer", url: tix || `${SITE}/${c.slug}/${v.slug}/`, availability: s.status === "soldout" ? "https://schema.org/SoldOut" : "https://schema.org/InStock", ...(s.price === "Free" ? { price: "0", priceCurrency: "USD" } : {}) };
+  const pm = String(s.priceRange || "").match(/\$\s?(\d+(?:\.\d+)?)/);
+  if (tix || s.price === "Free") ev.offers = { "@type": "Offer", url: tix || `${SITE}/${c.slug}/${v.slug}/`, ...(pm && s.price !== "Free" ? { price: pm[1], priceCurrency: "USD" } : {}), availability: s.status === "soldout" ? "https://schema.org/SoldOut" : "https://schema.org/InStock", ...(s.price === "Free" ? { price: "0", priceCurrency: "USD" } : {}) };
   return ev;
 }
 
@@ -152,7 +159,7 @@ function showLi(s, v, c, withVenue) {
   const tix = safeUrl(s.tickets) || safeUrl(s.source);
   const st = s.status === "soldout" ? "Sold out" : s.status === "cancelled" ? "Cancelled" : s.status === "postponed" ? "Postponed" : "";
   const meta = [withVenue ? `<a href="/${c.slug}/${v.slug}/">${esc(v.name)}</a>` : "", esc(fmtTime(s.time)), withVenue ? esc(v.hood || "") : ""].filter(Boolean).join(" · ");
-  return `<li><div class="a">${esc(s.artist)}${s.support ? ` <span class="m">with ${esc(s.support)}</span>` : ""}${st ? ` <span class="st">${st}</span>` : ""}</div>${tix ? `<a class="t" href="${esc(tix)}" rel="noopener nofollow" target="_blank">${s.price === "Free" ? "Free · info" : "Tickets"}</a>` : ""}<div class="m">${meta}${s.genre && s.genre !== "Other" ? `<span class="tag">${esc(s.genre)}</span>` : ""}</div></li>`;
+  return `<li><div class="a">${s._url ? `<a href="${s._url}">${esc(s.artist)}</a>` : esc(s.artist)}${s.support ? ` <span class="m">with ${esc(s.support)}</span>` : ""}${st ? ` <span class="st">${st}</span>` : ""}</div>${tix ? `<a class="t" href="${esc(tix)}" rel="noopener nofollow" target="_blank">${s.price === "Free" ? "Free · info" : "Tickets"}</a>` : ""}<div class="m">${meta}${s.genre && s.genre !== "Other" ? `<span class="tag">${esc(s.genre)}</span>` : ""}</div></li>`;
 }
 
 const urls = [{ loc: SITE + "/", pri: "1.0" }];
@@ -166,6 +173,8 @@ for (const c of CITIES) {
   const shows = (L.shows || []).filter(s => s && s.date >= today && V[s.venue] && s.status !== "cancelled")
     .sort((a, b) => (a.date + (a.time || "99")).localeCompare(b.date + (b.time || "99")));
   const imgOf = s => { const a = IM.artists?.[artistKey(s.artist)], sh = IM.shows?.[s.id]; return (sh && sh.img) || (a && a.img) || ""; };
+  const usedShow = new Set();
+  for (const s of shows) { const v = V[s.venue]; let sl = (slugify(s.artist).slice(0, 70).replace(/-$/, "") || "show") + "-" + s.date; while (usedShow.has(v.slug + "/" + sl)) sl += "-" + (s.time || "x").replace(":", ""); usedShow.add(v.slug + "/" + sl); s._url = `/${c.slug}/${v.slug}/${sl}/`; }
 
   // ---- city page ----
   const soon = shows.filter(s => s.date <= horizon);
@@ -198,7 +207,7 @@ ${[...byDate].map(([d, list]) => `<h2>${esc(longDate(d))}</h2><ul class="shows">
 ${vs.length ? `<ul class="shows">${vs.map(s => showLi({ ...s, artist: s.artist }, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(s.date))} · `)).join("")}</ul>` : `<p class="lede">No shows listed right now. Check back soon, or <a href="/${c.hash}">see everything on in ${esc(c.name)}</a>.</p>`}
 <p style="margin-top:22px"><a class="cta" href="/${c.hash}">More ${esc(c.name)} shows →</a></p>`;
     const ld = [{ "@context": "https://schema.org", "@type": "MusicVenue", name: v.name, url: `${SITE}/${c.slug}/${v.slug}/`,
-      address: { "@type": "PostalAddress", ...(() => { const a = splitAddr(v.addr, c.name); return { streetAddress: a.street, addressLocality: a.locality }; })(), addressRegion: c.region[v.area] || c.defRegion, addressCountry: "US" },
+      address: { "@type": "PostalAddress", ...(() => { const a = splitAddr(v.addr, c.name); return { streetAddress: a.street, addressLocality: a.locality, addressRegion: a.region || c.region[v.area] || c.defRegion, ...(a.postal ? { postalCode: a.postal } : {}) }; })(), addressCountry: "US" },
       ...(typeof v.lat === "number" ? { geo: { "@type": "GeoCoordinates", latitude: v.lat, longitude: v.lon } } : {}) }]
       .concat(vs.slice(0, 60).map(s => eventLd(s, v, c, imgOf(s))));
     write(`${c.slug}/${v.slug}/index.html`, page({
@@ -208,6 +217,51 @@ ${vs.length ? `<ul class="shows">${vs.map(s => showLi({ ...s, artist: s.artist }
     urls.push({ loc: `${SITE}/${c.slug}/${v.slug}/`, pri: vs.length ? "0.7" : "0.4" }); pages++;
   }
 }
+
+/* ---------- show pages (one per upcoming show) ---------- */
+let showPages = 0;
+for (const c of CITIES) {
+  const V = read(c.venues) || {}, L = read(c.listings) || { shows: [] }, IM = read(c.images) || { artists: {}, shows: {} };
+  const today = todayIn(c.tz);
+  const used = new Set();
+  for (const [k, v] of Object.entries(V)) { let sl = slugify(v.name); while (used.has(sl)) sl += "-" + slugify(k).slice(0, 8); used.add(sl); v.slug = sl; v.key = k; }
+  const shows = (L.shows || []).filter(s => s && s.date >= today && V[s.venue] && s.status !== "cancelled")
+    .sort((a, b) => (a.date + (a.time || "99")).localeCompare(b.date + (b.time || "99")));
+  const usedShow = new Set();
+  for (const s of shows) { const v = V[s.venue]; let sl = (slugify(s.artist).slice(0, 70).replace(/-$/, "") || "show") + "-" + s.date; while (usedShow.has(v.slug + "/" + sl)) sl += "-" + (s.time || "x").replace(":", ""); usedShow.add(v.slug + "/" + sl); s._url = `/${c.slug}/${v.slug}/${sl}/`; }
+  const imgOf = s => { const a = IM.artists?.[artistKey(s.artist)], sh = IM.shows?.[s.id]; return (sh && sh.img) || (a && a.img) || ""; };
+  for (const s of shows) {
+    const v = V[s.venue], img = imgOf(s), tix = safeUrl(s.tickets) || safeUrl(s.source);
+    const when = longDate(s.date) + (s.time ? ` at ${fmtTime(s.time)}` : "");
+    const yr = s.date.slice(0, 4);
+    const st = s.status === "soldout" ? "Sold out" : s.status === "postponed" ? "Postponed" : "";
+    const more = shows.filter(x => x.venue === s.venue && x.id !== s.id).slice(0, 6);
+    const sameDay = shows.filter(x => x.date === s.date && x.venue !== s.venue).slice(0, 6);
+    const facts = [
+      ["When", esc(when) + (s.time ? "" : " (time not announced yet)")],
+      ["Where", `<a href="/${c.slug}/${v.slug}/">${esc(v.name)}</a>${v.addr ? `<br>${esc(v.addr)}` : ""}`],
+      s.support ? ["With", esc(s.support)] : null,
+      s.priceRange || s.price === "Free" ? ["Price", s.price === "Free" ? "Free" : esc(s.priceRange)] : null,
+      s.ages ? ["Ages", esc(s.ages)] : null,
+      s.genre && s.genre !== "Other" ? ["Genre", esc(s.genre)] : null,
+      st ? ["Status", st] : null,
+    ].filter(Boolean);
+    const body = `<p class="crumbs"><a href="/">Show Me Shows</a> › <a href="/${c.slug}/">${esc(c.name)}</a> › <a href="/${c.slug}/${v.slug}/">${esc(v.name)}</a></p>
+<h1>${esc(s.artist)}</h1>
+<p class="lede">${esc(s.artist)} live at ${esc(v.name)}${v.hood ? ` (${esc(v.hood)})` : ""} in ${esc(c.name)} on ${esc(when)}.</p>
+<div class="vinfo">${facts.map(([k, val]) => `<b>${k}:</b> ${val}`).join("<br>")}</div>
+<p>${tix ? `<a class="cta" href="${esc(tix)}" rel="noopener nofollow" target="_blank">${s.price === "Free" ? "Event info ↗" : "Tickets ↗"}</a> ` : ""}<a class="cta" href="/#show-${encodeURIComponent(s.id)}">Open in the calendar →</a></p>
+${typeof v.lat === "number" || v.addr ? `<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank">Directions to ${esc(v.name)} ↗</a></p>` : ""}
+${more.length ? `<h2>More at ${esc(v.name)}</h2><ul class="shows">${more.map(x => showLi(x, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(x.date))} · `)).join("")}</ul>` : ""}
+${sameDay.length ? `<h2>Also on ${esc(longDate(s.date))} in ${esc(c.name)}</h2><ul class="shows">${sameDay.map(x => showLi(x, V[x.venue], c, true)).join("")}</ul>` : ""}`;
+    write(s._url.slice(1) + "index.html", page({
+      title: `${s.artist} at ${v.name}, ${c.name}: ${longDate(s.date)}, ${yr} | Show Me Shows`,
+      desc: `${s.artist} live at ${v.name} in ${c.name} on ${when}${s.support ? `, with ${s.support}` : ""}. Times, ${s.price === "Free" ? "free entry" : "tickets"}, address and directions.`,
+      canonical: SITE + s._url, body, jsonld: [eventLd(s, v, c, img)], ogImage: img }));
+    urls.push({ loc: SITE + s._url, pri: "0.6" }); showPages++;
+  }
+}
+console.log(`show pages: ${showPages}`);
 
 /* build stamp for the admin status panel */
 fs.mkdirSync(path.join(OUT, "updates"), { recursive: true });
@@ -222,4 +276,4 @@ ${urls.map(u => `  <url><loc>${u.loc}</loc><lastmod>${now}</lastmod><changefreq>
 </urlset>
 `);
 write("robots.txt", `User-agent: *\nAllow: /\nDisallow: /social/\n\nSitemap: ${SITE}/sitemap.xml\n`);
-console.log(`Built ${pages} pages and a sitemap with ${urls.length} URLs.`);
+console.log(`Built ${pages} city/venue pages, ${showPages} show pages and a sitemap with ${urls.length} URLs.`);
