@@ -34,13 +34,14 @@ Do the whole pass you picked. Don't cut it short to save time; the search budget
 2. **Every-run venues** listed in the city file (if any): check each one.
 3. **Rotation:** check 1–2 venues from the city's checklist, choosing those with the fewest upcoming shows first.
 4. **Show times:** open the event page for up to 5 upcoming shows with an empty time, soonest first, and fill in time, ages, price, status and genre where the page states them.
+5. **Prices:** for up to 8 shows in the next 14 days with no `priceRange` (smaller rooms first), fill `priceRange` from the venue's or official ticket seller's event page. Free shows get `price: "Free"` instead.
 
 ### Deep sweep (about 35–50 searches/fetches total)
 Everything in the light pass, plus:
 1. **Checklist:** check every venue in the city's checklist (skip seasonal venues out of season, and any that look closed).
 2. **Long-range:** shows 46 days to 6 months out at the arenas, amphitheaters, theaters, concert halls, mid-size clubs and festivals in the city file. Record `onSale` when a page states a future public on-sale date. First-sweep case: if the file had no shows more than 45 days out before this run, do NOT set `added` on the far-out shows you add this run.
 3. **Genre coverage:** count upcoming shows per genre and spend 4–6 searches on the 2–3 thinnest genres, using the city file's genre sources.
-4. **Upkeep:** fill times for up to 20 shows (instead of 10), re-check up to 10 shows whose genre is `Other`, and add `parking`/`transit` for a few venues that lack them.
+4. **Upkeep:** fill `priceRange` for up to 25 shows in the next 30 days that lack it, fill times for up to 20 shows (instead of 10), re-check up to 10 shows whose genre is `Other`, and add `parking`/`transit` for a few venues that lack them.
 
 ## Step 4 — Data format
 
@@ -56,7 +57,7 @@ Each show, keys in this order:
 - `price`: "Ticketed" or "Free".
 - `tickets`: official ticket link (venue site, Ticketmaster, AXS, Etix, Eventbrite, See Tickets, DICE, MetroTix). Resale only if nothing official exists. Free shows or not yet on sale: the official event page.
 - `source`: the URL where you confirmed the show.
-- Optional: `added` (YYYY-MM-DD, local date you first added the show; set on every new show except the first-sweep case; never change an existing one), `onSale` ("YYYY-MM-DD" or "YYYY-MM-DDTHH:MM", public on-sale only, future only, never guessed), `ages` ("All ages", "16+", "18+", "21+"), `priceRange` (as stated, e.g. "$25" or "$25–$45"), `status` ("soldout", "cancelled", "postponed"). `img`: the show's own promo picture (https link to a .jpg/.png/.webp) when an event page you already opened shows one for this specific show, e.g. its og:image. Never the venue's logo, a generic placeholder or a picture of the room, and don't search for pictures separately. A free script on GitHub checks each link and finds band photos for everything else, so leave `img` out when unsure.
+- Optional: `added` (YYYY-MM-DD, local date you first added the show; set on every new show except the first-sweep case; never change an existing one), `onSale` ("YYYY-MM-DD" or "YYYY-MM-DDTHH:MM", public on-sale only, future only, never guessed), `ages` ("All ages", "16+", "18+", "21+"), `priceRange` (the face-value price from the venue's or official ticket seller's page, as stated, lowest first, e.g. "$12 adv / $15 door", "$25" or "$25–$45"; never resale prices, and leave it out rather than guess; the site's "$15 & under" button reads the first $ amount), `status` ("soldout", "cancelled", "postponed"). `img`: the show's own promo picture (https link to a .jpg/.png/.webp) when an event page you already opened shows one for this specific show, e.g. its og:image. Never the venue's logo, a generic placeholder or a picture of the room, and don't search for pictures separately. A free script on GitHub checks each link and finds band photos for everything else, so leave `img` out when unsure.
 
 **Venues file** = object keyed by a short lowercase key: `{"name","addr","hood","area","type","cap"?,"lat","lon","usual"?,"parking"?,"transit"?}`.
 - `area`: one of the city's areas (city file). `type`: one of Bar/Restaurant, Brewery, Club, Theater, Arena, Festival (amphitheaters are Arena).

@@ -364,6 +364,20 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 .vaddr-t{font-family:var(--font-type);font-size:15px;user-select:all;-webkit-user-select:all}
 .copy-mini{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;padding:1px 6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .copy-mini:hover{background:var(--ink);color:var(--paper)}
+
+
+.tn-head small{flex:1}
+.tn-arrows{display:flex;gap:6px}
+.tn-arrow{width:38px;height:34px;font-family:var(--font-display);font-size:22px;line-height:1;border:2px solid var(--ink);background:var(--card);color:var(--ink);cursor:pointer}
+.tn-arrow:disabled{opacity:.3;cursor:default}
+.tn-arrow:not(:disabled):hover{background:var(--pink);color:var(--on-pink);border-color:var(--pink)}
+@media (pointer:coarse){.tn-arrows{display:none}}
+.tn-row.dragging{scroll-snap-type:none;cursor:grabbing}
+.tn-row{cursor:grab}
+.tn-card img{-webkit-user-drag:none;user-select:none}
+/* $15 & under */
+.chip.cheap-chip{border-color:#3BB273;color:#3BB273;font-weight:600}
+.chip.cheap-chip[aria-pressed="true"]{background:#3BB273;color:#0B0B0B}
 /* ===== Dec 2026 design upgrades ===== */
 /* Genre colors */
 .pill.genre.gc{background:var(--g);border-color:var(--g);color:#0B0B0B;font-weight:600}
@@ -496,6 +510,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
           <ul id="q-suggest" class="suggest hidden" role="listbox" aria-label="Suggestions"></ul>
         </div>
         <div class="when chips" role="group" aria-label="When">
+          <button type="button" class="chip cheap-chip hidden" id="cheap-q" aria-pressed="false">$15 &amp; under</button>
           <button type="button" class="chip" data-when="" aria-pressed="true">Any day</button>
           <button type="button" class="chip" data-when="tonight" aria-pressed="false">Tonight</button>
           <button type="button" class="chip" data-when="tomorrow" aria-pressed="false">Tomorrow</button>
@@ -536,6 +551,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
             <div class="chips" role="group" aria-label="Price">
               <button type="button" class="chip" data-price="" aria-pressed="true">Any</button>
               <button type="button" class="chip" data-price="free" aria-pressed="false">Free shows only</button>
+              <button type="button" class="chip cheap-opt hidden" data-price="cheap" aria-pressed="false">$15 &amp; under</button>
             </div></div>
           <div class="fgroup"><span class="flabel">Time</span>
             <div class="chips" role="group" aria-label="Time of day">
@@ -960,6 +976,7 @@ function filtered(range){
     if (state.type && s.v.type!==state.type) return false;
     if (state.genres.size && !state.genres.has(s.genre)) return false;
     if (state.price==="free" && s.price!=="Free") return false;
+    if (state.price==="cheap" && !isCheap(s)) return false;
     if (state.tod){ const t=effTime(s); if (!t) return false;
       if (state.tod==="early" && !(t<"19:00" && t>="06:00")) return false;
       if (state.tod==="late" && !(t>="22:00" || t<"04:00")) return false; }
@@ -1403,6 +1420,16 @@ function copyAddrBtn(v,cls,label){
       setTimeout(()=>{ b.textContent=label; b.classList.remove("done"); },2000); },
     text:label});
 }
+/* ---------- Cheap night out ($15 & under) ---------- */
+const CHEAP_MAX=15, CHEAP_MIN_SHOWS=8;
+function minPrice(s){ const m=String(s.priceRange||"").match(/\$\s?(\d+(?:\.\d+)?)/); return m?parseFloat(m[1]):null; }
+function isCheap(s){ if (s.price==="Free") return true; const p=minPrice(s); return p!=null && p<=CHEAP_MAX; }
+function updateCheapChip(){
+  const lim=addDays(TODAY,30), n=allShows().filter(s=>s.date<=lim && s.status!=="cancelled" && isCheap(s)).length, on=n>=CHEAP_MIN_SHOWS;
+  if (!on && state.price==="cheap") state.price="";
+  $("#cheap-q").classList.toggle("hidden",!on); document.querySelectorAll(".cheap-opt").forEach(b=>b.classList.toggle("hidden",!on));
+  $("#cheap-q").setAttribute("aria-pressed", state.price==="cheap"?"true":"false");
+}
 function allAges(s){ return /all ?ages/i.test(s.ages||""); }
 function justAdded(s){ return !!(s.added && s.added>=addDays(TODAY,-3) && s.added<=TODAY); }
 function stampsEl(s,st){
@@ -1568,9 +1595,28 @@ function renderStrip(range){
       el("span",{class:"tape","aria-hidden":"true"}),
       el("div",{class:"tn-info"}, el("span",{class:"tn-time",text:(multiDay?parseISO(s.date).toLocaleDateString("en-US",{weekday:"short"})+" ":"")+(t||(multiDay?"":"Tonight"))}), el("strong",{text:s.artist}), el("span",{text:s.v.name})));
   }));
+  const hint=el("small",{text:(multiDay?"Top picks · ":"")+total+" shows "+sub});
+  const prev=el("button",{type:"button",class:"tn-arrow","aria-label":"Previous picks",text:"‹",onclick:()=>row.scrollBy({left:-row.clientWidth*0.8,behavior:"smooth"})});
+  const next=el("button",{type:"button",class:"tn-arrow","aria-label":"More picks",text:"›",onclick:()=>row.scrollBy({left:row.clientWidth*0.8,behavior:"smooth"})});
+  const arrows=el("div",{class:"tn-arrows"},prev,next);
   box.append(el("section",{class:"tn","aria-label":label+" picks"},
-    el("div",{class:"tn-head"}, el("h2",{}, el("span",{text:label})), el("small",{text:(multiDay?"Top picks · ":"")+total+" shows "+sub+" · swipe →"})),
+    el("div",{class:"tn-head"}, el("h2",{}, el("span",{text:label})), hint, arrows),
     row));
+  // Only offer swiping/arrows when there is more to see
+  const sync=()=>{ const more=row.scrollWidth>row.clientWidth+4;
+    hint.textContent=(multiDay?"Top picks · ":"")+total+" shows "+sub+(more && matchMedia("(pointer:coarse)").matches?" · swipe →":"");
+    arrows.classList.toggle("hidden",!more);
+    prev.disabled=row.scrollLeft<=2; next.disabled=row.scrollLeft+row.clientWidth>=row.scrollWidth-2; };
+  row.addEventListener("scroll",sync,{passive:true}); window.addEventListener("resize",sync,{passive:true});
+  row.querySelectorAll("img").forEach(i=>i.addEventListener("load",sync,{once:true}));
+  requestAnimationFrame(sync);
+  // Click-and-drag with a mouse
+  let dragX=null, startLeft=0, moved=false;
+  row.addEventListener("pointerdown",e=>{ if (e.pointerType!=="mouse") return; dragX=e.clientX; startLeft=row.scrollLeft; moved=false; row.classList.add("dragging"); });
+  window.addEventListener("pointermove",e=>{ if (dragX==null) return; const dx=e.clientX-dragX; if (Math.abs(dx)>5) moved=true; row.scrollLeft=startLeft-dx; });
+  window.addEventListener("pointerup",()=>{ if (dragX==null) return; dragX=null; row.classList.remove("dragging"); });
+  row.addEventListener("click",e=>{ if (moved){ e.preventDefault(); e.stopPropagation(); moved=false; } },true);
+  row.addEventListener("dragstart",e=>e.preventDefault());
 }
 
 /* ---------- Month calendar ---------- */
@@ -1837,6 +1883,7 @@ function syncFilterUI(){
   if ($("#q").value!==state.q) $("#q").value=state.q;
   const press=(sel,attr,val)=>document.querySelectorAll(sel).forEach(b=>b.setAttribute("aria-pressed", b.dataset[attr]===val?"true":"false"));
   press(".when [data-when]","when",state.when); press("[data-price]","price",state.price); press("[data-tod]","tod",state.tod);
+  const cq=$("#cheap-q"); if (cq) cq.setAttribute("aria-pressed", state.price==="cheap"?"true":"false");
   $("#when-dates").classList.toggle("hidden", state.when!=="dates");
   $("#w-from").value=state.wFrom; $("#w-to").value=state.wTo;
   $("#f-area").value=state.area; $("#f-type").value=state.type; $("#f-dist").value=String(state.dist); $("#f-sort").value=state.sort;
@@ -1871,7 +1918,7 @@ function applySearchParams(qs){
   state.wFrom=/^\d{4}-\d{2}-\d{2}$/.test(p.get("from")||"")?p.get("from"):""; state.wTo=/^\d{4}-\d{2}-\d{2}$/.test(p.get("to")||"")?p.get("to"):"";
   state.genres=new Set((p.get("genre")||"").split(",").filter(g=>GENRES.includes(g)));
   state.area=CITIES[state.city].areas.includes(p.get("area"))?p.get("area"):"";
-  state.type=p.get("type")||""; state.price=p.get("price")==="free"?"free":"";
+  state.type=p.get("type")||""; state.price=["free","cheap"].includes(p.get("price"))?p.get("price"):"";
   state.tod=["early","late"].includes(p.get("time"))?p.get("time"):"";
   state.sort=p.get("sort")==="new"?"new":"date"; state.dist=0;
 }
@@ -1999,7 +2046,7 @@ function afterRender(v){
 }
 function render(){ sndStop();
   const v=state.view;
-  updateSavedCount(); ppCount();
+  updateSavedCount(); ppCount(); updateCheapChip();
   if (LIST_VIEWS.includes(v)) renderList();
   else if (v==="map") renderMap();
   else if (v==="venues") renderVenues();
@@ -2012,6 +2059,7 @@ function render(){ sndStop();
 window.addEventListener("hashchange",()=>setView(location.hash.slice(1)));
 
 wireSearch();
+$("#cheap-q").addEventListener("click",()=>{ state.price = state.price==="cheap" ? "" : "cheap"; renderList(); $("#cheap-q").setAttribute("aria-pressed", state.price==="cheap"?"true":"false"); });
 $("#bn-more").addEventListener("click",e=>{ e.stopPropagation(); const m=$("#more-sheet"), open=m.classList.toggle("hidden"); $("#bn-more").setAttribute("aria-expanded",open?"false":"true"); });
 document.addEventListener("click",e=>{ if (!e.target.closest("#more-sheet,#bn-more")) closeMore(); });
 document.addEventListener("keydown",e=>{ if (e.key==="Escape") closeMore(); });
