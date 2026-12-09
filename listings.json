@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T10:37:55Z",
+ "updated": "2026-12-09T10:34:29Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -3372,7 +3372,8 @@
    "genre": "Indie/Alt",
    "price": "Ticketed",
    "tickets": "https://blueberryhill.com/event/babe-haven/",
-   "source": "https://blueberryhill.com/shows/"
+   "source": "https://blueberryhill.com/shows/",
+   "status": "cancelled"
   },
   {
    "id": "2026-12-10-bob-waffle-house-fight-club",
@@ -3497,7 +3498,8 @@
    "tickets": "https://www.songkick.com/festivals/3542151-dimefest/id/43472415-dimefest-2026",
    "source": "https://www.songkick.com/festivals/3542151-dimefest/id/43472415-dimefest-2026",
    "ages": "All ages",
-   "priceRange": "$20–$25"
+   "priceRange": "$20–$25",
+   "status": "cancelled"
   },
   {
    "id": "2026-12-11-offbroadway-jigjam",
@@ -4281,7 +4283,8 @@
    "genre": "Other",
    "price": "Ticketed",
    "tickets": "https://blueberryhill.com/event/blackwater-64/",
-   "source": "https://blueberryhill.com/shows/"
+   "source": "https://blueberryhill.com/shows/",
+   "status": "soldout"
   },
   {
    "id": "2026-12-18-sovereign-voodoo-tom-petty",
