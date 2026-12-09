@@ -66,7 +66,7 @@ function splitAddr(addr, fallbackCity) {
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 for (const f of fs.readdirSync(ROOT)) {
-  if (f === "index.html" || f === "firebase-config.js" || f === "_headers" || f.endsWith(".json") || /^google[0-9a-f]+\.html$/.test(f)) fs.copyFileSync(f, path.join(OUT, f));
+  if (f === "index.html" || f === "firebase-config.js" || f === "t.js" || f === "_headers" || f.endsWith(".json") || /^google[0-9a-f]+\.html$/.test(f)) fs.copyFileSync(f, path.join(OUT, f));
 }
 fs.cpSync("fonts", path.join(OUT, "fonts"), { recursive: true });
 // Instagram videos for Buffer to pick up (showmeshows.net/social/<name>.mp4). Not linked from the site.
@@ -123,6 +123,7 @@ ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ""}<meta na
 <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
+<script src="/t.js" defer></script>
 </head><body><div class="wrap">
 <header class="top"><a class="logo" href="/">Show me <b>shows</b></a><a class="cta" href="/">Open the full calendar →</a></header>
 ${body}

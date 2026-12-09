@@ -41,5 +41,29 @@ service cloud.firestore {
         && request.resource.data.email is string && request.resource.data.email.size() < 200;
       allow delete: if isAdmin();
     }
+
+    // Visit counts: one document per day. Anyone can add exactly 1 to a few counters; only admins read.
+    function tkeys() { return ['total','c_stl','c_chi','c_nash','c_denver','c_kc','c_phx',
+      's_google','s_bing','s_search','s_instagram','s_facebook','s_direct','s_other',
+      'l_home','l_city','l_venue','l_show']; }
+    function plusOne(k) {
+      return !(k in request.resource.data.diff(resource.data).affectedKeys())
+        || request.resource.data[k] == resource.data.get(k, 0) + 1;
+    }
+    match /traffic/{day} {
+      allow read: if isAdmin();
+      allow create: if day.matches('^20[0-9][0-9]-[01][0-9]-[0-3][0-9]$')
+        && request.resource.data.keys().hasOnly(tkeys())
+        && request.resource.data.size() == 4
+        && request.resource.data.values().hasOnly([1]);
+      allow update: if request.resource.data.keys().hasOnly(tkeys())
+        && request.resource.data.diff(resource.data).affectedKeys().size() == 4
+        && 'total' in request.resource.data.diff(resource.data).affectedKeys()
+        && plusOne('total') && plusOne('c_stl') && plusOne('c_chi') && plusOne('c_nash') && plusOne('c_denver')
+        && plusOne('c_kc') && plusOne('c_phx') && plusOne('s_google') && plusOne('s_bing') && plusOne('s_search')
+        && plusOne('s_instagram') && plusOne('s_facebook') && plusOne('s_direct') && plusOne('s_other')
+        && plusOne('l_home') && plusOne('l_city') && plusOne('l_venue') && plusOne('l_show');
+      allow delete: if false;
+    }
   }
 }

@@ -148,6 +148,27 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .st-sum{font-family:var(--font-mono);font-size:13px;padding:10px 12px;border:2px solid var(--ink);margin-bottom:10px}
 .st-sum.ok{background:var(--card)} .st-sum.bad{background:var(--pink);color:var(--on-pink)}
 .st-wrap{overflow-x:auto;margin-bottom:8px}
+.tr-stats{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 12px}
+.tr-stat{border:2px solid var(--ink);background:var(--card);padding:10px 14px;flex:1 1 0;min-width:0;max-width:220px}
+.tr-big{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1}
+.tr-sub{font-size:12px;margin-top:4px;color:var(--pink)}
+.tr-chart{display:flex;align-items:flex-end;gap:3px;height:130px;border-bottom:2px solid var(--ink);padding-top:6px;margin-bottom:22px}
+.tr-col{flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative;min-width:0}
+.tr-bar{background:var(--ink);opacity:.75;border-radius:2px 2px 0 0}
+.tr-bar.now{background:var(--pink);opacity:1}
+.tr-col:hover .tr-bar{opacity:1}
+.tr-col:first-child .tr-x{left:0;transform:none}
+.tr-col:last-child .tr-x{left:auto;right:0;transform:none}
+.tr-x{position:absolute;top:100%;left:50%;transform:translateX(-50%);font-size:10px;color:var(--muted);white-space:nowrap;padding-top:3px}
+.tr-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+.tr-box{border:2px dashed var(--line);padding:10px 12px}
+.tr-box h4{margin:0 0 8px;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:15px;letter-spacing:.02em}
+.tr-row{display:grid;grid-template-columns:minmax(0,9.5em) 1fr auto;gap:8px;align-items:center;font-size:13px;margin:5px 0}
+.tr-lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.tr-track{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.tr-fill{display:block;height:100%;background:var(--pink)}
+@media (max-width:560px){.tr-stats{gap:8px}.tr-stat{padding:8px 10px}.tr-big{font-size:24px}.tr-sub{font-size:11px}}
+.tr-num{font-variant-numeric:tabular-nums;min-width:2.5em;text-align:right}
 .st-table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
 .st-table th{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px}
 .st-table td{border-bottom:1px solid var(--line);padding:8px;vertical-align:top}
@@ -678,6 +699,8 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
       <p class="lede">Only you see this tab. Approve submissions to put them on the calendar, feature shows you want at the top, remove reviews that break the rules, and copy the monthly email.</p>
       <h3>Site status</h3>
       <div id="adm-status"><p class="note">Loading…</p></div>
+      <h3>Visitors</h3>
+      <div id="adm-traffic"><p class="note">Loading…</p></div>
       <h3>Waiting for review</h3>
       <div id="adm-pending"><p class="note">Loading…</p></div>
       <h3>Approved listings</h3>
@@ -751,6 +774,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
 <script src="firebase-config.js"></script>
+<script src="/t.js" defer></script>
 <script>
 (function(){
 "use strict";
@@ -2106,6 +2130,7 @@ async function initDb(){
     state.uid=u.uid;
     state.isOwner=false;
     if (!u.isAnonymous){ try{ state.isOwner=(await state.db.doc("admins/"+u.uid).get()).exists; }catch(e){} }
+    if (state.isOwner){ try{ localStorage.setItem("sms-owner","1"); }catch(e){} }
     $("#admin-tab").classList.toggle("hidden",!state.isOwner); $("#more-admin").classList.toggle("hidden",!state.isOwner);
     $("#admin-link").textContent = u.isAnonymous ? "Admin sign in" : (state.isOwner ? "Sign out" : "Sign out (not an admin)");
     if (!started){ started=true; subscribePublic(); }
@@ -2430,9 +2455,52 @@ async function renderStatus(){
     el("a",{class:"btn small ghost",href:"https://publish.buffer.com/",target:"_blank",rel:"noopener",text:"Instagram queue (Buffer) ↗"}));
   box.replaceChildren(sum, table, el("p",{class:"note",text:"Times are Central. Each city updates on its own days; on other days its task checks in and stops. Band photos are found automatically after every update."}), links);
 }
+async function renderTraffic(){
+  const box=$("#adm-traffic"); if (!box||!state.db) return;
+  const dayStr=d=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
+  const days=[]; for(let i=29;i>=0;i--) days.push(dayStr(new Date(Date.now()-i*864e5)));
+  let docs={};
+  try{
+    const snap=await state.db.collection("traffic").where(firebase.firestore.FieldPath.documentId(),">=",days[0]).get();
+    snap.forEach(d=>docs[d.id]=d.data());
+  }catch(e){ box.replaceChildren(el("p",{class:"note",text:"Couldn't load visitor counts ("+(e.code||e.message)+")."})); return; }
+  const n=(id,k)=>(docs[id]&&docs[id][k])||0;
+  const sumK=(ids,k)=>ids.reduce((a,id)=>a+n(id,k),0);
+  const today=days[29], last7=days.slice(23), prev7=days.slice(16,23);
+  const t7=sumK(last7,"total"), p7=sumK(prev7,"total"), t30=sumK(days,"total");
+  const first=Object.keys(docs).sort()[0];
+  const chg=p7? Math.round((t7-p7)/p7*100) : null;
+  const stat=(big,label,sub)=>el("div",{class:"tr-stat"}, el("div",{class:"tr-big",text:big.toLocaleString("en-US")}), el("div",{class:"note",text:label}), sub?el("div",{class:"tr-sub",text:sub}):null);
+  const stats=el("div",{class:"tr-stats"},
+    stat(n(today,"total"),"Today"),
+    stat(t7,"Last 7 days", chg===null?"":(chg>=0?"▲ ":"▼ ")+Math.abs(chg)+"% vs the 7 days before"),
+    stat(t30,"Last 30 days"));
+  const max=Math.max(1,...days.map(id=>n(id,"total")));
+  const chart=el("div",{class:"tr-chart",role:"img","aria-label":"Visits per day, last 30 days"},
+    ...days.map(id=>{ const v=n(id,"total"); const [,m,d]=id.split("-");
+      return el("div",{class:"tr-col",title:(+m)+"/"+(+d)+": "+v+" visit"+(v===1?"":"s")},
+        el("div",{class:"tr-bar"+(id===today?" now":""),style:"height:"+(v?Math.max(3,v/max*100):0)+"%"}),
+        el("div",{class:"tr-x",text:(+d===1||id===days[0]||id===today)?(+m)+"/"+(+d):""})); }));
+  const breakdown=(title,items)=>{
+    const tot=items.reduce((a,x)=>a+x[1],0);
+    const rows=items.filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
+    return el("div",{class:"tr-box"}, el("h4",{text:title}),
+      ...(rows.length? rows.map(([label,v])=>el("div",{class:"tr-row"},
+        el("span",{class:"tr-lab",text:label}),
+        el("span",{class:"tr-track"}, el("span",{class:"tr-fill",style:"width:"+(v/tot*100)+"%"})),
+        el("span",{class:"tr-num",text:v.toLocaleString("en-US")}))) : [el("p",{class:"note",text:"No visits yet."})]));
+  };
+  const src=[["Google","s_google"],["Bing","s_bing"],["Other search engines","s_search"],["Instagram","s_instagram"],["Facebook","s_facebook"],["Typed in or app","s_direct"],["Other websites","s_other"]].map(([l,k])=>[l,sumK(days,k)]);
+  const cty=Object.keys(CITIES).map(k=>[CITIES[k].name,sumK(days,"c_"+k)]);
+  const land=[["Show pages","l_show"],["Venue pages","l_venue"],["City pages","l_city"],["Main calendar","l_home"]].map(([l,k])=>[l,sumK(days,k)]);
+  box.replaceChildren(stats, chart,
+    el("div",{class:"tr-grid"}, breakdown("Where visitors came from",src), breakdown("Which city",cty), breakdown("First page they saw",land)),
+    el("p",{class:"note",text:"Last 30 days, Central time. One visit = one person opening the site, however many pages they click. Your own visits aren't counted. "+(first?"Counting started "+(+first.slice(5,7))+"/"+(+first.slice(8))+".":"Counting starts with the next visitor.")+" Search traffic usually takes a few weeks to pick up."}));
+}
 function renderAdmin(){
   if (!state.isOwner) return;
   renderStatus();
+  renderTraffic();
   const pend=$("#adm-pending"); pend.replaceChildren();
   const pending=[]; for(const s of state.allSubmissions) for(const it of s.items) if(it.status==="pending") pending.push({uid:s.uid,it});
   if (!pending.length) pend.append(el("p",{class:"note",text:"Nothing waiting. New submissions show up here."}));
