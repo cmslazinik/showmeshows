@@ -364,11 +364,6 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 .vaddr-t{font-family:var(--font-type);font-size:15px;user-select:all;-webkit-user-select:all}
 .copy-mini{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;padding:1px 6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
 .copy-mini:hover{background:var(--ink);color:var(--paper)}
-
-/* Family section */
-.family-intro{border:2px solid var(--ink);background:var(--card);padding:14px 16px;margin:0 0 16px;position:relative}
-.family-intro .page-title span{background:#7FE0D0;color:#0B0B0B;padding:0 .15em}
-.family-intro p{margin:6px 0 0;max-width:62ch}
 /* ===== Dec 2026 design upgrades ===== */
 /* Genre colors */
 .pill.genre.gc{background:var(--g);border-color:var(--g);color:#0B0B0B;font-weight:600}
@@ -405,7 +400,6 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 .tn-card:focus-visible{outline:3px solid var(--pink);outline-offset:3px}
 @media (min-width:900px){.tn-card{flex-basis:205px;height:265px}}
 /* Calendar */
-#view-list.fam-mode .when, #view-list.fam-mode #when-dates,
 #view-list.cal-mode .when, #view-list.cal-mode #when-dates, #view-list.cal-mode #f-sort, #view-list.cal-mode .sortl{display:none!important}
 .cal{margin-top:6px}
 .cal-nav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:4px 0 10px}
@@ -478,7 +472,6 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
       <a href="#all" data-view="all">All Shows</a>
       <a href="#coming" data-view="coming">Coming Up</a>
       <a href="#calendar" data-view="calendar">Calendar</a>
-      <a href="#family" data-view="family" class="hidden">Family</a>
       <a href="#map" data-view="map">Map</a>
       <a href="#venues" data-view="venues">Venues</a>
       <a href="#reviews" data-view="reviews">Reviews</a>
@@ -495,11 +488,6 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
     <!-- List views -->
     <div id="view-list">
       <div id="tonight-strip"></div>
-      <div id="family-intro" class="family-intro hidden">
-        <h2 class="page-title">Family <span>&amp; kids</span></h2>
-        <p>Shows made for kids and families: kids' concerts, family symphony series, the Nutcracker, movie-in-concert nights, children's theater, puppet shows, circus and magic.</p>
-        <p class="note">Hosting a family show? <a href="#submit">Submit it free →</a></p>
-      </div>
       <div class="filters" role="search">
         <div class="qwrap">
           <label for="q" class="hidden">Search</label>
@@ -733,7 +721,6 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   <a href="#all" data-view="all">All shows</a>
   <a href="#coming" data-view="coming">Coming up</a>
   <a href="#new" data-view="new">Just announced</a>
-  <a href="#family" data-view="family" class="hidden">Family</a>
   <a href="#venues" data-view="venues">Venues</a>
   <a href="#reviews" data-view="reviews">Reviews</a>
   <a href="#passport" data-view="passport">Passport</a>
@@ -752,9 +739,9 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 "use strict";
 
 /* ---------- Data ---------- */
-const GENRES = ["Rock","Pop","Indie/Alt","Punk/Emo","Metal/Hardcore","Hip-Hop/Rap","R&B/Soul","Country","Americana/Folk/Bluegrass","Singer-Songwriter","Blues","Jazz","Funk/Jam","Reggae/Ska","Latin","Electronic/DJ","Classical/Orchestra","Gospel/Christian","Cover/Tribute","Kids & Family","Other"];
+const GENRES = ["Rock","Pop","Indie/Alt","Punk/Emo","Metal/Hardcore","Hip-Hop/Rap","R&B/Soul","Country","Americana/Folk/Bluegrass","Singer-Songwriter","Blues","Jazz","Funk/Jam","Reggae/Ska","Latin","Electronic/DJ","Classical/Orchestra","Gospel/Christian","Cover/Tribute","Other"];
 // Older genre names (from shows submitted before Nov 2026) map onto the current list
-const GENRE_COLOR={"Rock":"#E4572E","Pop":"#FF9BCB","Indie/Alt":"#A58BFF","Punk/Emo":"#FF4F9A","Metal/Hardcore":"#B9BEC7","Hip-Hop/Rap":"#3BB273","R&B/Soul":"#D08CFF","Country":"#F2B134","Americana/Folk/Bluegrass":"#C9A26B","Singer-Songwriter":"#EAD9A6","Blues":"#4C8DF0","Jazz":"#4FC3E0","Funk/Jam":"#F58B2E","Reggae/Ska":"#9CCC4A","Latin":"#FF6F61","Electronic/DJ":"#21E6C1","Classical/Orchestra":"#DCD3B5","Gospel/Christian":"#FFD166","Cover/Tribute":"#A8B0C0","Kids & Family":"#7FE0D0"};
+const GENRE_COLOR={"Rock":"#E4572E","Pop":"#FF9BCB","Indie/Alt":"#A58BFF","Punk/Emo":"#FF4F9A","Metal/Hardcore":"#B9BEC7","Hip-Hop/Rap":"#3BB273","R&B/Soul":"#D08CFF","Country":"#F2B134","Americana/Folk/Bluegrass":"#C9A26B","Singer-Songwriter":"#EAD9A6","Blues":"#4C8DF0","Jazz":"#4FC3E0","Funk/Jam":"#F58B2E","Reggae/Ska":"#9CCC4A","Latin":"#FF6F61","Electronic/DJ":"#21E6C1","Classical/Orchestra":"#DCD3B5","Gospel/Christian":"#FFD166","Cover/Tribute":"#A8B0C0"};
 const OLD_GENRES = {"Indie/Punk":"Indie/Alt","Metal":"Metal/Hardcore","Country/Americana":"Country","Blues/Jazz/Funk":"Blues","Hip-Hop":"Hip-Hop/Rap","Latin/Roots":"Latin","Folk/Singer-Songwriter":"Singer-Songwriter","Electronic":"Electronic/DJ"};
 
 // Each city has its own listings/venues files, refreshed every morning by its own scheduled task.
@@ -891,7 +878,7 @@ function allShows(includePast){
     .sort((a,b) => (b.featured?1:0)-(a.featured?1:0) || a.date.localeCompare(b.date) || (a.time||"99").localeCompare(b.time||"99"));
 }
 /* ---------- Search ---------- */
-const GENRE_WORDS = {"Kids & Family":"kids family children childrens puppet circus magic matinee","Rock":"rock","Pop":"pop","Indie/Alt":"indie alternative alt","Punk/Emo":"punk emo poppunk","Metal/Hardcore":"metal hardcore heavy",
+const GENRE_WORDS = {"Rock":"rock","Pop":"pop","Indie/Alt":"indie alternative alt","Punk/Emo":"punk emo poppunk","Metal/Hardcore":"metal hardcore heavy",
   "Hip-Hop/Rap":"hip hop hiphop rap","R&B/Soul":"rnb r&b soul motown","Country":"country honkytonk","Americana/Folk/Bluegrass":"americana folk bluegrass roots acoustic",
   "Singer-Songwriter":"singer songwriter acoustic","Blues":"blues","Jazz":"jazz","Funk/Jam":"funk jam jamband brass","Reggae/Ska":"reggae ska dub",
   "Latin":"latin salsa cumbia reggaeton bachata tejano mariachi","Electronic/DJ":"electronic dj edm techno house dance bass dubstep rave",
@@ -969,7 +956,6 @@ function filtered(range){
     if (range==="announced" && !(s.added && s.added>=addDays(TODAY,-6))) return false;
     if (range==="new" && !(s.added && s.added>=addDays(TODAY,-13))) return false;
     if (range==="saved" && !savedIds().has(s.id)) return false;
-    if (range==="family" && !(s.family===true && s.date<=addDays(TODAY,FAR_DAYS))) return false;
     if (state.area && s.v.area!==state.area) return false;
     if (state.type && s.v.type!==state.type) return false;
     if (state.genres.size && !state.genres.has(s.genre)) return false;
@@ -1484,7 +1470,7 @@ function renderList(){
   if (range==="calendar"){ renderAnnounced(range); $("#new-head").classList.add("hidden"); syncFilterUI(); updateSearchUrl(); renderCalendar(filtered("calendar")); return; }
   const shows = filtered(range);
   const wl = ["tonight","week","all","coming"].includes(range) ? whenLabel() : "";
-  const label = wl ? wl : range==="saved" ? "saved on this device" : range==="tonight" ? "tonight" : range==="week" ? "in the next 7 days" : range==="new" ? "announced in the last 2 weeks" : range==="family" ? "for kids & families in the next 6 months" : range==="coming" ? "announced for "+shortMonth(addDays(TODAY,NEAR_DAYS+1))+" – "+shortMonth(addDays(TODAY,FAR_DAYS)) : "in the next 6 weeks";
+  const label = wl ? wl : range==="saved" ? "saved on this device" : range==="tonight" ? "tonight" : range==="week" ? "in the next 7 days" : range==="new" ? "announced in the last 2 weeks" : range==="coming" ? "announced for "+shortMonth(addDays(TODAY,NEAR_DAYS+1))+" – "+shortMonth(addDays(TODAY,FAR_DAYS)) : "in the next 6 weeks";
   renderAnnounced(range);
   $("#new-head").classList.toggle("hidden", range!=="new" && range!=="saved");
   $("#new-head").textContent = range==="saved" ? "Your saved shows" : "Just announced";
@@ -1495,7 +1481,6 @@ function renderList(){
     const msg = range==="tonight"
       ? ["Nothing listed tonight yet", "Try This Week, or loosen the filters. Playing tonight? Submit your show."]
       : range==="saved" ? ["No saved shows yet", "Tap ♡ Save on any show to keep it here. Saved shows stay on this phone or computer; no account needed."]
-      : range==="family" ? ["No family shows listed here yet", "We add kids' concerts, family series and children's theater as venues announce them. Check back soon."]
       : range==="new" ? ["Nothing newly announced yet", "New shows land here as venues announce them. Check back in a day or two."]
       : range==="coming" ? ["Nothing announced that far out yet", "We check for newly announced shows every week. Booking a show months out? Submit it."]
       : ["No shows match", (state.dist&&state.loc?"Try a bigger distance, or c":"C")+"lear a filter or two. Know a show we're missing? Submit it."];
@@ -1845,7 +1830,7 @@ function renderVenuePage(){
 }
 
 /* ---------- Search & filter controls ---------- */
-const LIST_VIEWS=["tonight","week","all","coming","new","saved","calendar","family"];
+const LIST_VIEWS=["tonight","week","all","coming","new","saved","calendar"];
 function activeFilterCount(){ return (state.area?1:0)+(state.type?1:0)+(state.price?1:0)+(state.tod?1:0)+(state.dist?1:0)+state.genres.size; }
 function anySearch(){ return !!(state.q.trim()||state.when||activeFilterCount()||state.sort!=="date"); }
 function syncFilterUI(){
@@ -1975,7 +1960,7 @@ function wireSearch(){
 }
 
 /* ---------- Views & routing ---------- */
-const VIEWS=["tonight","week","all","coming","new","saved","calendar","family","passport","map","venues","reviews","submit","admin"];
+const VIEWS=["tonight","week","all","coming","new","saved","calendar","passport","map","venues","reviews","submit","admin"];
 function setView(v){
   if (typeof v==="string" && v.includes("?")){ const i=v.indexOf("?"), qs=v.slice(i+1); v=v.slice(0,i); if (CITIES[v]) { useCity(v); v="week"; } if (LIST_VIEWS.includes(v)||v==="") applySearchParams(qs); }
   if (typeof v==="string" && CITIES[v]){ if (v!==state.city){ useCity(v); if(LCLUSTER){ LMAP.removeLayer(LCLUSTER); LCLUSTER=null; } } v="week"; }
@@ -1988,7 +1973,6 @@ function setView(v){
   if (typeof v==="string" && v.startsWith("venue-")){ state.venueKey=v.slice(6); v="venue"; }
   else if (!VIEWS.includes(v)) v="week";
   if (v==="admin" && !state.isOwner) v="week";
-  if (v==="family" && !hasFamily()) v="week";
   state.view=v;
   const tab = v==="venue" ? "venues" : v;
   document.querySelectorAll("nav.tabs a, .bnav a, .more-sheet a").forEach(a=>{ if(a.dataset.view===tab) a.setAttribute("aria-current","page"); else a.removeAttribute("aria-current"); });
@@ -1996,8 +1980,6 @@ function setView(v){
   closeMore();
   const list = LIST_VIEWS.includes(v);
   $("#view-list").classList.toggle("cal-mode", v==="calendar");
-  $("#family-intro").classList.toggle("hidden", v!=="family");
-  $("#view-list").classList.toggle("fam-mode", v==="family");
   $("#view-list").classList.toggle("hidden",!list);
   $("#view-map").classList.toggle("hidden",v!=="map");
   $("#view-venues").classList.toggle("hidden",v!=="venues");
@@ -2015,12 +1997,9 @@ function afterRender(v){
     if (card){ card.classList.add("flash"); setTimeout(()=>card.scrollIntoView({block:"center"}),50); } else window.scrollTo(0,0);
   } else if (v==="venue") window.scrollTo(0,0);
 }
-function hasFamily(){ const far=addDays(TODAY,FAR_DAYS); return allShows().some(s=>s.family===true && s.date<=far); }
-function updateFamilyTab(){ const on=hasFamily(); document.querySelectorAll('nav.tabs a[data-view="family"], .more-sheet a[data-view="family"]').forEach(a=>a.classList.toggle("hidden",!on)); }
 function render(){ sndStop();
   const v=state.view;
-  updateSavedCount(); ppCount(); updateFamilyTab();
-  if (v==="family" && !hasFamily()){ location.hash="week"; return; }
+  updateSavedCount(); ppCount();
   if (LIST_VIEWS.includes(v)) renderList();
   else if (v==="map") renderMap();
   else if (v==="venues") renderVenues();
