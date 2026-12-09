@@ -1,7 +1,7 @@
 {
   "stifel": {
     "name": "Stifel Theatre",
-    "addr": "1400 Market St, St. Louis",
+    "addr": "1400 Market St, St. Louis, MO 63103",
     "hood": "Downtown",
     "area": "City",
     "type": "Theater",
@@ -12,7 +12,7 @@
   },
   "enterprise": {
     "name": "Enterprise Center",
-    "addr": "1401 Clark Ave, St. Louis",
+    "addr": "1401 Clark Ave, St. Louis, MO 63103",
     "hood": "Downtown",
     "area": "City",
     "type": "Arena",
@@ -23,7 +23,7 @@
   },
   "orh": {
     "name": "Old Rock House",
-    "addr": "1200 S. Seventh St, St. Louis",
+    "addr": "1200 S. Seventh St, St. Louis, MO 63104",
     "hood": "Downtown / Soulard",
     "area": "City",
     "type": "Club",
@@ -33,7 +33,7 @@
   },
   "offbroadway": {
     "name": "Off Broadway",
-    "addr": "3509 Lemp Ave, St. Louis",
+    "addr": "3509 Lemp Ave, St. Louis, MO 63118",
     "hood": "Benton Park",
     "area": "City",
     "type": "Club",
@@ -43,7 +43,7 @@
   },
   "sheldon": {
     "name": "The Sheldon",
-    "addr": "3648 Washington Blvd, St. Louis",
+    "addr": "3648 Washington Blvd, St. Louis, MO 63108",
     "hood": "Grand Center",
     "area": "City",
     "type": "Theater",
@@ -53,7 +53,7 @@
   },
   "pageant": {
     "name": "The Pageant",
-    "addr": "6161 Delmar Blvd, St. Louis",
+    "addr": "6161 Delmar Blvd, St. Louis, MO 63112",
     "hood": "The Loop",
     "area": "City",
     "type": "Theater",
@@ -65,7 +65,7 @@
   },
   "delmar": {
     "name": "Delmar Hall",
-    "addr": "6133 Delmar Blvd, St. Louis",
+    "addr": "6133 Delmar Blvd, St. Louis, MO 63112",
     "hood": "The Loop",
     "area": "City",
     "type": "Club",
@@ -77,7 +77,7 @@
   },
   "duck": {
     "name": "Blueberry Hill Duck Room",
-    "addr": "6504 Delmar Blvd, University City",
+    "addr": "6504 Delmar Blvd, University City, MO 63130",
     "hood": "The Loop",
     "area": "County",
     "type": "Club",
@@ -89,7 +89,7 @@
   },
   "golden": {
     "name": "The Golden Record",
-    "addr": "2720 Cherokee St, St. Louis",
+    "addr": "2720 Cherokee St, St. Louis, MO 63118",
     "hood": "Cherokee St",
     "area": "City",
     "type": "Club",
@@ -98,7 +98,7 @@
   },
   "wildey": {
     "name": "Wildey Theatre",
-    "addr": "252 N Main St, Edwardsville, IL",
+    "addr": "252 N Main St, Edwardsville, IL 62025",
     "hood": "Edwardsville",
     "area": "Metro East",
     "type": "Theater",
@@ -107,7 +107,7 @@
   },
   "pops": {
     "name": "Pop's Nightclub & Concert Venue",
-    "addr": "1403 Mississippi Ave, Sauget, IL",
+    "addr": "1403 Mississippi Ave, Sauget, IL 62201",
     "hood": "Sauget",
     "area": "Metro East",
     "type": "Club",
@@ -125,7 +125,7 @@
   },
   "sovereign": {
     "name": "The Sovereign",
-    "addr": "3306 Washington Blvd, St. Louis",
+    "addr": "3306 Washington Blvd, St. Louis, MO 63103",
     "hood": "Grand Center",
     "area": "City",
     "type": "Club",
@@ -135,7 +135,7 @@
   },
   "factory": {
     "name": "The Factory at The District",
-    "addr": "17105 N Outer 40 Rd, Chesterfield",
+    "addr": "17105 N Outer 40 Rd, Chesterfield, MO 63005",
     "hood": "Chesterfield",
     "area": "County",
     "type": "Club",
@@ -144,7 +144,7 @@
   },
   "hawthorn": {
     "name": "The Hawthorn",
-    "addr": "2231 Washington Ave, St. Louis",
+    "addr": "2231 Washington Ave, St. Louis, MO 63103",
     "hood": "Downtown West",
     "area": "City",
     "type": "Club",
@@ -154,7 +154,7 @@
   },
   "sinkhole": {
     "name": "The Sinkhole",
-    "addr": "7423 S Broadway, St. Louis",
+    "addr": "7423 S Broadway, St. Louis, MO 63111",
     "hood": "Carondelet",
     "area": "City",
     "type": "Club",
@@ -163,7 +163,7 @@
   },
   "citywinery": {
     "name": "City Winery St. Louis",
-    "addr": "3730 Foundry Way, St. Louis",
+    "addr": "3730 Foundry Way, St. Louis, MO 63110",
     "hood": "Midtown / City Foundry",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -174,7 +174,7 @@
   },
   "fox": {
     "name": "The Fabulous Fox Theatre",
-    "addr": "527 N Grand Blvd, St. Louis",
+    "addr": "527 N Grand Blvd, St. Louis, MO 63103",
     "hood": "Grand Center",
     "area": "City",
     "type": "Theater",
@@ -185,7 +185,7 @@
   },
   "chaifetz": {
     "name": "Chaifetz Arena",
-    "addr": "1 S Compton Ave, St. Louis",
+    "addr": "1 S Compton Ave, St. Louis, MO 63103",
     "hood": "Midtown",
     "area": "City",
     "type": "Arena",
@@ -196,7 +196,7 @@
   },
   "familyarena": {
     "name": "Family Arena",
-    "addr": "2002 Arena Pkwy, St. Charles",
+    "addr": "2002 Arena Pkwy, St. Charles, MO 63303",
     "hood": "St. Charles",
     "area": "St. Charles",
     "type": "Arena",
@@ -205,7 +205,7 @@
   },
   "atomic": {
     "name": "Atomic by Jamo (Garage / Lounge)",
-    "addr": "4140 Manchester Ave, St. Louis",
+    "addr": "4140 Manchester Ave, St. Louis, MO 63110",
     "hood": "The Grove",
     "area": "City",
     "type": "Club",
@@ -214,7 +214,7 @@
   },
   "redflag": {
     "name": "Red Flag",
-    "addr": "3040 Locust St, St. Louis",
+    "addr": "3040 Locust St, St. Louis, MO 63103",
     "hood": "Midtown",
     "area": "City",
     "type": "Club",
@@ -223,7 +223,7 @@
   },
   "fubar": {
     "name": "Fubar",
-    "addr": "3108 Locust St, St. Louis",
+    "addr": "3108 Locust St, St. Louis, MO 63103",
     "hood": "Midtown",
     "area": "City",
     "type": "Club",
@@ -232,7 +232,7 @@
   },
   "hihat": {
     "name": "The Hi-Hat",
-    "addr": "1017 Russell Blvd, St. Louis",
+    "addr": "1017 Russell Blvd, St. Louis, MO 63104",
     "hood": "Soulard",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -241,7 +241,7 @@
   },
   "avagarden": {
     "name": "Ava Garden Bar",
-    "addr": "601 Clark Ave, St. Louis",
+    "addr": "601 Clark Ave, St. Louis, MO 63102",
     "hood": "Downtown",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -251,7 +251,7 @@
   },
   "moshmellow": {
     "name": "MoshMellow",
-    "addr": "3359 S Jefferson Ave, St. Louis",
+    "addr": "3359 S Jefferson Ave, St. Louis, MO 63118",
     "hood": "Benton Park West",
     "area": "City",
     "type": "Club",
@@ -260,7 +260,7 @@
   },
   "missunderground": {
     "name": "Mississippi Underground",
-    "addr": "1441 N 2nd St, St. Louis",
+    "addr": "1441 N 2nd St, St. Louis, MO 63102",
     "hood": "North Riverfront",
     "area": "City",
     "type": "Club",
@@ -269,7 +269,7 @@
   },
   "bluestrawberry": {
     "name": "Blue Strawberry",
-    "addr": "364 N Boyle Ave, St. Louis",
+    "addr": "364 N Boyle Ave, St. Louis, MO 63108",
     "hood": "Central West End",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -278,7 +278,7 @@
   },
   "casaloma": {
     "name": "Casa Loma Ballroom",
-    "addr": "3354 Iowa Ave, St. Louis",
+    "addr": "3354 Iowa Ave, St. Louis, MO 63118",
     "hood": "Cherokee / Dutchtown",
     "area": "City",
     "type": "Club",
@@ -287,7 +287,7 @@
   },
   "elvolcan": {
     "name": "El Volcan Discoteque",
-    "addr": "4920 Northrup Ave, St. Louis",
+    "addr": "4920 Northrup Ave, St. Louis, MO 63110",
     "hood": "Southwest Garden",
     "area": "City",
     "type": "Club",
@@ -312,7 +312,7 @@
   },
   "rivercity": {
     "name": "River City Casino",
-    "addr": "777 River City Casino Blvd, St. Louis",
+    "addr": "777 River City Casino Blvd, St. Louis, MO 63125",
     "hood": "Lemay",
     "area": "County",
     "type": "Theater",
@@ -330,7 +330,7 @@
   },
   "bob": {
     "name": "Broadway Oyster Bar",
-    "addr": "736 S Broadway, St. Louis",
+    "addr": "736 S Broadway, St. Louis, MO 63102",
     "hood": "Downtown / Soulard",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -340,7 +340,7 @@
   },
   "evangelines": {
     "name": "Evangeline's Bistro & Music House",
-    "addr": "512 N Euclid Ave, St. Louis",
+    "addr": "512 N Euclid Ave, St. Louis, MO 63108",
     "hood": "Central West End",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -350,7 +350,7 @@
   },
   "jazzstl": {
     "name": "Jazz St. Louis (Ferring Jazz Bistro)",
-    "addr": "3536 Washington Ave, St. Louis",
+    "addr": "3536 Washington Ave, St. Louis, MO 63103",
     "hood": "Grand Center",
     "area": "City",
     "type": "Club",
@@ -361,7 +361,7 @@
   },
   "darkroom": {
     "name": "The Dark Room (Grandel)",
-    "addr": "3610 Grandel Square, St. Louis",
+    "addr": "3610 Grandel Square, St. Louis, MO 63108",
     "hood": "Grand Center",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -371,7 +371,7 @@
   },
   "sophies": {
     "name": "Sophie's Artist Lounge & Cocktail Club",
-    "addr": "3333 Washington Ave, Suite 102, St. Louis",
+    "addr": "3333 Washington Ave, Suite 102, St. Louis, MO 63103",
     "hood": "Grand Center",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -380,7 +380,7 @@
   },
   "hollywoodamp": {
     "name": "Hollywood Casino Amphitheatre",
-    "addr": "14141 Riverport Dr, Maryland Heights",
+    "addr": "14141 Riverport Dr, Maryland Heights, MO 63043",
     "hood": "Maryland Heights",
     "area": "County",
     "type": "Arena",
@@ -389,7 +389,7 @@
   },
   "powell": {
     "name": "Powell Hall (Jack C. Taylor Music Center)",
-    "addr": "718 N Grand Blvd, St. Louis",
+    "addr": "718 N Grand Blvd, St. Louis, MO 63103",
     "hood": "Grand Center",
     "area": "City",
     "type": "Theater",
@@ -399,7 +399,7 @@
   },
   "lindenwood": {
     "name": "J. Scheidegger Center for the Arts (Lindenwood)",
-    "addr": "2300 W Clay St, St. Charles",
+    "addr": "2300 W Clay St, St. Charles, MO 63301",
     "hood": "St. Charles",
     "area": "St. Charles",
     "type": "Theater",
@@ -408,7 +408,7 @@
   },
   "soulardmkt": {
     "name": "Soulard Market Park (Mardi Gras)",
-    "addr": "801 Lafayette Ave, St. Louis",
+    "addr": "801 Lafayette Ave, St. Louis, MO 63104",
     "hood": "Soulard",
     "area": "City",
     "type": "Festival",
@@ -417,7 +417,7 @@
   },
   "crackfox": {
     "name": "The Crack Fox",
-    "addr": "1114 Olive St, St. Louis",
+    "addr": "1114 Olive St, St. Louis, MO 63101",
     "hood": "Downtown",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -426,7 +426,7 @@
   },
   "venice": {
     "name": "Venice Cafe",
-    "addr": "1903 Pestalozzi St, St. Louis",
+    "addr": "1903 Pestalozzi St, St. Louis, MO 63118",
     "hood": "Benton Park",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -435,7 +435,7 @@
   },
   "ballpark": {
     "name": "Ballpark Village",
-    "addr": "601 Clark Ave, St. Louis",
+    "addr": "601 Clark Ave, St. Louis, MO 63102",
     "hood": "Downtown",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -445,7 +445,7 @@
   },
   "miners": {
     "name": "Miners Theatre",
-    "addr": "204 W Main St, Collinsville, IL",
+    "addr": "204 W Main St, Collinsville, IL 62234",
     "hood": "Collinsville",
     "area": "Metro East",
     "type": "Theater",
@@ -454,7 +454,7 @@
   },
   "treefrog": {
     "name": "The Tree Frog Music Room",
-    "addr": "3221 Ivanhoe Ave, St. Louis",
+    "addr": "3221 Ivanhoe Ave, St. Louis, MO 63139",
     "hood": "Lindenwood Park",
     "area": "City",
     "type": "Club",
@@ -463,7 +463,7 @@
   },
   "houseofsoul": {
     "name": "The House of Soul",
-    "addr": "1204 Washington Ave, St. Louis",
+    "addr": "1204 Washington Ave, St. Louis, MO 63103",
     "hood": "Downtown",
     "area": "City",
     "type": "Club",
@@ -472,7 +472,7 @@
   },
   "chapel": {
     "name": "The Chapel",
-    "addr": "6238 Alexander Dr, St. Louis",
+    "addr": "6238 Alexander Dr, St. Louis, MO 63105",
     "hood": "Skinker-DeBaliviere",
     "area": "City",
     "type": "Club",
@@ -481,7 +481,7 @@
   },
   "dissonant": {
     "name": "Dissonant Works",
-    "addr": "2218 S Jefferson Ave, St. Louis",
+    "addr": "2218 S Jefferson Ave, St. Louis, MO 63104",
     "hood": "McKinley Heights",
     "area": "City",
     "type": "Club",
@@ -490,7 +490,7 @@
   },
   "powercreative": {
     "name": "Power Creative WEspace",
-    "addr": "3221 Oak Hill Ave, St. Louis",
+    "addr": "3221 Oak Hill Ave, St. Louis, MO 63116",
     "hood": "Oak Hill",
     "area": "City",
     "type": "Club",
@@ -499,7 +499,7 @@
   },
   "ethical": {
     "name": "Ethical Society of St. Louis",
-    "addr": "9001 Clayton Rd, St. Louis",
+    "addr": "9001 Clayton Rd, St. Louis, MO 63117",
     "hood": "Ladue",
     "area": "County",
     "type": "Theater",
@@ -508,7 +508,7 @@
   },
   "parkwayucc": {
     "name": "Parkway United Church of Christ",
-    "addr": "2841 N Ballas Rd, Town and Country",
+    "addr": "2841 N Ballas Rd, Town and Country, MO 63131",
     "hood": "Town and Country",
     "area": "County",
     "type": "Theater",
@@ -517,7 +517,7 @@
   },
   "heavyanchor": {
     "name": "The Heavy Anchor",
-    "addr": "5226 Gravois Ave, St. Louis",
+    "addr": "5226 Gravois Ave, St. Louis, MO 63116",
     "hood": "Bevo / Holly Hills",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -526,7 +526,7 @@
   },
   "cbgb": {
     "name": "CBGB",
-    "addr": "3163 S Grand Blvd, St. Louis",
+    "addr": "3163 S Grand Blvd, St. Louis, MO 63118",
     "hood": "South Grand",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -535,7 +535,7 @@
   },
   "popsbluemoon": {
     "name": "Pop's Blue Moon",
-    "addr": "5249 Pattison Ave, St. Louis",
+    "addr": "5249 Pattison Ave, St. Louis, MO 63110",
     "hood": "Southwest Garden",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -544,7 +544,7 @@
   },
   "attic": {
     "name": "The Attic Music Bar",
-    "addr": "4247 S Kingshighway Blvd, 2nd floor, St. Louis",
+    "addr": "4247 S Kingshighway Blvd, 2nd floor, St. Louis, MO 63109",
     "hood": "Southampton",
     "area": "City",
     "type": "Bar/Restaurant",
@@ -553,7 +553,7 @@
   },
   "moodlounge": {
     "name": "Mood Lounge",
-    "addr": "2001 Locust St, St. Louis",
+    "addr": "2001 Locust St, St. Louis, MO 63103",
     "hood": "Downtown West",
     "area": "City",
     "type": "Club"

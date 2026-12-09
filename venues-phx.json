@@ -1,7 +1,7 @@
 {
  "footprint": {
   "name": "Mortgage Matchup Center",
-  "addr": "201 E Jefferson St, Phoenix, AZ",
+  "addr": "201 E Jefferson St, Phoenix, AZ 85004",
   "hood": "Downtown",
   "area": "Phoenix",
   "type": "Arena",
@@ -10,7 +10,7 @@
  },
  "azfinancial": {
   "name": "Arizona Financial Theatre",
-  "addr": "400 W Washington St, Phoenix, AZ",
+  "addr": "400 W Washington St, Phoenix, AZ 85003",
   "hood": "Downtown",
   "area": "Phoenix",
   "type": "Theater",
@@ -19,7 +19,7 @@
  },
  "orpheumphx": {
   "name": "Orpheum Theatre",
-  "addr": "203 W Adams St, Phoenix, AZ",
+  "addr": "203 W Adams St, Phoenix, AZ 85003",
   "hood": "Downtown",
   "area": "Phoenix",
   "type": "Theater",
@@ -28,7 +28,7 @@
  },
  "phxsymphonyhall": {
   "name": "Symphony Hall (Phoenix Symphony)",
-  "addr": "75 N 2nd St, Phoenix, AZ",
+  "addr": "75 N 2nd St, Phoenix, AZ 85004",
   "hood": "Downtown",
   "area": "Phoenix",
   "type": "Theater",
@@ -37,7 +37,7 @@
  },
  "vanburen": {
   "name": "The Van Buren",
-  "addr": "401 W Van Buren St, Phoenix, AZ",
+  "addr": "401 W Van Buren St, Phoenix, AZ 85003",
   "hood": "Downtown",
   "area": "Phoenix",
   "type": "Club",
@@ -46,7 +46,7 @@
  },
  "crescentballroom": {
   "name": "Crescent Ballroom",
-  "addr": "308 N 2nd Ave, Phoenix, AZ",
+  "addr": "308 N 2nd Ave, Phoenix, AZ 85003",
   "hood": "Downtown",
   "area": "Phoenix",
   "type": "Club",
@@ -55,7 +55,7 @@
  },
  "valleybar": {
   "name": "Valley Bar",
-  "addr": "130 N Central Ave, Phoenix, AZ",
+  "addr": "130 N Central Ave, Phoenix, AZ 85004",
   "hood": "Downtown",
   "area": "Phoenix",
   "type": "Club",
@@ -64,7 +64,7 @@
  },
  "lastexit": {
   "name": "Last Exit Live",
-  "addr": "717 S Central Ave, Phoenix, AZ",
+  "addr": "717 S Central Ave, Phoenix, AZ 85004",
   "hood": "Warehouse District",
   "area": "Phoenix",
   "type": "Club",
@@ -73,7 +73,7 @@
  },
  "thenash": {
   "name": "The Nash",
-  "addr": "110 E Roosevelt St, Phoenix, AZ",
+  "addr": "110 E Roosevelt St, Phoenix, AZ 85004",
   "hood": "Roosevelt Row",
   "area": "Phoenix",
   "type": "Club",
@@ -82,7 +82,7 @@
  },
  "rebellounge": {
   "name": "The Rebel Lounge",
-  "addr": "2303 E Indian School Rd, Phoenix, AZ",
+  "addr": "2303 E Indian School Rd, Phoenix, AZ 85016",
   "hood": "Arcadia Lite",
   "area": "Phoenix",
   "type": "Club",
@@ -91,7 +91,7 @@
  },
  "rhythmroom": {
   "name": "The Rhythm Room",
-  "addr": "1019 E Indian School Rd, Phoenix, AZ",
+  "addr": "1019 E Indian School Rd, Phoenix, AZ 85014",
   "hood": "Central Phoenix",
   "area": "Phoenix",
   "type": "Club",
@@ -100,7 +100,7 @@
  },
  "charsblues": {
   "name": "Char's Has the Blues",
-  "addr": "4631 N 7th Ave, Phoenix, AZ",
+  "addr": "4631 N 7th Ave, Phoenix, AZ 85013",
   "hood": "Central Phoenix",
   "area": "Phoenix",
   "type": "Bar/Restaurant",
@@ -109,7 +109,7 @@
  },
  "lingerlonger": {
   "name": "Linger Longer Lounge",
-  "addr": "6522 N 16th St, Phoenix, AZ",
+  "addr": "6522 N 16th St, Phoenix, AZ 85016",
   "hood": "North Central",
   "area": "Phoenix",
   "type": "Bar/Restaurant",
@@ -118,7 +118,7 @@
  },
  "celebrityphx": {
   "name": "Celebrity Theatre",
-  "addr": "440 N 32nd St, Phoenix, AZ",
+  "addr": "440 N 32nd St, Phoenix, AZ 85008",
   "hood": "East Phoenix",
   "area": "Phoenix",
   "type": "Theater",
@@ -127,7 +127,7 @@
  },
  "mimtheater": {
   "name": "MIM Music Theater",
-  "addr": "4725 E Mayo Blvd, Phoenix, AZ",
+  "addr": "4725 E Mayo Blvd, Phoenix, AZ 85050",
   "hood": "Desert Ridge",
   "area": "Phoenix",
   "type": "Theater",
@@ -136,7 +136,7 @@
  },
  "talkingstickamp": {
   "name": "Talking Stick Resort Amphitheatre",
-  "addr": "2121 N 83rd Ave, Phoenix, AZ",
+  "addr": "2121 N 83rd Ave, Phoenix, AZ 85035",
   "hood": "Maryvale",
   "area": "West Valley",
   "type": "Arena",
@@ -145,7 +145,7 @@
  },
  "desertdiamond": {
   "name": "Desert Diamond Arena",
-  "addr": "9400 W Maryland Ave, Glendale, AZ",
+  "addr": "9400 W Maryland Ave, Glendale, AZ 85305",
   "hood": "Westgate",
   "area": "West Valley",
   "type": "Arena",
@@ -154,7 +154,7 @@
  },
  "marqueetempe": {
   "name": "The Marquee Theatre",
-  "addr": "730 N Mill Ave, Tempe, AZ",
+  "addr": "730 N Mill Ave, Tempe, AZ 85288",
   "hood": "Tempe",
   "area": "East Valley",
   "type": "Club",
@@ -163,7 +163,7 @@
  },
  "gammage": {
   "name": "ASU Gammage",
-  "addr": "1200 S Forest Ave, Tempe, AZ",
+  "addr": "1200 S Forest Ave, Tempe, AZ 85281",
   "hood": "Tempe",
   "area": "East Valley",
   "type": "Theater",
@@ -172,7 +172,7 @@
  },
  "yucca": {
   "name": "Yucca Tap Room",
-  "addr": "29 W Southern Ave, Tempe, AZ",
+  "addr": "29 W Southern Ave, Tempe, AZ 85282",
   "hood": "Tempe",
   "area": "East Valley",
   "type": "Bar/Restaurant",
@@ -181,7 +181,7 @@
  },
  "mesaarts": {
   "name": "Mesa Arts Center",
-  "addr": "1 E Main St, Mesa, AZ",
+  "addr": "1 E Main St, Mesa, AZ 85201",
   "hood": "Downtown Mesa",
   "area": "East Valley",
   "type": "Theater",
@@ -190,7 +190,7 @@
  },
  "thenile": {
   "name": "The Nile Theater",
-  "addr": "105 W Main St, Mesa, AZ",
+  "addr": "105 W Main St, Mesa, AZ 85201",
   "hood": "Downtown Mesa",
   "area": "East Valley",
   "type": "Club",
@@ -199,7 +199,7 @@
  },
  "mesaamp": {
   "name": "Mesa Amphitheatre",
-  "addr": "263 N Center St, Mesa, AZ",
+  "addr": "263 N Center St, Mesa, AZ 85201",
   "hood": "Downtown Mesa",
   "area": "East Valley",
   "type": "Arena",
@@ -208,7 +208,7 @@
  },
  "scottsdalearts": {
   "name": "Scottsdale Center for the Performing Arts",
-  "addr": "7380 E 2nd St, Scottsdale, AZ",
+  "addr": "7380 E 2nd St, Scottsdale, AZ 85251",
   "hood": "Old Town",
   "area": "Scottsdale",
   "type": "Theater",
@@ -217,7 +217,7 @@
  },
  "wastedgrain": {
   "name": "Wasted Grain",
-  "addr": "7295 E Stetson Dr, Scottsdale, AZ",
+  "addr": "7295 E Stetson Dr, Scottsdale, AZ 85251",
   "hood": "Old Town",
   "area": "Scottsdale",
   "type": "Club",
@@ -226,7 +226,7 @@
  },
  "walterstudios": {
   "name": "Walter Studios",
-  "addr": "747 W Roosevelt St, Phoenix, AZ",
+  "addr": "747 W Roosevelt St, Phoenix, AZ 85007",
   "hood": "Roosevelt Row",
   "area": "Phoenix",
   "type": "Club",
@@ -235,7 +235,7 @@
  },
  "walterwherehouse": {
   "name": "Walter Where?House",
-  "addr": "702 N 21st Ave, Phoenix, AZ",
+  "addr": "702 N 21st Ave, Phoenix, AZ 85009",
   "hood": "West of Downtown",
   "area": "Phoenix",
   "type": "Club",
@@ -244,7 +244,7 @@
  },
  "ninthjackson": {
   "name": "9th & Jackson",
-  "addr": "317 S 9th Ave, Phoenix, AZ",
+  "addr": "317 S 9th Ave, Phoenix, AZ 85007",
   "hood": "Warehouse District",
   "area": "Phoenix",
   "type": "Club",
@@ -253,7 +253,7 @@
  },
  "sunbartempe": {
   "name": "Sunbar Tempe",
-  "addr": "24 W 5th St, Tempe, AZ",
+  "addr": "24 W 5th St, Tempe, AZ 85281",
   "hood": "Downtown Tempe",
   "area": "East Valley",
   "type": "Club",
@@ -262,7 +262,7 @@
  },
  "luckys": {
   "name": "Lucky's Indoor Outdoor",
-  "addr": "817 N 2nd St, Phoenix, AZ",
+  "addr": "817 N 2nd St, Phoenix, AZ 85004",
   "hood": "Roosevelt Row",
   "area": "Phoenix",
   "type": "Bar/Restaurant",
@@ -271,7 +271,7 @@
  },
  "ranchoochoa": {
   "name": "Rancho Ochoa",
-  "addr": "6638 W Broadway Rd, Phoenix, AZ",
+  "addr": "6638 W Broadway Rd, Phoenix, AZ 85043",
   "hood": "Laveen",
   "area": "West Valley",
   "type": "Club",
@@ -280,7 +280,7 @@
  },
  "dirtydrummer": {
   "name": "The Dirty Drummer",
-  "addr": "2303 N 44th St, Phoenix, AZ",
+  "addr": "2303 N 44th St, Phoenix, AZ 85008",
   "hood": "Arcadia",
   "area": "Phoenix",
   "type": "Bar/Restaurant",
@@ -289,14 +289,14 @@
  },
  "thunderbird": {
   "name": "Thunderbird Lounge",
-  "addr": "710 W Montecito Ave, Phoenix, AZ",
+  "addr": "710 W Montecito Ave, Phoenix, AZ 85013",
   "hood": "Melrose",
   "area": "Phoenix",
   "type": "Bar/Restaurant"
  },
  "classico": {
   "name": "Classico Phoenix",
-  "addr": "5030 W McDowell Rd, Phoenix, AZ",
+  "addr": "5030 W McDowell Rd, Phoenix, AZ 85035",
   "hood": "Maryvale",
   "area": "Phoenix",
   "type": "Club",
@@ -305,7 +305,7 @@
  },
  "mullettarena": {
   "name": "Mullett Arena",
-  "addr": "411 S Packard Dr, Tempe, AZ",
+  "addr": "411 S Packard Dr, Tempe, AZ 85281",
   "hood": "ASU",
   "area": "East Valley",
   "type": "Arena",
@@ -314,7 +314,7 @@
  },
  "tempebeachpark": {
   "name": "Tempe Beach Park",
-  "addr": "80 W Rio Salado Pkwy, Tempe, AZ",
+  "addr": "80 W Rio Salado Pkwy, Tempe, AZ 85281",
   "hood": "Tempe Town Lake",
   "area": "East Valley",
   "type": "Festival",
@@ -323,7 +323,7 @@
  },
  "steelepark": {
   "name": "Steele Indian School Park",
-  "addr": "300 E Indian School Rd, Phoenix, AZ",
+  "addr": "300 E Indian School Rd, Phoenix, AZ 85012",
   "hood": "Midtown",
   "area": "Phoenix",
   "type": "Festival",
@@ -332,7 +332,7 @@
  },
  "hancepark": {
   "name": "Margaret T. Hance Park",
-  "addr": "67 W Culver St, Phoenix, AZ",
+  "addr": "67 W Culver St, Phoenix, AZ 85007",
   "hood": "Roosevelt Row",
   "area": "Phoenix",
   "type": "Festival",

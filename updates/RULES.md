@@ -62,6 +62,7 @@ Each show, keys in this order:
 - `area`: one of the city's areas (city file). `type`: one of Bar/Restaurant, Brewery, Club, Theater, Arena, Festival (amphitheaters are Arena).
 - New keys must be unique across ALL cities' venues files.
 - Every venue needs `addr` and `lat`/`lon` accurate to about a block (4 decimals). If you can't find an address, leave lat/lon out and say so in your summary.
+- `addr` must be the full mailing address in the form `Street, City, ST 12345` (e.g. `2720 Cherokee St, St. Louis, MO 63118`), because visitors copy it into maps and GPS. Take it from the venue's own site (contact page or footer). If any venue in your file has an incomplete address (no street, or no state and ZIP), fix up to 5 of them per run from the venue's own site; never guess a ZIP.
 - `usual`: 24h "HH:MM", only when the venue's own site states a standard start time. `parking`: one short sentence from the venue's site. `transit`: nearest rail station within about a 15-minute walk.
 
 ## Accuracy rules

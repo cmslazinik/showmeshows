@@ -348,6 +348,17 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
 @media (prefers-reduced-motion:reduce){.ck-big,.ck-badges .badge{animation:none}}
 @media (max-width:520px){.pp-title{font-size:34px}.pp-stats b{font-size:30px}.stamps{grid-template-columns:repeat(2,minmax(0,1fr))}.stamp-x .sv{font-size:18px}}
 
+
+/* Venue addresses */
+.addr-box{display:grid;grid-template-columns:auto 1fr;gap:4px 10px;align-items:start;margin:12px 0 6px;padding:12px 14px;border:2px solid var(--ink);background:var(--card);max-width:620px}
+.addr-ic{width:22px;height:22px;margin-top:3px;color:var(--pink)}
+.addr-text{font-style:normal;font-family:var(--font-body);font-size:19px;font-weight:600;line-height:1.35;user-select:all;-webkit-user-select:all}
+.addr-btns{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;margin-top:8px}
+.addr-btns .btn.done,.copy-mini.done{background:#3BB273;border-color:#3BB273;color:#0B0B0B}
+.vaddr-line{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-top:2px}
+.vaddr-t{font-size:14px;user-select:all;-webkit-user-select:all}
+.copy-mini{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;padding:1px 6px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer}
+.copy-mini:hover{background:var(--ink);color:var(--paper)}
 /* ===== Dec 2026 design upgrades ===== */
 /* Genre colors */
 .pill.genre.gc{background:var(--g);border-color:var(--g);color:#0B0B0B;font-weight:600}
@@ -1369,6 +1380,24 @@ async function sharePassport(btn){
   }catch(e){ btn._file=null; btn.textContent="Couldn't make it. Try again"; setTimeout(()=>btn.textContent=old,2600); }
 }
 const STATUS={soldout:"Sold out",cancelled:"Cancelled",postponed:"Postponed"};
+/* ---------- Venue addresses ---------- */
+function pinIc(){ const n=el("span",{class:"addr-ic","aria-hidden":"true"}); n.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></svg>'; return n; }
+function hasStreet(v){ return !!(v && v.addr && /^\s*\d/.test(v.addr)); }
+function gmapsUrl(v){ return "https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(v.addr && v.addr.includes(",") ? v.name+", "+v.addr : v.lat+","+v.lon); }
+function amapsUrl(v){ return "https://maps.apple.com/?q="+encodeURIComponent(v.name)+(v.addr?"&address="+encodeURIComponent(v.addr):"")+(v.lat!=null?"&ll="+v.lat+","+v.lon:""); }
+async function copyPlain(t){
+  try{ await navigator.clipboard.writeText(t); return true; }
+  catch(e){ const ta=el("textarea",{style:"position:fixed;opacity:0;top:0;left:0"}); ta.value=t; document.body.append(ta); ta.select(); let ok=false; try{ ok=document.execCommand("copy"); }catch(_){} ta.remove(); return ok; }
+}
+function copyAddrBtn(v,cls,label){
+  label=label||"Copy";
+  return el("button",{type:"button",class:cls||"btn small",
+    "aria-label":label==="Copy"?"Copy the address of "+v.name:null,
+    onclick:async e=>{ e.preventDefault(); e.stopPropagation(); const b=e.currentTarget, ok=await copyPlain(v.addr);
+      b.textContent= ok ? "Copied ✓" : "Press and hold to copy"; b.classList.toggle("done",ok);
+      setTimeout(()=>{ b.textContent=label; b.classList.remove("done"); },2000); },
+    text:label});
+}
 function allAges(s){ return /all ?ages/i.test(s.ages||""); }
 function justAdded(s){ return !!(s.added && s.added>=addDays(TODAY,-3) && s.added<=TODAY); }
 function stampsEl(s,st){
@@ -1418,7 +1447,8 @@ function showCard(s){
             : pv ? el("button",{type:"button",class:"wrongpic",text:"Wrong song? Tell us",onclick:e=>reportPhoto(s,{img:"",src:"apple",flag:pv.flag},e.currentTarget)}) : null]),
         actMenu("share","Share","Share "+s.artist,[
           el("button",{type:"button",text:"Instagram story flyer",onclick:e=>{ e.stopPropagation(); shareFlyer(s,e.currentTarget); }}),
-          el("button",{type:"button",text:"Share link",onclick:e=>{ e.stopPropagation(); shareShow(s,e.currentTarget,"Share link"); }})])
+          el("button",{type:"button",text:"Share link",onclick:e=>{ e.stopPropagation(); shareShow(s,e.currentTarget,"Share link"); }}),
+          s.v && s.v.addr ? copyAddrBtn(s.v,"","Copy venue address") : null])
       )
     ),
     el("div",{class:"side-tags"},
@@ -1725,8 +1755,9 @@ function renderVenues(){
     const vs = all.filter(v=>v.area===area).sort((a,b)=>(counts.get(b.key)||0)-(counts.get(a.key)||0)||a.name.localeCompare(b.name));
     box.append(el("div",{class:"venue-area"}, el("h3",{text:areaLabel(area)}),
       vs.length ? vs.map(v=>{ const n=counts.get(v.key)||0; return el("div",{class:"vrow"},
-        el("div",{}, el("a",{class:"vname",href:"#venue-"+v.key,text:v.name}), el("div",{class:"vaddr",text:[v.addr,v.cap?"capacity "+v.cap.toLocaleString():""].filter(Boolean).join(" · ")})),
-        el("div",{class:"vaddr",text:[v.type,v.hood].filter(Boolean).join(" · ")}),
+        el("div",{}, el("a",{class:"vname",href:"#venue-"+v.key,text:v.name}),
+          v.addr ? el("div",{class:"vaddr-line"}, el("span",{class:"vaddr-t",text:v.addr}), copyAddrBtn(v,"copy-mini","Copy")) : null),
+        el("div",{class:"vaddr",text:[v.type,v.hood,v.cap?"capacity "+v.cap.toLocaleString():""].filter(Boolean).join(" · ")}),
         el("div",{style:"display:flex;gap:8px;align-items:center;flex-wrap:wrap"},
           el("span",{class:"pill",text: n ? n+" upcoming" : "No shows listed yet"}),
           (()=>{ const r=venueRating(v.key); return el("a",{class:"stars-link",href:"#reviews",onclick:()=>{state.reviewVenue=v.key;},text: r.count ? "★ "+r.avg.toFixed(1)+" · "+r.count+" review"+(r.count===1?"":"s") : "Review it"}); })()
@@ -1750,12 +1781,18 @@ function renderVenuePage(){
     el("div",{class:"vpage-head"}, badge,
       el("div",{},
         el("h2",{class:"page-title",style:"margin:0",text:v.name}),
-        el("p",{class:"vpage-meta",text:[v.addr, v.cap?"capacity "+v.cap.toLocaleString():""].filter(Boolean).join(" · ")}),
-        el("p",{class:"vpage-meta",text:[v.type, v.hood, areaLabel(v.area)].filter(Boolean).join(" · ")}),
+        el("p",{class:"vpage-meta",text:[v.type, v.hood, areaLabel(v.area), v.cap?"capacity "+v.cap.toLocaleString():""].filter(Boolean).join(" · ")}),
+        v.addr ? el("div",{class:"addr-box"},
+          pinIc(),
+          el("address",{class:"addr-text",text:v.addr}),
+          el("div",{class:"addr-btns"},
+            copyAddrBtn(v,"btn small"),
+            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Google Maps ↗"}),
+            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:amapsUrl(v),text:"Apple Maps ↗"}))) : null,
         el("div",{class:"vpage-actions"},
           el("a",{class:"stars-link",href:"#reviews",onclick:()=>{state.reviewVenue=v.key;},text: r.count ? "★ "+r.avg.toFixed(1)+" from "+r.count+" review"+(r.count===1?"":"s")+(r.tags.length?" · "+r.tags.join(", "):"") : "No reviews yet · write the first"}),
           v.lat!=null ? el("a",{class:"stars-link",href:"#map",onclick:()=>{state.mapVenue=v.key;},text:"See it on the map"}) : null,
-          (v.addr||v.lat!=null) ? el("a",{class:"stars-link",target:"_blank",rel:"noopener",href:"https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(v.addr && v.addr.includes(",") ? v.name+", "+v.addr : v.lat+","+v.lon),text:"Directions ↗"}) : null
+          (!v.addr && v.lat!=null) ? el("a",{class:"stars-link",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Directions ↗"}) : null
         )
       )
     ),
