@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:18:48Z",
+ "updated": "2026-12-09T13:00:00Z",
  "note": "Phoenix listings. Refreshed by the Phoenix scheduled update (see updates/RULES.md).",
  "lastDeep": "2026-11-15",
  "shows": [
@@ -2003,19 +2003,6 @@
    "added": "2026-11-15"
   },
   {
-   "id": "2026-12-12-vanburen-nimino",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "nimino",
-   "support": "",
-   "venue": "vanburen",
-   "genre": "Electronic/DJ",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43263842-nimino-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43263842-nimino-at-van-buren",
-   "added": "2026-11-15"
-  },
-  {
    "id": "2026-12-12-vanburen-massane",
    "date": "2026-12-12",
    "time": "",
@@ -2026,19 +2013,6 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43507892-massane-at-van-buren",
    "source": "https://www.songkick.com/concerts/43507892-massane-at-van-buren",
-   "added": "2026-11-15"
-  },
-  {
-   "id": "2026-12-12-valleybar-oliver-hazard",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Oliver Hazard",
-   "support": "Downey Chase",
-   "venue": "valleybar",
-   "genre": "Indie/Alt",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43264529-oliver-hazard-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43264529-oliver-hazard-at-valley-bar",
    "added": "2026-11-15"
   },
   {
@@ -2120,6 +2094,32 @@
    "added": "2026-12-02"
   },
   {
+   "id": "2026-12-12-valleybar-oliver-hazard",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "artist": "Oliver Hazard",
+   "support": "Downey Chase",
+   "venue": "valleybar",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43264529-oliver-hazard-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43264529-oliver-hazard-at-valley-bar",
+   "added": "2026-11-15"
+  },
+  {
+   "id": "2026-12-12-vanburen-nimino",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "artist": "nimino",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43263842-nimino-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43263842-nimino-at-van-buren",
+   "added": "2026-11-15"
+  },
+  {
    "id": "2026-12-12-crescentballroom-jaripeo-night-presents--noche-tribalera",
    "date": "2026-12-12",
    "time": "21:00",
@@ -2131,32 +2131,6 @@
    "tickets": "https://www.ticketweb.com/event/jaripeo-night-presents-noche-tribalera-crescent-ballroom-tickets/14448984",
    "source": "https://www.ticketweb.com/event/jaripeo-night-presents-noche-tribalera-crescent-ballroom-tickets/14448984",
    "added": "2026-11-29"
-  },
-  {
-   "id": "2026-12-13-vanburen-syd",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "Syd",
-   "support": "",
-   "venue": "vanburen",
-   "genre": "R&B/Soul",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43416956-syd-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43416956-syd-at-van-buren",
-   "added": "2026-11-15"
-  },
-  {
-   "id": "2026-12-13-valleybar-harbour",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "Harbour",
-   "support": "Silkies",
-   "venue": "valleybar",
-   "genre": "Indie/Alt",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43289786-harbour-ca-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43289786-harbour-ca-at-valley-bar",
-   "added": "2026-11-15"
   },
   {
    "id": "2026-12-13-ninthjackson-autumn",
@@ -2208,6 +2182,32 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
    "source": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
+   "added": "2026-11-15"
+  },
+  {
+   "id": "2026-12-13-vanburen-syd",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "artist": "Syd",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "R&B/Soul",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43416956-syd-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43416956-syd-at-van-buren",
+   "added": "2026-11-15"
+  },
+  {
+   "id": "2026-12-13-valleybar-harbour",
+   "date": "2026-12-13",
+   "time": "20:00",
+   "artist": "Harbour",
+   "support": "Silkies",
+   "venue": "valleybar",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43289786-harbour-ca-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43289786-harbour-ca-at-valley-bar",
    "added": "2026-11-15"
   },
   {
@@ -2263,19 +2263,6 @@
    "added": "2026-11-15"
   },
   {
-   "id": "2026-12-15-valleybar-bryan-andrews",
-   "date": "2026-12-15",
-   "time": "",
-   "artist": "bryan andrews",
-   "support": "",
-   "venue": "valleybar",
-   "genre": "Other",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43309144-bryan-andrews-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43309144-bryan-andrews-at-valley-bar",
-   "added": "2026-11-15"
-  },
-  {
    "id": "2026-12-15-dirtydrummer-cole-phillips",
    "date": "2026-12-15",
    "time": "",
@@ -2291,7 +2278,7 @@
   {
    "id": "2026-12-15-vanburen-john-cameron-mitchell",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:00",
    "artist": "John Cameron Mitchell",
    "support": "",
    "venue": "vanburen",
@@ -2299,6 +2286,19 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43440032-john-cameron-mitchell-at-van-buren",
    "source": "https://www.songkick.com/concerts/43440032-john-cameron-mitchell-at-van-buren",
+   "added": "2026-11-15"
+  },
+  {
+   "id": "2026-12-15-valleybar-bryan-andrews",
+   "date": "2026-12-15",
+   "time": "19:30",
+   "artist": "bryan andrews",
+   "support": "",
+   "venue": "valleybar",
+   "genre": "Other",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43309144-bryan-andrews-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43309144-bryan-andrews-at-valley-bar",
    "added": "2026-11-15"
   },
   {
@@ -2339,6 +2339,19 @@
    "tickets": "https://www.songkick.com/concerts/43394469-mini-trees-at-rebel-lounge",
    "source": "https://www.songkick.com/concerts/43394469-mini-trees-at-rebel-lounge",
    "added": "2026-11-15"
+  },
+  {
+   "id": "2026-12-16-vanburen-beartooth",
+   "date": "2026-12-16",
+   "time": "17:30",
+   "artist": "Beartooth",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/beartooth-pure-ecstasy-world-tour-phoenix-arizona-12-16-2026/event/1900656BC77E8931",
+   "source": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "added": "2026-12-09"
   },
   {
    "id": "2026-12-16-crescentballroom-yaelokre",
@@ -2446,19 +2459,6 @@
    "added": "2026-11-15"
   },
   {
-   "id": "2026-12-18-valleybar-el-vez",
-   "date": "2026-12-18",
-   "time": "",
-   "artist": "El Vez",
-   "support": "",
-   "venue": "valleybar",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43475999-el-vez-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43475999-el-vez-at-valley-bar",
-   "added": "2026-11-15"
-  },
-  {
    "id": "2026-12-18-thunderbird-phyphr",
    "date": "2026-12-18",
    "time": "",
@@ -2498,16 +2498,16 @@
    "added": "2026-11-15"
   },
   {
-   "id": "2026-12-19-vanburen-miniature-tigers",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "Miniature Tigers",
-   "support": "Breakup Shoes, Pollen, Gospel Claws",
-   "venue": "vanburen",
-   "genre": "Indie/Alt",
+   "id": "2026-12-18-valleybar-el-vez",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "El Vez",
+   "support": "",
+   "venue": "valleybar",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43351233-miniature-tigers-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43351233-miniature-tigers-at-van-buren",
+   "tickets": "https://www.songkick.com/concerts/43475999-el-vez-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43475999-el-vez-at-valley-bar",
    "added": "2026-11-15"
   },
   {
@@ -2587,6 +2587,19 @@
    "tickets": "https://www.desertdiamondarena.com/event/pentatonix/110/",
    "source": "https://ktar.com/arizona-news/phoenix-concerts-calendar-2026-27",
    "added": "2026-11-22"
+  },
+  {
+   "id": "2026-12-19-vanburen-miniature-tigers",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "artist": "Miniature Tigers",
+   "support": "Breakup Shoes, Pollen, Gospel Claws",
+   "venue": "vanburen",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43351233-miniature-tigers-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43351233-miniature-tigers-at-van-buren",
+   "added": "2026-11-15"
   },
   {
    "id": "2026-12-19-crescentballroom-eyes-set-to-kill",
@@ -2710,7 +2723,7 @@
   {
    "id": "2026-12-30-vanburen-doknow",
    "date": "2026-12-30",
-   "time": "",
+   "time": "20:00",
    "artist": "DoKnow",
    "support": "",
    "venue": "vanburen",
@@ -2757,18 +2770,6 @@
    "source": "https://www.songkick.com/concerts/43491605-fayuca-at-yucca-tap-room"
   },
   {
-   "id": "2026-12-31-vanburen-emo-nite",
-   "date": "2026-12-31",
-   "time": "",
-   "artist": "Emo Nite",
-   "support": "",
-   "venue": "vanburen",
-   "genre": "Punk/Emo",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43510646-emo-nite-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43510646-emo-nite-at-van-buren"
-  },
-  {
    "id": "2026-12-31-classico-los-caimanes-de-sinaloa",
    "date": "2026-12-31",
    "time": "",
@@ -2805,6 +2806,18 @@
    "tickets": "https://www.ticketweb.com/event/new-years-eve-2027-with-crescent-ballroom-tickets/15067653",
    "source": "https://www.ticketweb.com/event/new-years-eve-2027-with-crescent-ballroom-tickets/15067653",
    "added": "2026-11-29"
+  },
+  {
+   "id": "2026-12-31-vanburen-emo-nite",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "artist": "Emo Nite",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43510646-emo-nite-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43510646-emo-nite-at-van-buren"
   },
   {
    "id": "2027-01-01-rhythmroom-diabolyk",
@@ -2940,18 +2953,6 @@
    "source": "https://www.songkick.com/concerts/43468029-lead-into-gold-at-rebel-lounge"
   },
   {
-   "id": "2027-01-09-vanburen-steely-dead",
-   "date": "2027-01-09",
-   "time": "",
-   "artist": "Steely Dead",
-   "support": "Jimmy's Buffet",
-   "venue": "vanburen",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43405031-steely-dead-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43405031-steely-dead-at-van-buren"
-  },
-  {
    "id": "2027-01-09-rebellounge-chris-simpson",
    "date": "2027-01-09",
    "time": "",
@@ -2974,6 +2975,18 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43513538-echoes-in-ashes-at-last-exit-live",
    "source": "https://www.songkick.com/concerts/43513538-echoes-in-ashes-at-last-exit-live"
+  },
+  {
+   "id": "2027-01-09-vanburen-steely-dead",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "artist": "Steely Dead",
+   "support": "Jimmy's Buffet",
+   "venue": "vanburen",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43405031-steely-dead-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43405031-steely-dead-at-van-buren"
   },
   {
    "id": "2027-01-12-mimtheater-diego-figueiredo",
@@ -3762,6 +3775,19 @@
    "source": "https://www.songkick.com/concerts/43426081-aubory-bugg-at-valley-bar"
   },
   {
+   "id": "2027-02-09-vanburen-mania--the-abba-tribute",
+   "date": "2027-02-09",
+   "time": "19:30",
+   "artist": "MANIA: The ABBA Tribute",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/mania-the-abba-tribute-phoenix-arizona-02-09-2027/event/190064E2C11B734E",
+   "source": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "added": "2026-12-09"
+  },
+  {
    "id": "2027-02-10-valleybar-never-easy",
    "date": "2027-02-10",
    "time": "",
@@ -3896,18 +3922,6 @@
    "added": "2026-12-02"
   },
   {
-   "id": "2027-02-19-vanburen-bad-suns",
-   "date": "2027-02-19",
-   "time": "",
-   "artist": "Bad Suns",
-   "support": "",
-   "venue": "vanburen",
-   "genre": "Indie/Alt",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43419642-bad-suns-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43419642-bad-suns-at-van-buren"
-  },
-  {
    "id": "2027-02-19-phxsymphonyhall-pablo-s-inz-villegas",
    "date": "2027-02-19",
    "time": "",
@@ -4002,6 +4016,18 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43500157-wheres-west-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43500157-wheres-west-at-valley-bar"
+  },
+  {
+   "id": "2027-02-19-vanburen-bad-suns",
+   "date": "2027-02-24",
+   "time": "20:00",
+   "artist": "Bad Suns",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43419642-bad-suns-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43419642-bad-suns-at-van-buren"
   },
   {
    "id": "2027-02-25-walterstudios-tophouse",
@@ -4619,6 +4645,19 @@
    "source": "https://www.songkick.com/concerts/43464124-saxsquatch-at-walter-studios"
   },
   {
+   "id": "2027-03-15-vanburen-starset",
+   "date": "2027-03-15",
+   "time": "18:15",
+   "artist": "STARSET",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "source": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "added": "2026-12-09"
+  },
+  {
    "id": "2027-03-16-mimtheater-the-hot-sardines",
    "date": "2027-03-16",
    "time": "",
@@ -4629,6 +4668,19 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43465350-hot-sardines-at-musical-instrument-museum",
    "source": "https://www.songkick.com/concerts/43465350-hot-sardines-at-musical-instrument-museum"
+  },
+  {
+   "id": "2027-03-16-vanburen-david-kushner",
+   "date": "2027-03-16",
+   "time": "20:00",
+   "artist": "David Kushner",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "source": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "added": "2026-12-09"
   },
   {
    "id": "2027-03-17-mimtheater-the-hot-sardines",
@@ -4689,6 +4741,19 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43498396-noah-gundersen-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43498396-noah-gundersen-at-crescent-ballroom"
+  },
+  {
+   "id": "2027-03-20-vanburen-tori-kelly",
+   "date": "2027-03-20",
+   "time": "20:00",
+   "artist": "Tori Kelly",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Gospel/Christian",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/tori-kelly-god-must-realy-love-phoenix-arizona-03-20-2027/event/1900656D7F3B24A5",
+   "source": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "added": "2026-12-09"
   },
   {
    "id": "2027-03-21-vanburen-clutch",
@@ -4848,6 +4913,19 @@
    "source": "https://www.songkick.com/concerts/43513449-truck-violence-at-linger-longer-lounge"
   },
   {
+   "id": "2027-03-23-vanburen-bigxthaplug",
+   "date": "2027-03-23",
+   "time": "20:00",
+   "artist": "BigXthaPlug",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Hip-Hop/Rap",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/bigxthaplug-better-over-time-tour-phoenix-arizona-03-23-2027/event/190065631A55C978",
+   "source": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "added": "2026-12-09"
+  },
+  {
    "id": "2027-03-24-vanburen-frank-turner---the-sleeping-souls",
    "date": "2027-03-24",
    "time": "",
@@ -4942,6 +5020,19 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43452144-deathbyromy-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43452144-deathbyromy-at-crescent-ballroom"
+  },
+  {
+   "id": "2027-03-26-vanburen-grateful-shred",
+   "date": "2027-03-26",
+   "time": "20:00",
+   "artist": "Grateful Shred",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Funk/Jam",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/grateful-shred-phoenix-arizona-03-26-2027/event/19006563F3CBB1E0",
+   "source": "https://www.livenation.com/venue/KovZ917A887/the-van-buren-events",
+   "added": "2026-12-09"
   },
   {
    "id": "2027-03-27-footprint-los-parras",
