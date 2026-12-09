@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-09T10:35:51.418Z",
+ "updated": "2026-12-09T12:20:10.177Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -170,7 +170,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/bad-suns/623897863",
    "checked": "2026-11-18",
-   "last": "2027-02-19",
+   "last": "2027-02-24",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/30/43/1d3043c8-a220-b2ec-2e0a-f9fe32c22df1/mzaf_16604324329382857649.plus.aac.p.m4a",
     "t": "Cardiac Arrest"
@@ -218,6 +218,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/cf/b0/19cfb028-e0ad-b90a-0e35-701b370bf44b/mzaf_5537462340695906197.plus.aac.p.m4a",
     "t": "In Between"
+   }
+  },
+  "bigxthaplug": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/d9/a2/cbd9a26d-f54a-5717-ca77-f36d6ea29bce/ticket.htsozwea.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1482508209,
+   "link": "https://music.apple.com/us/artist/bigxthaplug/1482508209",
+   "checked": "2026-12-09",
+   "last": "2027-03-23",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d6/dc/7f/d6dc7fb0-55e7-69fd-59b9-3c11b7b4434d/mzaf_1821227612055270665.plus.aac.p.m4a",
+    "t": "Hell At Night"
    }
   },
   "bill tarsha and the rocket 88s": {
@@ -549,6 +561,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/ab/f9/7cabf981-b5ad-833e-0b80-d53b9943982e/mzaf_813534131118706253.plus.aac.p.m4a",
     "t": "Fairy Dreams"
+   }
+  },
+  "david kushner": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ff/7b/c0/ff7bc0be-a682-22f7-fcae-e0d1f918f66f/196922996658_Cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1529375597,
+   "link": "https://music.apple.com/us/artist/david-kushner/1529375597",
+   "checked": "2026-12-09",
+   "last": "2027-03-16",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/93/94/52/939452d5-e74e-a819-2f16-7c9148f3419a/mzaf_17998933934090835373.plus.aac.p.m4a",
+    "t": "Daylight"
    }
   },
   "death from above 1979": {
@@ -975,6 +999,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/76/a5/6d76a5fc-02b2-a904-b4ac-02913dd09d0f/mzaf_10033696475953050923.plus.aac.p.m4a",
     "t": "Lost in It"
+   }
+  },
+  "grateful shred": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/c3/39/73c33935-a50d-8b67-ff6f-93b192356459/859774609427_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1454461227,
+   "link": "https://music.apple.com/us/artist/grateful-shred/1454461227",
+   "checked": "2026-12-09",
+   "last": "2027-03-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/5b/e8/b15be89a-2363-d407-f2dd-7c64b9ca3172/mzaf_3761214919674709112.plus.aac.p.m4a",
+    "t": "Jack Straw"
    }
   },
   "graveshift": {
@@ -1429,6 +1465,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/bc/2a/4abc2a9a-f49a-7edf-6947-f4095e2514d9/mzaf_11962932853795985883.plus.aac.p.m4a",
     "t": "Fearless"
    }
+  },
+  "mania": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "marcy s letter": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7e/2e/db/7e2edb8d-01c8-2b02-553f-28d9739c5115/186026.jpg/400x400bb.jpg",
@@ -2003,6 +2043,18 @@
    "none": true,
    "checked": "2026-12-02"
   },
+  "starset": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8b/e4/83/8be48377-1ea1-443c-ae0c-2cc276040dd3/19CRGIM11173.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 669248603,
+   "link": "https://music.apple.com/us/artist/starset/669248603",
+   "checked": "2026-12-09",
+   "last": "2027-03-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/78/75/99787587-ee64-e413-f07d-3c71ca517fa7/mzaf_2264300373119928060.plus.aac.p.m4a",
+    "t": "My Demons"
+   }
+  },
   "steely dead": {
    "none": true,
    "checked": "2026-11-17"
@@ -2440,6 +2492,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/44/88/4a44887d-1be7-3eae-1216-f6d7bc7a88c1/mzaf_5312094420631898373.plus.aac.p.m4a",
     "t": "The Mountain Song"
    }
+  },
+  "tori kelly": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "trestles": {
    "none": true,
@@ -2901,6 +2957,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2026-12-16-vanburen-beartooth": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
   "2026-12-17-lastexit-rose-colored-eyes": {
    "none": true,
    "checked": "2026-12-07"
@@ -3353,6 +3413,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-02-09-vanburen-mania--the-abba-tribute": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
   "2027-02-10-valleybar-never-easy": {
    "none": true,
    "checked": "2026-12-07"
@@ -3633,6 +3697,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-03-15-vanburen-starset": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
   "2027-03-15-walterstudios-saxsquatch": {
    "none": true,
    "checked": "2026-12-07"
@@ -3640,6 +3708,10 @@
   "2027-03-16-mimtheater-the-hot-sardines": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-16-vanburen-david-kushner": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "2027-03-17-mimtheater-the-hot-sardines": {
    "none": true,
@@ -3660,6 +3732,10 @@
   "2027-03-20-footprint-greta-van-fleet": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-20-vanburen-tori-kelly": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "2027-03-21-crescentballroom-cursive": {
    "none": true,
@@ -3713,6 +3789,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-03-23-vanburen-bigxthaplug": {
+   "none": true,
+   "checked": "2026-12-09"
+  },
   "2027-03-24-rhythmroom-the-jive-aces": {
    "none": true,
    "checked": "2026-12-07"
@@ -3744,6 +3824,10 @@
   "2027-03-26-crescentballroom-deathbyromy": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-26-vanburen-grateful-shred": {
+   "none": true,
+   "checked": "2026-12-09"
   },
   "2027-03-27-footprint-los-parras": {
    "none": true,
