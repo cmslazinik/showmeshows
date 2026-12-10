@@ -129,7 +129,7 @@ ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replac
 ${body}
 <footer>
 <div class="cities">${CITIES.map(c => `<a href="/${c.slug}/">${esc(c.name)}</a>`).join("")}</div>
-<p>Show Me Shows lists every live show we can find, updated every week from venue calendars. Times and prices can change, so check the ticket link before you go. Is your show missing? <a href="/#submit">Add it free</a>. Bands, venues and sponsors: <a href="mailto:info@showmeshows.net">info@showmeshows.net</a></p>
+<p>Show Me Shows lists every live show we can find, updated every week from venue calendars. Times and prices can change, so check the ticket link before you go. Is your show missing? <a href="/#submit">Add it free</a>. Bands, venues and sponsors: <a href="/advertise/">advertise with us</a> or email <a href="mailto:info@showmeshows.net">info@showmeshows.net</a></p>
 </footer>
 </div></body></html>
 `;
@@ -165,6 +165,7 @@ function showLi(s, v, c, withVenue) {
 
 const urls = [{ loc: SITE + "/", pri: "1.0" }];
 let pages = 0;
+let advShows = 0, advVenues = 0;
 for (const c of CITIES) {
   const V = read(c.venues) || {}, L = read(c.listings) || { shows: [] }, IM = read(c.images) || { artists: {}, shows: {} };
   const today = todayIn(c.tz), horizon = addDays(today, 120);
@@ -195,6 +196,7 @@ ${[...byDate].map(([d, list]) => `<h2>${esc(longDate(d))}</h2><ul class="shows">
     desc: `Every live music show in ${c.long}: ${soon.length} upcoming concerts at ${venueList.length} venues, with times and ticket links. Updated every week.`,
     canonical: `${SITE}/${c.slug}/`, body: cityBody, jsonld: cityLd }));
   urls.push({ loc: `${SITE}/${c.slug}/`, pri: "0.9" }); pages++;
+  advShows += shows.length; advVenues += venueList.length;
 
   // ---- venue pages ----
   for (const v of Object.values(V)) {
@@ -268,6 +270,36 @@ console.log(`show pages: ${showPages}`);
 fs.mkdirSync(path.join(OUT, "updates"), { recursive: true });
 fs.copyFileSync("updates/cities.json", path.join(OUT, "updates", "cities.json"));
 fs.writeFileSync(path.join(OUT, "build.json"), JSON.stringify({ built: new Date().toISOString(), commit: process.env.WORKERS_CI_COMMIT_SHA || "" }) + "\n");
+
+/* ---------- 2b) advertise page (for bands, venues, bars and sponsors) ---------- */
+{
+  const n = x => x.toLocaleString("en-US");
+  const mail = (subj) => `mailto:info@showmeshows.net?subject=${encodeURIComponent(subj)}`;
+  const body = `<p class="crumbs"><a href="/">Show Me Shows</a> › Advertise</p>
+<h1>Put your show in front of people looking for one</h1>
+<p class="lede">Show Me Shows lists every live show we can find in ${CITIES.map(c => esc(c.name)).join(", ").replace(/, ([^,]*)$/, " and $1")}. Right now that's ${n(advShows)} upcoming shows at ${n(advVenues)} venues. It's free for fans, and the people using it are already deciding where to go tonight.</p>
+<div class="adv">
+<div class="adv-card"><span class="adv-tag">Always free</span><h2>Add your show</h2>
+<p>Bands, venues, bars and promoters can add any live show in our cities at no cost. It goes on the calendar, the map and its own page that Google can find.</p>
+<p><a class="cta" href="/#submit">Add a show free →</a></p></div>
+<div class="adv-card hot"><span class="adv-tag">Best for a big night</span><h2>Featured show</h2>
+<ul><li>Pinned to the top of its city's calendar, with a pink "featured" highlight</li><li>Highlighted on the map</li><li>A post on our Instagram, <a href="https://www.instagram.com/_showmeshows_/">@_showmeshows_</a>, tagging you</li><li>Straight to your official ticket link</li></ul>
+<p><a class="cta" href="${mail("Featured show")}">Ask about featuring a show →</a></p></div>
+<div class="adv-card"><span class="adv-tag">For venues, bars &amp; brands</span><h2>Sponsored post</h2>
+<p>An Instagram post made by us about your venue, bar, festival or series: your lineup, your specials, your big night. Marked as a paid partnership, the way Instagram requires.</p>
+<p><a class="cta" href="${mail("Sponsored post")}">Ask about a sponsored post →</a></p></div>
+</div>
+<h2>How it works</h2>
+<ul class="adv-steps"><li>Email <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> or DM <a href="https://www.instagram.com/_showmeshows_/">@_showmeshows_</a> with your show or idea.</li><li>We reply with dates and rates.</li><li>You see and approve every post before it goes out.</li></ul>
+<h2>Our promises</h2>
+<ul class="adv-steps"><li>Paid placements are always labeled. Free listings stay free.</li><li>Ticket links go to the official seller only, never resale.</li><li>We never post fake reviews or fake numbers.</li></ul>`;
+  const css = `<style>.crumbs{font-family:"Special Elite",monospace;font-size:13px;color:var(--muted)}.adv{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}.adv-card{border:2px solid var(--ink);background:var(--card);padding:16px 18px;position:relative}.adv-card h2{border:0;margin:6px 0 8px;padding:0}.adv-card.hot{border-color:var(--pink);box-shadow:6px 6px 0 var(--pink)}.adv-card ul{padding-left:18px;margin:0 0 12px}.adv-card li{margin:0 0 6px}.adv-tag{font-family:"Special Elite",monospace;font-size:12px;text-transform:uppercase;color:var(--muted)}.hot .adv-tag{color:var(--pink)}.adv-steps li{margin:0 0 8px}</style>`;
+  write("advertise/index.html", page({
+    title: "Advertise with Show Me Shows: featured shows & sponsored posts",
+    desc: `Get your show seen by people looking for live music in ${CITIES.map(c => c.name).join(", ")}. Free listings, featured shows and sponsored Instagram posts.`,
+    canonical: `${SITE}/advertise/`, body: css + body }));
+  urls.push({ loc: `${SITE}/advertise/`, pri: "0.5" }); pages++;
+}
 
 /* ---------- 3) sitemap + robots ---------- */
 const now = new Date().toISOString().slice(0, 10);
