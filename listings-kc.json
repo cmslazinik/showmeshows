@@ -2300,7 +2300,8 @@
    "price": "Ticketed",
    "tickets": "https://follytheater.org/event/christmas-with-zuzu/",
    "source": "https://follytheater.org/upcoming-events/",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "$15–$30"
   },
   {
    "id": "2026-12-11-kauffman-kansas-city-symphony--cody-fry-christmas",
@@ -2367,7 +2368,8 @@
    "price": "Ticketed",
    "tickets": "https://follytheater.org/event/holiday-harmonies-2026/",
    "source": "https://follytheater.org/upcoming-events/",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "$14–$29"
   },
   {
    "id": "2026-12-12-bottleneck-the-third-annual-dead-bettys-holiday-spectacular",
@@ -2395,7 +2397,8 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1683909/kings-x-tickets?skin=trumankc",
    "source": "https://www.thetrumankc.com/events",
-   "added": "2026-11-14"
+   "added": "2026-11-14",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-12-blueroomkc-the-slide-syndikcate",
@@ -2435,7 +2438,8 @@
    "price": "Ticketed",
    "tickets": "https://follytheater.org/event/preservation-hall-jazz-band/",
    "source": "https://follytheater.org/upcoming-events/",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "$33.50–$73.50"
   },
   {
    "id": "2026-12-13-kauffman-christmas-at-the-kauffman-center",
@@ -2515,12 +2519,13 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1556423/hip-hop-nutcracker-tickets",
    "source": "https://www.midlandkc.com/events",
-   "added": "2026-11-27"
+   "added": "2026-11-27",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-17-kauffman-kansas-city-symphony--christmas-festival",
    "date": "2026-12-17",
-   "time": "",
+   "time": "19:00",
    "artist": "Kansas City Symphony: Christmas Festival",
    "support": "Kansas City Symphony Chorus",
    "venue": "kauffman",
@@ -2554,7 +2559,8 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1590242/jackson-dean-tickets?skin=trumankc",
    "source": "https://www.thetrumankc.com/events",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-17-bottleneck-bayati",
@@ -2574,7 +2580,7 @@
   {
    "id": "2026-12-18-kauffman-kansas-city-symphony--christmas-festival",
    "date": "2026-12-18",
-   "time": "",
+   "time": "19:00",
    "artist": "Kansas City Symphony: Christmas Festival",
    "support": "Kansas City Symphony Chorus",
    "venue": "kauffman",
@@ -2711,7 +2717,7 @@
   {
    "id": "2026-12-23-kauffman-kansas-city-symphony--the-polar-express-in-concert",
    "date": "2026-12-23",
-   "time": "",
+   "time": "19:00",
    "artist": "Kansas City Symphony: The Polar Express in Concert",
    "support": "",
    "venue": "kauffman",
@@ -2724,7 +2730,7 @@
   {
    "id": "2026-12-24-kauffman-kansas-city-symphony--the-polar-express-in-concert",
    "date": "2026-12-24",
-   "time": "",
+   "time": "11:00",
    "artist": "Kansas City Symphony: The Polar Express in Concert",
    "support": "",
    "venue": "kauffman",
