@@ -1797,7 +1797,7 @@
   {
    "id": "2026-12-10-rhythmroom-mark-hummel",
    "date": "2026-12-10",
-   "time": "",
+   "time": "20:00",
    "artist": "Mark Hummel",
    "support": "Anson Funderburgh",
    "venue": "rhythmroom",
@@ -1805,7 +1805,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43323183-mark-hummel-at-rhythm-room",
    "source": "https://www.songkick.com/concerts/43323183-mark-hummel-at-rhythm-room",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$25"
   },
   {
    "id": "2026-12-10-desertdiamond-gracie-abrams",
@@ -1831,7 +1832,8 @@
    "price": "Ticketed",
    "tickets": "https://mim.org/events/",
    "source": "https://americanarenas.com/city/phoenix-events/concerts/december/",
-   "added": "2026-12-06"
+   "added": "2026-12-06",
+   "priceRange": "$64.50–$74.50"
   },
   {
    "id": "2026-12-10-vanburen-yung-gravy",
@@ -1857,12 +1859,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43387466-rave-jesus-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43387466-rave-jesus-at-crescent-ballroom",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$27.50 adv / $30 door",
+   "ages": "16+"
   },
   {
    "id": "2026-12-11-marqueetempe-earlybirds-club",
    "date": "2026-12-11",
-   "time": "",
+   "time": "18:00",
    "artist": "Earlybirds Club",
    "support": "",
    "venue": "marqueetempe",
@@ -1875,7 +1879,7 @@
   {
    "id": "2026-12-11-walterstudios-graveshift",
    "date": "2026-12-11",
-   "time": "",
+   "time": "21:00",
    "artist": "Graveshift",
    "support": "",
    "venue": "walterstudios",
@@ -1961,7 +1965,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43380358-david-arkenstone-at-musical-instrument-museum",
    "source": "https://www.songkick.com/concerts/43380358-david-arkenstone-at-musical-instrument-museum",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$44.50–$54.50"
   },
   {
    "id": "2026-12-11-crescentballroom-dirty-yachtin--scoundrels",
@@ -1974,7 +1979,9 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketweb.com/event/dirty-yachtin-scoundrels-crescent-ballroom-tickets/14408264",
    "source": "https://www.ticketweb.com/event/dirty-yachtin-scoundrels-crescent-ballroom-tickets/14408264",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "priceRange": "$15–$20",
+   "ages": "21+"
   },
   {
    "id": "2026-12-11-vanburen-zulan",
@@ -1987,7 +1994,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43458320-zulan-at-van-buren",
    "source": "https://www.songkick.com/concerts/43458320-zulan-at-van-buren",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "ages": "18+"
   },
   {
    "id": "2026-12-11-walterwherehouse-ragie-ban",
@@ -2000,7 +2008,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43493566-ragie-ban-at-walter-wherehouse",
    "source": "https://www.songkick.com/concerts/43493566-ragie-ban-at-walter-wherehouse",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$20 adv / $22 door",
+   "ages": "21+"
   },
   {
    "id": "2026-12-12-vanburen-massane",
@@ -2018,7 +2028,7 @@
   {
    "id": "2026-12-12-walterwherehouse-zingara",
    "date": "2026-12-12",
-   "time": "",
+   "time": "21:00",
    "artist": "Zingara",
    "support": "",
    "venue": "walterwherehouse",
@@ -2026,7 +2036,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43354447-zingara-at-walter-wherehouse",
    "source": "https://www.songkick.com/concerts/43354447-zingara-at-walter-wherehouse",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$31 adv / $33 door",
+   "ages": "21+"
   },
   {
    "id": "2026-12-12-sunbartempe-barely-alive",
@@ -2057,7 +2069,7 @@
   {
    "id": "2026-12-12-celebrityphx-alice-cooper-s-christmas-pudding",
    "date": "2026-12-12",
-   "time": "",
+   "time": "19:00",
    "artist": "Alice Cooper's Christmas Pudding",
    "support": "Alice Cooper, Dee Snider, Lzzy Hale, John 5 & The Creatures, Sixwire",
    "venue": "celebrityphx",
@@ -2065,12 +2077,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/festivals/3804491-alice-coopers-24th-annual-christmas-pudding/id/43404340-alice-coopers-24th-annual-christmas-pudding-2026",
    "source": "https://www.songkick.com/festivals/3804491-alice-coopers-24th-annual-christmas-pudding/id/43404340-alice-coopers-24th-annual-christmas-pudding-2026",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$65–$450 (VIP $900)",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-12-ninthjackson-arizona-hip-hop-festival",
    "date": "2026-12-12",
-   "time": "",
+   "time": "14:00",
    "artist": "Arizona Hip Hop Festival",
    "support": "DoughMoe",
    "venue": "ninthjackson",
@@ -2078,7 +2092,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/festivals/3811139-drip-presents-the-14th-annual-arizona-hip-hop/id/43483160-drip-presents-the-14th-annual-arizona-hip-hop-festival-2026",
    "source": "https://www.songkick.com/festivals/3811139-drip-presents-the-14th-annual-arizona-hip-hop/id/43483160-drip-presents-the-14th-annual-arizona-hip-hop-festival-2026",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "timeNote": "doors"
   },
   {
    "id": "2026-12-12-rebellounge-gimme-gimme-disco",
@@ -2104,7 +2119,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43264529-oliver-hazard-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43264529-oliver-hazard-at-valley-bar",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$25 adv / $30 day of show",
+   "ages": "21+"
   },
   {
    "id": "2026-12-12-vanburen-nimino",
@@ -2117,7 +2134,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43263842-nimino-at-van-buren",
    "source": "https://www.songkick.com/concerts/43263842-nimino-at-van-buren",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "ages": "18+"
   },
   {
    "id": "2026-12-12-crescentballroom-jaripeo-night-presents--noche-tribalera",
@@ -2130,12 +2148,14 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketweb.com/event/jaripeo-night-presents-noche-tribalera-crescent-ballroom-tickets/14448984",
    "source": "https://www.ticketweb.com/event/jaripeo-night-presents-noche-tribalera-crescent-ballroom-tickets/14448984",
-   "added": "2026-11-29"
+   "added": "2026-11-29",
+   "priceRange": "$15 adv / $20 door",
+   "ages": "21+"
   },
   {
    "id": "2026-12-13-ninthjackson-autumn",
    "date": "2026-12-13",
-   "time": "",
+   "time": "19:00",
    "artist": "Autumn",
    "support": "",
    "venue": "ninthjackson",
@@ -2143,7 +2163,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43506267-autumn-at-9th-and-jackson-indoors",
    "source": "https://www.songkick.com/concerts/43506267-autumn-at-9th-and-jackson-indoors",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "timeNote": "doors",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-13-rebellounge-chrissy-chlapecka",
@@ -2161,7 +2183,7 @@
   {
    "id": "2026-12-13-rhythmroom-marmalade-skies",
    "date": "2026-12-13",
-   "time": "",
+   "time": "16:00",
    "artist": "Marmalade Skies",
    "support": "",
    "venue": "rhythmroom",
@@ -2169,7 +2191,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43369700-marmalade-skies-at-rhythm-room",
    "source": "https://www.songkick.com/concerts/43369700-marmalade-skies-at-rhythm-room",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$20"
   },
   {
    "id": "2026-12-13-mimtheater-jake-shimabukuro",
@@ -2182,7 +2205,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
    "source": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$80.50–$95.50"
   },
   {
    "id": "2026-12-13-vanburen-syd",
@@ -2208,7 +2232,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43289786-harbour-ca-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43289786-harbour-ca-at-valley-bar",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$25 adv / $28 day of show",
+   "ages": "21+"
   },
   {
    "id": "2026-12-13-crescentballroom-strike",
@@ -2221,12 +2247,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43405185-strike-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43405185-strike-at-crescent-ballroom",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$25–$30",
+   "ages": "16+"
   },
   {
    "id": "2026-12-14-azfinancial-tyla",
    "date": "2026-12-14",
-   "time": "",
+   "time": "20:00",
    "artist": "Tyla",
    "support": "",
    "venue": "azfinancial",
@@ -2239,7 +2267,7 @@
   {
    "id": "2026-12-15-marqueetempe-the-grouch---eligh",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:00",
    "artist": "The Grouch & Eligh",
    "support": "Brother Ali, Amp Live, Lyrics Born",
    "venue": "marqueetempe",
@@ -2252,7 +2280,7 @@
   {
    "id": "2026-12-15-azfinancial-cece-winans",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:00",
    "artist": "CeCe Winans",
    "support": "",
    "venue": "azfinancial",
@@ -2265,7 +2293,7 @@
   {
    "id": "2026-12-15-dirtydrummer-cole-phillips",
    "date": "2026-12-15",
-   "time": "",
+   "time": "20:00",
    "artist": "Cole Phillips",
    "support": "",
    "venue": "dirtydrummer",
@@ -2273,7 +2301,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43441736-cole-phillips-at-dirty-drummer",
    "source": "https://www.songkick.com/concerts/43441736-cole-phillips-at-dirty-drummer",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$15 adv / $18 day of show",
+   "ages": "21+"
   },
   {
    "id": "2026-12-15-vanburen-john-cameron-mitchell",
@@ -2299,7 +2329,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43309144-bryan-andrews-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43309144-bryan-andrews-at-valley-bar",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$22 adv / $27 day of show",
+   "ages": "16+"
   },
   {
    "id": "2026-12-15-crescentballroom-venna",
@@ -2312,7 +2344,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43361987-venna-uk-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43361987-venna-uk-at-crescent-ballroom",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$25–$27.50",
+   "ages": "21+"
   },
   {
    "id": "2026-12-16-azfinancial-beartooth",
@@ -2365,12 +2399,14 @@
    "tickets": "https://www.songkick.com/concerts/43281755-yaelokre-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43281755-yaelokre-at-crescent-ballroom",
    "added": "2026-11-15",
-   "status": "soldout"
+   "status": "soldout",
+   "priceRange": "$25–$28",
+   "ages": "16+"
   },
   {
    "id": "2026-12-17-ninthjackson-trippie-redd",
    "date": "2026-12-17",
-   "time": "",
+   "time": "19:00",
    "artist": "Trippie Redd",
    "support": "K Suave, BalloutDaDon, Gigi Holland, Goldie",
    "venue": "ninthjackson",
@@ -2378,12 +2414,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43469644-trippie-redd-at-9th-and-jackson-outdoors",
    "source": "https://www.songkick.com/concerts/43469644-trippie-redd-at-9th-and-jackson-outdoors",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "timeNote": "doors",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-17-rhythmroom-gary-hoey",
    "date": "2026-12-17",
-   "time": "",
+   "time": "20:00",
    "artist": "Gary Hoey",
    "support": "",
    "venue": "rhythmroom",
@@ -2391,7 +2429,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43128056-gary-hoey-at-rhythm-room",
    "source": "https://www.songkick.com/concerts/43128056-gary-hoey-at-rhythm-room",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$30–$35"
   },
   {
    "id": "2026-12-17-luckys-fayuca",
@@ -2417,12 +2456,13 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43487611-mike-stern-at-musical-instrument-museum",
    "source": "https://www.songkick.com/concerts/43487611-mike-stern-at-musical-instrument-museum",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$38.50–$49.50"
   },
   {
    "id": "2026-12-17-lastexit-rose-colored-eyes",
    "date": "2026-12-17",
-   "time": "",
+   "time": "19:30",
    "artist": "Rose Colored Eyes",
    "support": "The Deadbeat Cousins, Garrett James",
    "venue": "lastexit",
@@ -2430,12 +2470,13 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43517228-rose-colored-eyes-at-last-exit-live",
    "source": "https://www.songkick.com/concerts/43517228-rose-colored-eyes-at-last-exit-live",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "ages": "21+"
   },
   {
    "id": "2026-12-17-rebellounge-lazy-summer",
    "date": "2026-12-17",
-   "time": "",
+   "time": "18:30",
    "artist": "Lazy Summer",
    "support": "Crack Rabbit, Suffice, The Unofficial, Smudge",
    "venue": "rebellounge",
@@ -2443,12 +2484,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43517295-lazy-summer-at-rebel-lounge",
    "source": "https://www.songkick.com/concerts/43517295-lazy-summer-at-rebel-lounge",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$12 adv / $15 door",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-18-walterwherehouse-eli---fur",
    "date": "2026-12-18",
-   "time": "",
+   "time": "21:00",
    "artist": "Eli & Fur",
    "support": "CeCe",
    "venue": "walterwherehouse",
@@ -2456,7 +2499,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43457042-eli-and-fur-at-walter-wherehouse",
    "source": "https://www.songkick.com/concerts/43457042-eli-and-fur-at-walter-wherehouse",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$20–$30",
+   "ages": "21+"
   },
   {
    "id": "2026-12-18-thunderbird-phyphr",
@@ -2474,7 +2519,7 @@
   {
    "id": "2026-12-18-rhythmroom-cold-shott-and-the-hurricane-horns",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "artist": "Cold Shott and The Hurricane Horns",
    "support": "",
    "venue": "rhythmroom",
@@ -2482,12 +2527,13 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43445746-cold-shott-and-the-hurricane-horns-at-rhythm-room",
    "source": "https://www.songkick.com/concerts/43445746-cold-shott-and-the-hurricane-horns-at-rhythm-room",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$20"
   },
   {
    "id": "2026-12-18-lastexit-llama",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "artist": "Llama",
    "support": "",
    "venue": "lastexit",
@@ -2495,7 +2541,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43480127-llama-at-last-exit-live",
    "source": "https://www.songkick.com/concerts/43480127-llama-at-last-exit-live",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "ages": "21+"
   },
   {
    "id": "2026-12-18-valleybar-el-vez",
@@ -2508,7 +2555,9 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43475999-el-vez-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43475999-el-vez-at-valley-bar",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$25 adv / $30 day of show",
+   "ages": "21+"
   },
   {
    "id": "2026-12-19-mimtheater-the-milk-carton-kids",
@@ -2521,7 +2570,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43487608-milk-carton-kids-at-musical-instrument-museum",
    "source": "https://www.songkick.com/concerts/43487608-milk-carton-kids-at-musical-instrument-museum",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$54.50–$64.50"
   },
   {
    "id": "2026-12-19-walterstudios-sully-and-gunpoint",
@@ -2552,7 +2602,7 @@
   {
    "id": "2026-12-19-rhythmroom-the-sugar-thieves",
    "date": "2026-12-19",
-   "time": "",
+   "time": "20:00",
    "artist": "The Sugar Thieves",
    "support": "",
    "venue": "rhythmroom",
@@ -2560,7 +2610,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43369699-sugar-thieves-at-rhythm-room",
    "source": "https://www.songkick.com/concerts/43369699-sugar-thieves-at-rhythm-room",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$20"
   },
   {
    "id": "2026-12-19-rebellounge-sad---boujee",
@@ -2612,12 +2663,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43343464-eyes-set-to-kill-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43343464-eyes-set-to-kill-at-crescent-ballroom",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$22–$25",
+   "ages": "16+"
   },
   {
    "id": "2026-12-20-valleybar-willi-carlisle",
    "date": "2026-12-20",
-   "time": "",
+   "time": "19:00",
    "artist": "Willi Carlisle",
    "support": "Amelia Day",
    "venue": "valleybar",
@@ -2625,12 +2678,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43322959-willi-carlisle-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43322959-willi-carlisle-at-valley-bar",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$22 adv / $25 day of show",
+   "ages": "21+"
   },
   {
    "id": "2026-12-20-rebellounge-indian-school",
    "date": "2026-12-20",
-   "time": "",
+   "time": "19:00",
    "artist": "Indian School",
    "support": "LILMAZIIJUGG, First Love, Milo",
    "venue": "rebellounge",
@@ -2638,12 +2693,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43517291-indian-school-at-rebel-lounge",
    "source": "https://www.songkick.com/concerts/43517291-indian-school-at-rebel-lounge",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$12 adv / $15 door",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-21-rebellounge-gateway",
    "date": "2026-12-21",
-   "time": "",
+   "time": "19:30",
    "artist": "Gateway",
    "support": "",
    "venue": "rebellounge",
@@ -2651,12 +2708,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43541992-gateway-at-rebel-lounge",
    "source": "https://www.songkick.com/concerts/43541992-gateway-at-rebel-lounge",
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "priceRange": "$12 adv / $15 door",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-22-rebellounge-marcy-s-letter",
    "date": "2026-12-22",
-   "time": "",
+   "time": "18:30",
    "artist": "Marcy's Letter",
    "support": "",
    "venue": "rebellounge",
@@ -2664,12 +2723,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43520888-marcys-letter-at-rebel-lounge",
    "source": "https://www.songkick.com/concerts/43520888-marcys-letter-at-rebel-lounge",
-   "added": "2026-12-02"
+   "added": "2026-12-02",
+   "priceRange": "$13 adv / $15 door",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-24-rhythmroom-bill-tarsha-and-the-rocket-88s",
    "date": "2026-12-24",
-   "time": "",
+   "time": "19:30",
    "artist": "Bill Tarsha and the Rocket 88s",
    "support": "",
    "venue": "rhythmroom",
@@ -2677,7 +2738,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43187331-bill-tarsha-and-the-rocket-88s-at-rhythm-room",
    "source": "https://www.songkick.com/concerts/43187331-bill-tarsha-and-the-rocket-88s-at-rhythm-room",
-   "added": "2026-11-15"
+   "added": "2026-11-15",
+   "priceRange": "$20"
   },
   {
    "id": "2026-12-26-walterwherehouse-chmura",

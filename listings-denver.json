@@ -5193,7 +5193,7 @@
   {
    "id": "2026-12-10-marquis-baby-jane--us-",
    "date": "2026-12-10",
-   "time": "",
+   "time": "19:00",
    "artist": "Baby Jane (US)",
    "support": "",
    "venue": "marquis",
@@ -5206,7 +5206,7 @@
   {
    "id": "2026-12-10-paramount-clay-walker",
    "date": "2026-12-10",
-   "time": "",
+   "time": "19:30",
    "artist": "Clay Walker",
    "support": "",
    "venue": "paramount",
@@ -5227,7 +5227,8 @@
    "price": "Ticketed",
    "tickets": "https://www.tixr.com/groups/foxtheatre",
    "source": "https://www.jambase.com/venue/fox-theatre-boulder",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-10-lostlake-sosmula",
@@ -5292,7 +5293,8 @@
    "price": "Ticketed",
    "tickets": "https://tickets.coloradoballet.org/overview/10177",
    "source": "https://coloradoballet.org/The-Nutcracker",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "From $40"
   },
   {
    "id": "2026-12-10-cervantes-bttrfly-ft--eric--benny--bloom--dominic-lalli--adam-deitch--borahm-lee--hunter-roberts",
@@ -5466,12 +5468,13 @@
    "price": "Ticketed",
    "tickets": "https://www.tixr.com/groups/foxtheatre",
    "source": "https://www.jambase.com/venue/fox-theatre-boulder",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-11-mission-nimino",
    "date": "2026-12-11",
-   "time": "",
+   "time": "21:00",
    "artist": "nimino",
    "support": "",
    "venue": "mission",
@@ -5479,7 +5482,8 @@
    "price": "Ticketed",
    "tickets": "https://www.missionballroom.com/",
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "16+"
   },
   {
    "id": "2026-12-11-longmontmuseum-boulder-philharmonic-wind-quintet--winter--wind-erland",
@@ -5532,7 +5536,8 @@
    "price": "Ticketed",
    "tickets": "https://tickets.coloradoballet.org/overview/10177",
    "source": "https://coloradoballet.org/The-Nutcracker",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "From $40"
   },
   {
    "id": "2026-12-11-boettcher-colorado-symphony--a-colorado-christmas",
@@ -5680,7 +5685,8 @@
    "price": "Ticketed",
    "tickets": "https://www.tixr.com/groups/foxtheatre",
    "source": "https://www.jambase.com/venue/fox-theatre-boulder",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-12-lostlake-clementine",
@@ -5750,7 +5756,7 @@
   {
    "id": "2026-12-12-mission-lyny",
    "date": "2026-12-12",
-   "time": "",
+   "time": "20:30",
    "artist": "LYNY",
    "support": "NERO, Lizzy Jane, Rohaan",
    "venue": "mission",
@@ -5758,7 +5764,8 @@
    "price": "Ticketed",
    "tickets": "https://www.missionballroom.com/",
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "16+"
   },
   {
    "id": "2026-12-12-marquis-naethan-apollo",
@@ -5802,7 +5809,7 @@
   {
    "id": "2026-12-12-bouldertheater-ripe",
    "date": "2026-12-12",
-   "time": "",
+   "time": "20:00",
    "artist": "Ripe",
    "support": "",
    "venue": "bouldertheater",
@@ -5810,7 +5817,8 @@
    "price": "Ticketed",
    "tickets": "https://www.bouldertheater.com/calendar",
    "source": "https://www.jambase.com/venue/boulder-theater",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-12-bluebird-the-rock-and-roll-playhouse",
@@ -5849,7 +5857,8 @@
    "price": "Ticketed",
    "tickets": "https://tickets.coloradoballet.org/overview/10177",
    "source": "https://coloradoballet.org/The-Nutcracker",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "From $40"
   },
   {
    "id": "2026-12-12-fumcboulder-boulder-philharmonic--the-new-four-seasons---vivaldi-recomposed",
@@ -6110,7 +6119,7 @@
   {
    "id": "2026-12-13-mission-trivium",
    "date": "2026-12-13",
-   "time": "",
+   "time": "18:35",
    "artist": "Trivium",
    "support": "In Flames, Orbit Culture, Frozen Soul",
    "venue": "mission",
@@ -6118,7 +6127,8 @@
    "price": "Ticketed",
    "tickets": "https://www.missionballroom.com/",
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "16+"
   },
   {
    "id": "2026-12-13-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
@@ -6131,7 +6141,8 @@
    "price": "Ticketed",
    "tickets": "https://tickets.coloradoballet.org/overview/10177",
    "source": "https://coloradoballet.org/The-Nutcracker",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "From $40"
   },
   {
    "id": "2026-12-13-boettcher-colorado-symphony--a-colorado-christmas",
@@ -6205,7 +6216,7 @@
   {
    "id": "2026-12-15-lostlake-mother-soki",
    "date": "2026-12-15",
-   "time": "",
+   "time": "20:00",
    "artist": "Mother Soki",
    "support": "",
    "venue": "lostlake",
@@ -6245,7 +6256,7 @@
   {
    "id": "2026-12-16-bouldertheater-face-vocal-band",
    "date": "2026-12-16",
-   "time": "",
+   "time": "19:30",
    "artist": "Face Vocal Band",
    "support": "",
    "venue": "bouldertheater",
@@ -6319,7 +6330,8 @@
    "price": "Ticketed",
    "tickets": "https://tickets.coloradoballet.org/overview/10177",
    "source": "https://coloradoballet.org/The-Nutcracker",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "From $40"
   },
   {
    "id": "2026-12-16-boettcher-john-denver---a-rocky-mountain-christmas-with-the-colorado-symphony",
@@ -6337,7 +6349,7 @@
   {
    "id": "2026-12-17-mission-dexter-and-the-moonrocks",
    "date": "2026-12-17",
-   "time": "",
+   "time": "20:00",
    "artist": "Dexter and The Moonrocks",
    "support": "Cigarettes @ Sunset",
    "venue": "mission",
@@ -6345,12 +6357,13 @@
    "price": "Ticketed",
    "tickets": "https://www.missionballroom.com/",
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "16+"
   },
   {
    "id": "2026-12-17-etown-jason-carter-band",
    "date": "2026-12-17",
-   "time": "",
+   "time": "19:00",
    "artist": "Jason Carter Band",
    "support": "Travis McNamara",
    "venue": "etown",
@@ -6384,7 +6397,8 @@
    "price": "Ticketed",
    "tickets": "https://tickets.coloradoballet.org/overview/10177",
    "source": "https://coloradoballet.org/The-Nutcracker",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "From $40"
   },
   {
    "id": "2026-12-17-larimer-sry4u",
@@ -6425,7 +6439,8 @@
    "price": "Ticketed",
    "tickets": "https://globehall.com/event/an-evening-with-patterson-hood-of-drive-by-truckers/globe-hall/denver-colorado/",
    "source": "https://globehall.com/events/",
-   "added": "2026-11-21"
+   "added": "2026-11-21",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-17-otherside-shift-ft--lucid-vision---midicinal",
@@ -6511,7 +6526,7 @@
   {
    "id": "2026-12-18-lostlake-low-key-genius",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "artist": "Low Key Genius",
    "support": "Blue Mesa, In The Variant",
    "venue": "lostlake",
@@ -6558,7 +6573,8 @@
    "price": "Ticketed",
    "tickets": "https://www.tixr.com/groups/foxtheatre",
    "source": "https://www.jambase.com/venue/fox-theatre-boulder",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-18-oriental-neuromorphic---let-them-burn",
@@ -6599,7 +6615,8 @@
    "price": "Ticketed",
    "tickets": "https://tickets.coloradoballet.org/overview/10177",
    "source": "https://coloradoballet.org/The-Nutcracker",
-   "added": "2026-11-12"
+   "added": "2026-11-12",
+   "priceRange": "From $40"
   },
   {
    "id": "2026-12-18-cervantes-billy-failing-s-holiday-sleigh-ride",
