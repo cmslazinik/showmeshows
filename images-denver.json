@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-10T09:55:41.290Z",
+ "updated": "2026-12-10T11:26:11.533Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -97,6 +97,18 @@
     "t": "Daydreams"
    }
   },
+  "alt bloom": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/03/49/6c034903-e1ed-75eb-88d7-f13e94ffd7d9/20UMGIM39957.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1465970266,
+   "link": "https://music.apple.com/us/artist/alt-bloom/1465970266",
+   "checked": "2026-12-10",
+   "last": "2027-02-16",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b0/ac/33/b0ac33ab-35cb-cbf9-b4c2-4b448dbc04c7/mzaf_15496063662954362310.plus.aac.p.m4a",
+    "t": "Sway"
+   }
+  },
   "an evening with patterson hood": {
    "none": true,
    "checked": "2026-11-21"
@@ -121,6 +133,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e6/2a/d8/e62ad83c-ef98-f2c5-f3f1-479f4c79874e/mzaf_17112331967762745068.plus.aac.p.m4a",
     "t": "Big Jet Plane"
+   }
+  },
+  "armand hammer": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/47/06/47/470647e7-15c9-6a74-b61b-7fc6f1f12313/5063778675431_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 717788605,
+   "link": "https://music.apple.com/us/artist/armand-hammer/717788605",
+   "checked": "2026-12-10",
+   "last": "2027-03-03",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/50/ae/7e50ae06-95ef-7108-9ba5-d580ecc13070/mzaf_5669865056002266682.plus.aac.p.m4a",
+    "t": "Falling out the Sky (feat. Earl Sweatshirt)"
    }
   },
   "asaf avidan": {
@@ -211,6 +235,30 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/37/99/243799d9-bc06-a4a6-1d7e-1ef8432267b2/mzaf_15434262395916739292.plus.aac.p.m4a",
     "t": "Kimpton"
+   }
+  },
+  "beach weather": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/6e/1a/79/6e1a797b-5049-06d9-e8b5-4b8c987dc27c/3614971458486.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 585770082,
+   "link": "https://music.apple.com/us/artist/beach-weather/585770082",
+   "checked": "2026-12-10",
+   "last": "2027-03-02",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/52/44/87524482-e1b0-159a-a254-50d540feaa2a/mzaf_1605272030647816641.plus.aac.p.m4a",
+    "t": "Sex, Drugs, Etc."
+   }
+  },
+  "bella poarch": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/2e/a1/44/2ea1446e-9e2b-a583-8eb9-2da891422dd4/093624870913.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1567245769,
+   "link": "https://music.apple.com/us/artist/bella-poarch/1567245769",
+   "checked": "2026-12-10",
+   "last": "2027-02-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/e1/0b/b8e10bc2-f205-c97e-195a-cca4d645c7a8/mzaf_11982897439445848532.plus.aac.p.m4a",
+    "t": "INFERNO"
    }
   },
   "beltran and red axes": {
@@ -401,6 +449,18 @@
     "t": "RETURN AGAIN!"
    }
   },
+  "brit floyd": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "broadway rave": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "bruha": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "bttrfly ft eric benny bloom dominic lalli adam deitch borahm lee hunter roberts": {
    "none": true,
    "checked": "2026-11-18"
@@ -415,6 +475,15 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/9e/64/4b9e6493-a334-a798-8f37-a08aaebe5dd8/mzaf_16974544488722414074.plus.aac.p.m4a",
     "t": "Fool's Gold"
    }
+  },
+  "bullet the blue sky": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/13/79/70/1379705c-2102-652e-723d-57d6887f0a6a/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 260918124,
+   "link": "https://music.apple.com/us/artist/bullet-the-blue-sky/260918124",
+   "checked": "2026-12-10",
+   "last": "2027-01-15",
+   "pvNone": "2026-12-10"
   },
   "bunt": {
    "none": true,
@@ -586,6 +655,18 @@
     "t": "Good Girl"
    }
   },
+  "cloud nothings": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/54/be/f5/54bef559-3ae8-980b-a4c3-d2341e356803/642610484476.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 377952839,
+   "link": "https://music.apple.com/us/artist/cloud-nothings/377952839",
+   "checked": "2026-12-10",
+   "last": "2027-02-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/42/a3/e942a3b3-177a-4932-d627-6992c88df5ed/mzaf_4103817875159965346.plus.aac.p.m4a",
+    "t": "That's Life"
+   }
+  },
   "clutch": {
    "none": true,
    "checked": "2026-11-20"
@@ -650,6 +731,10 @@
    "none": true,
    "checked": "2026-11-19"
   },
+  "crowded house the far beyond tour 2027": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "crystal ball express": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4d/a2/0f/4da20fea-64a5-dbb8-2ce7-0157e6175941/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -669,6 +754,10 @@
    "none": true,
    "checked": "2026-11-19"
   },
+  "damien styles": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "damn right and ben silver": {
    "none": true,
    "checked": "2026-11-21"
@@ -683,6 +772,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/6f/98/306f981b-21c0-6ab3-2577-933400c44ffb/mzaf_9410845820445002047.plus.aac.p.m4a",
     "t": "clean elvis"
    }
+  },
+  "daniel donato": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "danielle ponder": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f3/3e/3f/f33e3f46-2cc4-255a-8232-36100be7c68b/67440.jpg/400x400bb.jpg",
@@ -766,6 +859,18 @@
     "t": "Enemy"
    }
   },
+  "delta sleep": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/79/c4/be79c46c-cf5f-d31a-0c8f-e7b77d454fa0/192562547618.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 643617115,
+   "link": "https://music.apple.com/us/artist/delta-sleep/643617115",
+   "checked": "2026-12-10",
+   "last": "2027-04-07",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/02/fa/80/02fa802a-6c68-90a7-dfc1-ed23c14096dd/mzaf_11555516304647667992.plus.aac.p.m4a",
+    "t": "The Detail"
+   }
+  },
   "dennett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/e6/33/dbe63337-0d22-eea3-0826-6b79a260dbc8/193436431880_WastinMyTimeFINALCOVERART.jpg/400x400bb.jpg",
    "src": "apple",
@@ -812,6 +917,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d5/4a/1a/d54a1aeb-af70-6ec2-fe3a-2b86ce8eb6ab/mzaf_575322372478716979.plus.aac.p.m4a",
     "t": "Freakin’ Out"
    }
+  },
+  "diamante": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "disney s the muppet christmas carol in concert colorado symphony": {
    "none": true,
@@ -890,6 +999,18 @@
    "none": true,
    "checked": "2026-11-21"
   },
+  "ebk young joc": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5b/57/78/5b57788a-e3f0-ec4d-e6f7-7008baa5da37/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1473852857,
+   "link": "https://music.apple.com/us/artist/ebk-young-joc/1473852857",
+   "checked": "2026-12-10",
+   "last": "2027-01-24",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/90/f2/eb90f20b-338b-9586-9082-9897a6c7468d/mzaf_14963029029095386632.plus.aac.p.m4a",
+    "t": "Next Weekend #2"
+   }
+  },
   "eddie 9v": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d2/9c/7b/d29c7b29-c35b-8967-5a3e-f3b1a144b2ab/26CRGIM54356.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -912,6 +1033,18 @@
     "t": "Ups and Downs"
    }
   },
+  "el david aguilar": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0b/0b/1e/0b0b1e06-70f0-4db3-59fa-1372dc57c33d/21UMGIM57971.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1067333839,
+   "link": "https://music.apple.com/us/artist/el-david-aguilar/1067333839",
+   "checked": "2026-12-10",
+   "last": "2027-02-07",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/06/c2/f6/06c2f6f8-caef-6071-3d04-75d44ac92c1a/mzaf_5527172136681603632.plus.aac.p.m4a",
+    "t": "Terca"
+   }
+  },
   "elderbrook": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/55/6c/e0556cdc-2162-2a4a-cd10-5715f4e8eed7/190296481123.jpg/400x400bb.jpg",
    "src": "apple",
@@ -926,6 +1059,18 @@
   "elias medina": {
    "none": true,
    "checked": "2026-11-20"
+  },
+  "emma ruth rundle": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4e/28/91/4e289136-bbc1-97db-c15a-5829d6c0c1e7/843563128633.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 360994442,
+   "link": "https://music.apple.com/us/artist/emma-ruth-rundle/360994442",
+   "checked": "2026-12-10",
+   "last": "2026-12-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/73/c8/e773c8a3-28a8-d0ea-3624-bcffb0e0f232/mzaf_3716131104103998941.plus.aac.p.m4a",
+    "t": "Anvil"
+   }
   },
   "face vocal band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a6/67/67/a667678c-e1e9-d62a-70a5-abdf4d10c4b2/191061408376.jpg/400x400bb.jpg",
@@ -1006,6 +1151,10 @@
    "checked": "2026-11-18",
    "last": "2026-12-11",
    "pvNone": "2026-11-24"
+  },
+  "gimme gimme disco": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "good boy daisy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/16/0c/c0160c01-e1f6-3da9-820c-2d7892c841a1/445170.jpg/400x400bb.jpg",
@@ -1133,6 +1282,34 @@
    "none": true,
    "checked": "2026-11-20"
   },
+  "haute and freddy": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/81/ab/a981ab03-874c-0400-caea-d6146b9ba6c0/075679595843.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1751891683,
+   "link": "https://music.apple.com/us/artist/haute-freddy/1751891683",
+   "checked": "2026-12-10",
+   "last": "2027-05-14",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/4b/de/a74bde57-6e1a-5179-b640-d20ac76b6443/mzaf_17440000773883198156.plus.aac.p.m4a",
+    "t": "Shy Girl"
+   }
+  },
+  "hazel miller": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "heal the hurt": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/dc/61/52dc61f1-c89d-76d1-c48f-c65f3c6645b7/cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1739671592,
+   "link": "https://music.apple.com/us/artist/heal-the-hurt/1739671592",
+   "checked": "2026-12-10",
+   "last": "2027-02-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/28/27/df282748-5c7e-d0cc-342b-5ca1c9cf1101/mzaf_11827150238351884595.plus.aac.p.m4a",
+    "t": "Behold The North Star"
+   }
+  },
   "henge": {
    "none": true,
    "checked": "2026-11-22"
@@ -1253,6 +1430,22 @@
   "izcalli": {
    "none": true,
    "checked": "2026-11-19"
+  },
+  "jack white": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "jackson browne": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/e2/2c/ede22c9e-f82c-5f3d-4d4d-c75095cbf4e0/081227809126.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 388900,
+   "link": "https://music.apple.com/us/artist/jackson-browne/388900",
+   "checked": "2026-12-10",
+   "last": "2027-06-08",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/c3/a2/69c3a24d-6cf6-fe1b-98c5-415513c34c01/mzaf_16273943413297733377.plus.aac.p.m4a",
+    "t": "Running On Empty"
+   }
   },
   "jakarta feat isaac points": {
    "none": true,
@@ -1388,6 +1581,18 @@
     "t": "The Best Part"
    }
   },
+  "josh abbott band": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/da/d0/be/dad0beb9-5343-3192-766a-5c8fb5e14e8d/075679935120.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 274744587,
+   "link": "https://music.apple.com/us/artist/josh-abbott-band/274744587",
+   "checked": "2026-12-10",
+   "last": "2027-02-05",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/01/0f/6e/010f6e37-91a7-be4f-04de-33836a9626ee/mzaf_1258302917511401583.plus.aac.p.m4a",
+    "t": "Oh, Tonight (feat. Kacey Musgraves)"
+   }
+  },
   "josiah queen": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/50/30/ea5030f4-9832-9ac8-1589-c55d5e370e27/25SYMIM20370.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1432,6 +1637,18 @@
     "t": "Run"
    }
   },
+  "kaitlin butts": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2e/a7/cb/2ea7cb01-2218-c19a-5cbd-10bb470af886/859714045247_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 650660366,
+   "link": "https://music.apple.com/us/artist/kaitlin-butts/650660366",
+   "checked": "2026-12-10",
+   "last": "2027-05-09",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/18/6d/4e186da9-914a-0696-4077-e775d1594da5/mzaf_3199541602897041615.plus.aac.p.m4a",
+    "t": "The Bartender"
+   }
+  },
   "karly s basement": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/65/75/c7/6575c72b-1793-6872-38ca-944c1c4c65dd/5063959454848_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1452,6 +1669,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/36/92/833692a0-69bc-3881-6f18-ac896b2e3db5/mzaf_10793980355975738324.plus.aac.p.m4a",
     "t": "Gramercy"
+   }
+  },
+  "kendall street company": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/17/d9/bf/17d9bf73-1a17-926e-1807-3930eddfab8c/859712502339_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 869338607,
+   "link": "https://music.apple.com/us/artist/kendall-street-company/869338607",
+   "checked": "2026-12-10",
+   "last": "2027-03-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/af/fb/50/affb50cc-4d38-1ebe-2cae-9cbd01238136/mzaf_6417891274955045740.plus.aac.p.m4a",
+    "t": "Cars"
    }
   },
   "keo": {
@@ -1571,6 +1800,10 @@
     "t": "ILYIK (I Love You, I Know)"
    }
   },
+  "luh kel": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "lumasi and chmura": {
    "none": true,
    "checked": "2026-11-20"
@@ -1588,6 +1821,30 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/8f/b4/698fb499-de7f-0678-44da-51d985b0d4ee/mzaf_4414782054248921094.plus.aac.p.m4a",
     "t": "Spirit In The Sky"
+   }
+  },
+  "macseal": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/da/90/5c/da905c36-7495-18d9-0445-5ee799c11233/859720454668_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1052603729,
+   "link": "https://music.apple.com/us/artist/macseal/1052603729",
+   "checked": "2026-12-10",
+   "last": "2027-04-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f6/c2/15/f6c2153a-9cb5-bc7b-025b-6309e65f1e01/mzaf_16281257155008931445.plus.aac.p.m4a",
+    "t": "Next to You"
+   }
+  },
+  "madds buckley": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0e/0b/04/0e0b0442-9acb-4390-c8df-36cf863e42e3/067003011198.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1383241480,
+   "link": "https://music.apple.com/us/artist/madds-buckley/1383241480",
+   "checked": "2026-12-10",
+   "last": "2027-01-22",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/94/d6/fb94d647-5786-2dd7-16ab-37839eacefcb/mzaf_2338495814503140924.plus.aac.p.m4a",
+    "t": "The Red Means I Love You"
    }
   },
   "madra salach": {
@@ -1610,6 +1867,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/17/ab/3f17abde-eead-04eb-de25-612e184b5e5b/mzaf_3090088274043413076.plus.aac.p.m4a",
     "t": "Sex on the Floor"
+   }
+  },
+  "malcolm todd": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/06/1f/d0061f04-bcae-f9a1-8126-830c04fa32db/196871971188.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1624326848,
+   "link": "https://music.apple.com/us/artist/malcolm-todd/1624326848",
+   "checked": "2026-12-10",
+   "last": "2026-12-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/97/06/d4970622-b87b-9af3-b375-21af92396852/mzaf_1443470814230920096.plus.aac.p.m4a",
+    "t": "Earrings"
    }
   },
   "marc anthony": {
@@ -1707,6 +1976,10 @@
    "last": "2026-12-13",
    "pvNone": "2026-11-24"
   },
+  "mod sun": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "moe": {
    "none": true,
    "checked": "2026-11-20"
@@ -1792,6 +2065,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/e2/23/d4e223c1-58e1-8bcf-72c1-c760b3f540db/mzaf_8753858293203555793.plus.aac.p.m4a",
     "t": "How You Remind Me"
+   }
+  },
+  "nicole atkins": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/10/65/c4/mzi.pjtxgznr.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 194383241,
+   "link": "https://music.apple.com/us/artist/nicole-atkins/194383241",
+   "checked": "2026-12-10",
+   "last": "2027-03-30",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/fe/b1/0ffeb1ef-f9d1-7a36-2cd0-a88a5cf74cb3/mzaf_9273258021538000076.plus.aac.p.m4a",
+    "t": "When the Night Falls"
    }
   },
   "nimino": {
@@ -1895,6 +2180,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d1/42/50/d14250c4-cfd7-3337-44d6-93dc801bbfcc/mzaf_17533353797579046603.plus.aac.p.m4a",
     "t": "The Fate of Ophelia"
+   }
+  },
+  "ov sulfur": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/26/4a/87/264a87f3-8df9-4421-ba54-c2532508670f/cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1549672851,
+   "link": "https://music.apple.com/us/artist/ov-sulfur/1549672851",
+   "checked": "2026-12-10",
+   "last": "2027-02-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/71/d0/2d/71d02d39-6eff-febd-a8e8-a59601ce5a76/mzaf_8187656611656333428.plus.aac.p.m4a",
+    "t": "Befouler  (feat. Alex Terrible)"
    }
   },
   "panchiko": {
@@ -2202,6 +2499,10 @@
     "t": "Mr Loverman"
    }
   },
+  "riley and leisure hour": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "ripe": {
    "none": true,
    "checked": "2026-11-18"
@@ -2415,6 +2716,18 @@
     "t": "Kill Em (feat. Kyral x Banko)"
    }
   },
+  "somatoast": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/47/d2/0e/47d20eff-12f6-f76f-92c7-1e2fcd412070/889326098201_Cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 628491346,
+   "link": "https://music.apple.com/us/artist/somatoast/628491346",
+   "checked": "2026-12-10",
+   "last": "2027-01-09",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/21/d9/fb21d9d6-a6d2-e238-d4a9-efee61672ea8/mzaf_9881024112208433762.plus.aac.p.m4a",
+    "t": "Deep in Thot"
+   }
+  },
   "sosmula": {
    "none": true,
    "checked": "2026-11-17"
@@ -2577,6 +2890,18 @@
   "the black box and recon present": {
    "none": true,
    "checked": "2026-11-19"
+  },
+  "the chats": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/63/be/09/63be0925-4c14-cc7d-db27-c0a36778f254/dj.clrfvlwp.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1321961023,
+   "link": "https://music.apple.com/us/artist/the-chats/1321961023",
+   "checked": "2026-12-10",
+   "last": "2027-04-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5f/03/13/5f031306-353b-23f2-0457-6ffe1988a22f/mzaf_11906136909016669679.plus.aac.p.m4a",
+    "t": "Smoko"
+   }
   },
   "the copper children": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6f/47/c1/6f47c100-b3e3-1970-3203-fc0085e807a7/cover.jpg/400x400bb.jpg",
@@ -3002,6 +3327,11 @@
    "none": true,
    "checked": "2026-11-20"
   },
+  "vs self": {
+   "none": true,
+   "checked": "2026-12-10",
+   "skip": "event"
+  },
   "waiting for dani": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/a8/9a/f9/a89af9a1-1f87-d123-9ae5-1f3b3e0196a0/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3044,6 +3374,18 @@
    "none": true,
    "checked": "2026-11-22"
   },
+  "yellowman": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/08/09/ac/0809ac7a-1921-428d-4617-245e4306c287/V4HttpAssetRepositoryClient-ticket.oskjuuqq.jpg-7843037599999899045.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 2531410,
+   "link": "https://music.apple.com/us/artist/yellowman/2531410",
+   "checked": "2026-12-10",
+   "last": "2026-12-16",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/cf/7b/b8cf7b3a-a49c-3801-ca75-744dc3ece056/mzaf_11803357520212842413.plus.aac.p.m4a",
+    "t": "Nobody Move Nobody Get Hurt"
+   }
+  },
   "yheti b2b toadface": {
    "none": true,
    "checked": "2026-11-22"
@@ -3068,6 +3410,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music6/v4/c6/9a/6b/c69a6ba6-4ba9-0539-90bc-2bbcfef2b1f3/mzaf_4335508642173439840.plus.aac.p.m4a",
     "t": "Left for Dead"
+   }
+  },
+  "youth fountain": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/a4/44/94a4444d-404e-5f7a-1eec-a3c2184fda11/197189664984.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1408889394,
+   "link": "https://music.apple.com/us/artist/youth-fountain/1408889394",
+   "checked": "2026-12-10",
+   "last": "2027-03-04",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/03/51/a6/0351a67e-d495-1da3-531a-8bc21a3f65bb/mzaf_14772340774294830020.plus.aac.p.m4a",
+    "t": "Rose Coloured Glass"
    }
   },
   "zach seabaugh": {
@@ -3122,6 +3476,10 @@
   "2026-12-10-marquis-baby-jane--us-": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2026-12-10-mission-malcolm-todd": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2026-12-10-otherside-shift-ft--blurrd-vzn": {
    "none": true,
@@ -3419,6 +3777,10 @@
    "none": true,
    "checked": "2026-12-09"
   },
+  "2026-12-16-soileddove-yellowman": {
+   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187335445%2F263069407054%2F1%2Foriginal.20260621-004741?w=2000&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2400%2C2400&s=4f05d075ad5ee2b114cfa861b818061d",
+   "src": "venue"
+  },
   "2026-12-16-stampede-ladies-night---noche-sonidera": {
    "img": "https://i.ticketweb.com/i/00/12/87/25/04_Edp.jpg?v=4",
    "src": "venue"
@@ -3539,6 +3901,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2026-12-19-bluebird-emma-ruth-rundle": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2026-12-19-boettcher-colorado-symphony--too-hot-to-handel---a-gospel-messiah": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/Too-Hot-to-Handel-720x400-1.jpg",
    "src": "venue"
@@ -3651,6 +4017,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2026-12-22-buffalorose-hazel-miller": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2026-12-22-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
    "checked": "2026-12-08"
@@ -3751,6 +4121,10 @@
    "img": "https://larimerlounge.com/wp-content/uploads/2026/10/nye-w-ceej.jpeg",
    "src": "venue"
   },
+  "2026-12-31-marquis-gimme-gimme-disco": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2026-12-31-mission-pretty-lights": {
    "none": true,
    "checked": "2026-12-08"
@@ -3778,6 +4152,10 @@
   "2027-01-02-globehall-waiting-for-dani": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/waiting-for-dani-w-jake-black-band-spit-shine-soundsystem-1.jpeg",
    "src": "venue"
+  },
+  "2027-01-02-marquis-br-ha": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-01-02-mission-pretty-lights": {
    "none": true,
@@ -3819,9 +4197,17 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/denver-comes-alive-ft-eric-krasno-george-porter-jr-ivan-neville-more-w-mtn-lion-deadtronica-late-set-saturday-1-9.jpeg",
    "src": "venue"
   },
+  "2027-01-09-marquis-broadway-rave": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-01-09-ogden-the-disco-biscuits": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "2027-01-09-ophelias-somatoast": {
+   "img": "https://opheliasdenver.com/wp-content/uploads/2024/10/ophelias-hero-silky-shots-lip-gloss.jpg",
+   "src": "venue"
   },
   "2027-01-09-otherside-easy-jim--grateful-dead-tribute-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/easy-jim-grateful-dead-tribute-w-breadbox-jerry-garcia-band-tribute.jpeg",
@@ -3863,6 +4249,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2027-01-15-marquis-bullet-the-blue-sky": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-01-15-mission--aszewo": {
    "none": true,
    "checked": "2026-12-08"
@@ -3887,6 +4277,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2027-01-16-marquis-damien-styles": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-01-16-mission-effin": {
    "none": true,
    "checked": "2026-12-08"
@@ -3907,6 +4301,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2027-01-20-marquis-vs-self": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-01-21-larimer-dev": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/dev.jpeg",
    "src": "venue"
@@ -3918,6 +4316,10 @@
   "2027-01-22-cervantes-lotus": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/lotus-w-michael-wilbur-of-moon-hooch-mike-greenfield-late-set-friday-1-22.jpeg",
    "src": "venue"
+  },
+  "2027-01-22-marquis-madds-buckley": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-01-22-mission-wonkywilla": {
    "none": true,
@@ -3954,6 +4356,10 @@
   "2027-01-24-globehall-crystal-ball-express": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/crystal-ball-express-w-sol-source-wootzability-sevnfifteen.jpeg",
    "src": "venue"
+  },
+  "2027-01-24-marquis-ebk-young-joc": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-01-24-ogden-smith---myers": {
    "none": true,
@@ -4031,6 +4437,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/conrad-taylor-360-in-the-round-w-ehgo-gabeskii.jpeg",
    "src": "venue"
   },
+  "2027-02-05-grizzlyrose-josh-abbott-band": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-02-05-mission-lumasi-and-chmura": {
    "none": true,
    "checked": "2026-12-08"
@@ -4051,6 +4461,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/08/crawdad-sniper-w-flintwick-fika-manfish-crawdad-trip-hop.jpeg",
    "src": "venue"
   },
+  "2027-02-06-marquis-luh-kel": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-02-06-mission-the-hip-abduction---johnny-cosmic": {
    "none": true,
    "checked": "2026-12-08"
@@ -4062,6 +4476,14 @@
   "2027-02-06-otherside-untz-is-dead--15th-annual-bob-marley-birthday-celebration-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/untz-is-dead-ft-allen-aucoin-dylan-teifer-elie-herzog-fleeb-thomas-and-wake-up-live-a-bob-marley-tribute.jpeg",
    "src": "venue"
+  },
+  "2027-02-07-marquis-el-david-aguilar": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-10-marquis-heal-the-hurt": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-02-10-paramount-daughtry": {
    "none": true,
@@ -4086,6 +4508,10 @@
   "2027-02-12-gothic-la-roux": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "2027-02-12-marquis-riley-and-leisure-hour": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-02-12-mission-kream": {
    "none": true,
@@ -4123,6 +4549,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2027-02-13-marquis-ov-sulfur": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-02-13-mission-sodown": {
    "none": true,
    "checked": "2026-12-08"
@@ -4134,6 +4564,14 @@
   "2027-02-15-larimer-paris-jackson": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/paris-jackson-w-identity-crisis.jpeg",
    "src": "venue"
+  },
+  "2027-02-15-marquis-bella-poarch": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-16-marquis-alt-bloom": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-02-17-globehall-good-boy-daisy": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/good-boy-daisy-w-lake-drive.jpeg",
@@ -4163,6 +4601,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/squeaky-feet-dizgo-w-big-shrimp.jpeg",
    "src": "venue"
   },
+  "2027-02-19-marquis-cloud-nothings": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-02-19-mission-interplanetary-criminal": {
    "none": true,
    "checked": "2026-12-08"
@@ -4186,6 +4628,10 @@
   "2027-02-20-gothic-sam-bush": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "2027-02-20-marquis-diamante": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-02-20-mission-caspa": {
    "none": true,
@@ -4279,6 +4725,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2027-03-02-marquis-beach-weather": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-03-02-paramount-blue--yster-cult-and-uriah-heep": {
    "none": true,
    "checked": "2026-12-08"
@@ -4291,9 +4741,17 @@
    "img": "https://globehall.com/wp-content/uploads/2026/09/hot-freaks.jpeg",
    "src": "venue"
   },
+  "2027-03-03-marquis-armand-hammer": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-03-04-cervantes-penelope-road": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/penelope-road-w-arts-fishing-club-1.jpeg",
    "src": "venue"
+  },
+  "2027-03-04-marquis-youth-fountain": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-03-04-paramount-flans": {
    "none": true,
@@ -4347,6 +4805,10 @@
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/lilly-hiatt-trever-m-keith.jpeg",
    "src": "venue"
   },
+  "2027-03-09-marquis-mod-sun": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-03-10-gothic-caroline-rose": {
    "none": true,
    "checked": "2026-12-08"
@@ -4358,6 +4820,10 @@
   "2027-03-11-paramount-julieta-venegas": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "2027-03-11-velvetelk-kendall-street-company": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-03-12-bluebird-hans-williams": {
    "none": true,
@@ -4503,6 +4969,10 @@
    "img": "https://globehall.com/wp-content/uploads/2026/11/radio-free-alice.jpeg",
    "src": "venue"
   },
+  "2027-03-30-marquis-nicole-atkins": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-03-31-ballarena-feid": {
    "none": true,
    "checked": "2026-12-08"
@@ -4514,6 +4984,10 @@
   "2027-04-01-bluebird-dan-reeder": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "2027-04-01-foxboulder-daniel-donato": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-04-01-otherside-almost-a-m-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/almost-a-m-w-moony.jpeg",
@@ -4578,6 +5052,10 @@
   "2027-04-07-gothic-shygirl": {
    "none": true,
    "checked": "2026-12-09"
+  },
+  "2027-04-07-marquis-delta-sleep": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-04-09-bellco-jesse---joy": {
    "none": true,
@@ -4647,6 +5125,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-04-15-marquis-the-chats": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-04-16-boettcher-colorado-symphony--berlioz-symphonie-fantastique---poulenc-gloria-with-eun-sun-kim": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-13-Berlioz-720x400-2.jpg",
    "src": "venue"
@@ -4682,6 +5164,10 @@
   "2027-04-20-globehall-veaux": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/veaux-1.jpeg",
    "src": "venue"
+  },
+  "2027-04-20-marquis-macseal": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-04-20-redrocks-sublime": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/11130515/sublime-4-20-tickets_04-20-27_18_6af40793d2714.png",
@@ -4783,6 +5269,10 @@
    "none": true,
    "checked": "2026-12-01"
   },
+  "2027-05-05-redrocks-jack-white": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-05-07-cervantes-twiddle": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/twiddle-1.jpeg",
    "src": "venue"
@@ -4794,6 +5284,10 @@
   "2027-05-08-gothic-haiden-henderson": {
    "none": true,
    "checked": "2026-12-09"
+  },
+  "2027-05-09-marquis-kaitlin-butts": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2027-05-10-globehall-keo": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/keo.jpeg",
@@ -4823,6 +5317,10 @@
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/19092009/turnpike-troubadours-tickets_05-13-27_18_6ad5a29f7b8ec.png",
    "src": "venue"
   },
+  "2027-05-14-fillmore-haute---freddy": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-05-14-fillmore-our-last-night": {
    "none": true,
    "checked": "2026-12-01"
@@ -4847,6 +5345,10 @@
    "none": true,
    "checked": "2026-12-01"
   },
+  "2027-05-17-redrocks-remi-wolf": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-05-21-cervantes-john-splithoff": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/john-splithoff.jpeg",
    "src": "venue"
@@ -4867,6 +5369,10 @@
    "none": true,
    "checked": "2026-12-03"
   },
+  "2027-05-25-redrocks-crowded-house---the-far-beyond-tour-2027": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2027-05-26-redrocks-megadeth--vaccination-of-the-nations-tour": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/16130515/Static_Social-Instagram_1080x1080_Megadeth_2027_Regional_RedRocksAmphitheatre_0526-4e5bf41ffe.jpg",
    "src": "venue"
@@ -4886,6 +5392,18 @@
   "2027-06-07-redrocks-stick-figure": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-06-08-redrocks-jackson-browne": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-06-10-redrocks-brit-floyd": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-06-11-redrocks-brit-floyd": {
+   "none": true,
+   "checked": "2026-12-10"
   }
  },
  "generic": [
