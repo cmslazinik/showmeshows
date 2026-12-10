@@ -216,7 +216,8 @@
     "type": "Club",
     "lat": 41.9497,
     "lon": -87.6588,
-    "cap": 1100
+    "cap": 1100,
+    "ig": "metrochicago"
   },
   "smartbar": {
     "name": "Smartbar",
@@ -266,7 +267,8 @@
     "type": "Club",
     "lat": 41.9258,
     "lon": -87.6497,
-    "cap": 500
+    "cap": 500,
+    "ig": "lh_schubas"
   },
   "parkwest": {
     "name": "Park West",

@@ -40,7 +40,8 @@
     "type": "Club",
     "cap": 400,
     "lat": 38.594,
-    "lon": -90.22
+    "lon": -90.22,
+    "ig": "offbroadwaystl"
   },
   "sheldon": {
     "name": "The Sheldon",
@@ -63,7 +64,8 @@
     "lat": 38.6556,
     "lon": -90.2985,
     "lab": "s",
-    "transit": "Delmar Loop MetroLink (short walk)"
+    "transit": "Delmar Loop MetroLink (short walk)",
+    "ig": "thepageantstl"
   },
   "delmar": {
     "name": "Delmar Hall",
@@ -75,7 +77,8 @@
     "lat": 38.6553,
     "lon": -90.2955,
     "lab": "ne",
-    "transit": "Delmar Loop MetroLink (short walk)"
+    "transit": "Delmar Loop MetroLink (short walk)",
+    "ig": "delmarhallstl"
   },
   "duck": {
     "name": "Blueberry Hill Duck Room",
