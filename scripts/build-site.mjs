@@ -110,7 +110,7 @@ footer{margin-top:40px;border-top:2px dashed var(--line);padding-top:14px;font-f
 @media (max-width:560px){.vlist{columns:1}ul.shows li{grid-template-columns:1fr}.t{grid-row:auto;justify-self:start}}
 `;
 
-function page({ title, desc, canonical, body, jsonld = [], ogImage = "" }) {
+function page({ title, desc, canonical, body, jsonld = [], ogImage = "", ev = "" }) {
   return `<!DOCTYPE html>
 <html lang="en"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
@@ -123,7 +123,7 @@ ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ""}<meta na
 <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
-<script src="/t.js" defer></script>
+${ev ? `<meta name="sms-ev" content="${esc(ev)}">\n` : ""}<script src="/t.js" defer></script>
 </head><body><div class="wrap">
 <header class="top"><a class="logo" href="/">Show me <b>shows</b></a><a class="cta" href="/">Open the full calendar →</a></header>
 ${body}
@@ -160,7 +160,7 @@ function showLi(s, v, c, withVenue) {
   const tix = safeUrl(s.tickets) || safeUrl(s.source);
   const st = s.status === "soldout" ? "Sold out" : s.status === "cancelled" ? "Cancelled" : s.status === "postponed" ? "Postponed" : "";
   const meta = [withVenue ? `<a href="/${c.slug}/${v.slug}/">${esc(v.name)}</a>` : "", esc(fmtTime(s.time)), withVenue ? esc(v.hood || "") : ""].filter(Boolean).join(" · ");
-  return `<li><div class="a">${s._url ? `<a href="${s._url}">${esc(s.artist)}</a>` : esc(s.artist)}${s.support ? ` <span class="m">with ${esc(s.support)}</span>` : ""}${st ? ` <span class="st">${st}</span>` : ""}</div>${tix ? `<a class="t" href="${esc(tix)}" rel="noopener nofollow" target="_blank">${s.price === "Free" ? "Free · info" : "Tickets"}</a>` : ""}<div class="m">${meta}${s.genre && s.genre !== "Other" ? `<span class="tag">${esc(s.genre)}</span>` : ""}</div></li>`;
+  return `<li><div class="a">${s._url ? `<a href="${s._url}">${esc(s.artist)}</a>` : esc(s.artist)}${s.support ? ` <span class="m">with ${esc(s.support)}</span>` : ""}${st ? ` <span class="st">${st}</span>` : ""}</div>${tix ? `<a class="t" href="${esc(tix)}" rel="noopener nofollow" target="_blank" data-ev="tk" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">${s.price === "Free" ? "Free · info" : "Tickets"}</a>` : ""}<div class="m">${meta}${s.genre && s.genre !== "Other" ? `<span class="tag">${esc(s.genre)}</span>` : ""}</div></li>`;
 }
 
 const urls = [{ loc: SITE + "/", pri: "1.0" }];
@@ -205,7 +205,7 @@ ${[...byDate].map(([d, list]) => `<h2>${esc(longDate(d))}</h2><ul class="shows">
     const body = `<p class="crumbs"><a href="/">Show Me Shows</a> › <a href="/${c.slug}/">${esc(c.name)}</a> › ${esc(v.name)}</p>
 <h1>${esc(v.name)}</h1>
 <p class="lede">Upcoming shows and concerts at ${esc(v.name)}${v.hood ? ` in ${esc(v.hood)}` : ""}, ${esc(c.name)}.</p>
-<div class="vinfo">${esc(v.addr || "")}${v.type ? ` · ${esc(v.type)}` : ""}${v.cap ? ` · about ${esc(v.cap)} capacity` : ""}${area ? ` · ${esc(area)}` : ""}${v.transit ? `<br>Getting there: ${esc(v.transit)}` : ""}${typeof v.lat === "number" ? `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank">Directions ↗</a>` : ""}</div>
+<div class="vinfo">${esc(v.addr || "")}${v.type ? ` · ${esc(v.type)}` : ""}${v.cap ? ` · about ${esc(v.cap)} capacity` : ""}${area ? ` · ${esc(area)}` : ""}${v.transit ? `<br>Getting there: ${esc(v.transit)}` : ""}${typeof v.lat === "number" ? `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key)}|-">Directions ↗</a>` : ""}</div>
 <h2>Upcoming shows${vs.length ? ` (${vs.length})` : ""}</h2>
 ${vs.length ? `<ul class="shows">${vs.map(s => showLi({ ...s, artist: s.artist }, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(s.date))} · `)).join("")}</ul>` : `<p class="lede">No shows listed right now. Check back soon, or <a href="/${c.hash}">see everything on in ${esc(c.name)}</a>.</p>`}
 <p style="margin-top:22px"><a class="cta" href="/${c.hash}">More ${esc(c.name)} shows →</a></p>`;
@@ -216,7 +216,7 @@ ${vs.length ? `<ul class="shows">${vs.map(s => showLi({ ...s, artist: s.artist }
     write(`${c.slug}/${v.slug}/index.html`, page({
       title: `${v.name} shows & concerts${vs.length ? ` (${vs.length} upcoming)` : ""} | ${c.name} | Show Me Shows`,
       desc: `Upcoming concerts at ${v.name}${v.hood ? ` (${v.hood})` : ""} in ${c.name}${vs.length ? `: ${vs.slice(0, 3).map(s => s.artist).join(", ")}${vs.length > 3 ? " and more" : ""}` : ""}. Dates, times and ticket links.`,
-      canonical: `${SITE}/${c.slug}/${v.slug}/`, body, jsonld: ld }));
+      canonical: `${SITE}/${c.slug}/${v.slug}/`, body, jsonld: ld, ev: `vp|${c.key}|${v.key}|-` }));
     urls.push({ loc: `${SITE}/${c.slug}/${v.slug}/`, pri: vs.length ? "0.7" : "0.4" }); pages++;
   }
 }
@@ -253,14 +253,14 @@ for (const c of CITIES) {
 <h1>${esc(s.artist)}</h1>
 <p class="lede">${esc(s.artist)} live at ${esc(v.name)}${v.hood ? ` (${esc(v.hood)})` : ""} in ${esc(c.name)} on ${esc(when)}.</p>
 <div class="vinfo">${facts.map(([k, val]) => `<b>${k}:</b> ${val}`).join("<br>")}</div>
-<p>${tix ? `<a class="cta" href="${esc(tix)}" rel="noopener nofollow" target="_blank">${s.price === "Free" ? "Event info ↗" : "Tickets ↗"}</a> ` : ""}<a class="cta" href="/#show-${encodeURIComponent(s.id)}">Open in the calendar →</a></p>
-${typeof v.lat === "number" || v.addr ? `<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank">Directions to ${esc(v.name)} ↗</a></p>` : ""}
+<p>${tix ? `<a class="cta" href="${esc(tix)}" rel="noopener nofollow" target="_blank" data-ev="tk" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">${s.price === "Free" ? "Event info ↗" : "Tickets ↗"}</a> ` : ""}<a class="cta" href="/#show-${encodeURIComponent(s.id)}">Open in the calendar →</a></p>
+${typeof v.lat === "number" || v.addr ? `<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">Directions to ${esc(v.name)} ↗</a></p>` : ""}
 ${more.length ? `<h2>More at ${esc(v.name)}</h2><ul class="shows">${more.map(x => showLi(x, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(x.date))} · `)).join("")}</ul>` : ""}
 ${sameDay.length ? `<h2>Also on ${esc(longDate(s.date))} in ${esc(c.name)}</h2><ul class="shows">${sameDay.map(x => showLi(x, V[x.venue], c, true)).join("")}</ul>` : ""}`;
     write(s._url.slice(1) + "index.html", page({
       title: `${s.artist} at ${v.name}, ${c.name}: ${longDate(s.date)}, ${yr} | Show Me Shows`,
       desc: `${s.artist} live at ${v.name} in ${c.name} on ${when}${s.support ? `, with ${s.support}` : ""}. Times, ${s.price === "Free" ? "free entry" : "tickets"}, address and directions.`,
-      canonical: SITE + s._url, body, jsonld: [eventLd(s, v, c, img)], ogImage: img }));
+      canonical: SITE + s._url, body, jsonld: [eventLd(s, v, c, img)], ogImage: img, ev: `pg|${c.key}|${v.key}|${s.id}` }));
     urls.push({ loc: SITE + s._url, pri: "0.6" }); showPages++;
   }
 }

@@ -148,8 +148,22 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .st-sum{font-family:var(--font-mono);font-size:13px;padding:10px 12px;border:2px solid var(--ink);margin-bottom:10px}
 .st-sum.ok{background:var(--card)} .st-sum.bad{background:var(--pink);color:var(--on-pink)}
 .st-wrap{overflow-x:auto;margin-bottom:8px}
-.tr-stats{display:flex;gap:12px;flex-wrap:wrap;margin:6px 0 12px}
-.tr-stat{border:2px solid var(--ink);background:var(--card);padding:10px 14px;flex:1 1 0;min-width:0;max-width:220px}
+.tr-switch{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
+.tr-switch button[aria-pressed="true"]{background:var(--pink);color:#0B0B0B;border-color:var(--pink)}
+.tr-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 8px;flex-wrap:wrap}
+.tr-head h4{margin:0;font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:18px;font-weight:400}
+.tr-box{min-width:0}
+.tr-table{width:100%;border-collapse:collapse}
+.tr-table td,.tr-table th{font-size:13px;text-align:left;padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.tr-table th{font-family:"Special Elite",monospace;font-weight:400;color:var(--muted);font-size:12px}
+.tr-table .num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums;width:1%}
+.tr-grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px;margin-top:12px}
+.rp-box{margin:18px 0 10px;border-style:solid;border-color:var(--pink)}
+.rp-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}
+.rp-row select,.rp-row input{max-width:100%}
+.rp-pick{flex:1 1 260px;min-width:0}
+.tr-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:6px 0 12px}
+.tr-stat{border:2px solid var(--ink);background:var(--card);padding:10px 14px;min-width:0}
 .tr-big{font-family:Anton,Impact,sans-serif;font-size:30px;line-height:1}
 .tr-sub{font-size:12px;margin-top:4px;color:var(--pink)}
 .tr-chart{display:flex;align-items:flex-end;gap:3px;height:130px;border-bottom:2px solid var(--ink);padding-top:6px;margin-bottom:22px}
@@ -167,7 +181,7 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .tr-lab{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .tr-track{height:8px;background:var(--line);border-radius:4px;overflow:hidden}
 .tr-fill{display:block;height:100%;background:var(--pink)}
-@media (max-width:560px){.tr-stats{gap:8px}.tr-stat{padding:8px 10px}.tr-big{font-size:24px}.tr-sub{font-size:11px}}
+@media (max-width:560px){.tr-stats{gap:8px;grid-template-columns:1fr 1fr}.tr-stat{padding:8px 10px}.tr-big{font-size:24px}.tr-sub{font-size:11px}}
 .tr-num{font-variant-numeric:tabular-nums;min-width:2.5em;text-align:right}
 .st-table{border-collapse:collapse;width:100%;font-size:14px;min-width:620px}
 .st-table th{font-family:var(--font-mono);font-size:11px;text-transform:uppercase;text-align:left;border-bottom:2px solid var(--ink);padding:6px 8px}
@@ -1048,6 +1062,7 @@ function updateSavedCount(){ const n=[...savedIds()].filter(id=>allShows().some(
 function toggleSave(s,btn){
   const set=savedIds(); if (set.has(s.id)) set.delete(s.id); else set.add(s.id); setSaved(set);
   const on=set.has(s.id); btn.setAttribute("aria-pressed",on?"true":"false"); btn.textContent = on ? "♥ Saved" : "♡ Save";
+  if (on) track("sv",s);
   if (state.view==="saved" && !on) renderList();
 }
 /* ---------- Add to calendar (Google link + .ics download) ---------- */
@@ -1863,12 +1878,12 @@ function renderVenuePage(){
           el("address",{class:"addr-text",text:v.addr}),
           el("div",{class:"addr-btns"},
             copyAddrBtn(v,"btn small"),
-            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Google Maps ↗"}),
-            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:amapsUrl(v),text:"Apple Maps ↗"}))) : null,
+            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Google Maps ↗",onclick:()=>trackV("dr",v.key)}),
+            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:amapsUrl(v),text:"Apple Maps ↗",onclick:()=>trackV("dr",v.key)}))) : null,
         el("div",{class:"vpage-actions"},
           el("a",{class:"stars-link",href:"#reviews",onclick:()=>{state.reviewVenue=v.key;},text: r.count ? "★ "+r.avg.toFixed(1)+" from "+r.count+" review"+(r.count===1?"":"s")+(r.tags.length?" · "+r.tags.join(", "):"") : "No reviews yet · write the first"}),
           v.lat!=null ? el("a",{class:"stars-link",href:"#map",onclick:()=>{state.mapVenue=v.key;},text:"See it on the map"}) : null,
-          (!v.addr && v.lat!=null) ? el("a",{class:"stars-link",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Directions ↗"}) : null
+          (!v.addr && v.lat!=null) ? el("a",{class:"stars-link",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Directions ↗",onclick:()=>trackV("dr",v.key)}) : null
         )
       )
     ),
@@ -2040,9 +2055,9 @@ function setView(v){
   if (typeof v==="string" && v.startsWith("show-")){
     const id0=decodeURIComponent(v.slice(5)), ck=findShowAnyCity(id0); if (ck && ck!==state.city) useCity(ck);
     const id=id0, sh=allShows(true).find(x=>x.id===id);
-    if (sh){ state.flash=id; v="venue-"+sh.v.key; } else v="week";
+    if (sh){ state.flash=id; v="venue-"+sh.v.key; track("pg",sh); } else v="week";
   }
-  if (typeof v==="string" && v.startsWith("venue-")){ state.venueKey=v.slice(6); v="venue"; }
+  if (typeof v==="string" && v.startsWith("venue-")){ state.venueKey=v.slice(6); v="venue"; trackV("vp",state.venueKey); }
   else if (!VIEWS.includes(v)) v="week";
   if (v==="admin" && !state.isOwner) v="week";
   state.view=v;
@@ -2081,7 +2096,21 @@ function render(){ sndStop();
   else if (v==="admin") renderAdmin();
   else if (v==="passport") renderPassport();
 }
-window.addEventListener("hashchange",()=>setView(location.hash.slice(1)));
+window.addEventListener("hashchange",()=>{ setView(location.hash.slice(1)); if (window.smsPV) window.smsPV(); });
+/* ---------- usage counts (see t.js): ticket clicks, featured views and clicks ---------- */
+function track(type,s,once){ try{ const f=once?window.smsEvOnce:window.smsEv; if (f&&s&&s.v) f(type,state.city,s.v.key,s.id); }catch(e){} }
+function trackV(type,vkey){ try{ if (window.smsEv&&vkey) window.smsEv(type,state.city,vkey,"-"); }catch(e){} }
+function showById(id){ return allShows(true).find(x=>x.id===id); }
+document.addEventListener("click",e=>{
+  const card=e.target.closest && e.target.closest("article.show[data-id], a.tn-card");
+  if (!card) return;
+  const id=card.dataset.id || decodeURIComponent((card.getAttribute("href")||"").replace(/^#show-/,""));
+  const s=showById(id); if (!s) return;
+  if (card.matches("article") && e.target.closest("a.tix")) track("tk",s);
+  if (s.featured) track("fc",s,true);
+},true);
+const FEAT_IO = ("IntersectionObserver" in window) ? new IntersectionObserver(es=>{ for (const en of es) if (en.isIntersecting){ FEAT_IO.unobserve(en.target); const s=showById(en.target.dataset.id); if (s) track("fv",s,true); } },{threshold:.5}) : null;
+if (FEAT_IO) new MutationObserver(()=>{ document.querySelectorAll("article.show.featured[data-id]:not([data-fw])").forEach(a=>{ a.dataset.fw="1"; FEAT_IO.observe(a); }); }).observe(document.body,{childList:true,subtree:true});
 
 wireSearch();
 $("#cheap-q").addEventListener("click",()=>{ state.price = state.price==="cheap" ? "" : "cheap"; renderList(); $("#cheap-q").setAttribute("aria-pressed", state.price==="cheap"?"true":"false"); });
@@ -2455,47 +2484,228 @@ async function renderStatus(){
     el("a",{class:"btn small ghost",href:"https://publish.buffer.com/",target:"_blank",rel:"noopener",text:"Instagram queue (Buffer) ↗"}));
   box.replaceChildren(sum, table, el("p",{class:"note",text:"Times are Central. Each city updates on its own days; on other days its task checks in and stops. Band photos are found automatically after every update."}), links);
 }
+/* ---------- Admin: visitors, what they did, sponsor reports (counts written by t.js) ---------- */
+const EV_LABEL={tk:"Ticket clicks",dr:"Directions clicks",sv:"Shows saved",pg:"Show pages viewed",vp:"Venue pages viewed",fv:"Featured show views",fc:"Featured show clicks"};
+const ST={ cityFilter:"all", metric:"total", names:null };
+const ctDay=d=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
+const fmtN=x=>(x||0).toLocaleString("en-US");
+const mdLabel=id=>{ const [,m,d]=id.split("-"); return (+m)+"/"+(+d); };
+function dayList(from,to){ const out=[]; let d=new Date(from+"T12:00:00"); const end=new Date(to+"T12:00:00"); while(d<=end){ out.push(d.toISOString().slice(0,10)); d=new Date(d.getTime()+864e5); } return out; }
+async function loadStats(from,to){
+  const FP=firebase.firestore.FieldPath.documentId();
+  const [t,e]=await Promise.all([
+    state.db.collection("traffic").where(FP,">=",from).where(FP,"<=",to).get(),
+    state.db.collection("ev").where(FP,">=",from+"_").where(FP,"<=",to+"_~").get()]);
+  const traffic={}, ev=[];
+  t.forEach(d=>traffic[d.id]=d.data());
+  e.forEach(d=>{ const [day,city]=d.id.split("_"); ev.push({day,city,data:d.data()}); });
+  return {traffic,ev};
+}
+// Flatten event docs into rows {day, city, type, venue, show, n}
+function evRows(ev, city){
+  const rows=[];
+  for (const d of ev){ if (city && city!=="all" && d.city!==city) continue;
+    for (const type of Object.keys(EV_LABEL)){ const m=d.data[type]; if (!m) continue;
+      for (const [k,n] of Object.entries(m)){ const [venue,show]=k.split("|"); rows.push({day:d.day,city:d.city,type,venue,show,n}); } } }
+  return rows;
+}
+async function loadNames(){
+  if (ST.names) return ST.names;
+  const venues={}, shows={};
+  await Promise.all(Object.entries(CITIES).map(async([ck,c])=>{
+    try{
+      const [vj,lj]=await Promise.all(c.files.map(f=>fetch(f,{cache:"no-store"}).then(r=>r.json())));
+      for (const [k,v] of Object.entries(vj)) venues[ck+":"+k]={name:v.name,city:ck};
+      const list=Array.isArray(lj)?lj:(lj.shows||[]);
+      for (const s of list) shows[String(s.id).toLowerCase()]={artist:s.artist,date:s.date,venue:s.venue,city:ck};
+    }catch(e){}
+  }));
+  for (const sh of (state.approved||[])) shows[String(sh.id).toLowerCase()]={artist:sh.artist,date:sh.date,venue:sh.venue,city:CITY_OF_AREA[sh.area]||"stl"};
+  return ST.names={venues,shows};
+}
+function venueName(N,city,key){ const v=N.venues[city+":"+key]; return v?v.name:key.replace(/-/g," "); }
+function showLabel(N,city,venue,id){
+  const s=N.shows[id];
+  if (s) return {artist:s.artist,date:s.date};
+  const m=/^(\d{4}-\d{2}-\d{2})-(.*)$/.exec(id)||[]; let slug=m[2]||id;
+  if (slug.startsWith(venue+"-")) slug=slug.slice(venue.length+1);
+  return {artist:slug.replace(/-+/g," ").replace(/\b\w/g,c=>c.toUpperCase()),date:m[1]||""};
+}
+const niceDate=d=>d?new Date(d+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric"}):"";
+
 async function renderTraffic(){
   const box=$("#adm-traffic"); if (!box||!state.db) return;
-  const dayStr=d=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
-  const days=[]; for(let i=29;i>=0;i--) days.push(dayStr(new Date(Date.now()-i*864e5)));
-  let docs={};
-  try{
-    const snap=await state.db.collection("traffic").where(firebase.firestore.FieldPath.documentId(),">=",days[0]).get();
-    snap.forEach(d=>docs[d.id]=d.data());
-  }catch(e){ box.replaceChildren(el("p",{class:"note",text:"Couldn't load visitor counts ("+(e.code||e.message)+")."})); return; }
-  const n=(id,k)=>(docs[id]&&docs[id][k])||0;
-  const sumK=(ids,k)=>ids.reduce((a,id)=>a+n(id,k),0);
-  const today=days[29], last7=days.slice(23), prev7=days.slice(16,23);
-  const t7=sumK(last7,"total"), p7=sumK(prev7,"total"), t30=sumK(days,"total");
-  const first=Object.keys(docs).sort()[0];
-  const chg=p7? Math.round((t7-p7)/p7*100) : null;
-  const stat=(big,label,sub)=>el("div",{class:"tr-stat"}, el("div",{class:"tr-big",text:big.toLocaleString("en-US")}), el("div",{class:"note",text:label}), sub?el("div",{class:"tr-sub",text:sub}):null);
+  const today=ctDay(new Date()), days=dayList(ctDay(new Date(Date.now()-29*864e5)),today);
+  let data, N;
+  try{ [data,N]=await Promise.all([loadStats(days[0],today),loadNames()]); }
+  catch(e){ box.replaceChildren(el("p",{class:"note",text:"Couldn't load the numbers ("+(e.code||e.message)+")."})); return; }
+  const T=data.traffic, n=(id,k)=>(T[id]&&T[id][k])||0, sumK=(ids,k)=>ids.reduce((a,id)=>a+n(id,k),0);
+  const last7=days.slice(23), prev7=days.slice(16,23);
+  const allRows=evRows(data.ev,"all");
+  const tkBy=id=>allRows.filter(r=>r.type==="tk"&&r.day===id).reduce((a,r)=>a+r.n,0);
+  const daysWithU=days.filter(id=>n(id,"u")>0);
+  const chg=(a,b)=>b?(a>=b?"▲ ":"▼ ")+Math.abs(Math.round((a-b)/b*100))+"% vs the week before":"";
+  const stat=(big,label,sub)=>el("div",{class:"tr-stat"}, el("div",{class:"tr-big",text:typeof big==="number"?fmtN(big):big}), el("div",{class:"note",text:label}), sub?el("div",{class:"tr-sub",text:sub}):null);
+  const tk30=allRows.filter(r=>r.type==="tk").reduce((a,r)=>a+r.n,0);
+  const tk7=last7.reduce((a,id)=>a+tkBy(id),0), tkp7=prev7.reduce((a,id)=>a+tkBy(id),0);
   const stats=el("div",{class:"tr-stats"},
-    stat(n(today,"total"),"Today"),
-    stat(t7,"Last 7 days", chg===null?"":(chg>=0?"▲ ":"▼ ")+Math.abs(chg)+"% vs the 7 days before"),
-    stat(t30,"Last 30 days"));
-  const max=Math.max(1,...days.map(id=>n(id,"total")));
-  const chart=el("div",{class:"tr-chart",role:"img","aria-label":"Visits per day, last 30 days"},
-    ...days.map(id=>{ const v=n(id,"total"); const [,m,d]=id.split("-");
-      return el("div",{class:"tr-col",title:(+m)+"/"+(+d)+": "+v+" visit"+(v===1?"":"s")},
-        el("div",{class:"tr-bar"+(id===today?" now":""),style:"height:"+(v?Math.max(3,v/max*100):0)+"%"}),
-        el("div",{class:"tr-x",text:(+d===1||id===days[0]||id===today)?(+m)+"/"+(+d):""})); }));
-  const breakdown=(title,items)=>{
+    stat(n(today,"total"),"Visits today"),
+    stat(sumK(last7,"total"),"Visits, last 7 days", chg(sumK(last7,"total"),sumK(prev7,"total"))),
+    stat(sumK(days,"total"),"Visits, last 30 days"),
+    stat(daysWithU.length?Math.round(sumK(daysWithU,"u")/daysWithU.length):0,"Daily unique visitors (avg)"),
+    stat(sumK(days,"pv"),"Page views, last 30 days"),
+    stat(tk30,"Ticket clicks, last 30 days", chg(tk7,tkp7)));
+  // chart with a metric switch
+  const chartBox=el("div",{});
+  const metricBtns=el("div",{class:"tr-switch",role:"group","aria-label":"Chart"});
+  const METRICS=[["total","Visits"],["u","Unique visitors"],["pv","Page views"],["tk","Ticket clicks"]];
+  const drawChart=()=>{
+    const val=id=>ST.metric==="tk"?tkBy(id):n(id,ST.metric);
+    const max=Math.max(1,...days.map(val)), lab=METRICS.find(m=>m[0]===ST.metric)[1].toLowerCase();
+    chartBox.replaceChildren(el("div",{class:"tr-chart",role:"img","aria-label":METRICS.find(m=>m[0]===ST.metric)[1]+" per day, last 30 days"},
+      ...days.map(id=>{ const v=val(id); const [,m,d]=id.split("-");
+        return el("div",{class:"tr-col",title:mdLabel(id)+": "+fmtN(v)+" "+lab},
+          el("div",{class:"tr-bar"+(id===today?" now":""),style:"height:"+(v?Math.max(3,v/max*100):0)+"%"}),
+          el("div",{class:"tr-x",text:(+d===1||id===days[0]||id===today)?mdLabel(id):""})); })));
+    metricBtns.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.m===ST.metric?"true":"false"));
+  };
+  for (const [k,l] of METRICS) metricBtns.append(el("button",{type:"button",class:"btn small ghost","data-m":k,text:l,onclick:()=>{ ST.metric=k; drawChart(); }}));
+  drawChart();
+  const breakdown=(title,items,note)=>{
     const tot=items.reduce((a,x)=>a+x[1],0);
     const rows=items.filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);
     return el("div",{class:"tr-box"}, el("h4",{text:title}),
       ...(rows.length? rows.map(([label,v])=>el("div",{class:"tr-row"},
-        el("span",{class:"tr-lab",text:label}),
-        el("span",{class:"tr-track"}, el("span",{class:"tr-fill",style:"width:"+(v/tot*100)+"%"})),
-        el("span",{class:"tr-num",text:v.toLocaleString("en-US")}))) : [el("p",{class:"note",text:"No visits yet."})]));
+        el("span",{class:"tr-lab",text:label,title:label}),
+        el("span",{class:"tr-track"}, el("span",{class:"tr-fill",style:"width:"+(v/Math.max(1,tot)*100)+"%"})),
+        el("span",{class:"tr-num",text:fmtN(v)}))) : [el("p",{class:"note",text:note||"Nothing yet."})]));
   };
   const src=[["Google","s_google"],["Bing","s_bing"],["Other search engines","s_search"],["Instagram","s_instagram"],["Facebook","s_facebook"],["Typed in or app","s_direct"],["Other websites","s_other"]].map(([l,k])=>[l,sumK(days,k)]);
   const cty=Object.keys(CITIES).map(k=>[CITIES[k].name,sumK(days,"c_"+k)]);
   const land=[["Show pages","l_show"],["Venue pages","l_venue"],["City pages","l_city"],["Main calendar","l_home"]].map(([l,k])=>[l,sumK(days,k)]);
-  box.replaceChildren(stats, chart,
-    el("div",{class:"tr-grid"}, breakdown("Where visitors came from",src), breakdown("Which city",cty), breakdown("First page they saw",land)),
-    el("p",{class:"note",text:"Last 30 days, Central time. One visit = one person opening the site, however many pages they click. Your own visits aren't counted. "+(first?"Counting started "+(+first.slice(5,7))+"/"+(+first.slice(8))+".":"Counting starts with the next visitor.")+" Search traffic usually takes a few weeks to pick up."}));
+
+  // what people did, filterable by city
+  const actBox=el("div",{});
+  const citySel=el("select",{"aria-label":"City"}, el("option",{value:"all",text:"All cities"}), ...Object.keys(CITIES).map(k=>el("option",{value:k,text:CITIES[k].name})));
+  citySel.value=ST.cityFilter;
+  const drawActs=()=>{
+    const rows=evRows(data.ev,ST.cityFilter);
+    const tot=t=>rows.filter(r=>r.type===t).reduce((a,r)=>a+r.n,0);
+    // per show
+    const byShow=new Map(), byVenue=new Map();
+    for (const r of rows){
+      if (r.show!=="-"){ const k=r.city+"|"+r.venue+"|"+r.show; const o=byShow.get(k)||{city:r.city,venue:r.venue,show:r.show,tk:0,pg:0,sv:0,fc:0}; if (r.type in o) o[r.type]+=r.n; byShow.set(k,o); }
+      const vk=r.city+"|"+r.venue; const v=byVenue.get(vk)||{city:r.city,venue:r.venue,tk:0,views:0,dr:0};
+      if (r.type==="tk") v.tk+=r.n; else if (r.type==="pg"||r.type==="vp") v.views+=r.n; else if (r.type==="dr") v.dr+=r.n; byVenue.set(vk,v);
+    }
+    const topShows=[...byShow.values()].sort((a,b)=>b.tk-a.tk||b.pg-a.pg).slice(0,10);
+    const topVenues=[...byVenue.values()].sort((a,b)=>b.tk-a.tk||b.views-a.views).slice(0,10);
+    const multi=ST.cityFilter==="all";
+    const table=(head,rows,empty)=>rows.length? el("table",{class:"tr-table"}, el("thead",{},el("tr",{},...head.map((h,i)=>el("th",{class:i?"num":null,text:h})))), el("tbody",{},...rows)) : el("p",{class:"note",text:empty});
+    actBox.replaceChildren(
+      breakdown("What people did",Object.entries(EV_LABEL).map(([k,l])=>[l,tot(k)]),"Nothing counted yet. These start with the next visitor."),
+      el("div",{class:"tr-grid2"},
+        el("div",{class:"tr-box"}, el("h4",{text:"Top shows by ticket clicks"}),
+          table(["Show","Views","Tickets"], topShows.filter(s=>s.tk||s.pg).map(s=>{ const L=showLabel(N,s.city,s.venue,s.show);
+            return el("tr",{}, el("td",{}, el("strong",{text:L.artist}), el("div",{class:"note",text:[venueName(N,s.city,s.venue),niceDate(L.date),multi?CITIES[s.city].name:""].filter(Boolean).join(" · ")})), el("td",{class:"num",text:fmtN(s.pg)}), el("td",{class:"num",text:fmtN(s.tk)})); }), "No show clicks yet.")),
+        el("div",{class:"tr-box"}, el("h4",{text:"Top venues"}),
+          table(["Venue","Views","Tickets","Maps"], topVenues.map(v=>el("tr",{}, el("td",{}, el("strong",{text:venueName(N,v.city,v.venue)}), multi?el("div",{class:"note",text:CITIES[v.city].name}):null), el("td",{class:"num",text:fmtN(v.views)}), el("td",{class:"num",text:fmtN(v.tk)}), el("td",{class:"num",text:fmtN(v.dr)}))), "No venue activity yet."))));
+  };
+  citySel.addEventListener("change",()=>{ ST.cityFilter=citySel.value; drawActs(); });
+  drawActs();
+
+  box.replaceChildren(stats, metricBtns, chartBox,
+    el("div",{class:"tr-grid"}, breakdown("Where visitors came from",src,"No visits yet."), breakdown("Which city",cty,"No visits yet."), breakdown("First page they saw",land,"No visits yet.")),
+    el("div",{class:"tr-head"}, el("h4",{text:"What people did, last 30 days"}), citySel),
+    actBox,
+    sponsorForm(N),
+    el("p",{class:"note",text:"Central time. A visit = one person opening the site, however many pages they click; unique visitors count each person once a day. Ticket clicks are taps on a show's official ticket link. Your own devices aren't counted once you've opened Admin on them. No cookies or personal data, only counts."}));
+}
+
+/* ----- sponsor report ----- */
+function sponsorForm(N){
+  const kind=el("select",{"aria-label":"Report for"}, el("option",{value:"venue",text:"A venue"}), el("option",{value:"show",text:"A show"}));
+  const city=el("select",{"aria-label":"City"}, ...Object.keys(CITIES).map(k=>el("option",{value:k,text:CITIES[k].name})));
+  city.value=state.city;
+  const pick=el("select",{"aria-label":"Venue or show",class:"rp-pick"});
+  const today=ctDay(new Date());
+  const from=el("input",{type:"date","aria-label":"From",value:ctDay(new Date(Date.now()-29*864e5))});
+  const to=el("input",{type:"date","aria-label":"To",value:today});
+  const fill=()=>{
+    const c=city.value, opts=[];
+    if (kind.value==="venue"){
+      for (const [k,v] of Object.entries(N.venues)) if (v.city===c) opts.push([k.split(":")[1],v.name]);
+      opts.sort((a,b)=>a[1].localeCompare(b[1]));
+    } else {
+      for (const [id,s] of Object.entries(N.shows)) if (s.city===c) opts.push([s.venue+"|"+id, s.artist+" · "+venueName(N,c,s.venue)+" · "+niceDate(s.date), s.date]);
+      opts.sort((a,b)=>(a[2]||"").localeCompare(b[2]||""));
+    }
+    pick.replaceChildren(...opts.map(([v,l])=>el("option",{value:v,text:l})));
+  };
+  kind.addEventListener("change",fill); city.addEventListener("change",fill); fill();
+  const msg=el("p",{class:"note",role:"status"});
+  const go=el("button",{type:"button",class:"btn small",text:"Make report",onclick:async()=>{
+    if (!pick.value) return; msg.textContent="Making the report…";
+    const w=window.open("","_blank"); if (!w){ msg.textContent="Your browser blocked the report window. Allow pop-ups for this site and try again."; return; }
+    w.document.write("<p style='font:16px system-ui;padding:20px'>Making the report…</p>");
+    try{ const html=await sponsorReport(N,kind.value,city.value,pick.value,from.value,to.value); w.document.open(); w.document.write(html); w.document.close(); msg.textContent=""; }
+    catch(e){ w.close(); msg.textContent="Couldn't make the report ("+(e.code||e.message)+")."; }
+  }});
+  return el("div",{class:"tr-box rp-box"}, el("h4",{text:"Sponsor report"}),
+    el("p",{class:"note",text:"Pick a venue or show and dates. You'll get a one-page report you can print, save as a PDF, or copy into an email."}),
+    el("div",{class:"rp-row"}, kind, city, pick),
+    el("div",{class:"rp-row"}, el("label",{},"From ",from), el("label",{},"To ",to), go), msg);
+}
+async function sponsorReport(N,kind,city,pickVal,from,to){
+  const {traffic,ev}=await loadStats(from,to);
+  const rows=evRows(ev,city);
+  const [venue,showId]=kind==="venue"?[pickVal,null]:pickVal.split("|");
+  const mine=rows.filter(r=>r.venue===venue && (kind==="venue" || r.show===showId));
+  const tot=t=>mine.filter(r=>r.type===t).reduce((a,r)=>a+r.n,0);
+  const cityVisits=Object.values(traffic).reduce((a,d)=>a+(d["c_"+city]||0),0);
+  const vName=venueName(N,city,venue), cName=CITIES[city].name;
+  const L=kind==="show"?showLabel(N,city,venue,showId):null;
+  const title=kind==="venue"?vName:L.artist+" at "+vName;
+  const sub=kind==="venue"?cName:cName+(L.date?" · "+new Date(L.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}):"");
+  const period=new Date(from+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})+" – "+new Date(to+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
+  const views=kind==="venue"?tot("vp")+tot("pg"):tot("pg");
+  const nums=[[views,kind==="venue"?"Page views (venue + its shows)":"Show page views"],[tot("tk"),"Ticket clicks"],[tot("dr"),"Directions clicks"],[tot("sv"),"Saves"]];
+  if (tot("fv")||tot("fc")) nums.push([tot("fv"),"Featured spot views"],[tot("fc"),"Featured spot clicks"]);
+  let showsTable="";
+  if (kind==="venue"){
+    const m=new Map(); for (const r of mine) if (r.show!=="-"){ const o=m.get(r.show)||{pg:0,tk:0}; if (r.type==="pg") o.pg+=r.n; if (r.type==="tk") o.tk+=r.n; m.set(r.show,o); }
+    const list=[...m.entries()].filter(([,o])=>o.pg||o.tk).sort((a,b)=>b[1].tk-a[1].tk||b[1].pg-a[1].pg);
+    if (list.length) showsTable=`<h2>Shows</h2><table><thead><tr><th>Show</th><th>Date</th><th>Views</th><th>Ticket clicks</th></tr></thead><tbody>${list.map(([id,o])=>{ const s=showLabel(N,city,venue,id); return `<tr><td>${esc(s.artist)}</td><td>${esc(niceDate(s.date))}</td><td>${fmtN(o.pg)}</td><td>${fmtN(o.tk)}</td></tr>`; }).join("")}</tbody></table>`;
+  }
+  const text=[`Show Me Shows report: ${title} (${sub})`,period,"",...nums.map(([v,l])=>`${l}: ${fmtN(v)}`),"",`Visits to Show Me Shows ${cName} in this period: ${fmtN(cityVisits)}`,"showmeshows.net"].join("\n");
+  return `<!DOCTYPE html><html><head><meta charset="utf-8"><title>${esc(title)}: Show Me Shows report</title><meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Anton;src:url(${location.origin}/fonts/anton-400.woff2)}
+@font-face{font-family:SE;src:url(${location.origin}/fonts/special-elite-400.woff2)}
+body{margin:0;background:#f4f1e8;color:#111;font:16px/1.5 system-ui,sans-serif}
+.pg{max-width:760px;margin:0 auto;padding:36px 28px 50px;background:#fff;min-height:100vh;box-sizing:border-box}
+.logo{font-family:Anton,Impact,sans-serif;font-size:30px;text-transform:uppercase}.logo b{background:#FF3D8B;color:#0B0B0B;padding:0 6px;font-weight:400}
+.kick{font-family:SE,monospace;color:#666;margin:26px 0 4px}
+h1{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:44px;line-height:1;margin:0}
+.sub{font-family:SE,monospace;color:#444;margin:8px 0 24px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.n{border:2px solid #111;padding:12px 14px}.n b{display:block;font-family:Anton,Impact,sans-serif;font-weight:400;font-size:38px;line-height:1.05}.n span{font-size:13px;color:#444}
+.n.hot{border-color:#FF3D8B;box-shadow:5px 5px 0 #FF3D8B}
+h2{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-weight:400;font-size:22px;margin:30px 0 8px;border-bottom:2px dashed #ccc;padding-bottom:4px}
+table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:7px 6px;border-bottom:1px solid #e3e0d6}th{font-size:12px;text-transform:uppercase;color:#666}
+.ctx{margin-top:24px;font-size:15px}.fine{font-size:12px;color:#666;margin-top:26px}
+.bar{display:flex;gap:10px;margin-bottom:18px}.bar button{font:600 14px system-ui;padding:8px 14px;border:2px solid #111;background:#fff;cursor:pointer}.bar button.p{background:#FF3D8B}
+@media print{.bar{display:none}body{background:#fff}.pg{padding:0}}
+</style></head><body><div class="pg">
+<div class="bar"><button class="p" onclick="print()">Print or save as PDF</button><button id="cp">Copy as text</button></div>
+<div class="logo">Show me <b>shows</b></div>
+<p class="kick">// partner report · ${esc(period)}</p>
+<h1>${esc(title)}</h1><p class="sub">${esc(sub)}</p>
+<div class="nums">${nums.map(([v,l],i)=>`<div class="n${i===1?" hot":""}"><b>${fmtN(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>
+${showsTable}
+<p class="ctx">Show Me Shows ${esc(cName)} had <strong>${fmtN(cityVisits)}</strong> visits in this period from people looking for live music.</p>
+<p class="fine">Counted by showmeshows.net's own visitor counter. Page views are visits to this ${kind==="venue"?"venue's page and its shows' pages":"show's page"}. Ticket clicks are taps on the official ticket link. Directions clicks open a map to the venue. No cookies or personal data, only counts.</p>
+</div><script>document.getElementById("cp").onclick=function(){navigator.clipboard.writeText(${JSON.stringify(text).replace(/</g,"\\u003c")}).then(()=>{this.textContent="Copied"});};<\/script></body></html>`;
 }
 function renderAdmin(){
   if (!state.isOwner) return;

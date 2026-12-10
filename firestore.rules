@@ -43,26 +43,49 @@ service cloud.firestore {
     }
 
     // Visit counts: one document per day. Anyone can add exactly 1 to a few counters; only admins read.
-    function tkeys() { return ['total','c_stl','c_chi','c_nash','c_denver','c_kc','c_phx',
+    function tkeys() { return ['total','pv','u','c_stl','c_chi','c_nash','c_denver','c_kc','c_phx',
       's_google','s_bing','s_search','s_instagram','s_facebook','s_direct','s_other',
       'l_home','l_city','l_venue','l_show']; }
+    function tchanged() { return request.resource.data.diff(resource.data).affectedKeys(); }
     function plusOne(k) {
-      return !(k in request.resource.data.diff(resource.data).affectedKeys())
-        || request.resource.data[k] == resource.data.get(k, 0) + 1;
+      return !(k in tchanged()) || request.resource.data[k] == resource.data.get(k, 0) + 1;
     }
     match /traffic/{day} {
       allow read: if isAdmin();
       allow create: if day.matches('^20[0-9][0-9]-[01][0-9]-[0-3][0-9]$')
         && request.resource.data.keys().hasOnly(tkeys())
-        && request.resource.data.size() == 4
+        && request.resource.data.size() >= 1 && request.resource.data.size() <= 6
         && request.resource.data.values().hasOnly([1]);
       allow update: if request.resource.data.keys().hasOnly(tkeys())
-        && request.resource.data.diff(resource.data).affectedKeys().size() == 4
-        && 'total' in request.resource.data.diff(resource.data).affectedKeys()
-        && plusOne('total') && plusOne('c_stl') && plusOne('c_chi') && plusOne('c_nash') && plusOne('c_denver')
-        && plusOne('c_kc') && plusOne('c_phx') && plusOne('s_google') && plusOne('s_bing') && plusOne('s_search')
-        && plusOne('s_instagram') && plusOne('s_facebook') && plusOne('s_direct') && plusOne('s_other')
+        && tchanged().size() >= 1 && tchanged().size() <= 6
+        && plusOne('total') && plusOne('pv') && plusOne('u')
+        && plusOne('c_stl') && plusOne('c_chi') && plusOne('c_nash') && plusOne('c_denver') && plusOne('c_kc') && plusOne('c_phx')
+        && plusOne('s_google') && plusOne('s_bing') && plusOne('s_search') && plusOne('s_instagram') && plusOne('s_facebook')
+        && plusOne('s_direct') && plusOne('s_other')
         && plusOne('l_home') && plusOne('l_city') && plusOne('l_venue') && plusOne('l_show');
+      allow delete: if false;
+    }
+
+    // What visitors did, per day and city: ticket clicks, directions, saves, page views, featured views and clicks.
+    // Each write names the counter it bumps in "last" ("<type>#<venue>|<show>") and may only add 1 to that one counter.
+    function evTypes() { return ['tk','dr','sv','fv','fc','pg','vp']; }
+    function evOk(n, o, m, k) {
+      return m in evTypes()
+        && k.matches('^[a-z0-9_.-]{1,90}[|][a-z0-9_.-]{1,90}$')
+        && n.diff(o).affectedKeys().hasOnly(['last', m])
+        && n[m] is map
+        && n[m].diff(o.get(m, {})).affectedKeys().hasOnly([k])
+        && n[m][k] == o.get(m, {}).get(k, 0) + 1;
+    }
+    match /ev/{id} {
+      allow read: if isAdmin();
+      allow create: if id.matches('^20[0-9][0-9]-[01][0-9]-[0-3][0-9]_(stl|chi|nash|denver|kc|phx)$')
+        && request.resource.data.keys().hasOnly(['last','tk','dr','sv','fv','fc','pg','vp'])
+        && request.resource.data.last is string && request.resource.data.last.size() < 200
+        && evOk(request.resource.data, {}, request.resource.data.last.split('#')[0], request.resource.data.last.split('#')[1]);
+      allow update: if request.resource.data.keys().hasOnly(['last','tk','dr','sv','fv','fc','pg','vp'])
+        && request.resource.data.last is string && request.resource.data.last.size() < 200
+        && evOk(request.resource.data, resource.data, request.resource.data.last.split('#')[0], request.resource.data.last.split('#')[1]);
       allow delete: if false;
     }
   }
