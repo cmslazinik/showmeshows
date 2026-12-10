@@ -8,7 +8,16 @@
     "lat": 38.6296,
     "lon": -90.2033,
     "lab": "n",
-    "transit": "Civic Center MetroLink (about 10 min walk)"
+    "transit": "Civic Center MetroLink (about 10 min walk)",
+    "guide": {
+      "doors": "Doors usually open an hour before the show.",
+      "ages": "Everyone needs a ticket regardless of age; some shows have a minimum age listed on Ticketmaster.",
+      "bags": "Best to bring no bag. Bags over 16 x 16 in, backpacks, coolers and hard-sided bags aren't allowed, and every bag is checked by hand. Some tours require clear bags.",
+      "seating": "Reserved seats.",
+      "reentry": "Smokers can step out and come back through security, rescanning their ticket.",
+      "accessible": "Wheelchair escorts from any entrance to your seat; accessible restrooms on Levels 1 and 3.",
+      "src": "https://stifeltheatre.com/faqs"
+    }
   },
   "enterprise": {
     "name": "Enterprise Center",
@@ -20,7 +29,15 @@
     "lon": -90.2026,
     "lab": "s",
     "transit": "Civic Center MetroLink (across the street)",
-    "ig": "enterprise_cntr"
+    "ig": "enterprise_cntr",
+    "guide": {
+      "doors": "Door times vary for concerts; check your ticket email.",
+      "ages": "Everyone needs a ticket regardless of age; some shows have a minimum age listed on Ticketmaster.",
+      "bags": "Best to bring no bag. Clutches up to 6 x 4 x 1.5 in are fine; bags over 16 x 16 in, backpacks and hard-sided bags aren't allowed, and there's no bag check. Clear bags aren't required.",
+      "reentry": "No re-entry, except through the designated smoking exit near Portal 8.",
+      "accessible": "Wheelchair escorts at any entrance; free assisted listening devices at Portal 19. Accessible seating: 314-622-5420.",
+      "src": "https://www.enterprisecenter.com/guest-services/arena-a-z-guide"
+    }
   },
   "orh": {
     "name": "Old Rock House",
@@ -52,7 +69,14 @@
     "lat": 38.6391,
     "lon": -90.2331,
     "transit": "Grand MetroLink (about 10–15 min walk)",
-    "ig": "sheldonstl"
+    "ig": "sheldonstl",
+    "guide": {
+      "doors": "Doors and lobby bars open about an hour before the show; the hall opens 30 minutes before.",
+      "bags": "Small bags and purses are fine; bags must be smaller than a standard backpack and may be checked.",
+      "seating": "Seated concert hall; the balcony is up stairs, some steep, so the orchestra level is best for anyone with limited mobility.",
+      "accessible": "Staff can direct you to the elevators. Assistive listening devices aren't available.",
+      "src": "https://www.thesheldon.org/events/ticketing-faqs"
+    }
   },
   "pageant": {
     "name": "The Pageant",
@@ -65,7 +89,14 @@
     "lon": -90.2985,
     "lab": "s",
     "transit": "Delmar Loop MetroLink (short walk)",
-    "ig": "thepageantstl"
+    "ig": "thepageantstl",
+    "guide": {
+      "ages": "Age limits vary by show; at age-restricted shows everyone needs a valid ID, and everyone needs a ticket regardless of age.",
+      "seating": "General admission: a limited number of tables, chairs and stools, first come, first served, so expect to stand. Some shows are standing room only; the balcony opens per show.",
+      "reentry": "Leaving and coming back requires the same ID check as entry.",
+      "accessible": "Call 314-726-6161 before the day of the show to arrange accommodations.",
+      "src": "https://www.thepageant.com/venue-info/faq/"
+    }
   },
   "delmar": {
     "name": "Delmar Hall",
@@ -78,7 +109,13 @@
     "lon": -90.2955,
     "lab": "ne",
     "transit": "Delmar Loop MetroLink (short walk)",
-    "ig": "delmarhallstl"
+    "ig": "delmarhallstl",
+    "guide": {
+      "ages": "Age limits vary by show; at age-restricted shows everyone needs a valid ID, and everyone needs a ticket regardless of age.",
+      "seating": "General admission: a limited number of tables, chairs and stools, first come, first served, so expect to stand. Some shows are standing room only.",
+      "accessible": "Call 314-726-6161 (The Pageant box office) before the day of the show to arrange accommodations.",
+      "src": "https://www.thepageant.com/venue-info/faq/"
+    }
   },
   "duck": {
     "name": "Blueberry Hill Duck Room",

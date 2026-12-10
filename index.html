@@ -148,6 +148,16 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .st-sum{font-family:var(--font-mono);font-size:13px;padding:10px 12px;border:2px solid var(--ink);margin-bottom:10px}
 .st-sum.ok{background:var(--card)} .st-sum.bad{background:var(--pink);color:var(--on-pink)}
 .st-wrap{overflow-x:auto;margin-bottom:8px}
+.vguide{border:2px dashed var(--line);padding:12px 16px;margin:14px 0}
+.vguide h3{margin:0 0 8px;font-family:var(--font-display);text-transform:uppercase;font-weight:400;font-size:20px}
+.vguide dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:0}
+.vguide dt{font-family:var(--font-type);color:var(--muted);font-size:14px}
+.vguide dd{margin:0}
+.vguide .note{margin:10px 0 0;font-size:13px}
+@media (max-width:520px){.vguide dl{grid-template-columns:1fr}.vguide dt{margin-top:6px}}
+.onsale-box .os-when{color:var(--pink)}
+.onsale-box details.more{display:inline-block}
+.menu-sep{display:block;font-family:var(--font-type);font-size:12px;color:var(--muted);padding:8px 12px 2px;border-top:1px dashed var(--line)}
 .ride-btns{margin-top:6px;align-items:center}.ride-lab{font-family:var(--font-type);font-size:14px;color:var(--muted)}
 .tr-switch{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
 .tr-switch button[aria-pressed="true"]{background:var(--pink);color:#0B0B0B;border-color:var(--pink)}
@@ -1035,6 +1045,23 @@ function onSaleLabel(s){
   const when = d===TODAY ? "today" : parseISO(d).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"});
   return "On sale "+when+(t?" "+fmtTime(t):"");
 }
+// Upcoming public on-sales (local time of the city), soonest first
+function cityNowHM(){ return new Intl.DateTimeFormat("en-GB",{timeZone:calTZ(),hour:"2-digit",minute:"2-digit",hour12:false}).format(new Date()); }
+function onSaleParts(s){ if (!s.onSale||!/^\d{4}-\d{2}-\d{2}/.test(s.onSale)) return null; return {d:s.onSale.slice(0,10), t:s.onSale.slice(11,16)}; }
+function upcomingOnSales(days){
+  const now=cityNowHM(), end=addDays(TODAY,days||21);
+  return allShows(false).filter(s=>{ const o=onSaleParts(s); if (!o||s.status==="cancelled") return false;
+      if (o.d<TODAY||o.d>end) return false; return !(o.d===TODAY && o.t && o.t<=now); })
+    .sort((a,b)=>a.onSale.localeCompare(b.onSale)||a.artist.localeCompare(b.artist));
+}
+function onSaleShort(s){ const o=onSaleParts(s); if(!o) return "";
+  return (o.d===TODAY?"Today":o.d===addDays(TODAY,1)?"Tomorrow":parseISO(o.d).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}))+(o.t?" · "+fmtTime(o.t):""); }
+function reminderEvent(s){ const o=onSaleParts(s), url=safeUrl(s.tickets||s.url)||"";
+  return {id:s.id+"-onsale", artist:"Tickets on sale: "+s.artist, v:s.v, date:o.d, time:o.t||"10:00", _mins:30,
+    _details:"Tickets for "+s.artist+" at "+s.v.name+" ("+shortDate(s.date)+") go on sale"+(o.t?"":" today (exact time not posted yet)")+". Official tickets: "+(url||"see the venue's site")+" · Found on showmeshows.net"}; }
+function remindItems(s){ const r=reminderEvent(s);
+  return [el("a",{href:googleCalUrl(r),target:"_blank",rel:"noopener",text:"Remind me in Google Calendar ↗"}),
+          el("button",{type:"button",text:"Remind me (Apple / Outlook)",onclick:()=>addToCalendar(r)})]; }
 function shortDate(iso){ return parseISO(iso).toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}); }
 // A venue's usual start time: venues.json "usual" (HH:MM) if set, else the most common
 // posted time across that venue's listed shows (needs 3+ shows, and that time on 40%+ of them).
@@ -1073,11 +1100,11 @@ function calTZ(){ return (CITIES[state.city]&&CITIES[state.city].tz) || "America
 function calTimes(s){
   const d=s.date.replace(/-/g,""), next=localISO(new Date(parseISO(s.date).getTime()+86400000)).replace(/-/g,"");
   if (!s.time) return {allDay:true, start:d, end:next};
-  const [h,m]=s.time.split(":").map(Number), e=new Date(2000,0,1,h+3,m);
+  const [h,m]=s.time.split(":").map(Number), e=new Date(2000,0,1,h,m+(s._mins||180));
   return {allDay:false, start:d+"T"+s.time.replace(":","")+"00",
     end:(e.getDate()>1?next:d)+"T"+String(e.getHours()).padStart(2,"0")+String(e.getMinutes()).padStart(2,"0")+"00"};
 }
-function calDetails(s){ const url=safeUrl(s.tickets||s.url)||"";
+function calDetails(s){ if (s._details) return s._details; const url=safeUrl(s.tickets||s.url)||"";
   return (s.support?"With "+s.support+". ":"")+(s.time?"":"Time not posted yet. ")+(url?"Tickets: "+url+" ":"")+"Found on showmeshows.net"; }
 function googleCalUrl(s){
   const c=calTimes(s), q=new URLSearchParams({action:"TEMPLATE", text:s.artist+" at "+s.v.name,
@@ -1515,7 +1542,8 @@ function showCard(s){
         el("button",{type:"button",class:"act","aria-pressed":saved?"true":"false","aria-label":(saved?"Remove ":"Save ")+s.artist+(saved?" from":" to")+" your saved shows",text:saved?"♥ Saved":"♡ Save",onclick:e=>toggleSave(s,e.currentTarget)}),
         st!=="cancelled" ? actMenu("cal","Calendar","Add "+s.artist+" to your calendar",[
           el("a",{href:googleCalUrl(s),target:"_blank",rel:"noopener",text:"Google Calendar ↗"}),
-          el("button",{type:"button",text:"Apple / Outlook",onclick:()=>addToCalendar(s)})]) : null,
+          el("button",{type:"button",text:"Apple / Outlook",onclick:()=>addToCalendar(s)}),
+          ...(onSaleLabel(s) ? [el("span",{class:"menu-sep",text:"On-sale reminder"}), ...remindItems(s)] : [])]) : null,
         (st!=="cancelled" && s.v.lat!=null) ? actMenu("ride","Ride","Get a ride to "+s.v.name,rideLinks(s.v,()=>track("rd",s))) : null,
         actMenu("listen","Listen","Listen to "+s.artist,[
           el("a",{href:spotifyLink(s.spotify)||listenUrl(s),target:"_blank",rel:"noopener",text:"Spotify ↗"}),
@@ -1706,6 +1734,19 @@ function datedShowCard(s){ const c=showCard(s); c.querySelector(".meta").prepend
 function renderAnnounced(range){
   const box=$("#announced"); box.replaceChildren();
   if (!["week","all","coming"].includes(range)) return;
+  // Going on sale: the full list on Coming Up; on This Week only the next 3 days, a few at most
+  const ons = range==="coming" ? upcomingOnSales(21) : range==="week" ? upcomingOnSales(3).slice(0,3) : [];
+  if (ons.length){
+    box.append(el("section",{class:"announced onsale-box","aria-label":"Going on sale"},
+      el("h2",{text:"Going on sale"}),
+      el("ul",{}, ons.slice(0,range==="coming"?12:3).map(s=>el("li",{},
+        el("span",{class:"a-date os-when",text:onSaleShort(s)}),
+        el("strong",{text:s.artist}),
+        el("a",{href:"#venue-"+s.v.key,text:s.v.name}),
+        el("span",{class:"note",text:"show "+shortDate(s.date)}),
+        actMenu("cal","Remind me","Remind me when "+s.artist+" tickets go on sale",remindItems(s))))),
+      range!=="coming" ? el("p",{class:"see-all"}, el("a",{href:"#coming",text:"See every upcoming on-sale →"})) : null));
+  }
   const fresh=filtered("announced").filter(s=>s.date>addDays(TODAY,6)).sort((a,b)=>b.added.localeCompare(a.added)||a.date.localeCompare(b.date));
   if (!fresh.length) return;
   const MAX=5;
@@ -1863,6 +1904,19 @@ function renderVenues(){
   }
 }
 
+/* ---------- Venue guide ("Know before you go"): venues file "guide" + parking/transit ---------- */
+const GUIDE_ROWS=[["doors","Doors"],["ages","Ages"],["seating","Seating"],["bags","Bags"],["reentry","Re-entry"],["accessible","Accessibility"]];
+function venueGuide(v){
+  const g=v.guide||{}, rows=GUIDE_ROWS.filter(([k])=>g[k]).map(([k,l])=>[l,g[k]]);
+  if (v.parking) rows.push(["Parking",v.parking]);
+  if (v.transit) rows.push(["Transit",v.transit]);
+  if (!rows.length) return "";
+  return el("section",{class:"vguide","aria-label":"Know before you go"},
+    el("h3",{text:"Know before you go"}),
+    el("dl",{}, ...rows.flatMap(([l,t])=>[el("dt",{text:l}), el("dd",{text:t})])),
+    g.src ? el("p",{class:"note"}, "From ", el("a",{href:g.src,target:"_blank",rel:"noopener",text:"the venue's own site ↗"}), ". Policies change, so check before you go.") : null);
+}
+
 /* ---------- Rendering: one venue ---------- */
 function renderVenuePage(){
   const box=$("#view-venue"); box.replaceChildren();
@@ -1893,10 +1947,7 @@ function renderVenuePage(){
         )
       )
     ),
-    (v.transit||v.parking) ? el("div",{class:"getting-there"},
-      el("h3",{text:"Getting there"}),
-      v.parking ? el("p",{}, el("strong",{text:"Parking: "}), v.parking) : null,
-      v.transit ? el("p",{}, el("strong",{text:"Transit: "}), v.transit) : null) : "",
+    venueGuide(v),
     el("p",{class:"count",text: shows.length ? shows.length+" upcoming show"+(shows.length===1?"":"s")+" at "+v.name : "No upcoming shows listed here yet."})
   );
   const byDay=new Map(); for (const s of shows){ if(!byDay.has(s.date)) byDay.set(s.date,[]); byDay.get(s.date).push(s); }

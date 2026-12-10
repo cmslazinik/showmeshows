@@ -159,6 +159,13 @@ function eventLd(s, v, c, img) {
 const uberUrl = v => `https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]=${v.lat}&dropoff[longitude]=${v.lon}&dropoff[nickname]=${encodeURIComponent(v.name)}${v.addr ? `&dropoff[formatted_address]=${encodeURIComponent(v.addr)}` : ""}`;
 const lyftUrl = v => `https://lyft.com/ride?id=lyft&destination[latitude]=${v.lat}&destination[longitude]=${v.lon}`;
 const rideLinks = (v, c, k) => typeof v.lat === "number" ? `Get a ride: <a href="${esc(uberUrl(v))}" rel="noopener nofollow" target="_blank" data-ev="rd" data-c="${c.key}" data-k="${esc(k)}">Uber ↗</a> · <a href="${esc(lyftUrl(v))}" rel="noopener nofollow" target="_blank" data-ev="rd" data-c="${c.key}" data-k="${esc(k)}">Lyft ↗</a>` : "";
+const GUIDE_ROWS = [["doors", "Doors"], ["ages", "Ages"], ["seating", "Seating"], ["bags", "Bags"], ["reentry", "Re-entry"], ["accessible", "Accessibility"]];
+function guideHtml(v) {
+  const g = v.guide || {}, rows = GUIDE_ROWS.filter(([k]) => g[k]).map(([k, l]) => [l, g[k]]);
+  if (v.parking) rows.push(["Parking", v.parking]);
+  if (!rows.length) return "";
+  return `<h2>Know before you go</h2><div class="vinfo">${rows.map(([l, t]) => `<b>${l}:</b> ${esc(t)}`).join("<br>")}${g.src ? `<br><span class="m">From <a href="${esc(g.src)}" rel="noopener nofollow" target="_blank">the venue's site</a>. Policies change, so check before you go.</span>` : ""}</div>`;
+}
 function showLi(s, v, c, withVenue) {
   const tix = safeUrl(s.tickets) || safeUrl(s.source);
   const st = s.status === "soldout" ? "Sold out" : s.status === "cancelled" ? "Cancelled" : s.status === "postponed" ? "Postponed" : "";
@@ -209,6 +216,7 @@ ${[...byDate].map(([d, list]) => `<h2>${esc(longDate(d))}</h2><ul class="shows">
 <h1>${esc(v.name)}</h1>
 <p class="lede">Upcoming shows and concerts at ${esc(v.name)}${v.hood ? ` in ${esc(v.hood)}` : ""}, ${esc(c.name)}.</p>
 <div class="vinfo">${esc(v.addr || "")}${v.type ? ` · ${esc(v.type)}` : ""}${v.cap ? ` · about ${esc(v.cap)} capacity` : ""}${area ? ` · ${esc(area)}` : ""}${v.transit ? `<br>Getting there: ${esc(v.transit)}` : ""}${typeof v.lat === "number" ? `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key)}|-">Directions ↗</a> · ${rideLinks(v, c, v.key + "|-")}` : ""}</div>
+${guideHtml(v)}
 <h2>Upcoming shows${vs.length ? ` (${vs.length})` : ""}</h2>
 ${vs.length ? `<ul class="shows">${vs.map(s => showLi({ ...s, artist: s.artist }, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(s.date))} · `)).join("")}</ul>` : `<p class="lede">No shows listed right now. Check back soon, or <a href="/${c.hash}">see everything on in ${esc(c.name)}</a>.</p>`}
 <p style="margin-top:22px"><a class="cta" href="/${c.hash}">More ${esc(c.name)} shows →</a></p>`;

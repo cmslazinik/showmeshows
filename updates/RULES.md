@@ -35,6 +35,7 @@ Do the whole pass you picked. Don't cut it short to save time; the search budget
 3. **Rotation:** check 1–2 venues from the city's checklist, choosing those with the fewest upcoming shows first.
 4. **Show times:** open the event page for up to 5 upcoming shows with an empty time, soonest first, and fill in time, ages, price, status and genre where the page states them.
 5. **Prices:** for up to 8 shows in the next 14 days with no `priceRange` (smaller rooms first), fill `priceRange` from the venue's or official ticket seller's event page. Free shows get `price: "Free"` instead.
+6. **On-sale dates:** for up to 5 shows announced in the last 30 days that aren't on sale yet (the event page says "on sale" with a future date, or has no buy button yet), set `onSale` from the official event or ticket page, with the time when stated. These feed the site's "Going on sale" list and reminders. Never guess.
 
 ### Deep sweep (about 35–50 searches/fetches total)
 Everything in the light pass, plus:
@@ -42,6 +43,7 @@ Everything in the light pass, plus:
 2. **Long-range:** shows 46 days to 6 months out at the arenas, amphitheaters, theaters, concert halls, mid-size clubs and festivals in the city file. Record `onSale` when a page states a future public on-sale date. First-sweep case: if the file had no shows more than 45 days out before this run, do NOT set `added` on the far-out shows you add this run.
 3. **Genre coverage:** count upcoming shows per genre and spend 4–6 searches on the 2–3 thinnest genres, using the city file's genre sources.
 4. **Upkeep:** fill `priceRange` for up to 25 shows in the next 30 days that lack it, fill times for up to 20 shows (instead of 10), re-check up to 10 shows whose genre is `Other`, and add `parking`/`transit` for a few venues that lack them.
+5. **Venue guide:** fill `guide` for up to 3 venues that lack it, biggest first (see Step 4), from each venue's own FAQ, policies or plan-your-visit page.
 
 ## Step 4 — Data format
 
@@ -59,11 +61,12 @@ Each show, keys in this order:
 - `source`: the URL where you confirmed the show.
 - Optional: `added` (YYYY-MM-DD, local date you first added the show; set on every new show except the first-sweep case; never change an existing one), `onSale` ("YYYY-MM-DD" or "YYYY-MM-DDTHH:MM", public on-sale only, future only, never guessed), `ages` ("All ages", "16+", "18+", "21+"), `priceRange` (the face-value price from the venue's or official ticket seller's page, as stated, lowest first, e.g. "$12 adv / $15 door", "$25" or "$25–$45"; never resale prices, and leave it out rather than guess; the site's "$15 & under" button reads the first $ amount), `status` ("soldout", "cancelled", "postponed"). `img`: the show's own promo picture (https link to a .jpg/.png/.webp) when an event page you already opened shows one for this specific show, e.g. its og:image. Never the venue's logo, a generic placeholder or a picture of the room, and don't search for pictures separately. A free script on GitHub checks each link and finds band photos for everything else, so leave `img` out when unsure.
 
-**Venues file** = object keyed by a short lowercase key: `{"name","addr","hood","area","type","cap"?,"lat","lon","usual"?,"parking"?,"transit"?,"ig"?}`. `ig`: the venue's own Instagram handle (no @), only when the venue's own website links to that instagram.com account; never guess, and leave it alone if it's already set.
+**Venues file** = object keyed by a short lowercase key: `{"name","addr","hood","area","type","cap"?,"lat","lon","usual"?,"parking"?,"transit"?,"ig"?,"guide"?}`. `ig`: the venue's own Instagram handle (no @), only when the venue's own website links to that instagram.com account; never guess, and leave it alone if it's already set.
 - `area`: one of the city's areas (city file). `type`: one of Bar/Restaurant, Brewery, Club, Theater, Arena, Festival (amphitheaters are Arena).
 - New keys must be unique across ALL cities' venues files.
 - Every venue needs `addr` and `lat`/`lon` accurate to about a block (4 decimals). If you can't find an address, leave lat/lon out and say so in your summary.
 - `addr` must be the full mailing address in the form `Street, City, ST 12345` (e.g. `2720 Cherokee St, St. Louis, MO 63118`), because visitors copy it into maps and GPS. Take it from the venue's own site (contact page or footer). If any venue in your file has an incomplete address (no street, or no state and ZIP), fix up to 5 of them per run from the venue's own site; never guess a ZIP.
+- `guide` ("Know before you go" on the venue page): `{"doors","ages","seating","bags","reentry","accessible","src"}`, every part optional except `src` (the venue's own page you read it on). Each is one short plain sentence as the venue states it, e.g. `"bags": "Clear bags up to 12 x 6 x 12 in, or small clutches."`, `"seating": "General admission standing on the floor; balcony seats for some shows."`, `"doors": "Doors usually open an hour before the show."`. Only from the venue's own site, never from reviews or guesses; leave a part out when the site doesn't say.
 - `usual`: 24h "HH:MM", only when the venue's own site states a standard start time. `parking`: one short sentence from the venue's site. `transit`: nearest rail station within about a 15-minute walk.
 
 ## Accuracy rules
