@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T11:18:24Z",
+ "updated": "2026-12-10T11:19:22Z",
  "note": "Denver-area listings, refreshed every morning by a scheduled task.",
  "lastDeep": "2026-11-21",
  "shows": [
@@ -1435,20 +1435,6 @@
    "added": "2026-11-12"
   },
   {
-   "id": "2026-11-18-gothic-peyton-parrish",
-   "date": "2026-11-18",
-   "time": "",
-   "artist": "Peyton Parrish",
-   "support": "",
-   "venue": "gothic",
-   "genre": "Other",
-   "price": "Ticketed",
-   "tickets": "https://www.gothictheatre.com/",
-   "source": "https://www.songkick.com/venues/5229-gothic-theatre/calendar",
-   "status": "cancelled",
-   "added": "2026-11-12"
-  },
-  {
    "id": "2026-11-18-lostlake-roe-kapara",
    "date": "2026-11-18",
    "time": "",
@@ -2748,21 +2734,6 @@
    "added": "2026-11-12"
   },
   {
-   "id": "2026-11-24-meowwolf-prayers",
-   "date": "2026-11-24",
-   "time": "18:30",
-   "artist": "Prayers",
-   "support": "",
-   "venue": "meowwolf",
-   "genre": "Electronic/DJ",
-   "price": "Ticketed",
-   "tickets": "https://tickets.meowwolf.com/denver/events/prayers/",
-   "source": "https://tickets.meowwolf.com/events/denver/",
-   "timeNote": "doors",
-   "status": "cancelled",
-   "added": "2026-11-12"
-  },
-  {
    "id": "2026-11-24-otherside-2dead-boyz---the-underachievers",
    "date": "2026-11-24",
    "time": "20:00",
@@ -2774,21 +2745,6 @@
    "tickets": "https://www.etix.com/ticket/p/92478856",
    "source": "https://cervantesmasterpiece.com/events/",
    "ages": "16+",
-   "added": "2026-11-12"
-  },
-  {
-   "id": "2026-11-24-cervantes-jalen-ngonda",
-   "date": "2026-11-24",
-   "time": "20:00",
-   "artist": "Jalen Ngonda",
-   "support": "Brooke Combe",
-   "venue": "cervantes",
-   "genre": "R&B/Soul",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/72797342",
-   "source": "https://cervantesmasterpiece.com/events/",
-   "ages": "16+",
-   "status": "cancelled",
    "added": "2026-11-12"
   },
   {
@@ -2921,21 +2877,6 @@
    "tickets": "https://www.etix.com/ticket/p/84608630",
    "source": "https://cervantesmasterpiece.com/events/",
    "ages": "16+",
-   "added": "2026-11-12"
-  },
-  {
-   "id": "2026-11-25-cervantes-shift-wednesday-ft--ghengar",
-   "date": "2026-11-25",
-   "time": "20:30",
-   "artist": "SHIFT Wednesday ft. Ghengar",
-   "support": "All The Reason",
-   "venue": "cervantes",
-   "genre": "Electronic/DJ",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/70335819",
-   "source": "https://cervantesmasterpiece.com/events/",
-   "ages": "16+",
-   "status": "cancelled",
    "added": "2026-11-12"
   },
   {
@@ -3697,21 +3638,6 @@
    "source": "https://www.songkick.com/concerts/42969932-salsa-at-la-rumba",
    "timeNote": "doors",
    "added": "2026-11-12"
-  },
-  {
-   "id": "2026-11-29-paramount-alicia-villarreal",
-   "date": "2026-11-29",
-   "time": "20:00",
-   "artist": "Alicia Villarreal",
-   "support": "",
-   "venue": "paramount",
-   "genre": "Latin",
-   "price": "Ticketed",
-   "tickets": "https://www.paramountdenver.com/",
-   "source": "https://www.songkick.com/venues/1171-paramount-theatre/calendar",
-   "status": "cancelled",
-   "added": "2026-11-12",
-   "timeNote": "doors"
   },
   {
    "id": "2026-11-29-herbs-dumm-friends-league",
@@ -5317,6 +5243,19 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-12-10-mission-malcolm-todd",
+   "date": "2026-12-10",
+   "time": "",
+   "artist": "Malcolm Todd",
+   "support": "",
+   "venue": "mission",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/venues/108345/mission-ballroom",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2026-12-10-dazzle-the-azar-lawrence-quartet--culminating-coltrane",
    "date": "2026-12-10",
    "time": "18:00",
@@ -6343,6 +6282,19 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-12-16-soileddove-yellowman",
+   "date": "2026-12-16",
+   "time": "",
+   "artist": "Yellowman",
+   "support": "",
+   "venue": "soileddove",
+   "genre": "Reggae/Ska",
+   "price": "Ticketed",
+   "tickets": "https://www.soileddove.com/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2026-12-16-roxybroadway-open-jazz-jam",
    "date": "2026-12-16",
    "time": "19:00",
@@ -6873,6 +6825,19 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-12-19-bluebird-emma-ruth-rundle",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Emma Ruth Rundle",
+   "support": "",
+   "venue": "bluebird",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.bluebirdtheater.net/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver?page=2",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2026-12-19-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
    "date": "2026-12-19",
    "time": "13:00",
@@ -7136,6 +7101,19 @@
    "tickets": "https://nocturnejazz.com/music?date=2026-12-01",
    "source": "https://nocturnejazz.com/music?date=2026-12-01",
    "added": "2026-11-12"
+  },
+  {
+   "id": "2026-12-22-buffalorose-hazel-miller",
+   "date": "2026-12-22",
+   "time": "",
+   "artist": "Hazel Miller",
+   "support": "",
+   "venue": "buffalorose",
+   "genre": "R&B/Soul",
+   "price": "Ticketed",
+   "tickets": "https://www.buffalorose.com/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver?page=2",
+   "added": "2026-12-10"
   },
   {
    "id": "2026-12-22-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
@@ -7433,6 +7411,19 @@
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar"
   },
   {
+   "id": "2026-12-31-marquis-gimme-gimme-disco",
+   "date": "2026-12-31",
+   "time": "",
+   "artist": "Gimme Gimme Disco",
+   "support": "",
+   "venue": "marquis",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2026-12-31-boettcher-a-night-in-vienna---colorado-symphony",
    "date": "2026-12-31",
    "time": "18:30",
@@ -7533,6 +7524,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/127278",
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar"
+  },
+  {
+   "id": "2027-01-02-marquis-br-ha",
+   "date": "2027-01-02",
+   "time": "",
+   "artist": "brūha",
+   "support": "Los Emptys",
+   "venue": "marquis",
+   "genre": "Latin",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-01-02-globehall-waiting-for-dani",
@@ -7675,6 +7679,32 @@
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar"
   },
   {
+   "id": "2027-01-09-marquis-broadway-rave",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "Broadway Rave",
+   "support": "",
+   "venue": "marquis",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "2027-01-09-ophelias-somatoast",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "Somatoast",
+   "support": "",
+   "venue": "ophelias",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.opheliasdenver.com/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-01-09-cervantes-denver-comes-alive--late-set--ft--eric-krasno--george-porter-jr--ivan-neville---more",
    "date": "2027-01-09",
    "time": "20:00",
@@ -7815,6 +7845,19 @@
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar"
   },
   {
+   "id": "2027-01-15-marquis-bullet-the-blue-sky",
+   "date": "2027-01-15",
+   "time": "",
+   "artist": "Bullet The Blue Sky",
+   "support": "Thick Lizzy",
+   "venue": "marquis",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-01-15-boettcher-colorado-symphony",
    "date": "2027-01-15",
    "time": "19:30",
@@ -7889,6 +7932,19 @@
    "source": "https://songkick.com/venues/5229-gothic-theatre/calendar"
   },
   {
+   "id": "2027-01-16-marquis-damien-styles",
+   "date": "2027-01-16",
+   "time": "",
+   "artist": "Damien Styles",
+   "support": "Kill Dyll",
+   "venue": "marquis",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-01-16-otherside-squash",
    "date": "2027-01-16",
    "time": "20:00",
@@ -7952,6 +8008,19 @@
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar"
   },
   {
+   "id": "2027-01-20-marquis-vs-self",
+   "date": "2027-01-20",
+   "time": "",
+   "artist": "Vs Self",
+   "support": "Stella",
+   "venue": "marquis",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-01-21-larimer-dev",
    "date": "2027-01-21",
    "time": "20:00",
@@ -8000,6 +8069,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/127278",
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar"
+  },
+  {
+   "id": "2027-01-22-marquis-madds-buckley",
+   "date": "2027-01-22",
+   "time": "",
+   "artist": "Madds Buckley",
+   "support": "Sparkbird",
+   "venue": "marquis",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-01-22-cervantes-lotus",
@@ -8100,6 +8182,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/101141",
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar"
+  },
+  {
+   "id": "2027-01-24-marquis-ebk-young-joc",
+   "date": "2027-01-24",
+   "time": "",
+   "artist": "EBK Young Joc",
+   "support": "",
+   "venue": "marquis",
+   "genre": "Hip-Hop/Rap",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-01-24-globehall-crystal-ball-express",
@@ -8341,6 +8436,19 @@
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar"
   },
   {
+   "id": "2027-02-05-grizzlyrose-josh-abbott-band",
+   "date": "2027-02-05",
+   "time": "",
+   "artist": "Josh Abbott Band",
+   "support": "",
+   "venue": "grizzlyrose",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.grizzlyrose.com/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-02-05-otherside-satsang",
    "date": "2027-02-05",
    "time": "20:00",
@@ -8416,6 +8524,19 @@
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar"
   },
   {
+   "id": "2027-02-06-marquis-luh-kel",
+   "date": "2027-02-06",
+   "time": "",
+   "artist": "Luh Kel",
+   "support": "",
+   "venue": "marquis",
+   "genre": "Hip-Hop/Rap",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-02-06-otherside-untz-is-dead--15th-annual-bob-marley-birthday-celebration-",
    "date": "2027-02-06",
    "time": "20:00",
@@ -8442,6 +8563,19 @@
    "added": "2026-11-21"
   },
   {
+   "id": "2027-02-07-marquis-el-david-aguilar",
+   "date": "2027-02-07",
+   "time": "",
+   "artist": "El David Aguilar",
+   "support": "",
+   "venue": "marquis",
+   "genre": "Latin",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-02-10-paramount-daughtry",
    "date": "2027-02-10",
    "time": "",
@@ -8452,6 +8586,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/101148",
    "source": "https://songkick.com/venues/1171-paramount-theatre/calendar"
+  },
+  {
+   "id": "2027-02-10-marquis-heal-the-hurt",
+   "date": "2027-02-10",
+   "time": "",
+   "artist": "Heal the Hurt",
+   "support": "Cultist, Thousand Frames",
+   "venue": "marquis",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-02-11-globehall-the-sways",
@@ -8540,6 +8687,19 @@
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar"
   },
   {
+   "id": "2027-02-12-marquis-riley-and-leisure-hour",
+   "date": "2027-02-12",
+   "time": "",
+   "artist": "Riley and Leisure Hour",
+   "support": "Shoreline and Riley!",
+   "venue": "marquis",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-02-12-cervantes-duffrey",
    "date": "2027-02-12",
    "time": "20:30",
@@ -8625,6 +8785,19 @@
    "source": "https://songkick.com/venues/10459-bluebird-theater/calendar"
   },
   {
+   "id": "2027-02-13-marquis-ov-sulfur",
+   "date": "2027-02-13",
+   "time": "",
+   "artist": "Ov Sulfur",
+   "support": "Cloē Hubbard",
+   "venue": "marquis",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-02-13-globehall-not-a-toy",
    "date": "2027-02-13",
    "time": "20:00",
@@ -8651,6 +8824,19 @@
    "added": "2026-11-21"
   },
   {
+   "id": "2027-02-15-marquis-bella-poarch",
+   "date": "2027-02-15",
+   "time": "",
+   "artist": "Bella Poarch",
+   "support": "",
+   "venue": "marquis",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-02-15-larimer-paris-jackson",
    "date": "2027-02-15",
    "time": "20:00",
@@ -8663,6 +8849,19 @@
    "source": "https://larimerlounge.com/events/",
    "added": "2026-11-21",
    "ages": "16+"
+  },
+  {
+   "id": "2027-02-16-marquis-alt-bloom",
+   "date": "2027-02-16",
+   "time": "",
+   "artist": "Alt Bloom",
+   "support": "DOUBLECAMP",
+   "venue": "marquis",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-02-17-globehall-good-boy-daisy",
@@ -8751,6 +8950,19 @@
    "source": "https://songkick.com/venues/10459-bluebird-theater/calendar"
   },
   {
+   "id": "2027-02-19-marquis-cloud-nothings",
+   "date": "2027-02-19",
+   "time": "",
+   "artist": "Cloud Nothings",
+   "support": "Spite House",
+   "venue": "marquis",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-02-19-cervantes-squeaky-feet---dizgo",
    "date": "2027-02-19",
    "time": "20:00",
@@ -8822,6 +9034,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/101141",
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar"
+  },
+  {
+   "id": "2027-02-20-marquis-diamante",
+   "date": "2027-02-20",
+   "time": "",
+   "artist": "Diamante",
+   "support": "The Violent Hour, Dawn",
+   "venue": "marquis",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-02-20-globehall-baileyrp",
@@ -9119,6 +9344,19 @@
    "source": "https://songkick.com/venues/1171-paramount-theatre/calendar"
   },
   {
+   "id": "2027-03-02-marquis-beach-weather",
+   "date": "2027-03-02",
+   "time": "",
+   "artist": "Beach Weather",
+   "support": "Little Image, Kid Sistr",
+   "venue": "marquis",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-03-03-fillmore-ashe",
    "date": "2027-03-03",
    "time": "",
@@ -9129,6 +9367,19 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/fillmore-auditorium-denver-boletos-denver/venue/246097",
    "source": "https://songkick.com/venues/1009-fillmore-auditorium/calendar"
+  },
+  {
+   "id": "2027-03-03-marquis-armand-hammer",
+   "date": "2027-03-03",
+   "time": "",
+   "artist": "Armand Hammer",
+   "support": "Stay Tuned, Sha Ray",
+   "venue": "marquis",
+   "genre": "Hip-Hop/Rap",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-03-03-globehall-hot-freaks",
@@ -9154,6 +9405,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/101148",
    "source": "https://songkick.com/venues/1171-paramount-theatre/calendar"
+  },
+  {
+   "id": "2027-03-04-marquis-youth-fountain",
+   "date": "2027-03-04",
+   "time": "",
+   "artist": "Youth Fountain",
+   "support": "Not My Weekend",
+   "venue": "marquis",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-03-04-cervantes-penelope-road",
@@ -9292,6 +9556,19 @@
    "source": "https://songkick.com/venues/5229-gothic-theatre/calendar"
   },
   {
+   "id": "2027-03-09-marquis-mod-sun",
+   "date": "2027-03-09",
+   "time": "",
+   "artist": "MOD SUN",
+   "support": "Public Works",
+   "venue": "marquis",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-03-09-larimer-trever-m--keith---lilly-hiatt",
    "date": "2027-03-09",
    "time": "20:00",
@@ -9353,6 +9630,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/101148",
    "source": "https://songkick.com/venues/1171-paramount-theatre/calendar"
+  },
+  {
+   "id": "2027-03-11-velvetelk-kendall-street-company",
+   "date": "2027-03-11",
+   "time": "",
+   "artist": "Kendall Street Company",
+   "support": "",
+   "venue": "velvetelk",
+   "genre": "Funk/Jam",
+   "price": "Ticketed",
+   "tickets": "https://www.velvetelklounge.com/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-03-12-mission-hamdi",
@@ -9781,6 +10071,19 @@
    "source": "https://songkick.com/venues/497-ball-arena/calendar"
   },
   {
+   "id": "2027-03-30-marquis-nicole-atkins",
+   "date": "2027-03-30",
+   "time": "",
+   "artist": "Nicole Atkins",
+   "support": "",
+   "venue": "marquis",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-03-30-globehall-radio-free-alice",
    "date": "2027-03-30",
    "time": "20:00",
@@ -9829,6 +10132,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/venues/100811",
    "source": "https://songkick.com/venues/10459-bluebird-theater/calendar"
+  },
+  {
+   "id": "2027-04-01-foxboulder-daniel-donato",
+   "date": "2027-04-01",
+   "time": "",
+   "artist": "Daniel Donato",
+   "support": "",
+   "venue": "foxboulder",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://www.foxtheatre.com/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-04-01-otherside-almost-a-m-",
@@ -10028,6 +10344,19 @@
    "source": "https://songkick.com/venues/5229-gothic-theatre/calendar"
   },
   {
+   "id": "2027-04-07-marquis-delta-sleep",
+   "date": "2027-04-07",
+   "time": "",
+   "artist": "Delta Sleep",
+   "support": "Pet Symmetry",
+   "venue": "marquis",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-04-09-bellco-jesse---joy",
    "date": "2027-04-09",
    "time": "",
@@ -10214,7 +10543,7 @@
   {
    "id": "2027-04-14-redrocks-barry-can-t-swim",
    "date": "2027-04-14",
-   "time": "",
+   "time": "18:30",
    "artist": "Barry Can't Swim",
    "support": "",
    "venue": "redrocks",
@@ -10237,6 +10566,19 @@
    "source": "https://globehall.com/events/",
    "added": "2026-11-21",
    "status": "soldout"
+  },
+  {
+   "id": "2027-04-15-marquis-the-chats",
+   "date": "2027-04-15",
+   "time": "",
+   "artist": "The Chats",
+   "support": "Chain Whip, GYMSHORTS",
+   "venue": "marquis",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-04-16-redrocks-bilmuri",
@@ -10335,6 +10677,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1681854/sublime-tickets?skin=redrocks",
    "source": "https://www.redrocksonline.com/events/sublime-1681854/"
+  },
+  {
+   "id": "2027-04-20-marquis-macseal",
+   "date": "2027-04-20",
+   "time": "",
+   "artist": "Macseal",
+   "support": "Kerosene Heights, Flycatcher, Park National",
+   "venue": "marquis",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-04-20-redrocks-sublime",
@@ -10660,6 +11015,19 @@
    "added": "2026-11-21"
   },
   {
+   "id": "2027-05-05-redrocks-jack-white",
+   "date": "2027-05-05",
+   "time": "19:30",
+   "artist": "Jack White",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1732841?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-05-07-redrocks-tove-lo",
    "date": "2027-05-07",
    "time": "19:30",
@@ -10695,6 +11063,19 @@
    "price": "Ticketed",
    "tickets": "https://www.gothictheatre.com/",
    "source": "https://songkick.com/venues/5229-gothic-theatre/calendar"
+  },
+  {
+   "id": "2027-05-09-marquis-kaitlin-butts",
+   "date": "2027-05-09",
+   "time": "",
+   "artist": "Kaitlin Butts",
+   "support": "Fancy Hagood",
+   "venue": "marquis",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-05-10-redrocks-josiah-queen",
@@ -10796,6 +11177,19 @@
    "added": "2026-11-21"
   },
   {
+   "id": "2027-05-14-fillmore-haute---freddy",
+   "date": "2027-05-14",
+   "time": "",
+   "artist": "Haute & Freddy",
+   "support": "",
+   "venue": "fillmore",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.fillmoreauditorium.org/",
+   "source": "https://www.songkick.com/metro-areas/6404-us-denver",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-05-14-redrocks-turnpike-troubadours",
    "date": "2027-05-14",
    "time": "19:00",
@@ -10858,6 +11252,19 @@
    "tickets": "https://www.fillmoreauditorium.org/",
    "source": "https://www.fillmoreauditorium.org/events/",
    "added": "2026-11-21"
+  },
+  {
+   "id": "2027-05-17-redrocks-remi-wolf",
+   "date": "2027-05-17",
+   "time": "19:00",
+   "artist": "Remi Wolf",
+   "support": "Annabelle Dinda",
+   "venue": "redrocks",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1718700?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-10"
   },
   {
    "id": "2027-05-21-cervantes-john-splithoff",
@@ -10925,6 +11332,19 @@
    "added": "2026-11-23"
   },
   {
+   "id": "2027-05-25-redrocks-crowded-house---the-far-beyond-tour-2027",
+   "date": "2027-05-25",
+   "time": "19:30",
+   "artist": "Crowded House – The Far Beyond Tour 2027",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1732835?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-10"
+  },
+  {
    "id": "2027-05-26-redrocks-megadeth--vaccination-of-the-nations-tour",
    "date": "2027-05-26",
    "time": "19:00",
@@ -10953,7 +11373,7 @@
   {
    "id": "2027-06-01-redrocks-nelly---ashanti",
    "date": "2027-06-01",
-   "time": "",
+   "time": "18:30",
    "artist": "Nelly & Ashanti",
    "support": "",
    "venue": "redrocks",
@@ -10966,7 +11386,7 @@
   {
    "id": "2027-06-03-redrocks-hermanos-guti-rrez",
    "date": "2027-06-03",
-   "time": "",
+   "time": "18:00",
    "artist": "Hermanos Gutiérrez",
    "support": "with The Colorado Symphony",
    "venue": "redrocks",
@@ -10979,7 +11399,7 @@
   {
    "id": "2027-06-07-redrocks-stick-figure",
    "date": "2027-06-07",
-   "time": "",
+   "time": "18:00",
    "artist": "Stick Figure",
    "support": "",
    "venue": "redrocks",
@@ -10988,6 +11408,45 @@
    "tickets": "https://www.axs.com/events/1651189/stick-figure-tickets?skin=redrocks",
    "source": "https://www.redrocksonline.com/events",
    "added": "2026-12-07"
+  },
+  {
+   "id": "2027-06-08-redrocks-jackson-browne",
+   "date": "2027-06-08",
+   "time": "19:30",
+   "artist": "Jackson Browne",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1712974?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "2027-06-10-redrocks-brit-floyd",
+   "date": "2027-06-10",
+   "time": "20:00",
+   "artist": "Brit Floyd",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1644900?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-10"
+  },
+  {
+   "id": "2027-06-11-redrocks-brit-floyd",
+   "date": "2027-06-11",
+   "time": "20:00",
+   "artist": "Brit Floyd",
+   "support": "",
+   "venue": "redrocks",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1651532?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-10"
   }
  ]
 }
