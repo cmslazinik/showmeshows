@@ -29,12 +29,12 @@ Do the whole pass you picked. Don't cut it short to save time; the search budget
 
 ## Step 3 — Find shows
 
-### Light pass (about 6–8 searches/fetches total — keep it tight to save usage)
+### Light pass (about 6–8 searches/fetches for new shows, plus the price checks in step 5)
 1. **High-yield sources** from the city file, starting with the 3–4 that list the most shows: ticket-seller city pages and the busiest venue calendars. Add new shows in the next 45 days, plus anything newly announced up to 6 months out. Catch cancellations, postponements and sell-outs.
 2. **Every-run venues** listed in the city file (if any): check each one.
 3. **Rotation:** check 1–2 venues from the city's checklist, choosing those with the fewest upcoming shows first.
 4. **Show times:** open the event page for up to 5 upcoming shows with an empty time, soonest first, and fill in time, ages, price, status and genre where the page states them.
-5. **Prices:** for up to 8 shows in the next 14 days with no `priceRange` (smaller rooms first), fill `priceRange` from the venue's or official ticket seller's event page. Free shows get `price: "Free"` instead.
+5. **Prices:** for up to 25 shows in the next 14 days with no `priceRange` (soonest first), fill `priceRange` from the venue's or official ticket seller's event page. Free shows get `price: "Free"` instead.
 6. **On-sale dates:** for up to 5 shows announced in the last 30 days that aren't on sale yet (the event page says "on sale" with a future date, or has no buy button yet), set `onSale` from the official event or ticket page, with the time when stated. These feed the site's "Going on sale" list and reminders. Never guess.
 
 ### Deep sweep (about 35–50 searches/fetches total)
@@ -42,7 +42,7 @@ Everything in the light pass, plus:
 1. **Checklist:** check every venue in the city's checklist (skip seasonal venues out of season, and any that look closed).
 2. **Long-range:** shows 46 days to 6 months out at the arenas, amphitheaters, theaters, concert halls, mid-size clubs and festivals in the city file. Record `onSale` when a page states a future public on-sale date. First-sweep case: if the file had no shows more than 45 days out before this run, do NOT set `added` on the far-out shows you add this run.
 3. **Genre coverage:** count upcoming shows per genre and spend 4–6 searches on the 2–3 thinnest genres, using the city file's genre sources.
-4. **Upkeep:** fill `priceRange` for up to 25 shows in the next 30 days that lack it, fill times for up to 20 shows (instead of 10), re-check up to 10 shows whose genre is `Other`, and add `parking`/`transit` for a few venues that lack them.
+4. **Upkeep:** fill `priceRange` for up to 60 shows in the next 30 days that lack it (soonest first), fill times for up to 20 shows (instead of 10), re-check up to 10 shows whose genre is `Other`, and add `parking`/`transit` for a few venues that lack them.
 5. **Venue guide:** fill `guide` for up to 3 venues that lack it, biggest first (see Step 4), from each venue's own FAQ, policies or plan-your-visit page.
 
 ## Step 4 — Data format
