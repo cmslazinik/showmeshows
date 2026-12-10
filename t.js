@@ -1,13 +1,13 @@
 // Show Me Shows counters. No cookies and nothing personal: only counts.
 //  traffic/<day>      visits, daily unique visitors, page views, city, where people came from, first page type
 //  ev/<day>_<city>    what people did: ticket clicks, directions, saves, show/venue page views, featured views/clicks,
-//                     each keyed "<venue key>|<show id>" so they add up per show and per venue.
+//                     Uber/Lyft ride clicks, each keyed "<venue key>|<show id>" so they add up per show and per venue.
 (function () {
   var P = "projects/showmeshows-1d87d/databases/(default)/documents";
   var URL_ = "https://firestore.googleapis.com/v1/" + P + ":commit?key=AIzaSyBidytEHkkVgfcDJ9K0O7_DjisE_zxlJaA";
   var SL = { "st-louis": "stl", chicago: "chi", nashville: "nash", denver: "denver", "kansas-city": "kc", phoenix: "phx" };
   var KEYS = ["stl", "chi", "nash", "denver", "kc", "phx"];
-  var TYPES = ["tk", "dr", "sv", "fv", "fc", "pg", "vp"];
+  var TYPES = ["tk", "dr", "rd", "sv", "fv", "fc", "pg", "vp"];
   function off() { try { return !!navigator.webdriver || localStorage.getItem("sms-owner") === "1"; } catch (e) { return true; } }
   function day() { return new Intl.DateTimeFormat("en-CA", { timeZone: "America/Chicago", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date()); }
   function send(w) { try { fetch(URL_, { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ writes: [w] }), keepalive: true }).catch(function () {}); } catch (e) {} }

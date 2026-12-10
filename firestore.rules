@@ -66,9 +66,9 @@ service cloud.firestore {
       allow delete: if false;
     }
 
-    // What visitors did, per day and city: ticket clicks, directions, saves, page views, featured views and clicks.
+    // What visitors did, per day and city: ticket clicks, directions, ride app clicks, saves, page views, featured views and clicks.
     // Each write names the counter it bumps in "last" ("<type>#<venue>|<show>") and may only add 1 to that one counter.
-    function evTypes() { return ['tk','dr','sv','fv','fc','pg','vp']; }
+    function evTypes() { return ['tk','dr','rd','sv','fv','fc','pg','vp']; }
     function evOk(n, o, m, k) {
       return m in evTypes()
         && k.matches('^[a-z0-9_.-]{1,90}[|][a-z0-9_.-]{1,90}$')
@@ -80,10 +80,10 @@ service cloud.firestore {
     match /ev/{id} {
       allow read: if isAdmin();
       allow create: if id.matches('^20[0-9][0-9]-[01][0-9]-[0-3][0-9]_(stl|chi|nash|denver|kc|phx)$')
-        && request.resource.data.keys().hasOnly(['last','tk','dr','sv','fv','fc','pg','vp'])
+        && request.resource.data.keys().hasOnly(['last','tk','dr','rd','sv','fv','fc','pg','vp'])
         && request.resource.data.last is string && request.resource.data.last.size() < 200
         && evOk(request.resource.data, {}, request.resource.data.last.split('#')[0], request.resource.data.last.split('#')[1]);
-      allow update: if request.resource.data.keys().hasOnly(['last','tk','dr','sv','fv','fc','pg','vp'])
+      allow update: if request.resource.data.keys().hasOnly(['last','tk','dr','rd','sv','fv','fc','pg','vp'])
         && request.resource.data.last is string && request.resource.data.last.size() < 200
         && evOk(request.resource.data, resource.data, request.resource.data.last.split('#')[0], request.resource.data.last.split('#')[1]);
       allow delete: if false;

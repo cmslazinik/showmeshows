@@ -156,6 +156,9 @@ function eventLd(s, v, c, img) {
   return ev;
 }
 
+const uberUrl = v => `https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]=${v.lat}&dropoff[longitude]=${v.lon}&dropoff[nickname]=${encodeURIComponent(v.name)}${v.addr ? `&dropoff[formatted_address]=${encodeURIComponent(v.addr)}` : ""}`;
+const lyftUrl = v => `https://lyft.com/ride?id=lyft&destination[latitude]=${v.lat}&destination[longitude]=${v.lon}`;
+const rideLinks = (v, c, k) => typeof v.lat === "number" ? `Get a ride: <a href="${esc(uberUrl(v))}" rel="noopener nofollow" target="_blank" data-ev="rd" data-c="${c.key}" data-k="${esc(k)}">Uber ↗</a> · <a href="${esc(lyftUrl(v))}" rel="noopener nofollow" target="_blank" data-ev="rd" data-c="${c.key}" data-k="${esc(k)}">Lyft ↗</a>` : "";
 function showLi(s, v, c, withVenue) {
   const tix = safeUrl(s.tickets) || safeUrl(s.source);
   const st = s.status === "soldout" ? "Sold out" : s.status === "cancelled" ? "Cancelled" : s.status === "postponed" ? "Postponed" : "";
@@ -205,7 +208,7 @@ ${[...byDate].map(([d, list]) => `<h2>${esc(longDate(d))}</h2><ul class="shows">
     const body = `<p class="crumbs"><a href="/">Show Me Shows</a> › <a href="/${c.slug}/">${esc(c.name)}</a> › ${esc(v.name)}</p>
 <h1>${esc(v.name)}</h1>
 <p class="lede">Upcoming shows and concerts at ${esc(v.name)}${v.hood ? ` in ${esc(v.hood)}` : ""}, ${esc(c.name)}.</p>
-<div class="vinfo">${esc(v.addr || "")}${v.type ? ` · ${esc(v.type)}` : ""}${v.cap ? ` · about ${esc(v.cap)} capacity` : ""}${area ? ` · ${esc(area)}` : ""}${v.transit ? `<br>Getting there: ${esc(v.transit)}` : ""}${typeof v.lat === "number" ? `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key)}|-">Directions ↗</a>` : ""}</div>
+<div class="vinfo">${esc(v.addr || "")}${v.type ? ` · ${esc(v.type)}` : ""}${v.cap ? ` · about ${esc(v.cap)} capacity` : ""}${area ? ` · ${esc(area)}` : ""}${v.transit ? `<br>Getting there: ${esc(v.transit)}` : ""}${typeof v.lat === "number" ? `<br><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key)}|-">Directions ↗</a> · ${rideLinks(v, c, v.key + "|-")}` : ""}</div>
 <h2>Upcoming shows${vs.length ? ` (${vs.length})` : ""}</h2>
 ${vs.length ? `<ul class="shows">${vs.map(s => showLi({ ...s, artist: s.artist }, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(s.date))} · `)).join("")}</ul>` : `<p class="lede">No shows listed right now. Check back soon, or <a href="/${c.hash}">see everything on in ${esc(c.name)}</a>.</p>`}
 <p style="margin-top:22px"><a class="cta" href="/${c.hash}">More ${esc(c.name)} shows →</a></p>`;
@@ -254,7 +257,7 @@ for (const c of CITIES) {
 <p class="lede">${esc(s.artist)} live at ${esc(v.name)}${v.hood ? ` (${esc(v.hood)})` : ""} in ${esc(c.name)} on ${esc(when)}.</p>
 <div class="vinfo">${facts.map(([k, val]) => `<b>${k}:</b> ${val}`).join("<br>")}</div>
 <p>${tix ? `<a class="cta" href="${esc(tix)}" rel="noopener nofollow" target="_blank" data-ev="tk" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">${s.price === "Free" ? "Event info ↗" : "Tickets ↗"}</a> ` : ""}<a class="cta" href="/#show-${encodeURIComponent(s.id)}">Open in the calendar →</a></p>
-${typeof v.lat === "number" || v.addr ? `<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">Directions to ${esc(v.name)} ↗</a></p>` : ""}
+${typeof v.lat === "number" || v.addr ? `<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">Directions to ${esc(v.name)} ↗</a>${typeof v.lat === "number" ? `<br>${rideLinks(v, c, v.key + "|" + s.id)}` : ""}</p>` : ""}
 ${more.length ? `<h2>More at ${esc(v.name)}</h2><ul class="shows">${more.map(x => showLi(x, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(x.date))} · `)).join("")}</ul>` : ""}
 ${sameDay.length ? `<h2>Also on ${esc(longDate(s.date))} in ${esc(c.name)}</h2><ul class="shows">${sameDay.map(x => showLi(x, V[x.venue], c, true)).join("")}</ul>` : ""}`;
     write(s._url.slice(1) + "index.html", page({

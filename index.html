@@ -148,6 +148,7 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .st-sum{font-family:var(--font-mono);font-size:13px;padding:10px 12px;border:2px solid var(--ink);margin-bottom:10px}
 .st-sum.ok{background:var(--card)} .st-sum.bad{background:var(--pink);color:var(--on-pink)}
 .st-wrap{overflow-x:auto;margin-bottom:8px}
+.ride-btns{margin-top:6px;align-items:center}.ride-lab{font-family:var(--font-type);font-size:14px;color:var(--muted)}
 .tr-switch{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 8px}
 .tr-switch button[aria-pressed="true"]{background:var(--pink);color:#0B0B0B;border-color:var(--pink)}
 .tr-head{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:22px 0 8px;flex-wrap:wrap}
@@ -1099,7 +1100,7 @@ function addToCalendar(s){
   document.body.append(a); a.click(); a.remove(); setTimeout(()=>URL.revokeObjectURL(a.href),2000);
 }
 /* ---------- Action menus on show cards ---------- */
-const ACT_ICONS={
+const ACT_ICONS={ride:'<path d="M5 17h14M6 17l1.5-5h9L18 17M7.5 12l1.2-3.5h6.6l1.2 3.5"/><circle cx="8" cy="17.5" r="1.5"/><circle cx="16" cy="17.5" r="1.5"/>',
   cal:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/>',
   listen:'<path d="M4 15v-3a8 8 0 0 1 16 0v3"/><rect x="3" y="14" width="5" height="7" rx="1.5"/><rect x="16" y="14" width="5" height="7" rx="1.5"/>',
   share:'<path d="M12 3v13M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/>'};
@@ -1446,6 +1447,9 @@ const STATUS={soldout:"Sold out",cancelled:"Cancelled",postponed:"Postponed"};
 function pinIc(){ const n=el("span",{class:"addr-ic","aria-hidden":"true"}); n.innerHTML='<svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></svg>'; return n; }
 function hasStreet(v){ return !!(v && v.addr && /^\s*\d/.test(v.addr)); }
 function gmapsUrl(v){ return "https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(v.addr && v.addr.includes(",") ? v.name+", "+v.addr : v.lat+","+v.lon); }
+function uberUrl(v){ return "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]="+v.lat+"&dropoff[longitude]="+v.lon+"&dropoff[nickname]="+encodeURIComponent(v.name)+(v.addr?"&dropoff[formatted_address]="+encodeURIComponent(v.addr):""); }
+function lyftUrl(v){ return "https://lyft.com/ride?id=lyft&destination[latitude]="+v.lat+"&destination[longitude]="+v.lon; }
+function rideLinks(v,onTap,cls){ return v&&v.lat!=null ? [el("a",{class:cls,target:"_blank",rel:"noopener",href:uberUrl(v),text:"Uber ↗",onclick:onTap}), el("a",{class:cls,target:"_blank",rel:"noopener",href:lyftUrl(v),text:"Lyft ↗",onclick:onTap})] : []; }
 function amapsUrl(v){ return "https://maps.apple.com/?q="+encodeURIComponent(v.name)+(v.addr?"&address="+encodeURIComponent(v.addr):"")+(v.lat!=null?"&ll="+v.lat+","+v.lon:""); }
 async function copyPlain(t){
   try{ await navigator.clipboard.writeText(t); return true; }
@@ -1512,6 +1516,7 @@ function showCard(s){
         st!=="cancelled" ? actMenu("cal","Calendar","Add "+s.artist+" to your calendar",[
           el("a",{href:googleCalUrl(s),target:"_blank",rel:"noopener",text:"Google Calendar ↗"}),
           el("button",{type:"button",text:"Apple / Outlook",onclick:()=>addToCalendar(s)})]) : null,
+        (st!=="cancelled" && s.v.lat!=null) ? actMenu("ride","Ride","Get a ride to "+s.v.name,rideLinks(s.v,()=>track("rd",s))) : null,
         actMenu("listen","Listen","Listen to "+s.artist,[
           el("a",{href:spotifyLink(s.spotify)||listenUrl(s),target:"_blank",rel:"noopener",text:"Spotify ↗"}),
           el("a",{href:appleMusicLink(s.apple)||appleMusicUrl(s),target:"_blank",rel:"noopener",text:"Apple Music ↗"}),
@@ -1879,7 +1884,8 @@ function renderVenuePage(){
           el("div",{class:"addr-btns"},
             copyAddrBtn(v,"btn small"),
             el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Google Maps ↗",onclick:()=>trackV("dr",v.key)}),
-            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:amapsUrl(v),text:"Apple Maps ↗",onclick:()=>trackV("dr",v.key)}))) : null,
+            el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:amapsUrl(v),text:"Apple Maps ↗",onclick:()=>trackV("dr",v.key)})),
+          v.lat!=null ? el("div",{class:"addr-btns ride-btns"}, el("span",{class:"ride-lab",text:"Get a ride:"}), ...rideLinks(v,()=>trackV("rd",v.key),"btn small ghost")) : null) : null,
         el("div",{class:"vpage-actions"},
           el("a",{class:"stars-link",href:"#reviews",onclick:()=>{state.reviewVenue=v.key;},text: r.count ? "★ "+r.avg.toFixed(1)+" from "+r.count+" review"+(r.count===1?"":"s")+(r.tags.length?" · "+r.tags.join(", "):"") : "No reviews yet · write the first"}),
           v.lat!=null ? el("a",{class:"stars-link",href:"#map",onclick:()=>{state.mapVenue=v.key;},text:"See it on the map"}) : null,
@@ -2485,7 +2491,7 @@ async function renderStatus(){
   box.replaceChildren(sum, table, el("p",{class:"note",text:"Times are Central. Each city updates on its own days; on other days its task checks in and stops. Band photos are found automatically after every update."}), links);
 }
 /* ---------- Admin: visitors, what they did, sponsor reports (counts written by t.js) ---------- */
-const EV_LABEL={tk:"Ticket clicks",dr:"Directions clicks",sv:"Shows saved",pg:"Show pages viewed",vp:"Venue pages viewed",fv:"Featured show views",fc:"Featured show clicks"};
+const EV_LABEL={tk:"Ticket clicks",dr:"Directions clicks",rd:"Ride app clicks",sv:"Shows saved",pg:"Show pages viewed",vp:"Venue pages viewed",fv:"Featured show views",fc:"Featured show clicks"};
 const ST={ cityFilter:"all", metric:"total", names:null };
 const ctDay=d=>new Intl.DateTimeFormat("en-CA",{timeZone:"America/Chicago",year:"numeric",month:"2-digit",day:"2-digit"}).format(d);
 const fmtN=x=>(x||0).toLocaleString("en-US");
@@ -2596,7 +2602,7 @@ async function renderTraffic(){
     for (const r of rows){
       if (r.show!=="-"){ const k=r.city+"|"+r.venue+"|"+r.show; const o=byShow.get(k)||{city:r.city,venue:r.venue,show:r.show,tk:0,pg:0,sv:0,fc:0}; if (r.type in o) o[r.type]+=r.n; byShow.set(k,o); }
       const vk=r.city+"|"+r.venue; const v=byVenue.get(vk)||{city:r.city,venue:r.venue,tk:0,views:0,dr:0};
-      if (r.type==="tk") v.tk+=r.n; else if (r.type==="pg"||r.type==="vp") v.views+=r.n; else if (r.type==="dr") v.dr+=r.n; byVenue.set(vk,v);
+      if (r.type==="tk") v.tk+=r.n; else if (r.type==="pg"||r.type==="vp") v.views+=r.n; else if (r.type==="dr"||r.type==="rd") v.dr+=r.n; byVenue.set(vk,v);
     }
     const topShows=[...byShow.values()].sort((a,b)=>b.tk-a.tk||b.pg-a.pg).slice(0,10);
     const topVenues=[...byVenue.values()].sort((a,b)=>b.tk-a.tk||b.views-a.views).slice(0,10);
@@ -2669,7 +2675,7 @@ async function sponsorReport(N,kind,city,pickVal,from,to){
   const sub=kind==="venue"?cName:cName+(L.date?" · "+new Date(L.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"}):"");
   const period=new Date(from+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"})+" – "+new Date(to+"T12:00:00").toLocaleDateString("en-US",{month:"short",day:"numeric",year:"numeric"});
   const views=kind==="venue"?tot("vp")+tot("pg"):tot("pg");
-  const nums=[[views,kind==="venue"?"Page views (venue + its shows)":"Show page views"],[tot("tk"),"Ticket clicks"],[tot("dr"),"Directions clicks"],[tot("sv"),"Saves"]];
+  const nums=[[views,kind==="venue"?"Page views (venue + its shows)":"Show page views"],[tot("tk"),"Ticket clicks"],[tot("dr"),"Directions clicks"],[tot("rd"),"Uber & Lyft clicks"],[tot("sv"),"Saves"]];
   if (tot("fv")||tot("fc")) nums.push([tot("fv"),"Featured spot views"],[tot("fc"),"Featured spot clicks"]);
   let showsTable="";
   if (kind==="venue"){
@@ -2704,7 +2710,7 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;p
 <div class="nums">${nums.map(([v,l],i)=>`<div class="n${i===1?" hot":""}"><b>${fmtN(v)}</b><span>${esc(l)}</span></div>`).join("")}</div>
 ${showsTable}
 <p class="ctx">Show Me Shows ${esc(cName)} had <strong>${fmtN(cityVisits)}</strong> visits in this period from people looking for live music.</p>
-<p class="fine">Counted by showmeshows.net's own visitor counter. Page views are visits to this ${kind==="venue"?"venue's page and its shows' pages":"show's page"}. Ticket clicks are taps on the official ticket link. Directions clicks open a map to the venue. No cookies or personal data, only counts.</p>
+<p class="fine">Counted by showmeshows.net's own visitor counter. Page views are visits to this ${kind==="venue"?"venue's page and its shows' pages":"show's page"}. Ticket clicks are taps on the official ticket link. Directions clicks open a map to the venue; Uber & Lyft clicks open a ride app with the venue as the destination. No cookies or personal data, only counts.</p>
 </div><script>document.getElementById("cp").onclick=function(){navigator.clipboard.writeText(${JSON.stringify(text).replace(/</g,"\\u003c")}).then(()=>{this.textContent="Copied"});};<\/script></body></html>`;
 }
 function renderAdmin(){
