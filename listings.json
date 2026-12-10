@@ -3289,14 +3289,15 @@
   {
    "id": "2026-12-10-fox-lindsey-stirling",
    "date": "2026-12-10",
-   "time": "",
+   "time": "19:30",
    "artist": "Lindsey Stirling",
    "support": "ARKAI",
    "venue": "fox",
    "genre": "Electronic/DJ",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43380129-lindsey-stirling-at-fabulous-fox-theatre",
-   "source": "https://www.songkick.com/concerts/43380129-lindsey-stirling-at-fabulous-fox-theatre"
+   "source": "https://www.songkick.com/concerts/43380129-lindsey-stirling-at-fabulous-fox-theatre",
+   "priceRange": "$59–$176"
   },
   {
    "id": "2026-12-10-sheldon-it-s-a-holly-jazzy-christmas",
@@ -3390,7 +3391,7 @@
   {
    "id": "2026-12-11-atomic-armchair-boogie",
    "date": "2026-12-11",
-   "time": "",
+   "time": "20:00",
    "artist": "Armchair Boogie",
    "support": "",
    "venue": "atomic",
@@ -3554,14 +3555,15 @@
   {
    "id": "2026-12-12-fox-brett-eldredge",
    "date": "2026-12-12",
-   "time": "",
+   "time": "20:00",
    "artist": "Brett Eldredge",
    "support": "",
    "venue": "fox",
    "genre": "Country",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43334697-brett-eldredge-at-fabulous-fox-theatre",
-   "source": "https://www.songkick.com/concerts/43334697-brett-eldredge-at-fabulous-fox-theatre"
+   "source": "https://www.songkick.com/concerts/43334697-brett-eldredge-at-fabulous-fox-theatre",
+   "priceRange": "$33–$208"
   },
   {
    "id": "2026-12-12-factory-corey-kent",
@@ -3602,7 +3604,7 @@
   {
    "id": "2026-12-12-redflag-voodoo-glow-skulls",
    "date": "2026-12-12",
-   "time": "",
+   "time": "19:30",
    "artist": "Voodoo Glow Skulls",
    "support": "",
    "venue": "redflag",
@@ -3743,7 +3745,7 @@
   {
    "id": "2026-12-13-fox-love-actually-in-concert",
    "date": "2026-12-13",
-   "time": "",
+   "time": "19:00",
    "artist": "Love Actually In Concert",
    "support": "",
    "venue": "fox",
@@ -3751,7 +3753,8 @@
    "price": "Ticketed",
    "tickets": "https://fabulousfox.evenue.net/events/FOX13DEC26",
    "source": "https://www.fabulousfox.com/events",
-   "added": "2026-12-07"
+   "added": "2026-12-07",
+   "priceRange": "$49.50–$109.50"
   },
   {
    "id": "2026-12-13-powell-disney-in-concert",
@@ -3832,7 +3835,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43529291-glenn-jones-at-city-winery-st-louis",
    "source": "https://www.songkick.com/concerts/43529291-glenn-jones-at-city-winery-st-louis",
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "status": "cancelled"
   },
   {
    "id": "2026-12-13-pops-ill-ni-o",
@@ -3952,7 +3956,8 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/lola-kristine-coffee",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "added": "2026-11-11"
+   "added": "2026-11-11",
+   "priceRange": "$16 / $22 / $25"
   },
   {
    "id": "2026-12-15-bob-eric-lysaght",
@@ -3981,19 +3986,20 @@
   {
    "id": "2026-12-16-fox-straight-no-chaser",
    "date": "2026-12-16",
-   "time": "",
+   "time": "19:30",
    "artist": "Straight No Chaser",
    "support": "",
    "venue": "fox",
    "genre": "Pop",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre",
-   "source": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre"
+   "source": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre",
+   "priceRange": "$37.50–$97.50"
   },
   {
    "id": "2026-12-16-pops-the-spill-canvas",
    "date": "2026-12-16",
-   "time": "",
+   "time": "19:00",
    "artist": "The Spill Canvas",
    "support": "",
    "venue": "pops",
@@ -4001,7 +4007,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
    "source": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
-   "added": "2026-12-07"
+   "added": "2026-12-07",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-16-bob-emily-wallace",
@@ -4040,7 +4047,8 @@
    "genre": "Classical/Orchestra",
    "price": "Ticketed",
    "tickets": "https://www.ticketweb.com/event/emo-orchestra-with-the-spill-pops-concert-venue-tickets/14326294?pl=pops",
-   "source": "https://www.popsrocks.com/"
+   "source": "https://www.popsrocks.com/",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-16-jazzstl-anita-jackson--holiday-house-party",
@@ -4069,7 +4077,7 @@
   {
    "id": "2026-12-17-pops-creed-fisher",
    "date": "2026-12-17",
-   "time": "",
+   "time": "19:00",
    "artist": "Creed Fisher",
    "support": "",
    "venue": "pops",
@@ -4115,7 +4123,8 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/jason-robert-brown",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "added": "2026-11-11"
+   "added": "2026-11-11",
+   "priceRange": "$45–$125"
   },
   {
    "id": "2026-12-17-familyarena-the-gatlin-brothers",
@@ -4180,12 +4189,14 @@
    "genre": "Indie/Alt",
    "price": "Ticketed",
    "tickets": "https://www.offbroadwaystl.com/shows/friendship-charlotte-cornfield-17-dec",
-   "source": "https://www.offbroadwaystl.com/shows"
+   "source": "https://www.offbroadwaystl.com/shows",
+   "ages": "All ages",
+   "priceRange": "$23 adv / $28 door"
   },
   {
    "id": "2026-12-18-pops-jump--america-s-van-halen-",
    "date": "2026-12-18",
-   "time": "",
+   "time": "19:00",
    "artist": "JUMP (America's Van Halen)",
    "support": "",
    "venue": "pops",
@@ -4323,7 +4334,8 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43395322-ricky-skaggs-and-kentucky-thunder-at-sheldon-concert-hall",
    "source": "https://www.songkick.com/concerts/43395322-ricky-skaggs-and-kentucky-thunder-at-sheldon-concert-hall",
-   "added": "2026-11-10"
+   "added": "2026-11-10",
+   "priceRange": "$46 / $56 / $66"
   },
   {
    "id": "2026-12-18-delmar-funky-butt-brass-band",
@@ -4406,7 +4418,7 @@
   {
    "id": "2026-12-19-pops-tantric",
    "date": "2026-12-19",
-   "time": "",
+   "time": "19:00",
    "artist": "Tantric",
    "support": "",
    "venue": "pops",

@@ -200,7 +200,7 @@
   {
    "id": "2026-12-10-ryman-little-big-town",
    "date": "2026-12-10",
-   "time": "",
+   "time": "19:30",
    "artist": "Little Big Town",
    "support": "",
    "venue": "ryman",
@@ -213,7 +213,7 @@
   {
    "id": "2026-12-10-grandoleopry-jo-dee-messina",
    "date": "2026-12-10",
-   "time": "",
+   "time": "19:00",
    "artist": "Jo Dee Messina",
    "support": "",
    "venue": "grandoleopry",
@@ -226,7 +226,7 @@
   {
    "id": "2026-12-10-exitin-sasha-alex-sloan",
    "date": "2026-12-10",
-   "time": "",
+   "time": "20:00",
    "artist": "Sasha Alex Sloan",
    "support": "",
    "venue": "exitin",
@@ -234,7 +234,9 @@
    "price": "Ticketed",
    "tickets": "https://www.exitin.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "All ages",
+   "status": "postponed"
   },
   {
    "id": "2026-12-10-eastsidebowl-ron-pope",
@@ -252,7 +254,7 @@
   {
    "id": "2026-12-10-schermerhorn-dave-barnes",
    "date": "2026-12-10",
-   "time": "",
+   "time": "19:30",
    "artist": "Dave Barnes",
    "support": "",
    "venue": "schermerhorn",
@@ -265,7 +267,7 @@
   {
    "id": "2026-12-10-basementeast-eddie-9v",
    "date": "2026-12-10",
-   "time": "",
+   "time": "20:00",
    "artist": "Eddie 9V",
    "support": "",
    "venue": "basementeast",
@@ -278,7 +280,7 @@
   {
    "id": "2026-12-10-brooklynbowlnash-atreyu---the-end-is-not-the-end-2026",
    "date": "2026-12-10",
-   "time": "",
+   "time": "19:30",
    "artist": "Atreyu - The End is Not the End 2026",
    "support": "",
    "venue": "brooklynbowlnash",
@@ -304,7 +306,7 @@
   {
    "id": "2026-12-11-brooklynbowlnash-thievery-corporation",
    "date": "2026-12-11",
-   "time": "",
+   "time": "20:00",
    "artist": "Thievery Corporation",
    "support": "",
    "venue": "brooklynbowlnash",
@@ -330,7 +332,7 @@
   {
    "id": "2026-12-11-cmatheater-eric-ben-t",
    "date": "2026-12-11",
-   "time": "",
+   "time": "19:30",
    "artist": "Eric Benét",
    "support": "",
    "venue": "cmatheater",
@@ -356,7 +358,7 @@
   {
    "id": "2026-12-11-thirdlindsley-mike-farris",
    "date": "2026-12-11",
-   "time": "",
+   "time": "20:00",
    "artist": "Mike Farris",
    "support": "",
    "venue": "thirdlindsley",
@@ -364,7 +366,10 @@
    "price": "Ticketed",
    "tickets": "https://3rdandlindsley.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "All ages",
+   "priceRange": "$51.11–$125",
+   "status": "soldout"
   },
   {
    "id": "2026-12-12-grandoleopry-grand-ole-opry",
@@ -395,7 +400,7 @@
   {
    "id": "2026-12-12-bridgestonearena-tommee-profitt--the-birth-of-a-king",
    "date": "2026-12-12",
-   "time": "",
+   "time": "19:30",
    "artist": "Tommee Profitt: The Birth of a King",
    "support": "",
    "venue": "bridgestonearena",
@@ -408,7 +413,7 @@
   {
    "id": "2026-12-12-brooklynbowlnash-winyah-and-the-quarters",
    "date": "2026-12-12",
-   "time": "",
+   "time": "20:00",
    "artist": "Winyah and The Quarters",
    "support": "",
    "venue": "brooklynbowlnash",
@@ -421,7 +426,7 @@
   {
    "id": "2026-12-12-exitin-leanna-firestone",
    "date": "2026-12-12",
-   "time": "",
+   "time": "18:30",
    "artist": "Leanna Firestone",
    "support": "",
    "venue": "exitin",
@@ -429,7 +434,8 @@
    "price": "Ticketed",
    "tickets": "https://www.exitin.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "All ages"
   },
   {
    "id": "2026-12-12-blueroomtmr-thee-sinseers",
@@ -447,7 +453,7 @@
   {
    "id": "2026-12-12-basementeast-colour-revolt",
    "date": "2026-12-12",
-   "time": "",
+   "time": "20:00",
    "artist": "Colour Revolt",
    "support": "",
    "venue": "basementeast",
@@ -455,12 +461,14 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "18+",
+   "status": "soldout"
   },
   {
    "id": "2026-12-12-thirdlindsley-mike-farris",
    "date": "2026-12-12",
-   "time": "",
+   "time": "20:00",
    "artist": "Mike Farris",
    "support": "",
    "venue": "thirdlindsley",
@@ -468,12 +476,14 @@
    "price": "Ticketed",
    "tickets": "https://3rdandlindsley.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "All ages",
+   "priceRange": "$51.11–$125"
   },
   {
    "id": "2026-12-12-eastsidebowl-echos",
    "date": "2026-12-12",
-   "time": "",
+   "time": "19:00",
    "artist": "Echos",
    "support": "",
    "venue": "eastsidebowl",
@@ -481,7 +491,8 @@
    "price": "Ticketed",
    "tickets": "https://www.eastsidebowl.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$20"
   },
   {
    "id": "2026-12-12-marathonmw-emo-night-nashville",
@@ -512,7 +523,7 @@
   {
    "id": "2026-12-12-basementeast-colour-revolt-and-unless",
    "date": "2026-12-12",
-   "time": "",
+   "time": "20:00",
    "artist": "Colour Revolt and Unless",
    "support": "",
    "venue": "basementeast",
@@ -520,12 +531,14 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "ages": "18+",
+   "status": "soldout"
   },
   {
    "id": "2026-12-13-bridgestonearena-tommee-profitt--the-birth-of-a-king",
    "date": "2026-12-13",
-   "time": "",
+   "time": "19:00",
    "artist": "Tommee Profitt: The Birth of a King",
    "support": "",
    "venue": "bridgestonearena",
@@ -538,7 +551,7 @@
   {
    "id": "2026-12-13-grandoleopry-ashley-mcbryde",
    "date": "2026-12-13",
-   "time": "",
+   "time": "19:00",
    "artist": "Ashley McBryde",
    "support": "John Foster, Scotty McCreery",
    "venue": "grandoleopry",
@@ -551,7 +564,7 @@
   {
    "id": "2026-12-13-brooklynbowlnash-dax",
    "date": "2026-12-13",
-   "time": "",
+   "time": "20:00",
    "artist": "Dax",
    "support": "",
    "venue": "brooklynbowlnash",
@@ -564,7 +577,7 @@
   {
    "id": "2026-12-13-citywinerynash-son-volt",
    "date": "2026-12-13",
-   "time": "",
+   "time": "19:30",
    "artist": "Son Volt",
    "support": "",
    "venue": "citywinerynash",
@@ -577,7 +590,7 @@
   {
    "id": "2026-12-13-basementeast-john-r-miller",
    "date": "2026-12-13",
-   "time": "",
+   "time": "20:00",
    "artist": "John R Miller",
    "support": "",
    "venue": "basementeast",
@@ -585,12 +598,13 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "18+"
   },
   {
    "id": "2026-12-13-bluebirdcafe-eric-burgett",
    "date": "2026-12-13",
-   "time": "",
+   "time": "18:00",
    "artist": "Eric Burgett",
    "support": "",
    "venue": "bluebirdcafe",
@@ -598,7 +612,8 @@
    "price": "Ticketed",
    "tickets": "https://bluebirdcafe.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$21.49"
   },
   {
    "id": "2026-12-13-listeningroom-writers--round--victoria-banks--tenille-townes--carolyn-dawn-johnson",
@@ -642,7 +657,7 @@
   {
    "id": "2026-12-14-ryman-amy-grant",
    "date": "2026-12-14",
-   "time": "",
+   "time": "19:30",
    "artist": "Amy Grant",
    "support": "",
    "venue": "ryman",
@@ -655,7 +670,7 @@
   {
    "id": "2026-12-14-grandoleopry-kathy-mattea",
    "date": "2026-12-14",
-   "time": "",
+   "time": "19:00",
    "artist": "Kathy Mattea",
    "support": "Carly Pearce, Marcus King",
    "venue": "grandoleopry",
@@ -694,7 +709,7 @@
   {
    "id": "2026-12-14-basementnash-sidecar",
    "date": "2026-12-14",
-   "time": "",
+   "time": "19:00",
    "artist": "Sidecar",
    "support": "",
    "venue": "basementnash",
@@ -702,12 +717,13 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "21+"
   },
   {
    "id": "2026-12-14-eastsidebowl-distant",
    "date": "2026-12-14",
-   "time": "",
+   "time": "19:00",
    "artist": "Distant",
    "support": "",
    "venue": "eastsidebowl",
@@ -715,12 +731,13 @@
    "price": "Ticketed",
    "tickets": "https://www.eastsidebowl.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$20"
   },
   {
    "id": "2026-12-15-ryman-amy-grant",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:30",
    "artist": "Amy Grant",
    "support": "",
    "venue": "ryman",
@@ -733,7 +750,7 @@
   {
    "id": "2026-12-15-grandoleopry-for-king---country",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:00",
    "artist": "for KING + COUNTRY",
    "support": "",
    "venue": "grandoleopry",
@@ -746,7 +763,7 @@
   {
    "id": "2026-12-15-basementeast-john-corabi-and-brother-cane",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:00",
    "artist": "John Corabi and Brother Cane",
    "support": "",
    "venue": "basementeast",
@@ -754,12 +771,13 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "18+"
   },
   {
    "id": "2026-12-15-basementnash-new-faces-night",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:00",
    "artist": "New Faces Night",
    "support": "",
    "venue": "basementnash",
@@ -767,12 +785,13 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "21+"
   },
   {
    "id": "2026-12-15-eastsidebowl-cowpokes",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:00",
    "artist": "Cowpokes",
    "support": "",
    "venue": "eastsidebowl",
@@ -780,12 +799,13 @@
    "price": "Ticketed",
    "tickets": "https://www.eastsidebowl.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$10–$175"
   },
   {
    "id": "2026-12-15-eastsidebowl-shannon-mcnally",
    "date": "2026-12-15",
-   "time": "",
+   "time": "19:30",
    "artist": "Shannon McNally",
    "support": "",
    "venue": "eastsidebowl",
@@ -793,7 +813,8 @@
    "price": "Ticketed",
    "tickets": "https://www.eastsidebowl.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$20"
   },
   {
    "id": "2026-12-15-thirdlindsley-amelia-eisenhauer",
@@ -837,7 +858,7 @@
   {
    "id": "2026-12-16-ryman-amy-grant",
    "date": "2026-12-16",
-   "time": "",
+   "time": "19:30",
    "artist": "Amy Grant",
    "support": "",
    "venue": "ryman",
@@ -863,7 +884,7 @@
   {
    "id": "2026-12-16-canneryhall-samantha-fish-and-cedric-burnside",
    "date": "2026-12-16",
-   "time": "",
+   "time": "20:00",
    "artist": "Samantha Fish and Cedric Burnside",
    "support": "",
    "venue": "canneryhall",
@@ -871,12 +892,13 @@
    "price": "Ticketed",
    "tickets": "https://www.canneryhall.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "18+"
   },
   {
    "id": "2026-12-16-eastsidebowl-signals-",
    "date": "2026-12-16",
-   "time": "",
+   "time": "19:00",
    "artist": "Signals.",
    "support": "",
    "venue": "eastsidebowl",
@@ -884,12 +906,13 @@
    "price": "Ticketed",
    "tickets": "https://www.eastsidebowl.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$15"
   },
   {
    "id": "2026-12-16-bluebirdcafe-joe-scutella",
    "date": "2026-12-16",
-   "time": "",
+   "time": "18:00",
    "artist": "Joe Scutella",
    "support": "",
    "venue": "bluebirdcafe",
@@ -897,12 +920,13 @@
    "price": "Ticketed",
    "tickets": "https://bluebirdcafe.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$21.49"
   },
   {
    "id": "2026-12-17-ryman-amy-grant",
    "date": "2026-12-17",
-   "time": "",
+   "time": "19:30",
    "artist": "Amy Grant",
    "support": "",
    "venue": "ryman",
@@ -941,7 +965,7 @@
   {
    "id": "2026-12-17-brooklynbowlnash-josiah-and-the-bonnevilles",
    "date": "2026-12-17",
-   "time": "",
+   "time": "19:30",
    "artist": "Josiah and the Bonnevilles",
    "support": "",
    "venue": "brooklynbowlnash",
@@ -967,7 +991,7 @@
   {
    "id": "2026-12-17-basementeast-alanna-royale",
    "date": "2026-12-17",
-   "time": "",
+   "time": "20:00",
    "artist": "Alanna Royale",
    "support": "",
    "venue": "basementeast",
@@ -975,7 +999,8 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "18+"
   },
   {
    "id": "2026-12-18-ryman-smith---myers",
@@ -1006,7 +1031,7 @@
   {
    "id": "2026-12-18-brooklynbowlnash-emancipator-and-lapa",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "artist": "Emancipator and Lapa",
    "support": "",
    "venue": "brooklynbowlnash",
@@ -1019,7 +1044,7 @@
   {
    "id": "2026-12-18-canneryhall-infekt",
    "date": "2026-12-18",
-   "time": "",
+   "time": "20:00",
    "artist": "INFEKT",
    "support": "",
    "venue": "canneryhall",
@@ -1027,7 +1052,8 @@
    "price": "Ticketed",
    "tickets": "https://www.canneryhall.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "18+"
   },
   {
    "id": "2026-12-18-exitin-filmore",
@@ -1097,7 +1123,7 @@
   {
    "id": "2026-12-19-citywinerynash-pure-prairie-league",
    "date": "2026-12-19",
-   "time": "",
+   "time": "19:30",
    "artist": "Pure Prairie League",
    "support": "",
    "venue": "citywinerynash",
@@ -1110,7 +1136,7 @@
   {
    "id": "2026-12-19-brooklynbowlnash-grahame-lesh",
    "date": "2026-12-19",
-   "time": "",
+   "time": "20:00",
    "artist": "Grahame Lesh",
    "support": "",
    "venue": "brooklynbowlnash",
@@ -1123,7 +1149,7 @@
   {
    "id": "2026-12-19-basementnash-slurry",
    "date": "2026-12-19",
-   "time": "",
+   "time": "21:00",
    "artist": "Slurry",
    "support": "",
    "venue": "basementnash",
@@ -1131,7 +1157,8 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "21+"
   },
   {
    "id": "2026-12-19-schermerhorn-nashville-symphony--handel-s-messiah",
@@ -1162,7 +1189,7 @@
   {
    "id": "2026-12-20-grandoleopry-jamey-johnson",
    "date": "2026-12-20",
-   "time": "",
+   "time": "19:00",
    "artist": "Jamey Johnson",
    "support": "",
    "venue": "grandoleopry",
@@ -1253,7 +1280,7 @@
   {
    "id": "2026-12-21-grandoleopry-steven-curtis-chapman",
    "date": "2026-12-21",
-   "time": "",
+   "time": "19:00",
    "artist": "Steven Curtis Chapman",
    "support": "",
    "venue": "grandoleopry",
@@ -1279,7 +1306,7 @@
   {
    "id": "2026-12-21-bluebirdcafe-blue-monday",
    "date": "2026-12-21",
-   "time": "",
+   "time": "21:00",
    "artist": "Blue Monday",
    "support": "Kevin McKendree, Steve Mackey, Yates McKendree",
    "venue": "bluebirdcafe",
@@ -1287,7 +1314,8 @@
    "price": "Ticketed",
    "tickets": "https://bluebirdcafe.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$27.63"
   },
   {
    "id": "2026-12-21-listeningroom-joseph-gallant-and-chad-michael-jervis",
@@ -1318,7 +1346,7 @@
   {
    "id": "2026-12-22-grandoleopry-tasha-layton",
    "date": "2026-12-22",
-   "time": "",
+   "time": "19:00",
    "artist": "Tasha Layton",
    "support": "",
    "venue": "grandoleopry",
@@ -1331,7 +1359,7 @@
   {
    "id": "2026-12-22-basementnash-new-faces-night",
    "date": "2026-12-22",
-   "time": "",
+   "time": "19:00",
    "artist": "New Faces Night",
    "support": "",
    "venue": "basementnash",
@@ -1339,7 +1367,8 @@
    "price": "Ticketed",
    "tickets": "https://thebasementnashville.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "ages": "21+"
   },
   {
    "id": "2026-12-22-thirdlindsley-ty-herndon-and-payton-rae",
@@ -1357,7 +1386,7 @@
   {
    "id": "2026-12-22-bluebirdcafe-jeff-batson",
    "date": "2026-12-22",
-   "time": "",
+   "time": "18:00",
    "artist": "Jeff Batson",
    "support": "Eric Haines, Pat Alger, Steve Williams",
    "venue": "bluebirdcafe",
@@ -1365,7 +1394,8 @@
    "price": "Ticketed",
    "tickets": "https://bluebirdcafe.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "priceRange": "$21.49"
   },
   {
    "id": "2026-12-23-ryman-amy-grant",
