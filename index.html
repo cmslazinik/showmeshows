@@ -9,6 +9,13 @@
 <meta property="og:title" content="Show Me Shows: live music, every night">
 <meta property="og:description" content="Every live show in St. Louis, Chicago, Nashville, Denver, Kansas City and Phoenix, with times and ticket links.">
 <title>Show Me Shows: live music tonight in St. Louis, Chicago, Nashville, Denver, Kansas City &amp; Phoenix</title>
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#0B0B0B">
+<link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png">
+<link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Show Me Shows">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
 <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/archivo-400.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/fonts/special-elite-400.woff2" as="font" type="font/woff2" crossorigin>
@@ -148,6 +155,9 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .st-sum{font-family:var(--font-mono);font-size:13px;padding:10px 12px;border:2px solid var(--ink);margin-bottom:10px}
 .st-sum.ok{background:var(--card)} .st-sum.bad{background:var(--pink);color:var(--on-pink)}
 .st-wrap{overflow-x:auto;margin-bottom:8px}
+#get-app{cursor:pointer;grid-column:1/-1;font-family:var(--font-display);font-size:20px;text-transform:uppercase;color:var(--ink);background:transparent;padding:10px 10px 8px;border:2px dashed var(--pink);text-align:left}
+.app-tip{position:fixed;left:12px;right:12px;bottom:84px;z-index:2000;background:var(--card);border:2px solid var(--pink);box-shadow:6px 6px 0 var(--pink);padding:14px 16px;max-width:420px;margin:0 auto}
+.app-tip p{margin:0 0 8px}
 .vguide{border:2px dashed var(--line);padding:12px 16px;margin:14px 0}
 .vguide h3{margin:0 0 8px;font-family:var(--font-display);text-transform:uppercase;font-weight:400;font-size:20px}
 .vguide dl{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:0}
@@ -790,6 +800,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   <a href="#reviews" data-view="reviews">Reviews</a>
   <a href="#passport" data-view="passport">Passport</a>
   <a href="#submit" data-view="submit" class="wide">Submit a show</a>
+  <button type="button" id="get-app" class="wide hidden">Get the app</button>
   <a href="#admin" data-view="admin" class="wide hidden" id="more-admin">Admin</a>
 </div>
 
@@ -2154,6 +2165,25 @@ function render(){ sndStop();
   else if (v==="passport") renderPassport();
 }
 window.addEventListener("hashchange",()=>{ setView(location.hash.slice(1)); if (window.smsPV) window.smsPV(); });
+/* ---------- Install as an app (Android/desktop: the browser's install prompt; iPhone: Add to Home Screen) ---------- */
+let INSTALL_EVT=null;
+const isStandalone=()=>matchMedia("(display-mode: standalone)").matches||navigator.standalone===true;
+const isIOS=/iphone|ipad|ipod/i.test(navigator.userAgent)&&!/crios|fxios|edgios/i.test(navigator.userAgent);
+function showGetApp(){ const b=$("#get-app"); if (b && !isStandalone()) b.classList.remove("hidden"); }
+window.addEventListener("beforeinstallprompt",e=>{ e.preventDefault(); INSTALL_EVT=e; showGetApp(); });
+window.addEventListener("appinstalled",()=>{ INSTALL_EVT=null; $("#get-app").classList.add("hidden"); });
+if (isIOS) showGetApp();
+$("#get-app").addEventListener("click",async()=>{
+  closeMore();
+  if (INSTALL_EVT){ INSTALL_EVT.prompt(); try{ await INSTALL_EVT.userChoice; }catch(e){} INSTALL_EVT=null; return; }
+  const d=el("div",{class:"app-tip",role:"dialog","aria-label":"Add Show Me Shows to your home screen"},
+    el("p",{}, el("strong",{text:"Add Show Me Shows to your home screen"})),
+    el("p",{text:"In Safari, tap the Share button (the square with the arrow), then \u201cAdd to Home Screen.\u201d It opens like an app."}),
+    el("button",{type:"button",class:"btn small",text:"Got it",onclick:()=>d.remove()}));
+  document.body.append(d);
+});
+if ("serviceWorker" in navigator) window.addEventListener("load",()=>navigator.serviceWorker.register("/sw.js").catch(()=>{}));
+
 /* ---------- usage counts (see t.js): ticket clicks, featured views and clicks ---------- */
 function track(type,s,once){ try{ const f=once?window.smsEvOnce:window.smsEv; if (f&&s&&s.v) f(type,state.city,s.v.key,s.id); }catch(e){} }
 function trackV(type,vkey){ try{ if (window.smsEv&&vkey) window.smsEv(type,state.city,vkey,"-"); }catch(e){} }

@@ -66,9 +66,10 @@ function splitAddr(addr, fallbackCity) {
 fs.rmSync(OUT, { recursive: true, force: true });
 fs.mkdirSync(OUT, { recursive: true });
 for (const f of fs.readdirSync(ROOT)) {
-  if (f === "index.html" || f === "firebase-config.js" || f === "t.js" || f === "_headers" || f.endsWith(".json") || /^google[0-9a-f]+\.html$/.test(f)) fs.copyFileSync(f, path.join(OUT, f));
+  if (f === "index.html" || f === "firebase-config.js" || f === "t.js" || f === "sw.js" || f === "manifest.webmanifest" || f === "_headers" || f.endsWith(".json") || /^google[0-9a-f]+\.html$/.test(f)) fs.copyFileSync(f, path.join(OUT, f));
 }
 fs.cpSync("fonts", path.join(OUT, "fonts"), { recursive: true });
+fs.cpSync("icons", path.join(OUT, "icons"), { recursive: true });
 // Instagram videos for Buffer to pick up (showmeshows.net/social/<name>.mp4). Not linked from the site.
 if (fs.existsSync("social")) fs.cpSync("social", path.join(OUT, "social"), { recursive: true });
 
@@ -120,6 +121,7 @@ function page({ title, desc, canonical, body, jsonld = [], ogImage = "", ev = ""
 <meta property="og:type" content="website"><meta property="og:site_name" content="Show Me Shows">
 <meta property="og:title" content="${esc(title)}"><meta property="og:description" content="${esc(desc)}"><meta property="og:url" content="${canonical}">
 ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ""}<meta name="theme-color" content="#0B0B0B">
+<link rel="manifest" href="/manifest.webmanifest"><link rel="icon" type="image/png" sizes="48x48" href="/icons/favicon-48.png"><link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
 <link rel="preload" href="/fonts/anton-400.woff2" as="font" type="font/woff2" crossorigin>
 <style>${CSS}</style>
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
@@ -166,6 +168,11 @@ function guideHtml(v) {
   if (!rows.length) return "";
   return `<h2>Know before you go</h2><div class="vinfo">${rows.map(([l, t]) => `<b>${l}:</b> ${esc(t)}`).join("<br>")}${g.src ? `<br><span class="m">From <a href="${esc(g.src)}" rel="noopener nofollow" target="_blank">the venue's site</a>. Policies change, so check before you go.</span>` : ""}</div>`;
 }
+// Artist pages (/artists/<slug>/): every act with an upcoming show, except generic nights (open mic, karaoke, trivia...)
+const GENERIC_ACT = /\b(open mic|open jam|jam session|karaoke|trivia|bingo|dj night|private event|closed|tba|tbd|brunch|happy hour|line dancing|dance lessons?|comedy night|drag (show|brunch)|game night|watch party|songwriters? night|open \w+ jam|kids jam|new faces night|ladies night|industry night)\b|\b(sundays|mondays|tuesdays|wednesdays|thursdays)$|presents$/i;
+const artistName = n => String(n || "").replace(/\s*[:(\[].*$/, "").replace(/\s+[-–—]\s+.*$/, "").replace(/\s+/g, " ").trim();
+const artistUrl = n => { const a = artistName(n); return a.length >= 2 && !GENERIC_ACT.test(a) && slugify(a) !== "venue" ? `/artists/${slugify(a).slice(0, 80).replace(/-$/, "")}/` : ""; };
+const ARTIST_SHOWS = new Map();
 function showLi(s, v, c, withVenue) {
   const tix = safeUrl(s.tickets) || safeUrl(s.source);
   const st = s.status === "soldout" ? "Sold out" : s.status === "cancelled" ? "Cancelled" : s.status === "postponed" ? "Postponed" : "";
@@ -246,6 +253,8 @@ for (const c of CITIES) {
   const imgOf = s => { const a = IM.artists?.[artistKey(s.artist)], sh = IM.shows?.[s.id]; return (sh && sh.img) || (a && a.img) || ""; };
   for (const s of shows) {
     const v = V[s.venue], img = imgOf(s), tix = safeUrl(s.tickets) || safeUrl(s.source);
+    const aUrl = artistUrl(s.artist);
+    if (aUrl) { if (!ARTIST_SHOWS.has(aUrl)) ARTIST_SHOWS.set(aUrl, []); ARTIST_SHOWS.get(aUrl).push({ s, v, c, img, tix }); }
     const when = longDate(s.date) + (s.time ? ` at ${fmtTime(s.time)}` : "");
     const yr = s.date.slice(0, 4);
     const st = s.status === "soldout" ? "Sold out" : s.status === "postponed" ? "Postponed" : "";
@@ -263,7 +272,7 @@ for (const c of CITIES) {
     const body = `<p class="crumbs"><a href="/">Show Me Shows</a> › <a href="/${c.slug}/">${esc(c.name)}</a> › <a href="/${c.slug}/${v.slug}/">${esc(v.name)}</a></p>
 <h1>${esc(s.artist)}</h1>
 <p class="lede">${esc(s.artist)} live at ${esc(v.name)}${v.hood ? ` (${esc(v.hood)})` : ""} in ${esc(c.name)} on ${esc(when)}.</p>
-<div class="vinfo">${facts.map(([k, val]) => `<b>${k}:</b> ${val}`).join("<br>")}</div>
+<div class="vinfo">${facts.map(([k, val]) => `<b>${k}:</b> ${val}`).join("<br>")}${aUrl ? `<br><a href="${aUrl}">All upcoming ${esc(artistName(s.artist))} shows →</a>` : ""}</div>
 <p>${tix ? `<a class="cta" href="${esc(tix)}" rel="noopener nofollow" target="_blank" data-ev="tk" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">${s.price === "Free" ? "Event info ↗" : "Tickets ↗"}</a> ` : ""}<a class="cta" href="/#show-${encodeURIComponent(s.id)}">Open in the calendar →</a></p>
 ${typeof v.lat === "number" || v.addr ? `<p><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(v.name + " " + (v.addr || ""))}" rel="noopener nofollow" target="_blank" data-ev="dr" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">Directions to ${esc(v.name)} ↗</a>${typeof v.lat === "number" ? `<br>${rideLinks(v, c, v.key + "|" + s.id)}` : ""}</p>` : ""}
 ${more.length ? `<h2>More at ${esc(v.name)}</h2><ul class="shows">${more.map(x => showLi(x, v, c, false).replace('<div class="m">', `<div class="m">${esc(longDate(x.date))} · `)).join("")}</ul>` : ""}
@@ -311,6 +320,37 @@ fs.writeFileSync(path.join(OUT, "build.json"), JSON.stringify({ built: new Date(
     canonical: `${SITE}/advertise/`, body: css + body }));
   urls.push({ loc: `${SITE}/advertise/`, pri: "0.5" }); pages++;
 }
+
+/* ---------- 2c) artist pages ---------- */
+let artistPages = 0;
+for (const [url, list] of ARTIST_SHOWS) {
+  list.sort((a, b) => (a.s.date + (a.s.time || "99")).localeCompare(b.s.date + (b.s.time || "99")));
+  const names = new Map(); for (const x of list) { const n = artistName(x.s.artist); names.set(n, (names.get(n) || 0) + 1); }
+  const name = [...names].sort((a, b) => b[1] - a[1])[0][0];
+  const cities = [...new Set(list.map(x => x.c.name))];
+  const cityTxt = cities.length > 1 ? cities.slice(0, -1).join(", ") + " and " + cities[cities.length - 1] : cities[0];
+  const img = (list.find(x => x.img) || {}).img || "";
+  const genre = (list.find(x => x.s.genre && x.s.genre !== "Other") || {}).s?.genre || "";
+  const first = list[0];
+  const rows = list.map(({ s, v, c, tix }) => `<li><div class="a"><a href="${s._url}">${esc(longDate(s.date))}</a>${s.status === "soldout" ? ` <span class="st">Sold out</span>` : s.status === "postponed" ? ` <span class="st">Postponed</span>` : ""}</div>${tix ? `<a class="t" href="${esc(tix)}" rel="noopener nofollow" target="_blank" data-ev="tk" data-c="${c.key}" data-k="${esc(v.key + "|" + s.id)}">${s.price === "Free" ? "Free · info" : "Tickets"}</a>` : ""}<div class="m"><a href="/${c.slug}/${v.slug}/">${esc(v.name)}</a> · ${esc(c.name)}${s.time ? " · " + esc(fmtTime(s.time)) : ""}${s.support ? ` · with ${esc(s.support)}` : ""}</div></li>`).join("");
+  const q = encodeURIComponent(name);
+  const body = `<p class="crumbs"><a href="/">Show Me Shows</a> › Artists › ${esc(name)}</p>
+<h1>${esc(name)}</h1>
+<p class="lede">${list.length === 1 ? `${esc(name)} plays ${esc(first.v.name)} in ${esc(first.c.name)} on ${esc(longDate(first.s.date))}.` : `${list.length} upcoming ${esc(name)} shows in ${esc(cityTxt)}.`} Times, venues and official ticket links${genre ? ` · ${esc(genre)}` : ""}.</p>
+${img ? `<p><img src="${esc(img)}" alt="${esc(name)}" loading="lazy" onerror="this.parentNode.remove()" style="max-width:100%;max-height:320px;border:2px solid var(--ink)"></p>` : ""}
+<h2>Upcoming shows</h2>
+<ul class="shows">${rows}</ul>
+<p>Listen: <a href="https://open.spotify.com/search/${q}" rel="noopener nofollow" target="_blank">Spotify ↗</a> · <a href="https://music.apple.com/us/search?term=${q}" rel="noopener nofollow" target="_blank">Apple Music ↗</a></p>
+<p style="margin-top:22px"><a class="cta" href="/${first.c.hash}">More shows in ${esc(first.c.name)} →</a></p>`;
+  const ld = [{ "@context": "https://schema.org", "@type": "MusicGroup", name, url: SITE + url, ...(img ? { image: img } : {}), ...(genre ? { genre } : {}),
+    event: list.slice(0, 30).map(({ s, v, c, img: im }) => { const e = eventLd(s, v, c, im); delete e["@context"]; return e; }) }];
+  write(url.slice(1) + "index.html", page({
+    title: `${name} tickets & upcoming shows${list.length === 1 ? `: ${first.c.name}, ${longDate(first.s.date)}` : ` in ${cityTxt}`} | Show Me Shows`,
+    desc: `${name} live: ${list.slice(0, 3).map(x => `${x.v.name} (${x.c.name}) ${longDate(x.s.date)}`).join("; ")}${list.length > 3 ? " and more" : ""}. Times, venues and official ticket links.`,
+    canonical: SITE + url, body, jsonld: ld, ogImage: img }));
+  urls.push({ loc: SITE + url, pri: "0.6" }); artistPages++;
+}
+console.log(`artist pages: ${artistPages}`);
 
 /* ---------- 3) sitemap + robots ---------- */
 const now = new Date().toISOString().slice(0, 10);
