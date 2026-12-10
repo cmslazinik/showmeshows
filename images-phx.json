@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-09T12:20:10.177Z",
+ "updated": "2026-12-10T09:56:11.659Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -995,7 +995,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/gracie-abrams/1450554836",
    "checked": "2026-11-22",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/76/a5/6d76a5fc-02b2-a904-b4ac-02913dd09d0f/mzaf_10033696475953050923.plus.aac.p.m4a",
     "t": "Lost in It"
@@ -1315,17 +1315,6 @@
   "kaylee rose": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "kenny whitmire": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9b/10/6d/9b106d30-0a33-6147-0dda-39bee9ef87db/26UMGIM48861.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kenny-whitmire/1439528633",
-   "checked": "2026-11-17",
-   "last": "2026-12-09",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/be/1d/5ebe1da7-28b2-398d-280d-211005d89037/mzaf_7167288071334600998.plus.aac.p.m4a",
-    "t": "Woman To Blame"
-   }
   },
   "lazy summer": {
    "none": true,
@@ -1833,14 +1822,6 @@
     "t": "The 80's"
    }
   },
-  "pierre bourne": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/53/f1/af/53f1af00-cd05-00b7-c5af-ad2d21358259/11852.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/pierre-bourne/1779786800",
-   "checked": "2026-11-17",
-   "last": "2026-12-09",
-   "pvNone": "2026-11-23"
-  },
   "pigeon john": {
    "none": true,
    "checked": "2026-11-17"
@@ -2123,17 +2104,6 @@
     "t": "Coffee"
    }
   },
-  "tantric": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/a7/a9/mzi.utgqehls.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/tantric/1248961",
-   "checked": "2026-11-17",
-   "last": "2026-12-09",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/5e/10/305e1026-f421-1519-eebb-5a20703f5b1e/mzaf_7976159928898726532.plus.aac.p.m4a",
-    "t": "Breakdown"
-   }
-  },
   "tara clerkin trio": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/70/11/92/70119289-12e1-a4e7-9a76-263603d72b26/5037300564623.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2182,10 +2152,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/dd/38/dddd38d9-d865-e46b-0419-95f4ca1d428f/mzaf_11686111703726860217.plus.aac.p.m4a",
     "t": "I Want You"
    }
-  },
-  "the barflies": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "the bouncing souls": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ef/49/48/ef4948f7-3417-e218-b297-7b454a813170/859708341331_cover.jpg/400x400bb.jpg",
@@ -2599,10 +2565,6 @@
     "t": "Sicily' Box (feat. Marco Bernardis & Rocco Palladino)"
    }
   },
-  "vigilantics": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "wheeler walker jr": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/1e/55/871e558b-7fd4-fe4d-fa01-9858bfea820b/712758988478_WWJRamFINALpx.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2624,10 +2586,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/9d/22/e79d2271-7f1b-132a-9731-49c942027e38/mzaf_6203216926974536953.plus.aac.p.m4a",
     "t": "Wave to Come"
    }
-  },
-  "whitechapel": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "wild pink": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/8f/9d/2f/8f9d2fa0-e561-d266-1516-4d257335b9d0/55738.jpg/400x400bb.jpg",
@@ -2754,34 +2712,6 @@
  },
  "shows": {
   "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-crescentballroom-the-barflies": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-desertdiamond-gracie-abrams": {
-   "none": true,
-   "checked": "2026-12-02"
-  },
-  "2026-12-09-mullettarena-kenny-whitmire": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-rebellounge-tantric": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20100223-175954-706582.jpg",
-   "src": "venue"
-  },
-  "2026-12-09-rhythmroom-vigilantics": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-vanburen-whitechapel": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-walterstudios-pierre-bourne": {
    "none": true,
    "checked": "2026-12-07"
   },

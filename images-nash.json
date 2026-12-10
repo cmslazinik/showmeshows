@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-09T10:37:51.089Z",
+ "updated": "2026-12-10T10:04:10.831Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -34,6 +34,14 @@
     "t": "Baby, Baby"
    }
   },
+  "ashe": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "ashley cooke": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "ashley mcbryde": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/4f/ae/544faec7-bb68-4a86-94f9-d620fadc9888/093624907701.jpg/400x400bb.jpg",
    "src": "apple",
@@ -50,17 +58,113 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "ben chapman s peach jam 2026": {
+  "babyfxce e": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-10"
+  },
+  "bachman turner overdrive": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/fb/b2/96fbb29f-e19b-455a-a81f-3594ea6e6527/06UMGIM02302.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 81128,
+   "link": "https://music.apple.com/us/artist/bachman-turner-overdrive/81128",
+   "checked": "2026-12-10",
+   "last": "2027-03-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/63/d3/3c63d34d-9690-3bf0-3ada-686e192b116d/mzaf_5227466553823547669.plus.aac.p.m4a",
+    "t": "Takin' Care of Business"
+   }
+  },
+  "band as one nashville with the war and treaty and friends": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "billy strings": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/fc/40/43fc409d-1629-b6a2-2553-17921a8720be/21CRGIM28475.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 727659624,
+   "link": "https://music.apple.com/us/artist/billy-strings/727659624",
+   "checked": "2026-12-10",
+   "last": "2027-02-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/13/6a/7a136ab1-a07d-a01c-b262-a715abd666c2/mzaf_12774453707293967527.plus.aac.p.m4a",
+    "t": "Dust in a Baggie"
+   }
   },
   "blue monday": {
    "none": true,
    "checked": "2026-12-08"
   },
+  "brakence": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/aa/db/1d/aadb1d21-85f1-057a-f308-6f0ac84809dc/196589611031.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1345560251,
+   "link": "https://music.apple.com/us/artist/brakence/1345560251",
+   "checked": "2026-12-10",
+   "last": "2027-03-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/c5/a1/d9c5a17b-7b11-3371-d577-8636446486fe/mzaf_3199487362679519565.plus.aac.p.m4a",
+    "t": "Problem Child"
+   }
+  },
+  "buffalo traffic jam": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "cece winans": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/7d/63/d77d63d8-44f7-9f75-b4c7-19cc20239120/886449027057.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 655149,
+   "link": "https://music.apple.com/us/artist/cece-winans/655149",
+   "checked": "2026-12-10",
+   "last": "2027-03-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/d8/3e/6cd83ed0-dbd4-886d-3625-885e03abe4d8/mzaf_16835442316880082739.plus.aac.p.m4a",
+    "t": "Goodness of God (Live)"
+   }
+  },
   "charles esten": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "charley crockett": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/8f/51/a98f515f-91ce-77fb-6afb-f4f691501323/195081519548.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 987849844,
+   "link": "https://music.apple.com/us/artist/charley-crockett/987849844",
+   "checked": "2026-12-10",
+   "last": "2027-03-30",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/ed/61/80ed61d1-9072-0c26-b2c7-0a14009a25d9/mzaf_16360317827283570320.plus.aac.p.m4a",
+    "t": "$10 Cowboy"
+   }
+  },
+  "chelsea cutler": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/93/4c/09934cd6-bda8-3bd1-3f0a-3c842b22690d/19UMGIM37948.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 398935148,
+   "link": "https://music.apple.com/us/artist/chelsea-cutler/398935148",
+   "checked": "2026-12-10",
+   "last": "2027-02-03",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/95/3c/33/953c3370-7085-db78-4558-4c013f91d5aa/mzaf_6939256814331412942.plus.aac.p.m4a",
+    "t": "Crazier Things"
+   }
+  },
+  "chris janson": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d5/b5/5d/d5b55d3f-0b1a-1816-7603-663d65e780cd/mzm.znecqgiy.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 319072950,
+   "link": "https://music.apple.com/us/artist/chris-janson/319072950",
+   "checked": "2026-12-10",
+   "last": "2027-01-22",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/e7/66/a9e766a4-9fb0-8caa-42b0-db9925287822/mzaf_10595227729107216283.plus.aac.p.m4a",
+    "t": "Buy Me a Boat"
+   }
+  },
+  "clutch": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "colour revolt": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/b8/62/1b/b8621b24-304d-9c5c-7515-c0ac4b351b9b/886445570649.jpg/400x400bb.jpg",
@@ -73,6 +177,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/83/3b/1e/833b1ed9-ed18-b8b6-a1b0-8bf8bbc5a0a8/mzaf_4341941630232691863.plus.aac.p.m4a",
     "t": "Mattresses Underwater"
    }
+  },
+  "colour revolt and unless": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "cowpokes": {
    "none": true,
@@ -94,9 +202,21 @@
     "t": "God Gave Me You"
    }
   },
+  "david foster": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "david wilcox": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "dax": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "demola live": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "distant": {
    "none": true,
@@ -131,6 +251,22 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "emily ann roberts": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/36/b9/3e36b9cc-9f4f-629f-eca4-569d26012cef/196873523552.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1040553354,
+   "link": "https://music.apple.com/us/artist/emily-ann-roberts/1040553354",
+   "checked": "2026-12-10",
+   "last": "2027-02-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/80/16/cd801645-b531-9db9-e7ce-0845aeba8d4e/mzaf_3873136040065945192.plus.aac.p.m4a",
+    "t": "Jack & Jill Daniel's"
+   }
+  },
+  "emo night nashville": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "eric benet": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/01/9f/b3/019fb3ba-9d22-6202-cbee-33e8376868e3/dj.kwmmxrgz.jpg/400x400bb.jpg",
    "src": "apple",
@@ -147,16 +283,16 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "evan bartels": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/d6/53/36/d65336d3-65ff-9975-d519-db4547179e9d/artwork.jpg/400x400bb.jpg",
+  "eric gales": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/37/33/2b3733b4-df90-0aa0-3d4b-9c94a4628e52/810020504330.png/400x400bb.jpg",
    "src": "apple",
-   "appleId": 1270293822,
-   "link": "https://music.apple.com/us/artist/evan-bartels/1270293822",
-   "checked": "2026-12-08",
-   "last": "2026-12-09",
+   "appleId": 66540,
+   "link": "https://music.apple.com/us/artist/eric-gales/66540",
+   "checked": "2026-12-10",
+   "last": "2027-04-03",
    "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/57/53/de/5753de69-1d6a-7e47-7ca0-ff92353823c9/mzaf_16210734511565546659.plus.aac.p.m4a",
-    "t": "Thunder"
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/de/30/57/de305719-14f6-3972-fd38-5a9751be2b4d/mzaf_9385644888734571474.plus.aac.p.m4a",
+    "t": "Whatcha Gon' Do"
    }
   },
   "filmore": {
@@ -166,6 +302,46 @@
   "for king country": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "gillian welch and david rawlings play grateful dead acoustic reckoning": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "glen phillips": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/e5/0a/6a/e50a6ada-a4e8-25bb-5a01-d26e73a17a78/859716978604_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 462560,
+   "link": "https://music.apple.com/us/artist/glen-phillips/462560",
+   "checked": "2026-12-10",
+   "last": "2027-03-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/12/1c/c5/121cc5df-491b-e41c-dcfd-156a1a31aec5/mzaf_15982586429819126441.plus.aac.p.m4a",
+    "t": "Duck and Cover"
+   }
+  },
+  "glenn jones": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bc/80/e2/bc80e2bc-cd8b-32ad-98b1-0302caafb65e/mzi.lnqfpbey.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 2624170,
+   "link": "https://music.apple.com/us/artist/glenn-jones/2624170",
+   "checked": "2026-12-10",
+   "last": "2026-12-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/5e/8f/c4/5e8fc464-9f34-6803-0f08-2741394914b4/mzaf_4875494303834566831.plus.aac.p.m4a",
+    "t": "Show Me"
+   }
+  },
+  "goldie boutilier": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e5/25/51/e52551be-9136-7395-50fb-bef8704c3425/0.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1497564703,
+   "link": "https://music.apple.com/us/artist/goldie-boutilier/1497564703",
+   "checked": "2026-12-10",
+   "last": "2027-04-01",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b3/50/44/b35044b6-8caf-5291-4a1a-bd9a962b0218/mzaf_16327863173187728665.plus.aac.p.m4a",
+    "t": "King of Possibilities"
+   }
   },
   "good vibes only holiday celebration 2026": {
    "none": true,
@@ -179,6 +355,18 @@
   "grand ole opry": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "greensky bluegrass": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/21/cd/b5/21cdb599-8be0-a9bc-08ff-09c913879c8b/dj.jvinsjrv.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 187258500,
+   "link": "https://music.apple.com/us/artist/greensky-bluegrass/187258500",
+   "checked": "2026-12-10",
+   "last": "2027-03-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/9c/76/109c76df-2514-d772-6810-740f386c3abc/mzaf_14197417869557641952.plus.aac.p.m4a",
+    "t": "Time/Breathe Reprise (Live)"
+   }
   },
   "harlem": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/3e/f3/d0/3ef3d0d2-39a7-16d6-3b61-558a9f15f6ae/0724352507054_1500x1500_300dpi.jpg/400x400bb.jpg",
@@ -196,6 +384,22 @@
   "infekt": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "intocable": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "j roddy walston and the business": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e7/aa/24/e7aa249d-bb1a-5ee1-bb79-7e98079ede0e/mzm.hpgtajhr.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 220204823,
+   "link": "https://music.apple.com/us/artist/j-roddy-walston-the-business/220204823",
+   "checked": "2026-12-10",
+   "last": "2027-03-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/6a/ca/6a6acaa1-0117-c560-49c3-39406e19bf0a/mzaf_4155173313020819981.plus.aac.p.m4a",
+    "t": "Rock & Roll The Second"
+   }
   },
   "jamey johnson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/4f/9f/9a4f9f51-1638-7cef-35f0-66281b725096/mzi.kkclmmub.jpg/400x400bb.jpg",
@@ -223,6 +427,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3b/80/de/3b80deda-5463-3ed1-a230-406b0f069d72/mzaf_11844800639314525329.plus.aac.p.m4a",
     "t": "Heads Carolina, Tails California"
+   }
+  },
+  "joe bonamassa": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/cb/55/bacb559a-7a1b-a581-15ff-5800339dfaaa/0804879535645_Cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 878402,
+   "link": "https://music.apple.com/us/artist/joe-bonamassa/878402",
+   "checked": "2026-12-10",
+   "last": "2027-02-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/7d/42/fd7d42d2-fc0c-68af-5d11-0198268ae4db/mzaf_10131128278671221210.plus.aac.p.m4a",
+    "t": "Drive"
    }
   },
   "joe scutella": {
@@ -261,6 +477,18 @@
    "none": true,
    "checked": "2026-12-09"
   },
+  "josh ross": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/9e/15/459e1598-4eab-b095-4b20-e12b4ed82079/25UMGIM84498.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1476860883,
+   "link": "https://music.apple.com/us/artist/josh-ross/1476860883",
+   "checked": "2026-12-10",
+   "last": "2027-03-25",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/de/42/b5de427f-b417-8286-84c2-01b63a6212ff/mzaf_14692753882036545749.plus.aac.p.m4a",
+    "t": "Single Again"
+   }
+  },
   "josiah and the bonnevilles": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/eb/8d/b6eb8d6b-fa33-a887-251d-dee26c37cb34/25CRGIM53100.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -285,6 +513,22 @@
     "t": "Eighteen Wheels And A Dozen Roses"
    }
   },
+  "keller williams": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/e2/5e/bee25e15-16ae-ca11-6776-96daf701c480/s05.txkgxjzd.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 5357822,
+   "link": "https://music.apple.com/us/artist/keller-williams/5357822",
+   "checked": "2026-12-10",
+   "last": "2027-04-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/de/df/14dedf71-7906-0d23-d269-6d781fa2f9d2/mzaf_14238255830953404872.plus.aac.p.m4a",
+    "t": "Freeker By the Speaker"
+   }
+  },
+  "knoll": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "lady a": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8f/60/92/8f6092a6-8efb-c71b-20d1-81da6be2a716/13UABIM57670.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -296,10 +540,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/bf/e6/5ebfe6d2-5cce-c801-11cf-5e885a6a2adf/mzaf_7332504426986884692.plus.aac.p.m4a",
     "t": "Need You Now"
    }
-  },
-  "late night thoughts": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "leanna firestone": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/13/6f/a7/136fa710-504e-f6e8-98c5-b383301898e3/8720996085615.png/400x400bb.jpg",
@@ -313,17 +553,66 @@
     "t": "Two Week Notice"
    }
   },
+  "leftover salmon": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m04/d19/h11/s05.ugqmejed.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 5380045,
+   "link": "https://music.apple.com/us/artist/leftover-salmon/5380045",
+   "checked": "2026-12-10",
+   "last": "2027-03-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fe/d8/de/fed8de4d-f0db-8689-dbcf-5ac3f5a875cc/mzaf_1124755405270963610.plus.aac.p.m4a",
+    "t": "Lovin' In My Baby's Eyes"
+   }
+  },
+  "liquid stranger presents": {
+   "none": true,
+   "checked": "2026-12-10",
+   "skip": "event"
+  },
   "little big town": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/77/ff/7a/77ff7a67-3131-d016-c914-5dc90c08ae4b/13UMGIM33020.rgb.jpg/400x400bb.jpg",
    "src": "apple",
    "appleId": 513770,
    "link": "https://music.apple.com/us/artist/little-big-town/513770",
    "checked": "2026-12-08",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/17/89/3e/17893eb6-a144-2a45-5629-57854edddb40/mzaf_16119163813405592583.plus.aac.p.m4a",
     "t": "Girl Crush"
    }
+  },
+  "loathe": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "lonestar": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/6f/0e/ea/6f0eea99-e8f4-1e0d-f5de-ffc990c8da92/dj.bquaoulm.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 173414,
+   "link": "https://music.apple.com/us/artist/lonestar/173414",
+   "checked": "2026-12-10",
+   "last": "2027-03-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f2/89/3a/f2893ab2-4ad4-e99a-e680-adcb44bbb35c/mzaf_6992577157085897972.plus.aac.p.m4a",
+    "t": "Amazed"
+   }
+  },
+  "matt nathanson": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/32/47/2d/dj.dzdzoxhs.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 2918711,
+   "link": "https://music.apple.com/us/artist/matt-nathanson/2918711",
+   "checked": "2026-12-10",
+   "last": "2027-02-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/67/d4/fa/67d4fa7e-db5f-8095-a0bb-b2967627026b/mzaf_2180634732533809047.plus.aac.p.m4a",
+    "t": "Come On Get Higher"
+   }
+  },
+  "michael shannon and jason narducy and friends play r e m s document": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "michael w smith": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/45/30/mzi.vacafnpf.jpg/400x400bb.jpg",
@@ -335,6 +624,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/54/03/d354032c-6698-0889-4f46-2d5488b2b0fe/mzaf_1792878480706338366.plus.aac.p.m4a",
     "t": "Awesome God"
+   }
+  },
+  "michelle branch": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/1d/27/ab/1d27ab9a-5aaf-8509-1129-fc6bac9561e0/dj.komggcpa.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1054040,
+   "link": "https://music.apple.com/us/artist/michelle-branch/1054040",
+   "checked": "2026-12-10",
+   "last": "2027-02-27",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/86/6e/53866e75-ec78-3973-5b6a-70ba411ce805/mzaf_13782215738281412572.plus.aac.p.m4a",
+    "t": "Everywhere"
    }
   },
   "mike farris": {
@@ -369,6 +670,22 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "new translations": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/fe/d7/92fed723-f0a1-d6f7-ab09-bb27d253efb1/093624841913.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1363592844,
+   "link": "https://music.apple.com/us/artist/new-translations/1363592844",
+   "checked": "2026-12-10",
+   "last": "2027-03-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/f7/fc/65f7fcec-cd33-95f8-9fa9-10b17967abb1/mzaf_9317447966705390495.plus.aac.p.m4a",
+    "t": "Modern Lovers"
+   }
+  },
+  "noga erez": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "october london": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/80/18/42/80184271-4caf-b74d-df3c-b45f58b66b49/888915283172_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -393,21 +710,33 @@
     "t": "Wagon Wheel"
    }
   },
-  "pentatonix": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/f7/88/0f/f7880fb0-8087-de0f-c9b3-821a5d3733d7/886444686716.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 466047278,
-   "link": "https://music.apple.com/us/artist/pentatonix/466047278",
-   "checked": "2026-12-08",
-   "last": "2026-12-09",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/50/88/bc5088e6-da47-4161-8088-86056eb30d24/mzaf_13561273978234918118.plus.aac.p.m4a",
-    "t": "Mary, Did You Know?"
-   }
-  },
   "pure prairie league": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "randy rogers band": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d10/h15/mzi.mftdvpqi.tif/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 27459080,
+   "link": "https://music.apple.com/us/artist/randy-rogers-band/27459080",
+   "checked": "2026-12-10",
+   "last": "2027-02-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/02/66/ea02666e-2809-1882-b832-abd82ca94884/mzaf_17386059434550431258.plus.aac.p.m4a",
+    "t": "In My Arms Instead"
+   }
+  },
+  "rasputina": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/82/4e/0b824ec4-eb36-47a3-359c-607b6d5db5ba/mzi.kjegdpvm.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 506852,
+   "link": "https://music.apple.com/us/artist/rasputina/506852",
+   "checked": "2026-12-10",
+   "last": "2027-04-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ca/c4/45cac43a-42ea-6dd2-7815-a2794938f99d/mzaf_2007570927446242291.plus.aac.p.m4a",
+    "t": "Transylvanian Concubine"
+   }
   },
   "ron pope": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/50/65/d7/mzi.zrxpexww.jpg/400x400bb.jpg",
@@ -421,9 +750,37 @@
     "t": "A Drop In the Ocean"
    }
   },
+  "rose city band": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ef/5a/9d/ef5a9d04-adda-3cff-3f80-854df046f055/523_3000_300dpi.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1458989626,
+   "link": "https://music.apple.com/us/artist/rose-city-band/1458989626",
+   "checked": "2026-12-10",
+   "last": "2027-03-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/29/40/262940a3-43df-aa34-a50a-e117afc1e42a/mzaf_13802293684337853281.plus.aac.p.m4a",
+    "t": "Wildflowers"
+   }
+  },
+  "sam grisman project and peter rowan": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "samantha fish and cedric burnside": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "sammy rae and the friends": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/8f/a2/368fa270-03ac-4115-62e5-fdf023fc69c1/067003054263.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 349607530,
+   "link": "https://music.apple.com/us/artist/sammy-rae-the-friends/349607530",
+   "checked": "2026-12-10",
+   "last": "2027-03-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8e/4a/86/8e4a869a-ba1d-59ca-8709-88e8a65f5bc7/mzaf_6459755023891693813.plus.aac.p.m4a",
+    "t": "Kick It to Me"
+   }
   },
   "sarah potenza": {
    "none": true,
@@ -439,6 +796,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/b4/a8/fdb4a877-59c0-7dcf-df55-c4f2c636be5d/mzaf_16972528891110209231.plus.aac.p.m4a",
     "t": "Dancing With Your Ghost"
+   }
+  },
+  "sevendust": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/12/3e/8c/123e8c02-2bbd-55af-f99a-d7ebb437f63f/mzi.ipflswco.tif/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 13125174,
+   "link": "https://music.apple.com/us/artist/sevendust/13125174",
+   "checked": "2026-12-10",
+   "last": "2027-04-03",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6c/c2/db6cc284-0384-38a3-0a6c-88c6ab2d9814/mzaf_9105124563116581811.plus.aac.p.m4a",
+    "t": "Denial"
    }
   },
   "shane gillis holiday extravaganza": {
@@ -492,6 +861,10 @@
   "son volt": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "stella lefty": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "steve earle": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/46/cd/cf/mzi.loasqxab.jpg/400x400bb.jpg",
@@ -549,6 +922,18 @@
     "t": "I'll Fly Away"
    }
   },
+  "the starting line": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/54/1f/cc541f8a-d8bd-9102-3a3b-d006390c76b1/00044006006321.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 14788139,
+   "link": "https://music.apple.com/us/artist/the-starting-line/14788139",
+   "checked": "2026-12-10",
+   "last": "2027-03-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/1c/a6/a71ca693-baee-a833-c489-9ba5dc389175/mzaf_5504800826219992953.plus.aac.p.m4a",
+    "t": "Best of Me"
+   }
+  },
   "thee sinseers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/d1/43/a3d1432c-cb3a-137e-8eb7-6d1088082feb/65692.jpg/400x400bb.jpg",
    "src": "apple",
@@ -573,6 +958,34 @@
     "t": "Lebanese Blonde (Remastered 2022)"
    }
   },
+  "three dog night": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/5d/18/ce/5d18ce82-f8f9-cb59-1e18-4bf2e01d0a24/00602498614709.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 96820,
+   "link": "https://music.apple.com/us/artist/three-dog-night/96820",
+   "checked": "2026-12-10",
+   "last": "2027-02-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/a3/d2/d1a3d257-e075-9b8e-0145-c52e47f34c27/mzaf_15123323462045850455.plus.aac.p.m4a",
+    "t": "Joy to the World"
+   }
+  },
+  "tiffany day": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "tinashe": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/1c/5e/431c5e0f-140b-bf2f-9678-8790c369987a/886444673228.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 464835513,
+   "link": "https://music.apple.com/us/artist/tinashe/464835513",
+   "checked": "2026-12-10",
+   "last": "2027-04-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/75/ce/4b75ce53-fb60-adbd-8b91-e8ef6fdc904c/mzaf_11722198768672492303.plus.aac.p.m4a",
+    "t": "Nasty"
+   }
+  },
   "tommee profitt": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9a/89/f5/9a89f541-f375-8a13-3597-876fe97f1ab5/20UMGIM75639.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -589,9 +1002,17 @@
    "none": true,
    "checked": "2026-12-09"
   },
-  "turnover": {
-   "none": true,
-   "checked": "2026-12-08"
+  "travis tritt": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/bc/f2/76/bcf2762a-71a5-822b-0f1d-d9a7a269ca64/mzi.sqsheooe.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 27430,
+   "link": "https://music.apple.com/us/artist/travis-tritt/27430",
+   "checked": "2026-12-10",
+   "last": "2027-03-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8c/77/84/8c77841c-9733-2345-d207-d981637664d5/mzaf_7653218141130812365.plus.aac.p.m4a",
+    "t": "Anymore"
+   }
   },
   "ty herndon and payton rae": {
    "none": true,
@@ -621,6 +1042,18 @@
     "t": "Bronco Buster"
    }
   },
+  "windhand": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/0c/43/bb/0c43bb56-1543-74c7-9766-12df1a1dbdce/781676723621.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 529673181,
+   "link": "https://music.apple.com/us/artist/windhand/529673181",
+   "checked": "2026-12-10",
+   "last": "2027-06-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/d9/a7/bdd9a75a-5f5c-bd10-a1f0-479e20962678/mzaf_8987142239855411038.plus.aac.p.m4a",
+    "t": "Orchard"
+   }
+  },
   "winyah and the quarters": {
    "none": true,
    "checked": "2026-12-08"
@@ -628,33 +1061,22 @@
   "writers round": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "wynonna judd": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/c1/6c/d9c16c2f-1b96-caf1-348e-def342e0b93c/889211409532.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1895183882,
+   "link": "https://music.apple.com/us/artist/wynonna-judd/1895183882",
+   "checked": "2026-12-10",
+   "last": "2027-03-26",
+   "pvNone": "2026-12-10"
+  },
+  "young dubliners": {
+   "none": true,
+   "checked": "2026-12-10"
   }
  },
  "shows": {
-  "2026-12-09-basementeast-ben-chapman-s-peach-jam-2026": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-09-basementnash-late-night-thoughts": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-09-bluebirdcafe-evan-bartels": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-09-bridgestonearena-pentatonix--christmas-in-the-city-tour": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-09-brooklynbowlnash-turnover": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-09-ryman-little-big-town": {
-   "img": "https://images.discovery-prod.axs.com/2026/07/uploadedimage_6a4e74edb492c.jpg",
-   "src": "venue"
-  },
   "2026-12-10-basementeast-eddie-9v": {
    "none": true,
    "checked": "2026-12-08"
@@ -711,6 +1133,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2026-12-12-basementeast-colour-revolt-and-unless": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2026-12-12-blueroomtmr-thee-sinseers": {
    "none": true,
    "checked": "2026-12-08"
@@ -723,6 +1149,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2026-12-12-citywinerynash-glenn-jones": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
   "2026-12-12-eastsidebowl-echos": {
    "none": true,
    "checked": "2026-12-08"
@@ -734,6 +1164,10 @@
   "2026-12-12-grandoleopry-grand-ole-opry": {
    "img": "https://www.opry.com/assets/img/GOO_Opry100_AXS_General_678x399-c290ab053c.jpg",
    "src": "venue"
+  },
+  "2026-12-12-marathonmw-emo-night-nashville": {
+   "none": true,
+   "checked": "2026-12-10"
   },
   "2026-12-12-ryman-shane-gillis-holiday-extravaganza": {
    "img": "https://images.discovery-prod.axs.com/2026/12/uploadedimage_6b12d49abe402.jpg",
@@ -1067,6 +1501,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2027-01-09-ryman-grand-ole-opry": {
+   "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
+   "src": "venue"
+  },
   "2027-01-09-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates": {
    "none": true,
    "checked": "2026-12-08"
@@ -1074,6 +1512,262 @@
   "2027-01-16-schermerhorn-nashville-symphony--bluebird-2": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "2027-01-22-ryman-chris-janson": {
+   "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa8312c8b125.jpg",
+   "src": "venue"
+  },
+  "2027-01-23-ryman-sam-grisman-project-and-peter-rowan": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ada59d7ba4e3.jpg",
+   "src": "venue"
+  },
+  "2027-01-30-marathonmw-liquid-stranger-presents--electric-helix": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-01-30-ryman-grand-ole-opry": {
+   "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
+   "src": "venue"
+  },
+  "2027-02-03-marathonmw-chelsea-cutler": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-05-eastsidebowl-knoll": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-06-ryman-randy-rogers-band": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad8c9cdbb5b4.jpg",
+   "src": "venue"
+  },
+  "2027-02-12-ryman-emily-ann-roberts": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad614f0eaddc.jpg",
+   "src": "venue"
+  },
+  "2027-02-13-ryman-emily-ann-roberts": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad614f0eaddc.jpg",
+   "src": "venue"
+  },
+  "2027-02-17-citywinerynash-matt-nathanson": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-17-ryman-stella-lefty": {
+   "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a85c2d417a3d.jpg",
+   "src": "venue"
+  },
+  "2027-02-18-ryman-stella-lefty": {
+   "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a85c2d417a3d.jpg",
+   "src": "venue"
+  },
+  "2027-02-19-ryman-joe-bonamassa": {
+   "img": "https://images.discovery-prod.axs.com/2026/06/uploadedimage_6a3a8d3fe8b5c.jpg",
+   "src": "venue"
+  },
+  "2027-02-20-citywinerynash-young-dubliners": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-20-ryman-joe-bonamassa": {
+   "img": "https://images.discovery-prod.axs.com/2026/06/uploadedimage_6a3a8d3fe8b5c.jpg",
+   "src": "venue"
+  },
+  "2027-02-21-ryman-billy-strings": {
+   "img": "https://www.ryman.com/assets/img/BillyStrings_1200x628_NoText-182d6f2159.jpg",
+   "src": "venue"
+  },
+  "2027-02-25-ryman-ashley-cooke": {
+   "img": "https://images.discovery-prod.axs.com/2026/05/uploadedimage_69fe2d4f51a0a.jpg",
+   "src": "venue"
+  },
+  "2027-02-26-ryman-three-dog-night": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ae0ca06423a8.jpg",
+   "src": "venue"
+  },
+  "2027-02-27-marathonmw-demola-live-": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-27-pinnaclenash-intocable": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-02-27-ryman-michelle-branch": {
+   "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a7a13746cd3f.jpg",
+   "src": "venue"
+  },
+  "2027-02-28-ryman-michelle-branch": {
+   "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a7a13746cd3f.jpg",
+   "src": "venue"
+  },
+  "2027-03-04-ryman-buffalo-traffic-jam": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad26aef8e99a.jpg",
+   "src": "venue"
+  },
+  "2027-03-05-ryman-buffalo-traffic-jam": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad26aef8e99a.jpg",
+   "src": "venue"
+  },
+  "2027-03-06-ryman-lonestar": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6adb9d2336abd.jpg",
+   "src": "venue"
+  },
+  "2027-03-09-marathonmw-babyfxce-e": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-09-ryman-michael-shannon---jason-narducy-and-friends-play-r-e-m--s-document": {
+   "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6ab6af9b0a081.jpg",
+   "src": "venue"
+  },
+  "2027-03-10-citywinerynash-glen-phillips": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-10-marathonmw-tiffany-day": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-10-ryman-bachman-turner-overdrive": {
+   "img": "https://images.discovery-prod.axs.com/2026/05/uploadedimage_6a19c0657a166.jpg",
+   "src": "venue"
+  },
+  "2027-03-11-ryman-sammy-rae---the-friends": {
+   "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aac2b18c5960.jpg",
+   "src": "venue"
+  },
+  "2027-03-12-ryman-travis-tritt": {
+   "img": "https://images.discovery-prod.axs.com/2026/06/uploadedimage_6a42ce431c567.jpg",
+   "src": "venue"
+  },
+  "2027-03-13-basementeast-new-translations": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-17-marathonmw-the-starting-line": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-17-ryman-band-as-one-nashville-with-the-war-and-treaty---friends": {
+   "img": "https://images.discovery-prod.axs.com/2026/12/uploadedimage_6b103f5bb699a.jpg",
+   "src": "venue"
+  },
+  "2027-03-18-basementeast-j-roddy-walston---the-business": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-18-marathonmw-brakence": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-19-ryman-greensky-bluegrass": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6adbc5f2dec9c.jpg",
+   "src": "venue"
+  },
+  "2027-03-20-ryman-leftover-salmon": {
+   "img": "https://images.discovery-prod.axs.com/2026/12/uploadedimage_6b1076d074e23.jpg",
+   "src": "venue"
+  },
+  "2027-03-21-blueroomtmr-rose-city-band": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-21-citywinerynash-david-wilcox": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-21-grandoleopry-cece-winans": {
+   "img": "https://www.ryman.com/assets/img/default_thumb-8b33fd0372.jpg",
+   "src": "venue"
+  },
+  "2027-03-22-grandoleopry-cece-winans": {
+   "img": "https://www.ryman.com/assets/img/default_thumb-8b33fd0372.jpg",
+   "src": "venue"
+  },
+  "2027-03-23-ryman-ashe": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad62508d8e5b.jpg",
+   "src": "venue"
+  },
+  "2027-03-24-grandoleopry-tommee-profitt--the-resurrection-of-a-king": {
+   "img": "https://www.ryman.com/assets/img/default_thumb-8b33fd0372.jpg",
+   "src": "venue"
+  },
+  "2027-03-24-ryman-ashe": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad62508d8e5b.jpg",
+   "src": "venue"
+  },
+  "2027-03-25-brooklynbowlnash-josh-ross": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-03-25-ryman-jamey-johnson": {
+   "img": "https://images.discovery-prod.axs.com/2026/11/uploadedimage_6aedee8702fc7.jpg",
+   "src": "venue"
+  },
+  "2027-03-26-ryman-wynonna-judd": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad230d651917.jpg",
+   "src": "venue"
+  },
+  "2027-03-27-ryman-wynonna-judd": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad230d651917.jpg",
+   "src": "venue"
+  },
+  "2027-03-28-ryman-clutch": {
+   "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ae37ef91148c.jpg",
+   "src": "venue"
+  },
+  "2027-03-29-ryman-gillian-welch---david-rawlings-play-grateful-dead-acoustic-reckoning": {
+   "img": "https://images.discovery-prod.axs.com/2026/11/uploadedimage_6b0099e3c1fae.jpg",
+   "src": "venue"
+  },
+  "2027-03-30-ryman-charley-crockett": {
+   "img": "https://images.discovery-prod.axs.com/2026/11/uploadedimage_6af34070d0aa6.jpg",
+   "src": "venue"
+  },
+  "2027-03-31-ryman-charley-crockett": {
+   "img": "https://images.discovery-prod.axs.com/2026/11/uploadedimage_6af34070d0aa6.jpg",
+   "src": "venue"
+  },
+  "2027-04-01-marathonmw-goldie-boutilier": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-04-03-citywinerynash-eric-gales": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-04-03-marathonmw-sevendust": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-04-11-thirdlindsley-rasputina": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-04-13-brooklynbowlnash-noga-erez": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-04-17-thirdlindsley-keller-williams": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-04-20-marathonmw-tinashe": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-05-11-schermerhorn-david-foster": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-05-12-marathonmw-loathe": {
+   "none": true,
+   "checked": "2026-12-10"
+  },
+  "2027-06-10-basementeast-windhand": {
+   "none": true,
+   "checked": "2026-12-10"
   }
  },
  "generic": [
@@ -1081,6 +1775,7 @@
   "https://cdn.shopify.com/s/files/1/0883/5429/1959/files/City-Winery-Tours.jpg?v=1790701185",
   "https://bluebirdcafe.com/wp-content/uploads/2025/06/Boardwalk-Collection-Banner.png",
   "https://www.bridgestonearena.com/assets/img/Default_Thumbnail_560-x-320-3d4e219d81.jpg",
-  "https://www.opry.com/assets/img/default_artists-2c1c373ab1.jpg"
+  "https://www.opry.com/assets/img/default_artists-2c1c373ab1.jpg",
+  "https://www.marathonmusicworks.com/assets/img/marathonmusicworks-2488f62aeb.png"
  ]
 }

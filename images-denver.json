@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-09T10:35:47.718Z",
+ "updated": "2026-12-10T09:55:41.290Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -595,7 +595,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-09",
+   "last": "2026-12-10",
    "pvNone": "2026-11-23"
   },
   "colorado symphony": {
@@ -645,17 +645,6 @@
   "crawdad sniper": {
    "none": true,
    "checked": "2026-11-21"
-  },
-  "creekbed carter hogan": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/96/f1/b4/96f1b499-a60f-20b7-9e34-6a02c4e263e3/198000153489.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/creekbed-carter-hogan/1564461298",
-   "checked": "2026-11-17",
-   "last": "2026-12-09",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/df/69/3fdf69b7-a9ab-c289-e676-c9968a7d6cf9/mzaf_399102407497050752.plus.aac.p.m4a",
-    "t": "Burn"
-   }
   },
   "cristian castro": {
    "none": true,
@@ -947,17 +936,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/15/63/ee1563a0-7a80-d537-9f31-3d31f42979d3/mzaf_18323703490027582632.plus.aac.p.m4a",
     "t": "The Parting Glass"
-   }
-  },
-  "father john misty": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/06/d3/5b/06d35b24-2744-eae0-7160-b5e453f9fd57/FJM_ILoveYouHoneybear.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/father-john-misty/514361724",
-   "checked": "2026-11-17",
-   "last": "2026-12-09",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/21/5b/63/215b63c9-4972-d989-1cb5-68db439027e6/mzaf_15356608337410065435.plus.aac.p.m4a",
-    "t": "Real Love Baby"
    }
   },
   "feid": {
@@ -1410,17 +1388,6 @@
     "t": "The Best Part"
    }
   },
-  "jonas brothers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/16/12/bd161229-f5c7-d21d-caed-ed9302d52168/19UMGIM38391.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/jonas-brothers/114342891",
-   "checked": "2026-11-17",
-   "last": "2026-12-09",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2f/46/e2/2f46e248-1fe3-f800-f86f-73c5547cb75c/mzaf_2378209038865005817.plus.aac.p.m4a",
-    "t": "Burnin' Up"
-   }
-  },
   "josiah queen": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/50/30/ea5030f4-9832-9ac8-1589-c55d5e370e27/25SYMIM20370.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1430,17 +1397,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/24/39/17/24391756-17e8-9304-77ce-3f72facdea73/mzaf_17268381901392131869.plus.aac.p.m4a",
     "t": "demons"
-   }
-  },
-  "josie edwards": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5a/4d/e1/5a4de1de-6148-6432-ad93-72b4b422d02b/199538607376.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/josie-edwards/1750143054",
-   "checked": "2026-11-21",
-   "last": "2026-12-09",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/8e/f6/8b8ef6cd-821e-169b-5e1d-fc7447fe7ab2/mzaf_11929805375036628295.plus.aac.p.m4a",
-    "t": "Chemical Light"
    }
   },
   "julian lage": {
@@ -1837,14 +1793,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/e2/23/d4e223c1-58e1-8bcf-72c1-c760b3f540db/mzaf_8753858293203555793.plus.aac.p.m4a",
     "t": "How You Remind Me"
    }
-  },
-  "night lovell": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/f0/af/a1/f0afa14f-18c6-8088-cbb2-df25f6fd6b82/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/night-lovell/954917315",
-   "checked": "2026-11-17",
-   "last": "2026-12-09",
-   "pvNone": "2026-11-24"
   },
   "nimino": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/79/f5/f879f56a-9248-4b12-264e-3920854310f8/197187256372.png/400x400bb.jpg",
@@ -3139,38 +3087,6 @@
   }
  },
  "shows": {
-  "2026-12-09-ballarena-jonas-brothers": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-bouldertheater-father-john-misty--solo-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-globehall-josie-edwards": {
-   "img": "https://globehall.com/wp-content/uploads/2026/09/josie-edwards.jpeg",
-   "src": "venue"
-  },
-  "2026-12-09-hidive-creekbed-carter-hogan": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-ogden-night-lovell": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-09-roxybroadway-open-jazz-jam": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
-  "2026-12-09-stampede-ladies-night---noche-sonidera": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-10-blackbox-boredomfighters-benefit--underbelly": {
    "none": true,
    "checked": "2026-12-07"
