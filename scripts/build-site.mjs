@@ -89,6 +89,9 @@ a{color:var(--ink)} a:hover{color:var(--pink)}
 .logo b{background:var(--pink);color:#0B0B0B;padding:0 6px;font-weight:400}
 .cta{font-family:Anton,Impact,sans-serif;text-transform:uppercase;background:var(--pink);color:#0B0B0B;text-decoration:none;padding:8px 14px;display:inline-block;transform:rotate(-1.5deg)}
 .cta:hover{color:#0B0B0B;background:var(--ink)}
+.topr{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.merch{font-family:Anton,Impact,sans-serif;text-transform:uppercase;color:var(--pink);text-decoration:none;padding:6px 10px;border:2px solid var(--pink)}
+.merch:hover{background:var(--pink);color:#0B0B0B}
 h1{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:clamp(34px,7vw,60px);line-height:.95;margin:0 0 10px;font-weight:400}
 h2{font-family:Anton,Impact,sans-serif;text-transform:uppercase;font-size:26px;font-weight:400;margin:30px 0 10px;border-bottom:2px dashed var(--line);padding-bottom:6px}
 .lede{color:var(--muted);font-family:"Special Elite",monospace;margin:0 0 14px}
@@ -127,7 +130,7 @@ ${ogImage ? `<meta property="og:image" content="${esc(ogImage)}">` : ""}<meta na
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, "\\u003c")}</script>`).join("\n")}
 ${ev ? `<meta name="sms-ev" content="${esc(ev)}">\n` : ""}<script src="/t.js" defer></script>
 </head><body><div class="wrap">
-<header class="top"><a class="logo" href="/">Show me <b>shows</b></a><a class="cta" href="/">Open the full calendar →</a></header>
+<header class="top"><a class="logo" href="/">Show me <b>shows</b></a><span class="topr"><a class="merch" href="https://show-me-shows-shop.fourthwall.com">Merch</a><a class="cta" href="/">Open the full calendar →</a></span></header>
 ${body}
 <footer>
 <div class="cities">${CITIES.map(c => `<a href="/${c.slug}/">${esc(c.name)}</a>`).join("")}</div>

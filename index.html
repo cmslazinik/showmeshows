@@ -74,6 +74,8 @@ nav.tabs a{font-family:var(--font-display);text-transform:uppercase;font-size:cl
 nav.tabs a[aria-current="page"]{background:var(--ink);color:var(--paper)}
 nav.tabs a:hover:not([aria-current="page"]){border-color:var(--ink)}
 nav.tabs a.admin-tab{color:var(--blue)}
+nav.tabs a.merch-tab{color:var(--pink)}
+nav.tabs a.merch-tab:hover{border-color:var(--pink)}
 
 main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;padding-top:24px;padding-bottom:60px}
 @media (max-width:900px){main.grid{grid-template-columns:minmax(0,1fr)}}
@@ -522,6 +524,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   .more-sheet a{font-family:var(--font-display);font-size:20px;text-transform:uppercase;color:var(--ink);text-decoration:none;padding:10px 10px 8px;border:2px solid var(--ink)}
   .more-sheet a.wide{grid-column:1/-1;background:var(--pink);color:var(--on-pink);border-color:var(--pink)}
   .more-sheet a.wide#more-admin{background:transparent;color:var(--ink);border-color:var(--ink)}
+  .more-sheet a.wide.merch{background:transparent;color:var(--pink);border-color:var(--pink)}
   .more-sheet a[aria-current="page"]{background:var(--ink);color:var(--paper)}
 }
 </style>
@@ -549,6 +552,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
       <a href="#saved" data-view="saved">Saved<span id="saved-n"></span></a>
       <a href="#passport" data-view="passport">Passport<span id="pp-n"></span></a>
       <a href="#submit" data-view="submit">Submit a Show</a>
+      <a href="https://show-me-shows-shop.fourthwall.com" class="merch-tab">Merch</a>
       <a href="#admin" data-view="admin" class="admin-tab hidden" id="admin-tab">Admin</a>
     </nav>
   </div>
@@ -799,12 +803,13 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
   <a href="#venues" data-view="venues">Venues</a>
   <a href="#reviews" data-view="reviews">Reviews</a>
   <a href="#passport" data-view="passport">Passport</a>
+  <a href="https://show-me-shows-shop.fourthwall.com" class="wide merch">Merch: shirts, hats &amp; more</a>
   <a href="#submit" data-view="submit" class="wide">Submit a show</a>
   <button type="button" id="get-app" class="wide hidden">Get the app</button>
   <a href="#admin" data-view="admin" class="wide hidden" id="more-admin">Admin</a>
 </div>
 
-<footer><div class="wrap">Show Me Shows · <a href="/st-louis/">St. Louis, MO &amp; Metro East IL</a> · <a href="/chicago/">Chicago, IL</a> · <a href="/nashville/">Nashville, TN</a> · <a href="/denver/">Denver, CO</a> · <a href="/kansas-city/">Kansas City, MO/KS</a> · <a href="/phoenix/">Phoenix, AZ</a> · Venue guides and full show lists for each city at those links. Made for people who'd rather be at a show. · Bands, venues and sponsors: <a href="/advertise/">advertise with us</a> or email <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> · <a href="#" id="admin-link">Admin sign in</a></div></footer>
+<footer><div class="wrap">Show Me Shows · <a href="/st-louis/">St. Louis, MO &amp; Metro East IL</a> · <a href="/chicago/">Chicago, IL</a> · <a href="/nashville/">Nashville, TN</a> · <a href="/denver/">Denver, CO</a> · <a href="/kansas-city/">Kansas City, MO/KS</a> · <a href="/phoenix/">Phoenix, AZ</a> · Venue guides and full show lists for each city at those links. Made for people who'd rather be at a show. · Bands, venues and sponsors: <a href="/advertise/">advertise with us</a> or email <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> · <a href="https://show-me-shows-shop.fourthwall.com">Merch</a> · <a href="#" id="admin-link">Admin sign in</a></div></footer>
 
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
