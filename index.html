@@ -1491,6 +1491,9 @@ function pinIc(){ const n=el("span",{class:"addr-ic","aria-hidden":"true"}); n.i
 function hasStreet(v){ return !!(v && v.addr && /^\s*\d/.test(v.addr)); }
 function gmapsUrl(v){ return "https://www.google.com/maps/dir/?api=1&destination="+encodeURIComponent(v.addr && v.addr.includes(",") ? v.name+", "+v.addr : v.lat+","+v.lon); }
 function uberUrl(v){ return "https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[latitude]="+v.lat+"&dropoff[longitude]="+v.lon+"&dropoff[nickname]="+encodeURIComponent(v.name)+(v.addr?"&dropoff[formatted_address]="+encodeURIComponent(v.addr):""); }
+/* Stay22 hotel links (affiliate id "showmeshows"); dates = show night when known */
+function hotelUrl(v,date){ let u="https://www.stay22.com/allez/roam?aid=showmeshows&campaign="+encodeURIComponent((state.city||"site")+"_"+(date?"show":"venue"))+(v.lat!=null?"&lat="+v.lat+"&lng="+v.lon:"&address="+encodeURIComponent(v.name+", "+(v.addr||"")));
+  if(date){ const d=new Date(date+"T12:00:00"); d.setDate(d.getDate()+1); u+="&checkin="+date+"&checkout="+d.toISOString().slice(0,10); } return u; }
 function lyftUrl(v){ return "https://lyft.com/ride?id=lyft&destination[latitude]="+v.lat+"&destination[longitude]="+v.lon; }
 function rideLinks(v,onTap,cls){ return v&&v.lat!=null ? [el("a",{class:cls,target:"_blank",rel:"noopener",href:uberUrl(v),text:"Uber ↗",onclick:onTap}), el("a",{class:cls,target:"_blank",rel:"noopener",href:lyftUrl(v),text:"Lyft ↗",onclick:onTap})] : []; }
 function amapsUrl(v){ return "https://maps.apple.com/?q="+encodeURIComponent(v.name)+(v.addr?"&address="+encodeURIComponent(v.addr):"")+(v.lat!=null?"&ll="+v.lat+","+v.lon:""); }
@@ -1560,7 +1563,7 @@ function showCard(s){
           el("a",{href:googleCalUrl(s),target:"_blank",rel:"noopener",text:"Google Calendar ↗"}),
           el("button",{type:"button",text:"Apple / Outlook",onclick:()=>addToCalendar(s)}),
           ...(onSaleLabel(s) ? [el("span",{class:"menu-sep",text:"On-sale reminder"}), ...remindItems(s)] : [])]) : null,
-        (st!=="cancelled" && s.v.lat!=null) ? actMenu("ride","Ride","Get a ride to "+s.v.name,rideLinks(s.v,()=>track("rd",s))) : null,
+        (st!=="cancelled" && s.v.lat!=null) ? actMenu("ride","Ride","Get a ride to "+s.v.name,[...rideLinks(s.v,()=>track("rd",s)), el("span",{class:"menu-sep",text:"Staying the night?"}), el("a",{href:hotelUrl(s.v,s.date),target:"_blank",rel:"noopener sponsored",text:"Hotels nearby ↗"})]) : null,
         actMenu("listen","Listen","Listen to "+s.artist,[
           el("a",{href:spotifyLink(s.spotify)||listenUrl(s),target:"_blank",rel:"noopener",text:"Spotify ↗"}),
           el("a",{href:appleMusicLink(s.apple)||appleMusicUrl(s),target:"_blank",rel:"noopener",text:"Apple Music ↗"}),
@@ -1955,7 +1958,7 @@ function renderVenuePage(){
             copyAddrBtn(v,"btn small"),
             el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:gmapsUrl(v),text:"Google Maps ↗",onclick:()=>trackV("dr",v.key)}),
             el("a",{class:"btn small ghost",target:"_blank",rel:"noopener",href:amapsUrl(v),text:"Apple Maps ↗",onclick:()=>trackV("dr",v.key)})),
-          v.lat!=null ? el("div",{class:"addr-btns ride-btns"}, el("span",{class:"ride-lab",text:"Get a ride:"}), ...rideLinks(v,()=>trackV("rd",v.key),"btn small ghost")) : null) : null,
+          v.lat!=null ? el("div",{class:"addr-btns ride-btns"}, el("span",{class:"ride-lab",text:"Get a ride:"}), ...rideLinks(v,()=>trackV("rd",v.key),"btn small ghost"), el("a",{class:"btn small ghost",target:"_blank",rel:"noopener sponsored",href:hotelUrl(v),text:"Hotels nearby ↗"})) : null) : null,
         el("div",{class:"vpage-actions"},
           el("a",{class:"stars-link",href:"#reviews",onclick:()=>{state.reviewVenue=v.key;},text: r.count ? "★ "+r.avg.toFixed(1)+" from "+r.count+" review"+(r.count===1?"":"s")+(r.tags.length?" · "+r.tags.join(", "):"") : "No reviews yet · write the first"}),
           v.lat!=null ? el("a",{class:"stars-link",href:"#map",onclick:()=>{state.mapVenue=v.key;},text:"See it on the map"}) : null,
