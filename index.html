@@ -67,14 +67,15 @@ header.mast{border-bottom:4px solid var(--ink);padding:22px 0 0}
 .mast-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap}
 .logo{font-family:var(--font-display);font-size:clamp(48px,9vw,104px);line-height:.88;letter-spacing:.5px;margin:0;text-transform:uppercase}
 .logo span{background:var(--pink);color:var(--on-pink);padding:0 .08em}
+@media (min-width:701px){.logo{margin-bottom:.12em}.mast-right .tag{margin:0}.beer-top{margin-top:-2px}}
 .tag{font-family:var(--font-type);font-size:13px;color:var(--muted);max-width:30ch;text-align:right}
 .tag strong{color:var(--ink);display:block;font-size:14px}
-nav.tabs{display:flex;gap:0;margin-top:18px;overflow-x:auto}
-nav.tabs a{font-family:var(--font-display);text-transform:uppercase;font-size:clamp(15px,1.45vw,19px);letter-spacing:.3px;text-decoration:none;color:var(--ink);padding:8px clamp(6px,.7vw,10px) 6px;border:2px solid transparent;border-bottom:none;white-space:nowrap}
+nav.tabs{display:flex;gap:0;margin-top:24px;overflow-x:auto;scrollbar-width:none}
+nav.tabs a{font-family:var(--font-display);text-transform:uppercase;font-size:clamp(14px,1.28vw,19px);letter-spacing:.3px;text-decoration:none;color:var(--ink);padding:8px clamp(5px,.6vw,10px) 6px;border:2px solid transparent;border-bottom:none;white-space:nowrap}
 nav.tabs a[aria-current="page"]{background:var(--ink);color:var(--paper)}
 nav.tabs a:hover:not([aria-current="page"]){border-color:var(--ink)}
 nav.tabs a.admin-tab{color:var(--blue)}
-nav.tabs a.merch-tab{color:var(--pink)}
+nav.tabs a.merch-tab{color:var(--pink);margin-left:auto}
 nav.tabs a.merch-tab:hover{border-color:var(--pink)}
 
 main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;padding-top:24px;padding-bottom:60px}
