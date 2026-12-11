@@ -133,6 +133,7 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .show:has(details[open]){z-index:30}
 .shows{gap:18px!important}
 .show.featured{border:2px solid var(--pink);box-shadow:5px 5px 0 var(--pink)}
+.beer-top{margin:4px 0 0;font-family:"Special Elite",monospace;font-size:12px;letter-spacing:.3px;opacity:.75;text-align:right}.beer-top a{color:var(--pink);text-decoration:none;border-bottom:1px dashed var(--pink)}.beer-top a:hover{opacity:1;border-bottom-style:solid}@media (max-width:700px){.beer-top{text-align:right;font-size:11px;margin-top:10px}.bt-free{display:none}}
 .adm-money{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:8px 0 18px}.adm-m{display:block;border:2px solid var(--ink);padding:10px 12px;text-decoration:none;color:inherit}.adm-m:hover{border-color:var(--pink)}.adm-m b{display:block;color:var(--pink);margin-bottom:4px}.adm-m span{font-size:13px;opacity:.85}
 .feat-badge{grid-column:1/-1;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--pink);font-weight:600}
 .artist{font-family:var(--font-display);font-size:26px;line-height:1.05;text-transform:uppercase;margin:0;letter-spacing:.3px;overflow-wrap:anywhere}
@@ -539,6 +540,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
         <div class="city-switch"><label for="city-pick">City</label>
           <select id="city-pick"><option value="stl">St. Louis</option><option value="chi">Chicago</option><option value="nash">Nashville</option><option value="denver">Denver</option><option value="kc">Kansas City</option><option value="phx">Phoenix</option></select></div>
         <p class="tag"><strong id="today-line"><script>document.currentScript.parentNode.textContent=new Date().toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"})</script></strong><span id="city-tag">Every live show in St. Louis &amp; the Metro East: clubs, bars, breweries, theaters, arenas, festivals.</span></p>
+        <p class="beer-top"><span class="bt-free">Free &amp; independent · </span><a href="https://buymeacoffee.com/showmeshows" target="_blank" rel="noopener">🍺 Buy us a beer</a></p>
       </div>
     </div>
     <nav class="tabs" aria-label="Sections">
