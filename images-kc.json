@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-10T09:56:11.653Z",
+ "updated": "2026-12-11T11:55:15.395Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -52,6 +52,15 @@
   "bach s musical offering": {
    "none": true,
    "checked": "2026-11-18"
+  },
+  "back alley": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fa/db/22/fadb227e-207a-b824-fc15-1e861527d533/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1363527634,
+   "link": "https://music.apple.com/us/artist/back-alley/1363527634",
+   "checked": "2026-12-11",
+   "last": "2027-02-15",
+   "pvNone": "2026-12-11"
   },
   "basso vox": {
    "none": true,
@@ -329,6 +338,14 @@
     "t": "Paris (Ooh La La)"
    }
   },
+  "guilt trip": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
+  "haywire": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "heavy petty": {
    "none": true,
    "checked": "2026-11-27"
@@ -348,6 +365,18 @@
     "t": "Sea Shanty Medley"
    }
   },
+  "howling giant": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/3c/db/b8/3cdbb84d-8f54-62ec-17eb-7ffe3bf62fa4/760137283027.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1140633396,
+   "link": "https://music.apple.com/us/artist/howling-giant/1140633396",
+   "checked": "2026-12-11",
+   "last": "2027-04-23",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/a8/85/dea88590-460f-70f8-7eab-3839844e1fa7/mzaf_1551616307750841033.plus.aac.p.m4a",
+    "t": "Mothership"
+   }
+  },
   "hudson electric": {
    "none": true,
    "checked": "2026-11-18"
@@ -356,6 +385,18 @@
    "none": true,
    "checked": "2026-11-17"
   },
+  "hurray for the riff raff": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/80/9e/50/809e5036-980d-8173-c402-31883ceafdb2/859708007688_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 301631355,
+   "link": "https://music.apple.com/us/artist/hurray-for-the-riff-raff/301631355",
+   "checked": "2026-12-11",
+   "last": "2027-03-27",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/30/a2/7e30a23a-35b6-58ed-6ffe-2946ef8f9a9a/mzaf_10456303956901323688.plus.aac.p.m4a",
+    "t": "Utopian Impulse"
+   }
+  },
   "i heart r and b": {
    "none": true,
    "checked": "2026-11-27"
@@ -363,6 +404,18 @@
   "indigo hour": {
    "none": true,
    "checked": "2026-11-17"
+  },
+  "jack and jack": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/55/f7/cb55f74d-c020-0e58-2904-6ce6976f5779/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 944171951,
+   "link": "https://music.apple.com/us/artist/jack-jack/944171951",
+   "checked": "2026-12-11",
+   "last": "2027-04-04",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/a0/81/d7a0814a-f4e7-e40d-ed6d-ab867e8cbf81/mzaf_5808144137263739282.plus.aac.p.m4a",
+    "t": "Like That (Jack's Version)"
+   }
   },
   "jackson dean": {
    "none": true,
@@ -413,6 +466,18 @@
     "t": "¡Corre!"
    }
   },
+  "johnnie guilbert": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/62/9e/98/629e98b1-2f9f-8217-239a-dfffe54945de/859715691665_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1045999200,
+   "link": "https://music.apple.com/us/artist/johnnie-guilbert/1045999200",
+   "checked": "2026-12-11",
+   "last": "2027-03-16",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0e/a1/03/0ea103df-ff36-c83f-79b0-a665ffa84d5c/mzaf_10158020948532680272.plus.aac.p.m4a",
+    "t": "Vampire"
+   }
+  },
   "jon spencer": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/9b/16/1d9b1600-378c-82e1-bf3c-5656be5bcda6/13956.jpg/400x400bb.jpg",
    "src": "apple",
@@ -422,6 +487,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/c7/c7/35c7c72d-5706-bb3c-028b-2edf83e93327/mzaf_10341348165831615952.plus.aac.p.m4a",
     "t": "Nevermore Blues"
+   }
+  },
+  "jonathan richman": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/17/bf/56/17bf56c1-b8ad-2bc3-f2c3-dc63ffd53a10/s03.jsbamgjf.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 161374,
+   "link": "https://music.apple.com/us/artist/jonathan-richman/161374",
+   "checked": "2026-12-11",
+   "last": "2027-02-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e9/49/78/e949781d-fda2-0432-dbf2-08bf5be36075/mzaf_1833693224976253135.plus.aac.p.m4a",
+    "t": "Roadrunner"
    }
   },
   "josh meloy": {
@@ -597,6 +674,18 @@
     "t": "Cooler Than Me"
    }
   },
+  "mei semones": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/32/b5/7632b5ce-7e83-f84a-c8f1-781bf02e8bec/51459.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1502896956,
+   "link": "https://music.apple.com/us/artist/mei-semones/1502896956",
+   "checked": "2026-12-11",
+   "last": "2027-05-04",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/da/e7/43/dae7431b-292c-86b6-4226-27ba6b57ccc8/mzaf_16293489757738213170.plus.aac.p.m4a",
+    "t": "Dumb Feeling"
+   }
+  },
   "meshuggah": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/b4/02/f3/mzi.jvtibiiu.tif/400x400bb.jpg",
    "src": "apple",
@@ -681,9 +770,33 @@
    "checked": "2026-11-20",
    "skip": "event"
   },
+  "ninth key": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/ab/16/79ab16b3-1efd-b570-9cb9-3a4599bcdeb4/193436476331_NinthKeyHappyFeelsLikeSingleArt.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1896062551,
+   "link": "https://music.apple.com/us/artist/ninth-key/1896062551",
+   "checked": "2026-12-11",
+   "last": "2027-03-23",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e0/2f/0f/e02f0fc2-091c-3d2e-eafb-abbd54503de5/mzaf_18429976426624514443.plus.aac.p.m4a",
+    "t": "ONE MORE TIME"
+   }
+  },
   "nirvana grunge night": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "noah gundersen": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/19/68/19/19681957-4551-9c41-bb4d-e4ee5a924104/656605147246.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 285059688,
+   "link": "https://music.apple.com/us/artist/noah-gundersen/285059688",
+   "checked": "2026-12-11",
+   "last": "2027-03-02",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7e/d9/bd/7ed9bd67-4620-df78-0d1b-1d529ada8fcc/mzaf_7064245085335909589.plus.aac.p.m4a",
+    "t": "Heaven"
+   }
   },
   "pepper": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7c/03/22/7c032210-7906-7f19-062a-34253d4b5a55/mzi.tdhupgdh.tif/400x400bb.jpg",
@@ -959,6 +1072,10 @@
     "t": "Warm Safe Place"
    }
   },
+  "strike": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "sullivan king": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/61/21/da/6121da90-1175-b86b-ce38-4480d375f3f8/742779546258.png/400x400bb.jpg",
    "src": "apple",
@@ -1157,6 +1274,18 @@
     "t": "She's a Country Music Fan"
    }
   },
+  "willi carlisle": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/0a/03/cc0a03eb-c8ec-f18f-93eb-e6bd38208094/128092.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1166038141,
+   "link": "https://music.apple.com/us/artist/willi-carlisle/1166038141",
+   "checked": "2026-12-11",
+   "last": "2027-03-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/5b/88/4e5b8891-bde1-89cc-3c4e-1f063a9952b7/mzaf_781647920538845470.plus.aac.p.m4a",
+    "t": "Gas Station"
+   }
+  },
   "william elliott whitmore and will hoge": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/63/0b/f1/630bf127-4e2c-29ff-de84-91493b7d6318/0045778697465.png/400x400bb.jpg",
    "src": "apple",
@@ -1346,6 +1475,10 @@
   "2026-12-28-blueroomkc-monday-night-jam-session--nomad": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1196304916%252F2197883838193%252F1%252Foriginal.20261021-190227%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D00635bb90672314a908f47b5b0e24a04&w=940&q=75",
    "src": "venue"
+  },
+  "2026-12-28-bottleneck-guilt-trip": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2026-12-29-tmobilecenter-trans-siberian-orchestra": {
    "none": true,
@@ -1611,6 +1744,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-02-15-bottleneck-back-alley": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-02-15-kctruman-public-image-ltd--pil-": {
    "none": true,
    "checked": "2026-12-07"
@@ -1655,6 +1792,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-02-21-bottleneck-jonathan-richman": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-02-21-kauffman-kansas-city-symphony--peter-and-the-wolf": {
    "none": true,
    "checked": "2026-12-07"
@@ -1686,6 +1827,10 @@
   "2027-02-27-midwesttrust-chicken-wire-empire": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-02-bottleneck-noah-gundersen": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-03-02-kauffman-samara-joy": {
    "none": true,
@@ -1743,6 +1888,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-03-09-bottleneck-strike": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-03-09-kauffman-jazz-at-lincoln-center-orchestra-with-wynton-marsalis": {
    "none": true,
    "checked": "2026-12-10"
@@ -1787,6 +1936,10 @@
    "img": "https://images.sk-static.com/images/media/img/col6/20140119-200127-453485.jpg",
    "src": "venue"
   },
+  "2027-03-16-bottleneck-johnnie-guilbert": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-03-17-kauffman-an-irish-celebration": {
    "none": true,
    "checked": "2026-12-10"
@@ -1798,6 +1951,10 @@
   "2027-03-19-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-20-bottleneck-willi-carlisle": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-03-20-granadalawrence-power-trip": {
    "none": true,
@@ -1811,9 +1968,17 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-03-22-bottleneck-haywire": {
+   "img": "https://images.sk-static.com/images/media/img/col6/20120808-091919-991402.jpg",
+   "src": "venue"
+  },
   "2027-03-22-kcencore-ruby-waters": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-23-bottleneck-ninth-key": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-03-24-kctruman-beach-bunny": {
    "none": true,
@@ -1834,6 +1999,10 @@
   "2027-03-26-kctruman-sevendust": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-27-bottleneck-hurray-for-the-riff-raff": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-03-27-kcmidland-sullivan-king": {
    "none": true,
@@ -1862,6 +2031,10 @@
   "2027-04-03-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-04-04-bottleneck-jack-and-jack": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-04-04-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher": {
    "none": true,
@@ -1963,6 +2136,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-04-23-bottleneck-howling-giant": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-04-23-kauffman-national-symphony-orchestra-with-gianandrea-noseda-and-ray-chen": {
    "none": true,
    "checked": "2026-12-10"
@@ -1999,9 +2176,17 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-05-04-bottleneck-mei-semones": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-05-04-kcmidland-slash-featuring-myles-kennedy-and-the-conspirators": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-05-05-bottleneck-mei-semones": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-05-05-kctruman-tori-kelly": {
    "none": true,
