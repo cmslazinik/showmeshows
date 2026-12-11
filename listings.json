@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T10:34:29Z",
+ "updated": "2026-12-11T10:35:14Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -3287,19 +3287,6 @@
    "source": "https://www.songkick.com/concerts/43387481-dj-mahf-at-atomic-lounge-atomic-by-jamo"
   },
   {
-   "id": "2026-12-10-fox-lindsey-stirling",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "artist": "Lindsey Stirling",
-   "support": "ARKAI",
-   "venue": "fox",
-   "genre": "Electronic/DJ",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43380129-lindsey-stirling-at-fabulous-fox-theatre",
-   "source": "https://www.songkick.com/concerts/43380129-lindsey-stirling-at-fabulous-fox-theatre",
-   "priceRange": "$59–$176"
-  },
-  {
    "id": "2026-12-10-sheldon-it-s-a-holly-jazzy-christmas",
    "date": "2026-12-10",
    "time": "",
@@ -3336,6 +3323,19 @@
    "price": "Free",
    "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
    "source": "https://www.broadwayoysterbar.com/musicsched.html"
+  },
+  {
+   "id": "2026-12-10-fox-lindsey-stirling",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "artist": "Lindsey Stirling",
+   "support": "ARKAI",
+   "venue": "fox",
+   "genre": "Electronic/DJ",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43380129-lindsey-stirling-at-fabulous-fox-theatre",
+   "source": "https://www.songkick.com/concerts/43380129-lindsey-stirling-at-fabulous-fox-theatre",
+   "priceRange": "$59–$176"
   },
   {
    "id": "2026-12-10-powell-in-unison-christmas-with-jenifer-lewis---st--louis-symphony-orchestra",
@@ -3387,18 +3387,6 @@
    "price": "Ticketed",
    "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
    "source": "https://www.broadwayoysterbar.com/musicsched.html"
-  },
-  {
-   "id": "2026-12-11-atomic-armchair-boogie",
-   "date": "2026-12-11",
-   "time": "20:00",
-   "artist": "Armchair Boogie",
-   "support": "",
-   "venue": "atomic",
-   "genre": "Country",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43491036-armchair-boogie-at-atomic-by-jamo",
-   "source": "https://www.songkick.com/concerts/43491036-armchair-boogie-at-atomic-by-jamo"
   },
   {
    "id": "2026-12-11-atomic-ish-ensemble",
@@ -3488,6 +3476,18 @@
    "added": "2026-11-10"
   },
   {
+   "id": "2026-12-11-atomic-armchair-boogie",
+   "date": "2026-12-11",
+   "time": "20:00",
+   "artist": "Armchair Boogie",
+   "support": "",
+   "venue": "atomic",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43491036-armchair-boogie-at-atomic-by-jamo",
+   "source": "https://www.songkick.com/concerts/43491036-armchair-boogie-at-atomic-by-jamo"
+  },
+  {
    "id": "2026-12-11-pageant-dimefest-2026",
    "date": "2026-12-11",
    "time": "20:00",
@@ -3553,19 +3553,6 @@
    "source": "https://www.broadwayoysterbar.com/musicsched.html"
   },
   {
-   "id": "2026-12-12-fox-brett-eldredge",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "artist": "Brett Eldredge",
-   "support": "",
-   "venue": "fox",
-   "genre": "Country",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43334697-brett-eldredge-at-fabulous-fox-theatre",
-   "source": "https://www.songkick.com/concerts/43334697-brett-eldredge-at-fabulous-fox-theatre",
-   "priceRange": "$33–$208"
-  },
-  {
    "id": "2026-12-12-factory-corey-kent",
    "date": "2026-12-12",
    "time": "",
@@ -3600,18 +3587,6 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43479851-holy-posers-at-atomic-by-jamo",
    "source": "https://www.songkick.com/concerts/43479851-holy-posers-at-atomic-by-jamo"
-  },
-  {
-   "id": "2026-12-12-redflag-voodoo-glow-skulls",
-   "date": "2026-12-12",
-   "time": "19:30",
-   "artist": "Voodoo Glow Skulls",
-   "support": "",
-   "venue": "redflag",
-   "genre": "Indie/Alt",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43395315-voodoo-glow-skulls-at-red-flag",
-   "source": "https://www.songkick.com/concerts/43395315-voodoo-glow-skulls-at-red-flag"
   },
   {
    "id": "2026-12-12-powell-disney-in-concert",
@@ -3678,6 +3653,18 @@
    "added": "2026-11-10"
   },
   {
+   "id": "2026-12-12-redflag-voodoo-glow-skulls",
+   "date": "2026-12-12",
+   "time": "19:30",
+   "artist": "Voodoo Glow Skulls",
+   "support": "",
+   "venue": "redflag",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43395315-voodoo-glow-skulls-at-red-flag",
+   "source": "https://www.songkick.com/concerts/43395315-voodoo-glow-skulls-at-red-flag"
+  },
+  {
    "id": "2026-12-12-jazzstl-jim-manley--a-very-manley-christmas",
    "date": "2026-12-12",
    "time": "19:30",
@@ -3688,6 +3675,19 @@
    "price": "Ticketed",
    "tickets": "https://jazzstl.evenue.net/events/JSL11DEC26",
    "source": "https://www.metrotix.com/events/detail/jsl-jim-manley"
+  },
+  {
+   "id": "2026-12-12-fox-brett-eldredge",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "artist": "Brett Eldredge",
+   "support": "",
+   "venue": "fox",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43334697-brett-eldredge-at-fabulous-fox-theatre",
+   "source": "https://www.songkick.com/concerts/43334697-brett-eldredge-at-fabulous-fox-theatre",
+   "priceRange": "$33–$208"
   },
   {
    "id": "2026-12-12-orh-nouget---pothead-usa",
@@ -3741,20 +3741,6 @@
    "tickets": "https://www.songkick.com/concerts/43529249-koffin-kats-at-red-flag",
    "source": "https://www.songkick.com/concerts/43529249-koffin-kats-at-red-flag",
    "added": "2026-11-23"
-  },
-  {
-   "id": "2026-12-13-fox-love-actually-in-concert",
-   "date": "2026-12-13",
-   "time": "19:00",
-   "artist": "Love Actually In Concert",
-   "support": "",
-   "venue": "fox",
-   "genre": "Classical/Orchestra",
-   "price": "Ticketed",
-   "tickets": "https://fabulousfox.evenue.net/events/FOX13DEC26",
-   "source": "https://www.fabulousfox.com/events",
-   "added": "2026-12-07",
-   "priceRange": "$49.50–$109.50"
   },
   {
    "id": "2026-12-13-powell-disney-in-concert",
@@ -3839,6 +3825,20 @@
    "status": "cancelled"
   },
   {
+   "id": "2026-12-13-fox-love-actually-in-concert",
+   "date": "2026-12-13",
+   "time": "19:00",
+   "artist": "Love Actually In Concert",
+   "support": "",
+   "venue": "fox",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://fabulousfox.evenue.net/events/FOX13DEC26",
+   "source": "https://www.fabulousfox.com/events",
+   "added": "2026-12-07",
+   "priceRange": "$49.50–$109.50"
+  },
+  {
    "id": "2026-12-13-pops-ill-ni-o",
    "date": "2026-12-13",
    "time": "19:00",
@@ -3887,7 +3887,7 @@
    "venue": "duck",
    "genre": "Metal/Hardcore",
    "price": "Ticketed",
-   "tickets": "https://blueberryhill.com/event/guilt-trip/",
+   "tickets": "https://www.etix.com/ticket/p/36535274/",
    "source": "https://blueberryhill.com/shows/"
   },
   {
@@ -3984,33 +3984,6 @@
    "source": "https://thefactorystl.com/"
   },
   {
-   "id": "2026-12-16-fox-straight-no-chaser",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "artist": "Straight No Chaser",
-   "support": "",
-   "venue": "fox",
-   "genre": "Pop",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre",
-   "source": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre",
-   "priceRange": "$37.50–$97.50"
-  },
-  {
-   "id": "2026-12-16-pops-the-spill-canvas",
-   "date": "2026-12-16",
-   "time": "19:00",
-   "artist": "The Spill Canvas",
-   "support": "",
-   "venue": "pops",
-   "genre": "Punk/Emo",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
-   "source": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
-   "added": "2026-12-07",
-   "ages": "All ages"
-  },
-  {
    "id": "2026-12-16-bob-emily-wallace",
    "date": "2026-12-16",
    "time": "15:00",
@@ -4037,6 +4010,20 @@
    "added": "2026-11-11"
   },
   {
+   "id": "2026-12-16-pops-the-spill-canvas",
+   "date": "2026-12-16",
+   "time": "19:00",
+   "artist": "The Spill Canvas",
+   "support": "",
+   "venue": "pops",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
+   "source": "https://www.songkick.com/concerts/43421618-spill-canvas-at-pops-old-location",
+   "added": "2026-12-07",
+   "ages": "All ages"
+  },
+  {
    "id": "2026-12-16-pops-emo-orchestra",
    "date": "2026-12-16",
    "time": "19:00",
@@ -4049,6 +4036,19 @@
    "tickets": "https://www.ticketweb.com/event/emo-orchestra-with-the-spill-pops-concert-venue-tickets/14326294?pl=pops",
    "source": "https://www.popsrocks.com/",
    "ages": "All ages"
+  },
+  {
+   "id": "2026-12-16-fox-straight-no-chaser",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "artist": "Straight No Chaser",
+   "support": "",
+   "venue": "fox",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre",
+   "source": "https://www.songkick.com/concerts/43231998-straight-no-chaser-at-fabulous-fox-theatre",
+   "priceRange": "$37.50–$97.50"
   },
   {
    "id": "2026-12-16-jazzstl-anita-jackson--holiday-house-party",
@@ -4073,18 +4073,6 @@
    "price": "Ticketed",
    "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
    "source": "https://www.broadwayoysterbar.com/musicsched.html"
-  },
-  {
-   "id": "2026-12-17-pops-creed-fisher",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "artist": "Creed Fisher",
-   "support": "",
-   "venue": "pops",
-   "genre": "Country",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/creed-fisher-pops-concert-venue-tickets/14312304?pl=pops",
-   "source": "https://www.popsrocks.com/"
   },
   {
    "id": "2026-12-17-pageant-el-monstero",
@@ -4125,6 +4113,18 @@
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
    "added": "2026-11-11",
    "priceRange": "$45–$125"
+  },
+  {
+   "id": "2026-12-17-pops-creed-fisher",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "artist": "Creed Fisher",
+   "support": "",
+   "venue": "pops",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/creed-fisher-pops-concert-venue-tickets/14312304?pl=pops",
+   "source": "https://www.popsrocks.com/"
   },
   {
    "id": "2026-12-17-familyarena-the-gatlin-brothers",
@@ -4194,18 +4194,6 @@
    "priceRange": "$23 adv / $28 door"
   },
   {
-   "id": "2026-12-18-pops-jump--america-s-van-halen-",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "artist": "JUMP (America's Van Halen)",
-   "support": "",
-   "venue": "pops",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/jump-americas-van-halen-pops-concert-venue-tickets/14286044?pl=pops",
-   "source": "https://www.popsrocks.com/"
-  },
-  {
    "id": "2026-12-18-factory-stella-lefty",
    "date": "2026-12-18",
    "time": "",
@@ -4228,6 +4216,18 @@
    "price": "Free",
    "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
    "source": "https://www.broadwayoysterbar.com/musicsched.html"
+  },
+  {
+   "id": "2026-12-18-pops-jump--america-s-van-halen-",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "JUMP (America's Van Halen)",
+   "support": "",
+   "venue": "pops",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/jump-americas-van-halen-pops-concert-venue-tickets/14286044?pl=pops",
+   "source": "https://www.popsrocks.com/"
   },
   {
    "id": "2026-12-18-powercreative-erin-bode",
@@ -4416,18 +4416,6 @@
    "source": "https://thefactorystl.com/"
   },
   {
-   "id": "2026-12-19-pops-tantric",
-   "date": "2026-12-19",
-   "time": "19:00",
-   "artist": "Tantric",
-   "support": "",
-   "venue": "pops",
-   "genre": "Rock",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/tantric-25th-anniversary-tour-pops-concert-venue-tickets/14416854?theme=pops",
-   "source": "https://www.popsrocks.com/"
-  },
-  {
    "id": "2026-12-19-duck-the-hirelings",
    "date": "2026-12-19",
    "time": "",
@@ -4465,6 +4453,18 @@
    "tickets": "https://slso.org/get-tickets/event-calendar/",
    "source": "https://slso.org/press-261110-holiday-concerts-26/",
    "added": "2026-11-10"
+  },
+  {
+   "id": "2026-12-19-pops-tantric",
+   "date": "2026-12-19",
+   "time": "19:00",
+   "artist": "Tantric",
+   "support": "",
+   "venue": "pops",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/tantric-25th-anniversary-tour-pops-concert-venue-tickets/14416854?theme=pops",
+   "source": "https://www.popsrocks.com/"
   },
   {
    "id": "2026-12-19-miners-shinsings-orchestra--sinatra-big-band-christmas-celebration",
@@ -5111,6 +5111,19 @@
    "added": "2026-12-07"
   },
   {
+   "id": "2027-01-15-offbroadway-the-late-greats",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "artist": "The Late Greats",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/the-late-greats-15-jan",
+   "source": "https://www.offbroadwaystl.com/shows/the-late-greats-15-jan",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-01-16-pageant-the-phil-collins-experience",
    "date": "2027-01-16",
    "time": "",
@@ -5239,6 +5252,19 @@
    "ages": "All ages"
   },
   {
+   "id": "2027-01-23-offbroadway-william-elliott-whitmore---will-hoge",
+   "date": "2027-01-23",
+   "time": "20:00",
+   "artist": "William Elliott Whitmore & Will Hoge",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/william-elliot-whitmore-23-jan",
+   "source": "https://www.offbroadwaystl.com/shows/william-elliot-whitmore-23-jan",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-01-24-factory-kameron-marlowe",
    "date": "2027-01-24",
    "time": "",
@@ -5311,6 +5337,19 @@
    "tickets": "https://www.etix.com/ticket/p/52239078/kpop-nightkwinterland-stlouis-old-rock-house?partner_id=100",
    "source": "https://oldrockhouse.com/concert-calendar/",
    "ages": "All ages"
+  },
+  {
+   "id": "2027-01-29-offbroadway-deaf-castle",
+   "date": "2027-01-29",
+   "time": "20:00",
+   "artist": "Deaf Castle",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/deaf-castle-29-jan",
+   "source": "https://www.offbroadwaystl.com/shows/deaf-castle-29-jan",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-01-30-pageant-dogs-of-society---the-ultimate-elton-rock-tribute",
@@ -5687,6 +5726,19 @@
    "added": "2026-11-11"
   },
   {
+   "id": "2027-02-17-offbroadway-nini-music",
+   "date": "2027-02-17",
+   "time": "19:30",
+   "artist": "NiNi Music",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/nini-17-feb",
+   "source": "https://www.offbroadwaystl.com/shows/nini-17-feb",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-02-17-duck-the-back-alley",
    "date": "2027-02-17",
    "time": "20:00",
@@ -5723,6 +5775,19 @@
    "price": "Ticketed",
    "tickets": "https://www.offbroadwaystl.com/shows/hans-williams-18-feb",
    "source": "https://www.offbroadwaystl.com/shows"
+  },
+  {
+   "id": "2027-02-19-orh-saint-chuck--the-finale",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "artist": "saint chuck: The Finale",
+   "support": "",
+   "venue": "orh",
+   "genre": "Rock",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/52099289/saint-chuckthe-finale-stlouis-old-rock-house?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-02-19-ryse-bryce-alakai",
@@ -5788,6 +5853,19 @@
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1666224/the-fab-four-tickets?skin=thehawthorn",
    "source": "https://www.thehawthornstl.com/tickets"
+  },
+  {
+   "id": "2027-02-20-orh-bury-the-hatchet--a-tribute-to-the-cranberries",
+   "date": "2027-02-20",
+   "time": "20:00",
+   "artist": "Bury the Hatchet: A Tribute to The Cranberries",
+   "support": "",
+   "venue": "orh",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/75197113/bury-the-hatcheta-tribute-to-the-cranberries-stlouis-old-rock-house?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-02-21-orh-that-1-guy",
@@ -6161,6 +6239,19 @@
    "source": "https://blueberryhill.com/shows/list/?tribe-bar-date=2026-12-26"
   },
   {
+   "id": "2027-03-07-offbroadway-be-your-own-pet",
+   "date": "2027-03-07",
+   "time": "20:00",
+   "artist": "Be Your Own Pet",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/be-your-own-pet-07-mar",
+   "source": "https://www.offbroadwaystl.com/shows/be-your-own-pet-07-mar",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-03-08-hawthorn-mico",
    "date": "2027-03-08",
    "time": "20:00",
@@ -6234,6 +6325,32 @@
    "tickets": "https://www.songkick.com/concerts/43400971-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
    "source": "https://www.songkick.com/concerts/43400971-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
    "added": "2026-11-11"
+  },
+  {
+   "id": "2027-03-11-offbroadway-trever-m--keith---lilly-hiatt",
+   "date": "2027-03-11",
+   "time": "20:00",
+   "artist": "Trever M. Keith & Lilly Hiatt",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/trever-m-keith-lilly-hiatt-11-mar",
+   "source": "https://www.offbroadwaystl.com/shows/trever-m-keith-lilly-hiatt-11-mar",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "2027-03-11-orh-aaron-watson",
+   "date": "2027-03-11",
+   "time": "20:00",
+   "artist": "Aaron Watson",
+   "support": "",
+   "venue": "orh",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/30726605/aaron-watson-stlouis-old-rock-house?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-03-12-delmar-beast-in-black",
@@ -6675,6 +6792,19 @@
    "added": "2026-11-11"
   },
   {
+   "id": "2027-03-26-offbroadway-the-toasters---46-years-in-ska",
+   "date": "2027-03-26",
+   "time": "20:00",
+   "artist": "The Toasters – 46 Years In Ska",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Reggae/Ska",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/the-toasters-26-mar",
+   "source": "https://www.offbroadwaystl.com/shows/the-toasters-26-mar",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-03-27-enterprise-niall-horan",
    "date": "2027-03-27",
    "time": "19:00",
@@ -6854,6 +6984,19 @@
    "source": "https://blueberryhill.com/shows/list/?tribe-bar-date=2026-12-26"
   },
   {
+   "id": "2027-04-03-offbroadway-lombardy",
+   "date": "2027-04-03",
+   "time": "20:00",
+   "artist": "Lombardy",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/lombardy-03-apr",
+   "source": "https://www.offbroadwaystl.com/shows/lombardy-03-apr",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-04-06-delmar-marc-broussard",
    "date": "2027-04-06",
    "time": "",
@@ -6955,6 +7098,19 @@
    "added": "2026-12-04"
   },
   {
+   "id": "2027-04-10-offbroadway-rasputina",
+   "date": "2027-04-10",
+   "time": "20:00",
+   "artist": "Rasputina",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/rasputina-10-apr",
+   "source": "https://www.offbroadwaystl.com/shows/rasputina-10-apr",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-04-11-offbroadway-melrose-avenue---the-50-shades-of-g-day-tour",
    "date": "2027-04-11",
    "time": "",
@@ -7005,6 +7161,19 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/event/0600656299515E1E?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=8"
+  },
+  {
+   "id": "2027-04-15-offbroadway-the-brothers-comatose",
+   "date": "2027-04-15",
+   "time": "20:00",
+   "artist": "The Brothers Comatose",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/the-brothers-comatose-15-apr",
+   "source": "https://www.offbroadwaystl.com/shows/the-brothers-comatose-15-apr",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-04-16-sheldon-julian-lage",
@@ -7060,6 +7229,19 @@
    "ages": "All ages"
   },
   {
+   "id": "2027-04-21-offbroadway-magenta-wave",
+   "date": "2027-04-21",
+   "time": "20:00",
+   "artist": "Magenta Wave",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/magenta-wave-21-apr",
+   "source": "https://www.offbroadwaystl.com/shows/magenta-wave-21-apr",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-04-22-sheldon-st--louis-symphony-live-at-the-sheldon--wind-quintet",
    "date": "2027-04-22",
    "time": "18:30",
@@ -7071,6 +7253,19 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/slso-live-3",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
+  },
+  {
+   "id": "2027-04-22-offbroadway-touche-amore",
+   "date": "2027-04-22",
+   "time": "20:00",
+   "artist": "Touche Amore",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/touche-amore-22-apr",
+   "source": "https://www.offbroadwaystl.com/shows/touche-amore-22-apr",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-04-24-offbroadway-john-hollier---the-r-verie",
@@ -7185,6 +7380,19 @@
    "source": "https://www.thepageant.com/calendar/?sf_paged=8"
   },
   {
+   "id": "2027-05-06-sovereign-the-ultimate-doors",
+   "date": "2027-05-06",
+   "time": "20:00",
+   "artist": "The Ultimate Doors",
+   "support": "",
+   "venue": "sovereign",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/88537103/the-ultimate-doors-stlouis-the-sovereign?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-05-07-sheldon-lizz-wright",
    "date": "2027-05-07",
    "time": "19:00",
@@ -7196,6 +7404,32 @@
    "price": "Ticketed",
    "tickets": "https://www.metrotix.com/events/detail/lizz-wright",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the"
+  },
+  {
+   "id": "2027-05-14-offbroadway-cursive---happy-hollow-20th-anniversary",
+   "date": "2027-05-14",
+   "time": "20:00",
+   "artist": "Cursive – Happy Hollow 20th Anniversary",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/cursive-happy-hollow-20th-anniversary-14-may",
+   "source": "https://www.offbroadwaystl.com/shows/cursive-happy-hollow-20th-anniversary-14-may",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "2027-05-18-offbroadway-racing-mount-pleasant",
+   "date": "2027-05-18",
+   "time": "20:00",
+   "artist": "Racing Mount Pleasant",
+   "support": "",
+   "venue": "offbroadway",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/racing-mount-pleasant-18-may",
+   "source": "https://www.offbroadwaystl.com/shows/racing-mount-pleasant-18-may",
+   "added": "2026-12-11"
   }
  ],
  "lastDeep": "2026-12-07"
