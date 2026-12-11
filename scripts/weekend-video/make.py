@@ -150,7 +150,7 @@ def main():
     out = os.path.join(ROOT, "social", base + ".mp4")
     if not a.no_render: asyncio.run(render(data, out))
     meta = {"ok": True, "city": CITIES[a.city]["name"], "video": "social/" + base + ".mp4",
-            "url": f"https://showmeshows.net/social/{base}.mp4", "caption": caption, "picks": data["picks"], "total": data["total"]}
+            "url": f"https://showmeshows.net/social/{base}.mp4", "caption": caption, "cover_ms": 2500, "picks": data["picks"], "total": data["total"]}
     with open(os.path.join(ROOT, "social", base + ".json"), "w") as f: json.dump(meta, f, indent=1, ensure_ascii=False)
     print(json.dumps(meta, ensure_ascii=False, indent=1))
 
