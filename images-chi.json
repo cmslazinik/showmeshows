@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-10T09:56:11.668Z",
+ "updated": "2026-12-11T10:38:36.721Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -53,10 +53,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/08/bc/7008bc5a-5d4b-43f5-d103-b3b629fba0b7/mzaf_16160254558507803548.plus.aac.p.m4a",
     "t": "mal comunicada"
    }
-  },
-  "alan gresik s swing orchestra": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "alan vuong": {
    "none": true,
@@ -501,7 +497,7 @@
    "appleId": 351352781,
    "link": "https://music.apple.com/us/artist/brett-eldredge/351352781",
    "checked": "2026-12-04",
-   "last": "2026-12-10",
+   "last": "2026-12-11",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/07/2a/ac072ac3-57bd-bcf1-64ae-2314116a4c35/mzaf_10343657881490904072.plus.aac.p.m4a",
     "t": "Wanna Be That Song"
@@ -682,10 +678,6 @@
    "checked": "2026-12-06",
    "last": "2027-01-22",
    "pvNone": "2026-12-06"
-  },
-  "chris farren": {
-   "none": true,
-   "checked": "2026-12-05"
   },
   "chrissy chlapecka": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/1d/35/541d35a2-dd0d-bbbc-6d99-8e02524586df/656465376848_cover.jpg/400x400bb.jpg",
@@ -1454,10 +1446,6 @@
     "t": "Mentirasmentiras"
    }
   },
-  "godhandusa": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
   "good boy daisy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c0/16/0c/c0160c01-e1f6-3da9-820c-2d7892c841a1/445170.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1469,10 +1457,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/70/6e/a2/706ea25a-c2da-e6df-4c0f-9d6cbb9bde60/mzaf_86608216401270471.plus.aac.p.m4a",
     "t": "Someone Like You"
    }
-  },
-  "gorilla glue": {
-   "none": true,
-   "checked": "2026-12-05"
   },
   "gotts street park": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/30/46/15/3046150e-eedc-c0a5-0461-014a1076e184/5400863136857_cover.jpg/400x400bb.jpg",
@@ -1729,18 +1713,6 @@
     "t": "COUNTRY GIRL"
    }
   },
-  "imminence": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/2b/20/472b20de-e2f0-7db8-d22e-f29093c01aa2/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 405241524,
-   "link": "https://music.apple.com/us/artist/imminence/405241524",
-   "checked": "2026-12-04",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/64/d3/fd64d3b2-0cfc-ed29-6bfb-04791dac4a30/mzaf_8071702542827025598.plus.aac.p.m4a",
-    "t": "God Fearing Man"
-   }
-  },
   "into it over it": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/f1/99/54/f1995431-3330-460b-dee6-81360031f916/646920324262.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1928,18 +1900,6 @@
    "none": true,
    "checked": "2026-12-06"
   },
-  "jon mclaughlin": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4f/6b/f4/4f6bf47f-5d45-4415-6617-3e3d6a4153a4/859711215728_cover.tif/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 214422030,
-   "link": "https://music.apple.com/us/artist/jon-mclaughlin/214422030",
-   "checked": "2026-12-05",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/1e/78/4b1e7863-686a-436b-f6c1-c2068ff3af6f/mzaf_17747323987058585983.plus.aac.p.m4a",
-    "t": "Beautiful Disaster"
-   }
-  },
   "jon spencer": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/9b/16/1d9b1600-378c-82e1-bf3c-5656be5bcda6/13956.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1979,10 +1939,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/2f/42/b2/2f42b29c-db5c-97f4-e0a0-669547dc1f6c/mzaf_17764636938807242715.plus.aac.p.m4a",
     "t": "Desert of My Mind"
    }
-  },
-  "justice hill": {
-   "none": true,
-   "checked": "2026-12-05"
   },
   "kahil el zabar": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/1a/6b/bb/1a6bbb38-5f73-59a6-766d-1297edb3ada3/38153055721.jpg/400x400bb.jpg",
@@ -2069,18 +2025,6 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "kip moore": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/38/c9/d938c9a3-ab1e-5d00-5832-4af00dac6b85/00602577202766.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 424037434,
-   "link": "https://music.apple.com/us/artist/kip-moore/424037434",
-   "checked": "2026-12-04",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1d/2d/5d/1d2d5d67-7610-a9ee-dabc-a9cf139f1820/mzaf_3355892691207617523.plus.aac.p.m4a",
-    "t": "Hey Pretty Girl"
-   }
-  },
   "klangphonics": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f1/7d/f9/f17df91d-f420-8778-ab36-3f1d653ed3c4/196323371757_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2154,18 +2098,6 @@
    "checked": "2026-12-05",
    "last": "2026-12-12",
    "pvNone": "2026-12-05"
-  },
-  "laura jane grace": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b0/64/f8/b064f8b3-993a-ddfd-bf9d-efba347e3c22/644110048899.png/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 684303784,
-   "link": "https://music.apple.com/us/artist/laura-jane-grace/684303784",
-   "checked": "2026-12-04",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/bf/e4/81bfe4b1-434e-d7ff-4ee8-3c8137276192/mzaf_6799738014008658850.plus.aac.p.m4a",
-    "t": "Reality Bites"
-   }
   },
   "led zeppelin 2": {
    "none": true,
@@ -2956,10 +2888,6 @@
    "checked": "2026-12-06",
    "last": "2027-01-08",
    "pvNone": "2026-12-06"
-  },
-  "q101 twisted 2026": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "queens of the stone age": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/50/ca/f8/50caf865-3197-77d3-f416-abfa14e698bd/00602517417205.rgb.jpg/400x400bb.jpg",
@@ -3793,18 +3721,6 @@
     "t": "(I've Got) Trouble In Mind"
    }
   },
-  "the linda lindas": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7f/91/e0/7f91e0b8-e69c-7967-6e37-1e9ec33d20ba/0045778787562.png/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1525944355,
-   "link": "https://music.apple.com/us/artist/the-linda-lindas/1525944355",
-   "checked": "2026-12-04",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/7e/92/7a7e92fe-fefa-c338-5f6f-07ace12b1e12/mzaf_17067952500594973233.plus.aac.p.m4a",
-    "t": "Burning Out"
-   }
-  },
   "the neighbourhood": {
    "none": true,
    "checked": "2026-12-08"
@@ -3933,18 +3849,6 @@
   "the yacht rock ettes": {
    "none": true,
    "checked": "2026-12-06"
-  },
-  "thee sinseers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a3/d1/43/a3d1432c-cb3a-137e-8eb7-6d1088082feb/65692.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1457604920,
-   "link": "https://music.apple.com/us/artist/thee-sinseers/1457604920",
-   "checked": "2026-12-04",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/19/5a/67/195a677f-4b45-5b83-abc6-c6d9b85998d7/mzaf_10595666943908211826.plus.aac.p.m4a",
-    "t": "Seems Like"
-   }
   },
   "them and i": {
    "none": true,
@@ -4338,58 +4242,6 @@
   }
  },
  "shows": {
-  "2026-12-10-aragon-q101-twisted-2026--with-weezer-": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-10-aragon-the-linda-lindas": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-10-avondalemusichall-gorilla-glue": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-10-beatkitchen-chris-farren": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-10-chicagotheatre-brett-eldredge": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-10-cobralounge-laura-jane-grace": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-10-evanstonspace-jon-mclaughlin": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-10-greenmill-alan-gresik-s-swing-orchestra": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-10-riviera-imminence": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-10-schubas-justice-hill": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-10-2027-justice-hill-1.png",
-   "src": "venue"
-  },
-  "2026-12-10-subterranean-godhandusa": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-10-thaliahall-thee-sinseers": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-10-victheatre-kip-moore": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "2026-12-11-avondalemusichall-filth--and-cradle-of-filth": {
    "none": true,
    "checked": "2026-12-04"

@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-10T11:26:11.533Z",
+ "updated": "2026-12-11T10:38:36.699Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -187,10 +187,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/9e/e7/6a9ee7b2-0731-2441-a80b-b2a753d1fe87/mzaf_2452189965833995139.plus.aac.p.m4a",
     "t": "Simple Man (Acoustic)"
    }
-  },
-  "baby jane": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "babytron": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/47/6e/43/476e43d3-6053-6501-7548-24433aea6927/197342047081_cover.jpg/400x400bb.jpg",
@@ -393,10 +389,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "boredomfighters benefit": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "boulder philharmonic": {
    "none": true,
    "checked": "2026-11-18"
@@ -460,10 +452,6 @@
   "bruha": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "bttrfly ft eric benny bloom dominic lalli adam deitch borahm lee hunter roberts": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "buffalo traffic jam": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/a6/ef/36a6ef7a-ae4e-f2aa-e098-9243a744b402/196874291832.jpg/400x400bb.jpg",
@@ -629,17 +617,6 @@
    "last": "2027-02-27",
    "pvNone": "2026-11-25"
   },
-  "clay walker": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/58/7f/95/587f9567-bfc6-ec27-a547-da23d2a159ac/mzi.mtjjggqu.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/clay-walker/151232",
-   "checked": "2026-11-17",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c0/71/0c/c0710cd8-89c7-88e4-4f6e-ec9996832a5d/mzaf_16795066681959053341.plus.aac.p.m4a",
-    "t": "She Won't Be Lonely Long"
-   }
-  },
   "clementine": {
    "none": true,
    "checked": "2026-11-18"
@@ -676,7 +653,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-10",
+   "last": "2026-12-11",
    "pvNone": "2026-11-23"
   },
   "colorado symphony": {
@@ -1869,18 +1846,6 @@
     "t": "Sex on the Floor"
    }
   },
-  "malcolm todd": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/06/1f/d0061f04-bcae-f9a1-8126-830c04fa32db/196871971188.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1624326848,
-   "link": "https://music.apple.com/us/artist/malcolm-todd/1624326848",
-   "checked": "2026-12-10",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/97/06/d4970622-b87b-9af3-b375-21af92396852/mzaf_1443470814230920096.plus.aac.p.m4a",
-    "t": "Earrings"
-   }
-  },
   "marc anthony": {
    "none": true,
    "checked": "2026-11-20"
@@ -2617,10 +2582,6 @@
    "none": true,
    "checked": "2026-11-21"
   },
-  "shift ft blurrd vzn": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "shift ft gunpoint": {
    "none": true,
    "checked": "2026-11-21"
@@ -2727,10 +2688,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/21/d9/fb21d9d6-a6d2-e238-d4a9-efee61672ea8/mzaf_9881024112208433762.plus.aac.p.m4a",
     "t": "Deep in Thot"
    }
-  },
-  "sosmula": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "spafford": {
    "none": true,
@@ -2882,10 +2839,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/48/89/4d/48894def-36b6-0085-9184-b28a200cf47a/mzaf_6109765307626823795.plus.aac.p.m4a",
     "t": "Self Aware"
    }
-  },
-  "the azar lawrence quartet": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "the black box and recon present": {
    "none": true,
@@ -3050,17 +3003,6 @@
     "t": "Baby Mine"
    }
   },
-  "the peasantry": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d6/45/2f/d6452ffe-bfa0-f6be-c69e-957648237634/859722010961_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-peasantry/1731928018",
-   "checked": "2026-11-17",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ef/0e/a6/ef0ea6b9-6942-b81b-58da-0e6df40e1fe1/mzaf_4715636389524584285.plus.aac.p.m4a",
-    "t": "Locusts"
-   }
-  },
   "the plot in you": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/7f/a7/ec/7fa7ec70-c31b-1eba-7f59-bdb2a9bc363e/886445450606.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3172,10 +3114,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/0c/86/de0c8680-cf34-9e22-9c2c-95c2480c2977/mzaf_13501247117227236788.plus.aac.p.m4a",
     "t": "Du hast kein Herz"
    }
-  },
-  "tiny little tourists": {
-   "none": true,
-   "checked": "2026-11-21"
   },
   "tommy lefroy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/aa/9e/dbaa9e0d-0f00-ceb0-6a8c-b67d64106754/197338904091.jpg/400x400bb.jpg",
@@ -3351,14 +3289,6 @@
    "last": "2027-01-07",
    "pvNone": "2026-11-25"
   },
-  "wolfie": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c3/63/90/c363903d-0336-9558-0a64-6975cbb30b2e/612891238693.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/wolfie/1460036727",
-   "checked": "2026-11-17",
-   "last": "2026-12-10",
-   "pvNone": "2026-11-24"
-  },
   "wonkywilla": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8f/98/62/8f9862b8-d907-33a8-d690-7262e60c3a6c/723277819426.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3441,58 +3371,6 @@
   }
  },
  "shows": {
-  "2026-12-10-blackbox-boredomfighters-benefit--underbelly": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-cervantes-bttrfly-ft--eric--benny--bloom--dominic-lalli--adam-deitch--borahm-lee--hunter-roberts": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-dazzle-the-azar-lawrence-quartet--culminating-coltrane": {
-   "img": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_31f41605a8d92440a6b7bdcf3757ec2e83817bdd4a2020ef2ac9109ea5608205.jpg",
-   "src": "venue"
-  },
-  "2026-12-10-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-foxboulder-reprise--a-phish-experience": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-globehall-tiny-little-tourists": {
-   "img": "https://globehall.com/wp-content/uploads/2026/10/tiny-little-tourists-w-wrestling-moves-flow-wolf-1.jpeg",
-   "src": "venue"
-  },
-  "2026-12-10-larimer-wolfie": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-lostlake-sosmula": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-marquis-baby-jane--us-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-mission-malcolm-todd": {
-   "none": true,
-   "checked": "2026-12-10"
-  },
-  "2026-12-10-otherside-shift-ft--blurrd-vzn": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-paramount-clay-walker": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-trident-the-peasantry": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-11-blackbox-d-tre-ep-release-party": {
    "none": true,
    "checked": "2026-12-07"
@@ -5011,7 +4889,7 @@
   },
   "2027-04-03-fillmore-crystal-methyd-and-the-enchanted-forest": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-04-03-gothic-jersey": {
    "none": true,
@@ -5243,7 +5121,7 @@
   },
   "2027-05-01-fillmore-bigxthaplug": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-05-01-otherside-maaps": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/maaps.jpeg",
@@ -5267,7 +5145,7 @@
   },
   "2027-05-05-fillmore-angus---julia-stone": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-05-05-redrocks-jack-white": {
    "none": true,
@@ -5323,7 +5201,7 @@
   },
   "2027-05-14-fillmore-our-last-night": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-05-14-redrocks-turnpike-troubadours": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/19092022/turnpike-troubadours-tickets_05-14-27_18_6ad5a2ee4646d.png",
@@ -5343,7 +5221,7 @@
   },
   "2027-05-17-fillmore-till-lindemann": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-05-17-redrocks-remi-wolf": {
    "none": true,
@@ -5355,15 +5233,15 @@
   },
   "2027-05-22-redrocks-matchbox-twenty---30": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-05-23-fillmore-angus---julia-stone": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-05-23-redrocks-matchbox-twenty---30": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-05-24-redrocks-chris-tomlin-worship-under-the-stars": {
    "none": true,

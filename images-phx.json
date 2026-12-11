@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-10T09:56:11.659Z",
+ "updated": "2026-12-11T10:38:36.711Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -324,10 +324,6 @@
   "bryan andrews": {
    "none": true,
    "checked": "2026-11-17"
-  },
-  "canadian brass holiday concert": {
-   "none": true,
-   "checked": "2026-12-06"
   },
   "carly rae jepsen": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/3d/65/fd3d6532-4c76-120a-2d2c-975c5d536810/mzi.lhmubcug.jpg/400x400bb.jpg",
@@ -990,17 +986,6 @@
     "t": "Paris (Ooh La La)"
    }
   },
-  "gracie abrams": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/26/78/81/26788143-5e5f-0813-2480-ecf4280ef221/24UM1IM07082.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/gracie-abrams/1450554836",
-   "checked": "2026-11-22",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/76/a5/6d76a5fc-02b2-a904-b4ac-02913dd09d0f/mzaf_10033696475953050923.plus.aac.p.m4a",
-    "t": "Lost in It"
-   }
-  },
   "grateful shred": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/c3/39/73c33935-a50d-8b67-ff6f-93b192356459/859774609427_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1468,17 +1453,6 @@
    "last": "2026-12-22",
    "pvNone": "2026-12-02"
   },
-  "mark hummel": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/7b/7a/1a/mzi.yaoyhksl.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mark-hummel/2578769",
-   "checked": "2026-11-17",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/d0/95/98/d09598bd-5205-0750-c5c3-95c2374bd42b/mzaf_15321738789677948041.plus.aac.p.m4a",
-    "t": "Creeper Returns"
-   }
-  },
   "mark winters": {
    "none": true,
    "checked": "2026-11-19"
@@ -1862,10 +1836,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/27/31/1f/27311f2a-4f87-2bd1-a348-2670ecc4f26b/mzaf_18363626776879175354.plus.aac.p.m4a",
     "t": "Hard Livin'"
    }
-  },
-  "rave jesus": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "rayland baxter": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/82/e4/6982e466-6401-c5b4-07b5-22cef461309a/rayland_cover_digit_5514D36.jpg/400x400bb.jpg",
@@ -2642,17 +2612,6 @@
     "t": "Harpy Hare"
    }
   },
-  "yung gravy": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/a6/d5/14a6d57b-e6d5-08a3-3a94-3cbb36f7e9a9/19UMGIM37376.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/yung-gravy/1165036761",
-   "checked": "2026-11-17",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/58/58/e55858b7-4771-b225-fd78-d2506be54d30/mzaf_229674367449994846.plus.aac.p.m4a",
-    "t": "Betty (Get Money)"
-   }
-  },
   "yuridia": {
    "none": true,
    "checked": "2026-11-18"
@@ -2712,26 +2671,6 @@
  },
  "shows": {
   "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-crescentballroom-rave-jesus": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-desertdiamond-gracie-abrams": {
-   "none": true,
-   "checked": "2026-12-02"
-  },
-  "2026-12-10-mimtheater-canadian-brass-holiday-concert": {
-   "img": "https://s.americanarenas.com/media/american-arenas.png",
-   "src": "venue"
-  },
-  "2026-12-10-rhythmroom-mark-hummel": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-vanburen-yung-gravy": {
    "none": true,
    "checked": "2026-12-07"
   },

@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-10T09:55:41.282Z",
+ "updated": "2026-12-11T10:38:18.974Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -49,6 +49,18 @@
   "a holiday tribute to michael buble": {
    "none": true,
    "checked": "2026-11-18"
+  },
+  "aaron watson": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c5/a2/b1/c5a2b14c-e51d-7e3c-a143-a0ee3da12ecd/190296902666.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 39876943,
+   "link": "https://music.apple.com/us/artist/aaron-watson/39876943",
+   "checked": "2026-12-11",
+   "last": "2027-03-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ec/53/a6/ec53a6bf-7a7f-0b66-fffb-ad2be59f2196/mzaf_6508961092170525716.plus.aac.p.m4a",
+    "t": "July In Cheyenne (Song For Lane's Momma)"
+   }
   },
   "aj mclean presents alexander james": {
    "none": true,
@@ -106,10 +118,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "arkansauce": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "armchair boogie": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/55/2e/37/552e3708-1c00-4bf5-b619-de7a496889e7/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -132,17 +140,6 @@
     "t": "Mandolin Concerto in C Major, RV 425: I. Allegro"
    }
   },
-  "babe haven": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/8b/e8/518be879-089c-1b07-891d-b22fb66a2a40/5061122880753_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/babe-haven/1598477704",
-   "checked": "2026-11-17",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/89/f7/44/89f7445a-da29-abb4-ee49-5e6416286f02/mzaf_5184607001516104949.plus.aac.p.m4a",
-    "t": "Final Girl"
-   }
-  },
   "babyfxce e": {
    "none": true,
    "checked": "2026-11-19"
@@ -154,6 +151,18 @@
   "ballyhoo": {
    "none": true,
    "checked": "2026-11-17"
+  },
+  "be your own pet": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/26/2f/ee262fa2-192d-0a11-8f33-7f9cc1572d2c/634904837167.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 28430769,
+   "link": "https://music.apple.com/us/artist/be-your-own-pet/28430769",
+   "checked": "2026-12-11",
+   "last": "2027-03-07",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/4e/e7/be4ee773-7c00-8680-34a3-723c57f85ffb/mzaf_10634926605169000383.plus.aac.p.m4a",
+    "t": "Heart Throb"
+   }
   },
   "beast in black": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/53/0e/f1/530ef1aa-a25b-69d0-8a7c-99219739e745/cover.jpg/400x400bb.jpg",
@@ -285,6 +294,10 @@
     "t": "Falling Back"
    }
   },
+  "bury the hatchet": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "camp bloom tour": {
    "none": true,
    "checked": "2026-11-18"
@@ -398,6 +411,10 @@
     "t": "The Way That I Am"
    }
   },
+  "cursive happy hollow 20th anniversary": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "daughtry": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c8/db/22/c8db2209-11c4-5036-40ed-e62095e7ba16/mzi.tnjynuaq.jpg/400x400bb.jpg",
    "src": "apple",
@@ -407,6 +424,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cb/43/0d/cb430dec-8df8-766b-a8f0-515387f5a47f/mzaf_7065356449426347815.plus.aac.p.m4a",
     "t": "It's Not Over"
+   }
+  },
+  "deaf castle": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/10/d6/9a/10d69a62-0676-b60d-90a1-001487203845/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1574837154,
+   "link": "https://music.apple.com/us/artist/deaf-castle/1574837154",
+   "checked": "2026-12-11",
+   "last": "2027-01-29",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/cb/8c/b5/cb8cb598-9667-188d-9c97-ec213244d3bd/mzaf_11842947075834296942.plus.aac.p.m4a",
+    "t": "Deaf Castle"
    }
   },
   "death from above 1979": {
@@ -479,14 +508,6 @@
   "disney in concert": {
    "none": true,
    "checked": "2026-12-07"
-  },
-  "dj mahf": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/43/77/a8/4377a80b-0126-6c05-cff4-21d14954ca4b/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/dj-mahf/413616516",
-   "checked": "2026-11-17",
-   "last": "2026-12-10",
-   "pvNone": "2026-11-23"
   },
   "dogpark": {
    "none": true,
@@ -777,10 +798,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "it s a holly jazzy christmas": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "j roddy walston and the automatic band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/27/f2/be27f2e0-2278-cb95-5d4e-383df2179548/859780611131_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1014,10 +1031,6 @@
    "none": true,
    "checked": "2026-12-07"
   },
-  "lindsey stirling": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "livingston taylor": {
    "none": true,
    "checked": "2026-11-19"
@@ -1036,6 +1049,18 @@
   "lola kristine": {
    "none": true,
    "checked": "2026-11-17"
+  },
+  "lombardy": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/ef/e2/84efe28b-151b-f2f3-87f8-226a6bd48156/823375080770_Cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1536873520,
+   "link": "https://music.apple.com/us/artist/lombardy/1536873520",
+   "checked": "2026-12-11",
+   "last": "2027-04-03",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d7/2d/36/d72d366e-a47a-0593-1f81-7292918dfe48/mzaf_9876826333383033934.plus.aac.p.m4a",
+    "t": "Jane Fonda"
+   }
   },
   "love actually in concert": {
    "none": true,
@@ -1062,6 +1087,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2c/b4/99/2cb4999a-9d83-d784-9296-1f0ca8ccbbe3/mzaf_14781160151911763314.plus.aac.p.m4a",
     "t": "That's You"
+   }
+  },
+  "magenta wave": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ea/02/47/ea024737-c25b-3816-d792-cc517248e7b7/1225360.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1727651174,
+   "link": "https://music.apple.com/us/artist/magenta-wave/1727651174",
+   "checked": "2026-12-11",
+   "last": "2027-04-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/17/ab/3f17abde-eead-04eb-de25-612e184b5e5b/mzaf_3090088274043413076.plus.aac.p.m4a",
+    "t": "Sex on the Floor"
    }
   },
   "magic man the music of heart": {
@@ -1301,6 +1338,10 @@
     "t": "WannaCry"
    }
   },
+  "nini music": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "noizu": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/7e/31/1d7e3134-9856-f4d8-075a-a9a110dc73aa/196871373456.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1386,10 +1427,6 @@
     "t": "Stone Love"
    }
   },
-  "phil and co": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "pianist peter t noonan": {
    "none": true,
    "checked": "2026-11-18"
@@ -1437,6 +1474,30 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/02/6a/11/026a116b-a123-0a88-a365-232063854fe7/mzaf_6551701038480806821.plus.aac.p.m4a",
     "t": "Mantra"
+   }
+  },
+  "racing mount pleasant": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/2d/4b/b92d4b0b-d8d8-fdee-b14b-2a9de71e1b2d/198704605284_Cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1798832480,
+   "link": "https://music.apple.com/us/artist/racing-mount-pleasant/1798832480",
+   "checked": "2026-12-11",
+   "last": "2027-05-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/5d/40/465d4082-0636-9c38-ece6-17ac5c0ee602/mzaf_2973811337704159035.plus.aac.p.m4a",
+    "t": "Your New Place"
+   }
+  },
+  "rasputina": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0b/82/4e/0b824ec4-eb36-47a3-359c-607b6d5db5ba/mzi.kjegdpvm.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 506852,
+   "link": "https://music.apple.com/us/artist/rasputina/506852",
+   "checked": "2026-12-11",
+   "last": "2027-04-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ca/c4/45cac43a-42ea-6dd2-7815-a2794938f99d/mzaf_2007570927446242291.plus.aac.p.m4a",
+    "t": "Transylvanian Concubine"
    }
   },
   "red not chili peppers": {
@@ -1490,6 +1551,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6a/3f/9a/6a3f9a90-cb18-c881-c479-2c5ec975f18c/mzaf_6231130824318259078.plus.aac.p.m4a",
     "t": "Space And Time"
+   }
+  },
+  "saint chuck": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/ab/68/54ab680e-4d7a-b8ed-7477-e5fe6ce89a03/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1729842399,
+   "link": "https://music.apple.com/us/artist/saint-chuck/1729842399",
+   "checked": "2026-12-11",
+   "last": "2027-02-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/00/ce/99/00ce9906-1fa9-3521-2be0-7f2f69df96fc/mzaf_7719686415094567774.plus.aac.p.m4a",
+    "t": "Into a River"
    }
   },
   "sarah politte": {
@@ -1700,6 +1773,18 @@
     "t": "If I Die Young"
    }
   },
+  "the brothers comatose": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/04/99/2d/04992d46-6ea4-cf43-54a3-53c832cfd708/196700238420_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 351492807,
+   "link": "https://music.apple.com/us/artist/the-brothers-comatose/351492807",
+   "checked": "2026-12-11",
+   "last": "2027-04-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/81/d8/c7/81d8c720-bf00-5da6-3eaa-5a86706513c9/mzaf_2457704874397624384.plus.aac.p.m4a",
+    "t": "Harvest Moon (feat. AJ Lee & Blue Summit)"
+   }
+  },
   "the dead daisies": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/00/eb/74/00eb744f-2665-1107-2865-26bf790e6cb8/4001617085677.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1770,6 +1855,10 @@
    "checked": "2026-11-18",
    "last": "2027-01-08",
    "pvNone": "2026-11-24"
+  },
+  "the late greats": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "the mersey beatles": {
    "none": true,
@@ -1864,6 +1953,14 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "the toasters 46 years in ska": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
+  "the ultimate doors": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "tim barry": {
    "none": true,
    "checked": "2026-12-07"
@@ -1905,6 +2002,18 @@
     "t": "The Mountain Song"
    }
   },
+  "touche amore": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/59/3d/da/593dda48-3593-9273-1ef1-9e3b9ac5b70d/888002935816.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 433437119,
+   "link": "https://music.apple.com/us/artist/touch%C3%A9-amor%C3%A9/433437119",
+   "checked": "2026-12-11",
+   "last": "2027-04-22",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/a8/48/d8a848d8-ff86-2aad-16f8-e33af6a78bae/mzaf_7103888818271699712.plus.aac.p.m4a",
+    "t": "(I Can't Get Out Of) My Own Way"
+   }
+  },
   "trans siberian orchestra": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/7c/f4/e07cf4d8-8fbf-96df-ae7a-6a25c8583256/mzi.sxqwkjew.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1927,6 +2036,15 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4b/c3/55/4bc35561-b4cd-d2c3-93a3-51e1d0cf8b72/mzaf_13329301107422584415.plus.aac.p.m4a",
     "t": "Headstrong"
    }
+  },
+  "trever m keith and lilly hiatt": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/11/70/3d117048-36af-48ba-dfb2-1fbc335f2027/8721465905557.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1876958330,
+   "link": "https://music.apple.com/us/artist/trever-m-keith/1876958330",
+   "checked": "2026-12-11",
+   "last": "2027-03-11",
+   "pvNone": "2026-12-11"
   },
   "tribute masters live": {
    "none": true,
@@ -1954,18 +2072,6 @@
   "twilight in concert": {
    "none": true,
    "checked": "2026-12-07"
-  },
-  "unfleshing": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/00/ef/3e00ef2d-1c85-f741-9338-522d9d8180ac/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1793383872,
-   "link": "https://music.apple.com/us/artist/unfleshing/1793383872",
-   "checked": "2026-12-07",
-   "last": "2026-12-10",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/ab/12/aaab1285-385a-3338-6b71-b799f4e21883/mzaf_1240521698029973857.plus.aac.p.m4a",
-    "t": "Endless Nightmare"
-   }
   },
   "valley": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/12/f5/e0/12f5e0b4-f461-5e30-4683-93cbe23cf549/19UMGIM77631.rgb.jpg/400x400bb.jpg",
@@ -2023,10 +2129,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "waffle house fight club": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "ward davis": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/db/0c/40/db0c4006-6e4f-9a78-7032-5ab6ea0483da/859715435344_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2053,6 +2155,15 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1e/8d/70/1e8d70c4-da51-d4e6-c872-e8c81d8037a3/mzaf_6137918486594514152.plus.aac.p.m4a",
     "t": "She's a Country Music Fan"
    }
+  },
+  "william elliott whitmore and will hoge": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/63/0b/f1/630bf127-4e2c-29ff-de84-91493b7d6318/0045778697465.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 103176388,
+   "link": "https://music.apple.com/us/artist/william-elliott-whitmore/103176388",
+   "checked": "2026-12-11",
+   "last": "2027-01-23",
+   "pvNone": "2026-12-11"
   },
   "william shakespeare s romeo juliet film in concert": {
    "none": true,
@@ -2136,42 +2247,6 @@
   }
  },
  "shows": {
-  "2026-12-10-atomic-dj-mahf": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-bob-phil---co": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-bob-waffle-house-fight-club": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-duck-babe-haven": {
-   "img": "https://blueberryhill.com/wp-content/uploads/2026/07/121026_Babe-Haven_Square.jpg",
-   "src": "venue"
-  },
-  "2026-12-10-fox-lindsey-stirling": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-orh-arkansauce": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-powell-in-unison-christmas-with-jenifer-lewis---st--louis-symphony-orchestra": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-10-sheldon-it-s-a-holly-jazzy-christmas": {
-   "img": "https://www.metrotix.com/assets/img/denisethimes_spotlight-e276caffee.jpg",
-   "src": "venue"
-  },
-  "2026-12-10-sinkhole-unfleshing": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-11-atomic-armchair-boogie": {
    "none": true,
    "checked": "2026-12-07"
@@ -2704,6 +2779,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-01-15-offbroadway-the-late-greats": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af3756b3696b4a732951332_27-01-15_TheLateGreats_FBEvent.jpeg",
+   "src": "venue"
+  },
   "2027-01-15-orh-bootygroove-ft--hazard-to-ya-booty---the-grooveliner": {
    "none": true,
    "checked": "2026-12-07"
@@ -2744,6 +2823,10 @@
    "img": "https://www.metrotix.com/assets/img/TommyEmmanuel_spotlight-e6f424e276.jpg",
    "src": "venue"
   },
+  "2027-01-23-offbroadway-william-elliott-whitmore---will-hoge": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6afe15589bdf48712036bed5_27-01-23_WilliamElliottWhitmoreWillHoge_FBEvent.jpeg",
+   "src": "venue"
+  },
   "2027-01-23-orh-ghost-kitchen": {
    "none": true,
    "checked": "2026-12-07"
@@ -2767,6 +2850,10 @@
   "2027-01-28-sovereign-aj-mclean-presents-alexander-james--the-better-man-tour": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-01-29-offbroadway-deaf-castle": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b186c5226ee76a32f5b2c51_27-01-29_DeafCastle_FBEvent.jpeg",
+   "src": "venue"
   },
   "2027-01-29-orh-kpop-night--k-winterland": {
    "none": true,
@@ -2892,6 +2979,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-02-17-offbroadway-nini-music": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6afb43772d632b90a9a4af42_27-02-17_Nini_FBEvent.jpeg",
+   "src": "venue"
+  },
   "2027-02-18-offbroadway-hans-williams": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6ac7e4b54123910be0279395_27-02-18_HansWilliams_FBEvent.jpeg",
    "src": "venue"
@@ -2899,6 +2990,10 @@
   "2027-02-18-pageant-trombone-shorty---orleans-avenue": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-02-19-orh-saint-chuck--the-finale": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-02-19-ryse-bryce-alakai": {
    "none": true,
@@ -2911,6 +3006,10 @@
   "2027-02-20-hawthorn-the-fab-four--the-ultimate-tribute": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-02-20-orh-bury-the-hatchet--a-tribute-to-the-cranberries": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-02-20-powell-andrew-mcmahon": {
    "none": true,
@@ -2970,7 +3069,7 @@
   },
   "2027-02-27-orh-sons-of-seattle": {
    "none": true,
-   "checked": "2026-12-01"
+   "checked": "2026-12-11"
   },
   "2027-02-27-pops-corey-smith": {
    "none": true,
@@ -3036,6 +3135,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-03-07-offbroadway-be-your-own-pet": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b18641a7c4c94a3d096e2fb_27-03-07_BYOP_FBEvent.jpeg",
+   "src": "venue"
+  },
   "2027-03-08-duck-cloud-nothings": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/10/030827_CloudNothings_Square-1.jpg",
    "src": "venue"
@@ -3059,6 +3162,14 @@
   "2027-03-10-powell-jazz-at-lincoln-center-orchestra-with-wynton-marsalis": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-03-11-offbroadway-trever-m--keith---lilly-hiatt": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af7491ddaaa082599178466_27-03-11_LillyHiattTreverMKeith_FBEvent.jpeg",
+   "src": "venue"
+  },
+  "2027-03-11-orh-aaron-watson": {
+   "none": true,
+   "checked": "2026-12-11"
   },
   "2027-03-12-delmar-beast-in-black": {
    "none": true,
@@ -3192,6 +3303,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-03-26-offbroadway-the-toasters---46-years-in-ska": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af4e30c841aad79445251ef_27-03-26_TheToasters_FBEvent.jpeg",
+   "src": "venue"
+  },
   "2027-03-26-stifel-8ball---mjg": {
    "none": true,
    "checked": "2026-12-07"
@@ -3248,6 +3363,10 @@
    "img": "https://blueberryhill.com/wp-content/uploads/2026/10/040327_AlexSampson_4x5.jpg",
    "src": "venue"
   },
+  "2027-04-03-offbroadway-lombardy": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-04-03-orh-jack---jack": {
    "none": true,
    "checked": "2026-12-07"
@@ -3284,6 +3403,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-04-10-offbroadway-rasputina": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af4ad265d108c661e81db93_27-04-10_Rasputina_FBEvent.jpeg",
+   "src": "venue"
+  },
   "2027-04-11-offbroadway-melrose-avenue---the-50-shades-of-g-day-tour": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b05ea6cd9fda0f3c6961468_27-04-11_MelroseAvenue_FBEvent.jpeg",
    "src": "venue"
@@ -3300,6 +3423,10 @@
    "none": true,
    "checked": "2026-12-08"
   },
+  "2027-04-15-offbroadway-the-brothers-comatose": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af4d8807ffca470a677e0a4_27-04-15_BrothersComatose_FBEvent.jpeg",
+   "src": "venue"
+  },
   "2027-04-16-sheldon-julian-lage": {
    "img": "https://www.metrotix.com/assets/img/JulianLage_spotlight-cfa2e78f4e.jpg",
    "src": "venue"
@@ -3315,6 +3442,14 @@
   "2027-04-20-sovereign-frank-turner---the-sleeping-souls": {
    "none": true,
    "checked": "2026-12-10"
+  },
+  "2027-04-21-offbroadway-magenta-wave": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6aff3ca750248db4a2bef1fa_27-04-21_MagentaWave_FBEvent.jpeg",
+   "src": "venue"
+  },
+  "2027-04-22-offbroadway-touche-amore": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6afce82b53317c4d7e453d16_27-04-22_ToucheAmore_FBEvent.jpeg",
+   "src": "venue"
   },
   "2027-04-22-sheldon-st--louis-symphony-live-at-the-sheldon--wind-quintet": {
    "img": "https://www.metrotix.com/assets/img/SLSO_LiveAtTheSheldon_spotlight-0de7d61c57.jpg",
@@ -3356,9 +3491,21 @@
    "img": "https://www.thepageant.com/wp-content/uploads/2026/10/0506276_EmilyAnnRoberts_website.jpg",
    "src": "venue"
   },
+  "2027-05-06-sovereign-the-ultimate-doors": {
+   "none": true,
+   "checked": "2026-12-11"
+  },
   "2027-05-07-sheldon-lizz-wright": {
    "none": true,
    "checked": "2026-12-08"
+  },
+  "2027-05-14-offbroadway-cursive---happy-hollow-20th-anniversary": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af6348d5b6d1ce1d8d9d345_27-05-14_Cursive_FBEvent.jpeg",
+   "src": "venue"
+  },
+  "2027-05-18-offbroadway-racing-mount-pleasant": {
+   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af74597becb62320de6acb6_27-05-18_RacingMountPleasant_FBEvent.jpeg",
+   "src": "venue"
   }
  },
  "generic": [
