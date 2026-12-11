@@ -718,7 +718,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
             <div class="photo-prev hidden" id="s-photo-prev"></div></div>
           <label class="toggle full hidden" for="s-photo-ok" id="s-photo-ok-row" style="margin-bottom:14px"><input type="checkbox" id="s-photo-ok"> I'm in the band or have permission to use this picture</label>
           <div class="field full"><label for="s-contact">Your email (so we can confirm) *</label><input id="s-contact" type="email" required></div>
-          <label class="toggle full" for="s-feature" style="margin-bottom:14px"><input type="checkbox" id="s-feature"> I'd like this show featured at the top of the list (we'll email you the details)</label>
+          <label class="toggle full" for="s-feature" style="margin-bottom:14px"><input type="checkbox" id="s-feature"> I'd like this show featured at the top of the list ($15, or $40 with an Instagram post; checkout opens after you send it)</label>
         </div>
         <button class="btn" type="submit" id="s-btn">Send for review</button>
         <p class="status" id="s-status" role="status"></p>
@@ -777,8 +777,8 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
     </div>
     <div class="box">
       <h2>Get featured</h2>
-      <p>Venues, bars and bands: put your show at the top of every list, pinned on the map and in the monthly email.</p>
-      <p><a class="btn small" href="#submit">Submit &amp; ask to feature</a> <a class="btn small ghost" href="/advertise/">See options</a></p>
+      <p>Venues, bars and bands: put your show at the top of its city's list with a pink ★ Featured badge, pinned on the map until show day. <strong>$15</strong>, or <strong>$40</strong> with a post on our Instagram.</p>
+      <p><a class="btn small" href="https://buymeacoffee.com/showmeshows/extras" target="_blank" rel="noopener">Get featured →</a> <a class="btn small ghost" href="/advertise/">See options</a></p>
     </div>
     <div class="box">
       <h2>Where listings come from</h2>
@@ -2337,6 +2337,7 @@ $("#submit-form").addEventListener("submit", async e=>{
     await ref.set({items});
     $("#submit-form").reset(); clearSubPhoto();
     setStatus("#s-status","Got it. Your show is in the review queue.","ok");
+    if (item.wantsFeature){ const st=$("#s-status"); st.append(" Now pick your Featured spot: ", el("a",{href:"https://buymeacoffee.com/showmeshows/e/609191",target:"_blank",rel:"noopener",text:"$15 Featured"}), " or ", el("a",{href:"https://buymeacoffee.com/showmeshows/e/609192",target:"_blank",rel:"noopener",text:"$40 Featured + Instagram post"}), "."); }
   }catch(err){
     setStatus("#s-status", err && err.code==="permission-denied" ? NO_WRITE_MSG : "Couldn't send that just now. Try again in a minute.","err");
   }finally{ $("#s-btn").disabled=false; }

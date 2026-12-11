@@ -306,14 +306,16 @@ fs.writeFileSync(path.join(OUT, "build.json"), JSON.stringify({ built: new Date(
 <p>Bands, venues, bars and promoters can add any live show in our cities at no cost. It goes on the calendar, the map and its own page that Google can find.</p>
 <p><a class="cta" href="/#submit">Add a show free →</a></p></div>
 <div class="adv-card hot"><span class="adv-tag">Best for a big night</span><h2>Featured show</h2>
-<ul><li>Pinned to the top of its city's calendar, with a pink "featured" highlight</li><li>Highlighted on the map</li><li>A post on our Instagram, <a href="https://www.instagram.com/_showmeshows_/">@_showmeshows_</a>, tagging you</li><li>Straight to your official ticket link</li></ul>
-<p><a class="cta" href="${mail("Featured show")}">Ask about featuring a show →</a></p></div>
+<ul><li><strong>$15:</strong> pinned to the top of its city's calendar with a pink ★ Featured badge, and highlighted on the map, until show day (up to a week)</li><li><strong>$40:</strong> all of that, plus a post on our Instagram, <a href="https://www.instagram.com/_showmeshows_/">@_showmeshows_</a>, tagging you</li><li>Fans go straight to your official ticket link</li></ul>
+<p><a class="cta" href="https://buymeacoffee.com/showmeshows/e/609191">Feature a show, $15 →</a></p>
+<p><a class="cta" href="https://buymeacoffee.com/showmeshows/e/609192">Featured + Instagram post, $40 →</a></p>
+<p class="note">Add your show free first, then check out. We confirm within a day.</p></div>
 <div class="adv-card"><span class="adv-tag">For venues, bars &amp; brands</span><h2>Sponsored post</h2>
 <p>An Instagram post made by us about your venue, bar, festival or series: your lineup, your specials, your big night. Marked as a paid partnership, the way Instagram requires.</p>
 <p><a class="cta" href="${mail("Sponsored post")}">Ask about a sponsored post →</a></p></div>
 </div>
 <h2>How it works</h2>
-<ul class="adv-steps"><li>Email <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> or DM <a href="https://www.instagram.com/_showmeshows_/">@_showmeshows_</a> with your show or idea.</li><li>We reply with dates and rates.</li><li>You see and approve every post before it goes out.</li></ul>
+<ul class="adv-steps"><li>Email <a href="mailto:info@showmeshows.net">info@showmeshows.net</a> or DM <a href="https://www.instagram.com/_showmeshows_/">@_showmeshows_</a> with your show or idea.</li><li>We reply with dates and rates. (For a Featured show, just use the checkout above.)</li><li>You see and approve every post before it goes out.</li></ul>
 <h2>Our promises</h2>
 <ul class="adv-steps"><li>Paid placements are always labeled. Free listings stay free.</li><li>Ticket links go to the official seller only, never resale.</li><li>We never post fake reviews or fake numbers.</li></ul>`;
   const css = `<style>.crumbs{font-family:"Special Elite",monospace;font-size:13px;color:var(--muted)}.adv{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin:24px 0}.adv-card{border:2px solid var(--ink);background:var(--card);padding:16px 18px;position:relative}.adv-card h2{border:0;margin:6px 0 8px;padding:0}.adv-card.hot{border-color:var(--pink);box-shadow:6px 6px 0 var(--pink)}.adv-card ul{padding-left:18px;margin:0 0 12px}.adv-card li{margin:0 0 6px}.adv-tag{font-family:"Special Elite",monospace;font-size:12px;text-transform:uppercase;color:var(--muted)}.hot .adv-tag{color:var(--pink)}.adv-steps li{margin:0 0 8px}</style>`;
