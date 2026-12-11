@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:48:43Z",
+ "updated": "2026-12-11T11:52:39Z",
  "note": "Kansas City listings. Refreshed by the Kansas City scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -503,7 +503,6 @@
    "id": "2026-11-15-recordbar-mike-baggetta",
    "date": "2026-11-15",
    "time": "19:00",
-   "timeNote": "doors",
    "artist": "Mike Baggetta",
    "support": "Eli Winter",
    "venue": "recordbar",
@@ -511,6 +510,7 @@
    "price": "Ticketed",
    "tickets": "https://songkick.com/concerts/43342908-mike-baggetta-at-recordbar",
    "source": "https://songkick.com/concerts/43342908-mike-baggetta-at-recordbar",
+   "timeNote": "doors",
    "added": "2026-11-12"
   },
   {
@@ -583,7 +583,6 @@
    "id": "2026-11-17-knuckleheads-bahamas",
    "date": "2026-11-17",
    "time": "19:00",
-   "timeNote": "doors",
    "artist": "Bahamas",
    "support": "",
    "venue": "knuckleheads",
@@ -591,6 +590,7 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43091508-bahamas-at-knuckleheads",
    "source": "https://www.songkick.com/concerts/43091508-bahamas-at-knuckleheads",
+   "timeNote": "doors",
    "added": "2026-11-12"
   },
   {
@@ -610,7 +610,6 @@
    "id": "2026-11-17-kcuptown-switchfoot",
    "date": "2026-11-17",
    "time": "20:00",
-   "timeNote": "doors",
    "artist": "Switchfoot",
    "support": "Anberlin",
    "venue": "kcuptown",
@@ -618,6 +617,7 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43208812-switchfoot-at-uptown-theater",
    "source": "https://www.songkick.com/concerts/43208812-switchfoot-at-uptown-theater",
+   "timeNote": "doors",
    "added": "2026-11-12"
   },
   {
@@ -650,7 +650,6 @@
    "id": "2026-11-18-kctruman-almost-monday",
    "date": "2026-11-18",
    "time": "19:00",
-   "timeNote": "doors",
    "artist": "Almost Monday",
    "support": "Feel Trip",
    "venue": "kctruman",
@@ -658,6 +657,7 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43287694-almost-monday-at-truman",
    "source": "https://www.songkick.com/concerts/43287694-almost-monday-at-truman",
+   "timeNote": "doors",
    "added": "2026-11-12"
   },
   {
@@ -729,7 +729,6 @@
    "id": "2026-11-19-knuckleheads-vincent",
    "date": "2026-11-19",
    "time": "19:30",
-   "timeNote": "doors",
    "artist": "Vincent",
    "support": "",
    "venue": "knuckleheads",
@@ -737,6 +736,7 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43434481-vincent-at-knuckleheads",
    "source": "https://www.songkick.com/concerts/43434481-vincent-at-knuckleheads",
+   "timeNote": "doors",
    "added": "2026-11-12"
   },
   {
@@ -1100,7 +1100,6 @@
    "id": "2026-11-22-kcuptown-brandi-carlile",
    "date": "2026-11-22",
    "time": "20:00",
-   "timeNote": "doors",
    "artist": "Brandi Carlile",
    "support": "",
    "venue": "kcuptown",
@@ -1108,6 +1107,7 @@
    "price": "Ticketed",
    "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
    "source": "https://www.songkick.com/concerts/43438098-brandi-carlile-at-uptown-theater",
+   "timeNote": "doors",
    "added": "2026-11-12"
   },
   {
@@ -1625,7 +1625,6 @@
    "id": "2026-11-30-kcencore-chrissy-chlapecka",
    "date": "2026-11-30",
    "time": "20:00",
-   "timeNote": "doors",
    "artist": "Chrissy Chlapecka",
    "support": "",
    "venue": "kcencore",
@@ -1633,6 +1632,7 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43314308-chrissy-chlapecka-at-encore-uptown-theater",
    "source": "https://www.songkick.com/concerts/43314308-chrissy-chlapecka-at-encore-uptown-theater",
+   "timeNote": "doors",
    "added": "2026-11-14"
   },
   {
@@ -2523,19 +2523,6 @@
    "ages": "All ages"
   },
   {
-   "id": "2026-12-17-kauffman-kansas-city-symphony--christmas-festival",
-   "date": "2026-12-17",
-   "time": "19:00",
-   "artist": "Kansas City Symphony: Christmas Festival",
-   "support": "Kansas City Symphony Chorus",
-   "venue": "kauffman",
-   "genre": "Classical/Orchestra",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/upcoming-events/",
-   "added": "2026-11-12"
-  },
-  {
    "id": "2026-12-17-kcsk8bar-tantric",
    "date": "2026-12-17",
    "time": "",
@@ -2546,6 +2533,19 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43493714-tantric-at-sk8bar",
    "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
+   "added": "2026-11-12"
+  },
+  {
+   "id": "2026-12-17-kauffman-kansas-city-symphony--christmas-festival",
+   "date": "2026-12-17",
+   "time": "19:00",
+   "artist": "Kansas City Symphony: Christmas Festival",
+   "support": "Kansas City Symphony Chorus",
+   "venue": "kauffman",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/upcoming-events/",
    "added": "2026-11-12"
   },
   {
@@ -2578,19 +2578,6 @@
    "priceRange": "$20"
   },
   {
-   "id": "2026-12-18-kauffman-kansas-city-symphony--christmas-festival",
-   "date": "2026-12-18",
-   "time": "19:00",
-   "artist": "Kansas City Symphony: Christmas Festival",
-   "support": "Kansas City Symphony Chorus",
-   "venue": "kauffman",
-   "genre": "Classical/Orchestra",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/upcoming-events/",
-   "added": "2026-11-12"
-  },
-  {
    "id": "2026-12-18-blueroomkc-indigo-hour--chloe-mcfadden",
    "date": "2026-12-18",
    "time": "17:30",
@@ -2603,6 +2590,19 @@
    "source": "https://americanjazzmuseum.org/the-blue-room",
    "added": "2026-11-12",
    "priceRange": "$5"
+  },
+  {
+   "id": "2026-12-18-kauffman-kansas-city-symphony--christmas-festival",
+   "date": "2026-12-18",
+   "time": "19:00",
+   "artist": "Kansas City Symphony: Christmas Festival",
+   "support": "Kansas City Symphony Chorus",
+   "venue": "kauffman",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/upcoming-events/",
+   "added": "2026-11-12"
   },
   {
    "id": "2026-12-18-granadalawrence-rock-the-halls",
@@ -2766,6 +2766,19 @@
    "tickets": "https://tickets.kauffmancenter.org/overview/25786",
    "source": "https://www.kauffmancenter.org/events/",
    "added": "2026-11-20"
+  },
+  {
+   "id": "2026-12-28-bottleneck-guilt-trip",
+   "date": "2026-12-28",
+   "time": "",
+   "artist": "Guilt Trip",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Punk/Emo",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43537367-guilt-trip-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43537367-guilt-trip-at-bottleneck",
+   "added": "2026-12-11"
   },
   {
    "id": "2026-12-28-blueroomkc-monday-night-jam-session--nomad",
@@ -3619,6 +3632,19 @@
    "source": "https://www.kcsymphony.org/pops-series-2026-27/"
   },
   {
+   "id": "2027-02-15-bottleneck-back-alley",
+   "date": "2027-02-15",
+   "time": "",
+   "artist": "Back Alley",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Other",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43542993-back-alley-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43542993-back-alley-at-bottleneck",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-02-15-kctruman-public-image-ltd--pil-",
    "date": "2027-02-15",
    "time": "20:00",
@@ -3755,6 +3781,19 @@
    "added": "2026-11-20"
   },
   {
+   "id": "2027-02-21-bottleneck-jonathan-richman",
+   "date": "2027-02-21",
+   "time": "",
+   "artist": "Jonathan Richman",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43551764-jonathan-richman-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43551764-jonathan-richman-at-bottleneck",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-02-21-kauffman-kansas-city-symphony--peter-and-the-wolf",
    "date": "2027-02-21",
    "time": "16:00",
@@ -3864,6 +3903,19 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43236828-samara-joy-at-kauffman-center-for-the-performing-arts",
    "source": "https://www.songkick.com/venues/1530548-kauffman-center-for-the-performing-arts"
+  },
+  {
+   "id": "2027-03-02-bottleneck-noah-gundersen",
+   "date": "2027-03-02",
+   "time": "",
+   "artist": "Noah Gundersen",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43504056-noah-gundersen-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43504056-noah-gundersen-at-bottleneck",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-03-02-kctruman-dinosaur-jr-",
@@ -4039,6 +4091,19 @@
    "source": "https://www.songkick.com/concerts/43496331-pepper-at-madrid-theatre"
   },
   {
+   "id": "2027-03-09-bottleneck-strike",
+   "date": "2027-03-09",
+   "time": "",
+   "artist": "Strike",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Other",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43524708-strike-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43524708-strike-at-bottleneck",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-03-09-kauffman-jazz-at-lincoln-center-orchestra-with-wynton-marsalis",
    "date": "2027-03-09",
    "time": "19:00",
@@ -4165,6 +4230,19 @@
    "added": "2026-11-14"
   },
   {
+   "id": "2027-03-16-bottleneck-johnnie-guilbert",
+   "date": "2027-03-16",
+   "time": "",
+   "artist": "Johnnie Guilbert",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43543305-johnnie-guilbert-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43543305-johnnie-guilbert-at-bottleneck",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-03-17-kauffman-an-irish-celebration",
    "date": "2027-03-17",
    "time": "19:00",
@@ -4200,6 +4278,19 @@
    "price": "Ticketed",
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/"
+  },
+  {
+   "id": "2027-03-20-bottleneck-willi-carlisle",
+   "date": "2027-03-20",
+   "time": "",
+   "artist": "Willi Carlisle",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43550624-willi-carlisle-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43550624-willi-carlisle-at-bottleneck",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-03-20-kauffman-kansas-city-symphony--skyfall-in-concert",
@@ -4249,6 +4340,32 @@
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43472804-ruby-waters-at-encore-uptown-theater",
    "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic"
+  },
+  {
+   "id": "2027-03-22-bottleneck-haywire",
+   "date": "2027-03-22",
+   "time": "",
+   "artist": "Haywire",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Other",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43546558-haywire-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43546558-haywire-at-bottleneck",
+   "added": "2026-12-11"
+  },
+  {
+   "id": "2027-03-23-bottleneck-ninth-key",
+   "date": "2027-03-23",
+   "time": "",
+   "artist": "Ninth Key",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Other",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43568093-ninth-key-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43568093-ninth-key-at-bottleneck",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-03-24-kctruman-beach-bunny",
@@ -4314,6 +4431,19 @@
    "tickets": "https://www.axs.com/events/1491811/sonic-live-in-concert-tickets",
    "source": "https://www.midlandkc.com/events",
    "added": "2026-11-27"
+  },
+  {
+   "id": "2027-03-27-bottleneck-hurray-for-the-riff-raff",
+   "date": "2027-03-27",
+   "time": "",
+   "artist": "Hurray for the Riff Raff",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Americana/Folk/Bluegrass",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43559251-hurray-for-the-riff-raff-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43559251-hurray-for-the-riff-raff-at-bottleneck",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-03-27-midwesttrust-yamato",
@@ -4437,6 +4567,19 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/from-ashes-to-new-reflections-tour-kansas-city-missouri-04-04-2027/event/060065450B8A5F68",
    "source": "https://www.caesars.com/harrahs-kansas-city/events"
+  },
+  {
+   "id": "2027-04-04-bottleneck-jack-and-jack",
+   "date": "2027-04-04",
+   "time": "",
+   "artist": "Jack and Jack",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Pop",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43479010-jack-and-jack-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43479010-jack-and-jack-at-bottleneck",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-04-04-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher",
@@ -4710,6 +4853,19 @@
    "added": "2026-12-04"
   },
   {
+   "id": "2027-04-23-bottleneck-howling-giant",
+   "date": "2027-04-23",
+   "time": "",
+   "artist": "Howling Giant",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Metal/Hardcore",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43500370-howling-giant-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43500370-howling-giant-at-bottleneck",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-04-23-kauffman-national-symphony-orchestra-with-gianandrea-noseda-and-ray-chen",
    "date": "2027-04-23",
    "time": "19:00",
@@ -4835,6 +4991,19 @@
    "source": "https://www.songkick.com/venues/16906-midland-theatre/calendar"
   },
   {
+   "id": "2027-05-04-bottleneck-mei-semones",
+   "date": "2027-05-04",
+   "time": "",
+   "artist": "Mei Semones",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43442799-mei-semones-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43442799-mei-semones-at-bottleneck",
+   "added": "2026-12-11"
+  },
+  {
    "id": "2027-05-05-kctruman-tori-kelly",
    "date": "2027-05-05",
    "time": "",
@@ -4846,6 +5015,19 @@
    "tickets": "https://www.songkick.com/venues/3600214-truman/calendar",
    "source": "https://www.songkick.com/venues/3600214-truman/calendar",
    "added": "2026-11-27"
+  },
+  {
+   "id": "2027-05-05-bottleneck-mei-semones",
+   "date": "2027-05-05",
+   "time": "",
+   "artist": "Mei Semones",
+   "support": "",
+   "venue": "bottleneck",
+   "genre": "Indie/Alt",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43556298-mei-semones-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43556298-mei-semones-at-bottleneck",
+   "added": "2026-12-11"
   },
   {
    "id": "2027-05-07-kcuptown-dylan-gossett",
