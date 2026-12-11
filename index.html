@@ -133,6 +133,7 @@ main.grid{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:32px;paddin
 .show:has(details[open]){z-index:30}
 .shows{gap:18px!important}
 .show.featured{border:2px solid var(--pink);box-shadow:5px 5px 0 var(--pink)}
+.adm-money{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:10px;margin:8px 0 18px}.adm-m{display:block;border:2px solid var(--ink);padding:10px 12px;text-decoration:none;color:inherit}.adm-m:hover{border-color:var(--pink)}.adm-m b{display:block;color:var(--pink);margin-bottom:4px}.adm-m span{font-size:13px;opacity:.85}
 .feat-badge{grid-column:1/-1;font-family:var(--font-mono);font-size:11px;text-transform:uppercase;letter-spacing:1px;color:var(--pink);font-weight:600}
 .artist{font-family:var(--font-display);font-size:26px;line-height:1.05;text-transform:uppercase;margin:0;letter-spacing:.3px;overflow-wrap:anywhere}
 .support{font-family:var(--font-type);font-size:14px;color:var(--muted);margin:2px 0 0}
@@ -736,6 +737,15 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
     <div id="view-admin" class="hidden">
       <h2 class="page-title">Admin</h2>
       <p class="lede">Only you see this tab. Approve submissions to put them on the calendar, feature shows you want at the top, remove reviews that break the rules, and copy the monthly email.</p>
+      <h3>Money &amp; payouts</h3>
+      <p class="note">Every place Show Me Shows earns money, in one spot. Bookmark this Admin tab and you've bookmarked them all.</p>
+      <div class="adm-money">
+        <a class="adm-m" href="https://studio.buymeacoffee.com/extras" target="_blank" rel="noopener"><b>Featured shows ($15 / $40) ↗</b><span>Buy Me a Coffee · Shop → Orders. Check when you get a "new purchase" email, then approve the show below with <em>Approve + feature</em>. Change prices here too (tell Claude so the site text matches).</span></a>
+        <a class="adm-m" href="https://studio.buymeacoffee.com/dashboard" target="_blank" rel="noopener"><b>Tips: "Buy us a beer" ↗</b><span>Buy Me a Coffee dashboard. Nothing to do; payouts go to your bank through Stripe.</span></a>
+        <a class="adm-m" href="https://admin.fourthwall.com/store/show-me-shows" target="_blank" rel="noopener"><b>Merch store ↗</b><span>Fourthwall. Orders print and ship on their own. Check monthly for sales and payouts.</span></a>
+        <a class="adm-m" href="https://hub.stay22.com/en/payments" target="_blank" rel="noopener"><b>Hotel links ↗</b><span>Stay22. Check monthly. Request a payout once you pass $100.</span></a>
+        <a class="adm-m" href="https://developer.ticketmaster.com" target="_blank" rel="noopener"><b>Ticketmaster (nationwide search) ↗</b><span>Developer account, pending approval. Not money yet; needed for the nationwide search.</span></a>
+      </div>
       <h3>Site status</h3>
       <div id="adm-status"><p class="note">Loading…</p></div>
       <h3>Visitors</h3>
@@ -2817,6 +2827,7 @@ function renderAdmin(){
       el("strong",{text:it.artist}), it.support?" with "+it.support:"", el("br"),
       el("span",{class:"note",text:[it.date,fmtTime(it.time),it.venueName,it.area,it.type,it.genre,it.price].filter(Boolean).join(" · ")}), el("br"),
       el("span",{class:"note",text:"Contact: "+it.contact+(it.wantsFeature?" · WANTS FEATURED":"")}),
+      it.wantsFeature ? el("div",{class:"note"}, "Before featuring, check they paid: ", el("a",{href:"https://studio.buymeacoffee.com/extras",target:"_blank",rel:"noopener",text:"Buy Me a Coffee orders ↗"})) : null,
       url? el("div",{}, el("a",{href:url,target:"_blank",rel:"noopener",text:"Event link ↗"})):null,
       (spotifyLink(it.spotify)||appleMusicLink(it.apple)) ? el("div",{class:"row"},
         spotifyLink(it.spotify)? el("a",{href:spotifyLink(it.spotify),target:"_blank",rel:"noopener",text:"Spotify link ↗"}):null,
