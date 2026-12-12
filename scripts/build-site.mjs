@@ -70,6 +70,7 @@ for (const f of fs.readdirSync(ROOT)) {
 }
 fs.cpSync("fonts", path.join(OUT, "fonts"), { recursive: true });
 fs.cpSync("icons", path.join(OUT, "icons"), { recursive: true });
+if (fs.existsSync("flyers")) fs.cpSync("flyers", path.join(OUT, "flyers"), { recursive: true });
 // Instagram videos for Buffer to pick up (showmeshows.net/social/<name>.mp4). Not linked from the site.
 if (fs.existsSync("social")) fs.cpSync("social", path.join(OUT, "social"), { recursive: true });
 
@@ -304,7 +305,7 @@ fs.writeFileSync(path.join(OUT, "build.json"), JSON.stringify({ built: new Date(
 <div class="adv">
 <div class="adv-card"><span class="adv-tag">Always free</span><h2>Add your show</h2>
 <p>Bands, venues, bars and promoters can add any live show in our cities at no cost. It goes on the calendar, the map and its own page that Google can find.</p>
-<p><a class="cta" href="/#submit">Add a show free →</a></p></div>
+<p><a class="cta" href="/#submit">Add a show free →</a></p><p class="note">Or just email your flyers to <a href="mailto:info@showmeshows.net?subject=Show%20flyer">info@showmeshows.net</a> and we'll add every show on them, usually within a day.</p></div>
 <div class="adv-card hot"><span class="adv-tag">Best for a big night</span><h2>Featured show</h2>
 <ul><li><strong>$15:</strong> pinned to the top of its city's calendar with a pink ★ Featured badge, and highlighted on the map, until show day (up to a week)</li><li><strong>$40:</strong> all of that, plus a post on our Instagram, <a href="https://www.instagram.com/_showmeshows_/">@_showmeshows_</a>, tagging you</li><li>Fans go straight to your official ticket link</li></ul>
 <p><a class="cta" href="https://buymeacoffee.com/showmeshows/e/609191">Feature a show, $15 →</a></p>
