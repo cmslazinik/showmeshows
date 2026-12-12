@@ -25,7 +25,9 @@ Use today's date in the city's time zone.
 
 Do the whole pass you picked. Don't cut it short to save time; the search budgets below are already sized for usage. If one site fails, note it in your final summary and move on to the next source.
 
-**Blocked or broken sites (403, 404, 503, empty pages):** many venue sites block automated visits. Don't give up on that venue. Check it on Songkick, Bandsintown or JamBase (the venue's page, or the city's concerts page there) and count each such failed site as one of your budgeted fetches. A show those pages list with artist, venue and date counts as confirmed for this run. Use the official ticket link if the page gives one; otherwise set `tickets` to the venue's own events page and `source` to the page where you found it. Never use resale links.
+**Accuracy first (official confirmation):** every show must be confirmed on an official source before it's added: the venue's own site or calendar, the official ticket seller's event page (Ticketmaster, Live Nation, TicketWeb, AXS, Etix, Eventbrite, DICE, See Tickets, Tixr, MetroTix), or the artist's own website. Set `source` to that official page. Songkick, Bandsintown, JamBase, Shazam and other listing sites may be used to FIND shows, never to confirm them: if a show appears only there, skip it. Record `time` whenever the official page states it (show/music start, else doors). Venues with more than one room (a main room plus a lounge, upstairs/downstairs, etc.) get a separate venue key per room, and each show goes under the room its ticket page names.
+
+**Blocked or broken sites (403, 404, 503, empty pages):** many venue sites block automated visits. Don't give up on that venue: use its shows' official ticket-seller pages or the artists' own sites instead (found via WebSearch, or via Songkick/Bandsintown/JamBase listings that link to them), and count each failed site as one of your budgeted fetches. Use the official ticket link; never resale links.
 
 ## Step 3 — Find shows
 
@@ -37,6 +39,7 @@ Do the whole pass you picked. Don't cut it short to save time; the search budget
 5. **Prices:** for up to 25 shows in the next 14 days with no `priceRange` (soonest first), fill `priceRange` from the venue's or official ticket seller's event page. Free shows get `price: "Free"` instead.
 6. **On-sale dates:** for up to 5 shows announced in the last 30 days that aren't on sale yet (the event page says "on sale" with a future date, or has no buy button yet), set `onSale` from the official event or ticket page, with the time when stated. These feed the site's "Going on sale" list and reminders. Never guess.
 7. **Genres:** for up to 15 shows in the next 30 days that have `genreGuess` (an old unconfirmed genre, hidden on the site), check the official event page or the artist's own site. If it states a style, set `genre` (mapped to the list) and delete `genreGuess`; if nothing states it, leave the show as is. Never copy `genreGuess` into `genre` without a source.
+8. **Confirm older listings:** for up to 20 upcoming shows (soonest first, next 21 days) whose `source` is a listing site (Songkick, Bandsintown, JamBase, Shazam, etc.), find the official page. Confirmed → set `source` (and `tickets` if better) to it, fill `time`, room and support from it. The official page shows a different date, room or lineup → fix the show. Cancelled → set `status: "cancelled"`. No official page lists it at all (venue calendar, ticket seller and artist site all checked) → remove the show.
 
 ### Deep sweep (about 35–50 searches/fetches total)
 Everything in the light pass, plus:
