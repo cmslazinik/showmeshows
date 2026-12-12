@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-11T10:38:36.721Z",
+ "updated": "2026-12-12T02:29:47.291Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -490,18 +490,6 @@
   "brendan james": {
    "none": true,
    "checked": "2026-12-07"
-  },
-  "brett eldredge": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/45/d2/b045d2b3-77af-13e9-8437-17e87c2f3e32/075679950024.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 351352781,
-   "link": "https://music.apple.com/us/artist/brett-eldredge/351352781",
-   "checked": "2026-12-04",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/07/2a/ac072ac3-57bd-bcf1-64ae-2314116a4c35/mzaf_10343657881490904072.plus.aac.p.m4a",
-    "t": "Wanna Be That Song"
-   }
   },
   "brian dunne": {
    "none": true,
@@ -1308,10 +1296,6 @@
     "t": "Room to Room"
    }
   },
-  "filth and cradle of filth": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "firewind powerglove": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/9d/18/54/9d185404-572a-1077-cf07-61b4c57f9d79/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1406,10 +1390,6 @@
     "t": "Skeleton Boy"
    }
   },
-  "funkadesi": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
   "gabriel jacoby": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c4/bd/72/c4bd72a8-5f3d-70a7-4a45-1a3126b6e034/25CRGIM51321.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1482,18 +1462,6 @@
     "t": "Hit the Wall"
    }
   },
-  "grandma s cottage": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9e/50/3a/9e503ad4-8730-9507-a4ab-95e6605783aa/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1534102530,
-   "link": "https://music.apple.com/us/artist/grandmas-cottage/1534102530",
-   "checked": "2026-12-05",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview114/v4/f0/5f/5f/f05f5fef-6227-269d-7a70-fabcc6408d70/mzaf_4285072496366457988.plus.aac.p.m4a",
-    "t": "Painting Eggs"
-   }
-  },
   "greensky bluegrass": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/21/cd/b5/21cdb599-8be0-a9bc-08ff-09c913879c8b/dj.jvinsjrv.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1558,18 +1526,6 @@
    "none": true,
    "checked": "2026-12-07"
   },
-  "heathen axe": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/df/92/ed/df92ed2b-07fe-e0d5-c7ec-0664bff39ae6/769152437613.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1895769479,
-   "link": "https://music.apple.com/us/artist/heathen-axe/1895769479",
-   "checked": "2026-12-05",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/ff/ff/faffff30-b899-e000-5b0e-86df91f3a328/mzaf_12537592309128196585.plus.aac.p.m4a",
-    "t": "GUZZLER"
-   }
-  },
   "heathers": {
    "none": true,
    "checked": "2026-12-06"
@@ -1586,18 +1542,6 @@
     "t": "It's like"
    }
   },
-  "henhouse prowlers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9d/b3/34/mzi.iehhlqeq.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 218993933,
-   "link": "https://music.apple.com/us/artist/henhouse-prowlers/218993933",
-   "checked": "2026-12-05",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d4/94/2c/d4942c9e-748c-b565-6de4-20be71260cae/mzaf_13113970237291496646.plus.aac.p.m4a",
-    "t": "Land of Confusion"
-   }
-  },
   "his": {
    "none": true,
    "checked": "2026-12-05"
@@ -1610,15 +1554,6 @@
    "checked": "2026-12-06",
    "last": "2027-01-09",
    "pvNone": "2026-12-06"
-  },
-  "hollyy": {
-   "none": true,
-   "checked": "2026-12-05",
-   "skip": "event"
-  },
-  "honey revenge": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "horsegirl": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ea/c2/23/eac22315-0bf3-4dd6-1a04-f6f2d19f1777/191401184670.png/400x400bb.jpg",
@@ -2139,15 +2074,6 @@
    "none": true,
    "checked": "2026-12-06"
   },
-  "littlebirds": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/ca/07/ca/ca07ca19-5ece-9277-7ef9-9d1f22c57201/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1245282437,
-   "link": "https://music.apple.com/us/artist/littlebirds/1245282437",
-   "checked": "2026-12-05",
-   "last": "2026-12-11",
-   "pvNone": "2026-12-05"
-  },
   "local honeys": {
    "none": true,
    "checked": "2026-12-08"
@@ -2509,10 +2435,6 @@
   "montana 700": {
    "none": true,
    "checked": "2026-12-06"
-  },
-  "montell fish": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "morning silk": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/8d/8f/63/8d8f63a4-315c-a85b-8902-9e29382ca991/197077454246_cover.jpg/400x400bb.jpg",
@@ -3572,15 +3494,6 @@
     "t": "I Want You"
    }
   },
-  "the band feel": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6c/e1/86/6ce18675-ffa4-0a3d-0532-2bb31e2dbacf/0.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1763114034,
-   "link": "https://music.apple.com/us/artist/the-band-feel/1763114034",
-   "checked": "2026-12-05",
-   "last": "2026-12-11",
-   "pvNone": "2026-12-05"
-  },
   "the blood club": {
    "none": true,
    "checked": "2026-12-05"
@@ -3866,18 +3779,6 @@
    "checked": "2026-12-07",
    "last": "2027-03-21",
    "pvNone": "2026-12-07"
-  },
-  "tommy fleece": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/7e/c0/4a7ec02d-e9bb-2a12-e607-8ed7fbd30839/26UMGIM76789.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1481290154,
-   "link": "https://music.apple.com/us/artist/tommy-fleece/1481290154",
-   "checked": "2026-12-05",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2b/ee/0d/2bee0dd8-4213-47fc-0e30-27fc5daed84b/mzaf_12216372414249415308.plus.aac.p.m4a",
-    "t": "Tune In"
-   }
   },
   "tommy lefroy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/aa/9e/dbaa9e0d-0f00-ceb0-6a8c-b67d64106754/197338904091.jpg/400x400bb.jpg",
@@ -4242,70 +4143,6 @@
   }
  },
  "shows": {
-  "2026-12-11-avondalemusichall-filth--and-cradle-of-filth": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-11-beatkitchen-grandma-s-cottage": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-11-bottomlounge-honey-revenge": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-11-chicagotheatre-brett-eldredge": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-11-concordmusichall-honey-revenge": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-11-emptybottle-heathen-axe": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-11-emptybottle-the-hoyle-brothers": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-11-evanstonspace-funkadesi": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-11-greenmill-fareed-haque-tony-monaco-trio-featuring-tommy-campbell": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-11-lincolnhall-henhouse-prowlers": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-11-2026-henhouse-prowlers.png",
-   "src": "venue"
-  },
-  "2026-12-11-metrochicago-montell-fish--the-nest-tour": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-11-radiuschicago-elrow": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-11-reggieschicago-the-band-feel": {
-   "img": "https://www.reggieslive.com/wp-content/uploads/TBF_ADMAT_FEED_12-11-2026.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-schubas-tommy-fleece": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-11-2026-tommy-fleece-1.png",
-   "src": "venue"
-  },
-  "2026-12-11-subterranean-littlebirds": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-11-thaliahall-hollyy--6th-annual-hollyy-days-celebration-with-nico-segal": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
   "2026-12-12-beatkitchen-bird-and-byron": {
    "none": true,
    "checked": "2026-12-05"

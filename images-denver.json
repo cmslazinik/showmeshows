@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-11T10:38:36.699Z",
+ "updated": "2026-12-12T02:29:34.038Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -16,10 +16,6 @@
   "2000 s rave": {
    "none": true,
    "checked": "2026-11-21"
-  },
-  "3ballmty": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "6th annual winter s eve holiday show": {
    "none": true,
@@ -257,14 +253,6 @@
     "t": "INFERNO"
    }
   },
-  "beltran and red axes": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/a5/a2/aba5a273-0b4c-78d0-af8c-fd5b17ffbc03/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/beltran/90369561",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pvNone": "2026-11-24"
-  },
   "bethel music": {
    "none": true,
    "checked": "2026-11-20"
@@ -354,17 +342,6 @@
     "t": "Ash Bearer"
    }
   },
-  "blood of lilith": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/d3/8f/92/d38f92f7-9219-5a1c-882d-a1427b53b00b/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/blood-of-lilith/1550276295",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/10/91/c2/1091c2fb-fcf6-1e92-e3f3-eea409568300/mzaf_1447882876549718517.plus.aac.p.m4a",
-    "t": "Blood of Lilith"
-   }
-  },
   "blue october": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/75/b6/0c/75b60ca7-62d7-4e2f-eb07-46e973bdfb31/886443099111.jpg/400x400bb.jpg",
    "src": "apple",
@@ -390,10 +367,6 @@
    "skip": "event"
   },
   "boulder philharmonic": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "boulder philharmonic wind quintet": {
    "none": true,
    "checked": "2026-11-18"
   },
@@ -527,10 +500,6 @@
     "t": "Borehole"
    }
   },
-  "cashmere christmas": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "caspa": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/ab/42/fc/mzi.sxpoufre.jpg/400x400bb.jpg",
    "src": "apple",
@@ -575,17 +544,6 @@
   "chez": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "chris daniels and the kings": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m12/d26/h09/s05.xfdrvsft.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/chris-daniels-the-kings/2575695",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/6a/10/3f/6a103fc5-3783-0cfa-7089-7f42977657d9/mzaf_5827467247076500080.plus.aac.p.m4a",
-    "t": "Get up off the Funk (feat. Freddi Gowdy)"
-   }
   },
   "chris tomlin": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0b/af/9a/0baf9a71-6ffe-bef8-d96e-583477ff429e/20UMGIM52447.rgb.jpg/400x400bb.jpg",
@@ -653,7 +611,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-11",
+   "last": "2026-12-12",
    "pvNone": "2026-11-23"
   },
   "colorado symphony": {
@@ -661,7 +619,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-symphony/29769512",
    "checked": "2026-11-18",
-   "last": "2026-12-11",
+   "last": "2026-12-12",
    "pvNone": "2026-11-24"
   },
   "colorado symphony with yumi hwang williams": {
@@ -848,17 +806,6 @@
     "t": "The Detail"
    }
   },
-  "dennett": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/e6/33/dbe63337-0d22-eea3-0826-6b79a260dbc8/193436431880_WastinMyTimeFINALCOVERART.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/dennett/1509557629",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/2f/07/352f07cf-0299-f7e7-b751-c11e997fb4a9/mzaf_9726486342740110298.plus.aac.p.m4a",
-    "t": "Close To Me"
-   }
-  },
   "denver comes alive": {
    "none": true,
    "checked": "2026-11-21"
@@ -874,11 +821,6 @@
    "checked": "2026-11-18",
    "last": "2026-12-12",
    "pvNone": "2026-11-24"
-  },
-  "detre ep release party": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
   },
   "dev": {
    "none": true,
@@ -1112,22 +1054,6 @@
   "gabriel mervine quintet": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "genevieve artadi ft louis cole and chiquita magic": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/15/52/15/15521538-6075-2c0d-dc1a-e8259b4884da/5054429139648.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/genevieve-artadi/363711291",
-   "checked": "2026-11-21",
-   "last": "2026-12-11",
-   "pvNone": "2026-11-24"
-  },
-  "gifter": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/3f/26/29/3f262981-2d08-1fde-1056-e39bc38e360e/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/gifter/635267981",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pvNone": "2026-11-24"
   },
   "gimme gimme disco": {
    "none": true,
@@ -1664,17 +1590,6 @@
    "none": true,
    "checked": "2026-11-22"
   },
-  "kevin bang": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5b/df/4e/5bdf4e17-f02a-b08a-6792-e393e8cadc1e/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kevin-bang/1863864235",
-   "checked": "2026-11-17",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/88/e0/d288e066-9185-d22c-7083-46ae45121bcd/mzaf_12580305017831718015.plus.aac.p.m4a",
-    "t": "Anna Tells Me"
-   }
-  },
   "kream": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/45/f1/e8/45f1e894-3e7a-96e8-1332-5d57671cf887/075679903570.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2044,17 +1959,6 @@
     "t": "When the Night Falls"
    }
   },
-  "nimino": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/79/f5/f879f56a-9248-4b12-264e-3920854310f8/197187256372.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/nimino/955907712",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/dd/ac/3eddac15-e841-e24e-6ab1-eaaa237eee97/mzaf_18370064703117536721.plus.aac.p.m4a",
-    "t": "I Only Smoke When I Drink"
-   }
-  },
   "noah rinker": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/90/cb/d590cb88-d6f5-78f3-1872-8cfe6d6e81e4/093624839286.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2102,10 +2006,6 @@
    "checked": "2026-11-20"
   },
   "open house feat kenyon": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "open house feat maxinne": {
    "none": true,
    "checked": "2026-11-18"
   },
@@ -2229,10 +2129,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/0f/85/15/0f8515d7-7391-bcbf-bbb5-747d3768ecc9/mzaf_3662436781343293067.plus.aac.p.m4a",
     "t": "Mercy"
    }
-  },
-  "philo": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "phrva": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/7d/99/fd7d9913-66e5-9a14-057c-67810bdebaf1/25SYMIM22542.rgb.jpg/400x400bb.jpg",
@@ -2383,17 +2279,6 @@
    "none": true,
    "checked": "2026-11-21"
   },
-  "rapidgrass": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/20/e5/62/20e562ef-7998-cf8f-6fab-01a6142c0e7e/889211719402.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/rapidgrass/1019419889",
-   "checked": "2026-11-17",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b9/5e/af/b95eafcc-05c8-fc55-bd82-f58ab1bd56bc/mzaf_14907029700115136000.plus.aac.p.m4a",
-    "t": "I-70"
-   }
-  },
   "rare americans": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/04/b7/ed04b764-770a-c182-82ec-66273bea1758/194690580895_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2481,17 +2366,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/53/04/60530481-9a7b-56a0-b4f5-c3e04ddd4469/mzaf_16242070028791395223.plus.aac.p.m4a",
     "t": "Incomplete Me"
-   }
-  },
-  "robert earl keen": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/c4/81/9a/c4819afc-3d25-87ed-2b51-7abb9893ff77/00015891108056.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/robert-earl-keen/330309",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/ee/92/0bee922a-5845-0b0a-5a63-093ec3eb047d/mzaf_4169506550559338820.plus.aac.p.m4a",
-    "t": "The Road Goes On Forever"
    }
   },
   "rocky mountain revels": {
@@ -2722,10 +2596,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e8/e8/c3/e8e8c31e-17bf-bfdc-0c7d-7d3d40a92ec7/mzaf_5464290433522581954.plus.aac.p.m4a",
     "t": "Warm Safe Place"
    }
-  },
-  "steely dead": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "stella lefty": {
    "none": true,
@@ -3039,10 +2909,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/61/5b/33615b63-3875-c2df-e975-6d46b7d78e0f/mzaf_9213010952818159532.plus.aac.p.m4a",
     "t": "The Rock and Roll Playhouse Anthem"
    }
-  },
-  "the samples and freddy jones band": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "the sheepdogs": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/26/a1/b726a142-b9d6-c3a8-398a-e8f941797675/075679967794.jpg/400x400bb.jpg",
@@ -3371,98 +3237,6 @@
   }
  },
  "shows": {
-  "2026-12-11-blackbox-d-tre-ep-release-party": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-blackbox-philo--lounge-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-boettcher-colorado-symphony--a-colorado-christmas": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/A-Colorado-Christmas-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-cervantes-lespecial-presents--lespectacle": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-clubvinyl-3ballmty": {
-   "img": "https://images.discotech.me/events/38275580/b8fb7435-655e-4ee4-8408-31a6d1e1f86c.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-etown-rapidgrass": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-fillmore-beltran---red-axes": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-foxboulder-steely-dead": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-globehall-genevieve-artadi-ft--louis-cole---chiquita-magic": {
-   "img": "https://globehall.com/wp-content/uploads/2026/08/genevieve-artadi-ft-louis-cole-chiquita-magic.jpeg",
-   "src": "venue"
-  },
-  "2026-12-11-grizzlyrose-robert-earl-keen": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-hidive-gifter": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-larimer-open-house-feat--maxinne": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-longmontmuseum-boulder-philharmonic-wind-quintet--winter--wind-erland": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-marquis-blood-of-lilith": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-mission-nimino": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-ogden-dennett": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-ophelias-reprise": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-oriental-the-samples---freddy-jones-band": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-otherside-cashmere-christmas": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-summit-spafford": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-swallowhill-chris-daniels---the-kings": {
-   "img": "https://swallowhillmusic.org/wp-content/uploads/2026/07/21bab552-3233-4a95-b44d-8fac23793443.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-trident-kevin-bang": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-12-blackbox-canvas": {
    "none": true,
    "checked": "2026-12-08"

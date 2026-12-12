@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-11T11:55:15.395Z",
+ "updated": "2026-12-12T02:29:34.043Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -150,24 +150,9 @@
     "t": "Going Down the Road Feeling Bad"
    }
   },
-  "chris hazelton": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/99/bd/cd/99bdcdfe-3624-6e6b-8132-4fdf5f6d6b86/820233346535.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/author/chris-hazelton/id366255478",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/a5/c6/54/a5c654bd-e0f7-a27d-cfed-c434ac756371/mzaf_14849207367250158814.plus.aac.p.m4a",
-    "t": "Easy Talk"
-   }
-  },
   "christmas at the kauffman center": {
    "none": true,
    "checked": "2026-12-04"
-  },
-  "christmas with zuzu": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "classic albums live": {
    "none": true,
@@ -254,10 +239,6 @@
   "disco dick and the mirrorballs": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "dumb nathan fielder rave": {
-   "none": true,
-   "checked": "2026-11-27"
   },
   "dylan gossett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d8/99/0c/d8990cd5-20ae-f4fa-4fc9-884013af5a6c/23UM1IM15450.rgb.jpg/400x400bb.jpg",
@@ -540,7 +521,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-symphony/215824247",
    "checked": "2026-11-18",
-   "last": "2026-12-11",
+   "last": "2026-12-17",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/60/21/0d6021c0-6021-096a-50e7-12bb0b8951ec/mzaf_11541663737041635755.plus.aac.p.m4a",
     "t": "American Symphony: III. Rondo"
@@ -1324,30 +1305,6 @@
   }
  },
  "shows": {
-  "2026-12-11-blueroomkc-chris-hazelton": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885704%252F2197883838193%252F1%252Foriginal.20261015-175259%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D09871a1817ced895e40ebd47c77aeb0e&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-11-blueroomkc-indigo-hour--sir-james-atwood": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885666%252F2197883838193%252F1%252Foriginal.20261015-175242%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D267138a85ade32900d49230b210b90ee&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-11-brickkc-hudson-electric": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-granadalawrence-dumb-nathan-fielder-rave": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-kauffman-kansas-city-symphony--cody-fry-christmas": {
-   "none": true,
-   "checked": "2026-12-10"
-  },
-  "2026-12-11-kcfolly-christmas-with-zuzu": {
-   "img": "https://follytheater.org/wp-content/uploads/2026/08/50578da2-cbae-43a8-bbec-02677f91a229.jpg",
-   "src": "venue"
-  },
   "2026-12-12-blueroomkc-the-slide-syndikcate": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885734%252F2197883838193%252F1%252Foriginal.20261015-175322%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Dd3bddac304cf61861b06b456832e8026&w=940&q=75",
    "src": "venue"

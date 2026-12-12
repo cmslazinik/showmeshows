@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-11T10:38:18.974Z",
+ "updated": "2026-12-12T02:29:34.029Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -117,17 +117,6 @@
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "armchair boogie": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/55/2e/37/552e3708-1c00-4bf5-b619-de7a496889e7/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/armchair-boogie/1357985795",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b6/1a/76/b61a76de-3d69-e1c2-f90c-3009cad769c3/mzaf_11317308892428436865.plus.aac.p.m4a",
-    "t": "Jail Cell"
-   }
   },
   "avi avital": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/02/c2/18/02c21872-4afc-b495-658f-63c3fe7cd223/00028947940203.rgb.jpg/400x400bb.jpg",
@@ -501,10 +490,6 @@
    "none": true,
    "checked": "2026-12-04"
   },
-  "dimefest 2026": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "disney in concert": {
    "none": true,
    "checked": "2026-12-07"
@@ -790,14 +775,6 @@
     "t": "How Can I Live"
    }
   },
-  "in unison christmas with jenifer lewis and st louis symphony orchestra": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "ish ensemble": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "j roddy walston and the automatic band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/27/f2/be27f2e0-2278-cb95-5d4e-383df2179548/859780611131_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -853,10 +830,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/8b/fd/c68bfd69-87cd-4b50-9a00-64ed9429b446/mzaf_1320149172442532132.plus.aac.p.m4a",
     "t": "Everybody's Waitin' for: The Man with the Bag (feat. Veronica Swift)"
    }
-  },
-  "jigjam": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "jim manley": {
    "none": true,
@@ -963,6 +936,10 @@
    "none": true,
    "checked": "2026-11-17"
   },
+  "kelly damann": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "kill the drummer": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/79/49/42794977-1052-c8fd-08e1-a6d3d474cf50/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1003,17 +980,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/21/0c/0b210c77-787b-b4f3-82c9-a14007aaca94/mzaf_16986253696181449078.plus.aac.p.m4a",
     "t": "Ho! Ho! Ho!"
-   }
-  },
-  "la securite": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c4/e2/df/c4e2dfef-6d92-c0de-6117-dbf609d39a5f/199806994047.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/la-s%C3%A9curit%C3%A9/1615820762",
-   "checked": "2026-11-17",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/aa/6a/a1/aa6aa1a8-719b-16da-8104-ab7afc546ced/mzaf_8131491564628684236.plus.aac.p.m4a",
-    "t": "Bingo"
    }
   },
   "lake street dive": {
@@ -1100,10 +1066,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/17/ab/3f17abde-eead-04eb-de25-612e184b5e5b/mzaf_3090088274043413076.plus.aac.p.m4a",
     "t": "Sex on the Floor"
    }
-  },
-  "magic man the music of heart": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "marbin": {
    "none": true,
@@ -1222,17 +1184,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/35/be/e735be44-8546-328d-c693-fe8bcd70c9a5/mzaf_15510859526536674852.plus.aac.p.m4a",
     "t": "Little Red Corvette"
-   }
-  },
-  "mitchell tenpenny": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ec/8a/b3/ec8ab3a8-46b1-0f72-6440-2ce6f31b80f8/886447352113.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mitchell-tenpenny/430369368",
-   "checked": "2026-11-17",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9c/46/9b/9c469bb6-84c0-d53d-1309-fc7313f9fff5/mzaf_1374450351243577871.plus.aac.p.m4a",
-    "t": "Truth About You"
    }
   },
   "modi": {
@@ -1465,17 +1416,6 @@
    "none": true,
    "checked": "2026-11-18"
   },
-  "rachel is kozi": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/6e/84/b26e84a2-585d-b9d6-bc58-bfc5904788ca/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/rachel-is-kozi/1669202572",
-   "checked": "2026-11-18",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/02/6a/11/026a116b-a123-0a88-a365-232063854fe7/mzaf_6551701038480806821.plus.aac.p.m4a",
-    "t": "Mantra"
-   }
-  },
   "racing mount pleasant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/2d/4b/b92d4b0b-d8d8-fdee-b14b-2a9de71e1b2d/198704605284_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1575,10 +1515,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/8a/87/608a87c8-4f70-0ace-076e-00e56656b40c/mzaf_998298884178903205.plus.aac.p.m4a",
     "t": "Alice in Wonderland"
    }
-  },
-  "sean michaels christmas dinner with elvis": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "sevendust": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/12/3e/8c/123e8c02-2bbd-55af-f99a-d7ebb437f63f/mzi.ipflswco.tif/400x400bb.jpg",
@@ -1806,10 +1742,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/58/0d/a4580dfe-0691-00b0-865c-487d717d7ecc/mzaf_9166040754256051991.plus.aac.p.m4a",
     "t": "Because I'm Awesome"
    }
-  },
-  "the drew project": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "the fab four": {
    "none": true,
@@ -2247,58 +2179,6 @@
   }
  },
  "shows": {
-  "2026-12-11-atomic-armchair-boogie": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-atomic-ish-ensemble": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-bob-the-drew-project": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-delmar-magic-man---the-music-of-heart": {
-   "img": "https://www.thepageant.com/wp-content/uploads/2026/02/041126_MagicMan_website.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-factory-mitchell-tenpenny": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-jazzstl-jim-manley--a-very-manley-christmas": {
-   "img": "https://www.metrotix.com/assets/img/JSL_JimManley_spotlight-eb678765af.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-offbroadway-jigjam": {
-   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6a90822d7db8a18459e59dc1_26-12-11_JigJam_FBEvent.jpeg",
-   "src": "venue"
-  },
-  "2026-12-11-orh-rachel-is-kozi": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-pageant-dimefest-2026": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-peremarquette-sean-michaels--christmas-dinner-with-elvis": {
-   "img": "https://www.riversandroutes.com/imager/files_idss_com/C391/c414d033-12e3-4650-81ba-a0094465df86_91852798b59be8b28fc00edfe4aec23a.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-powell-in-unison-christmas-with-jenifer-lewis---st--louis-symphony-orchestra": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-11-sheldon-pianist-peter-t--noonan--2-big-nights": {
-   "img": "https://www.metrotix.com/assets/img/PeterNoonan2026_spotlight-2746d34514.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-sinkhole-la-s-curit-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-12-atomic-holy-posers": {
    "none": true,
    "checked": "2026-12-07"
@@ -2337,6 +2217,10 @@
   },
   "2026-12-12-pageant-punk-rock-christmas": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/09/121226_PRXmas_website.jpg",
+   "src": "venue"
+  },
+  "2026-12-12-platypus-kelly-damann": {
+   "img": "https://images.zoogletools.com/s:bzglfiles/u/1122519/7e551d6b285d9bb37cbf4e22b62824c2e668beab/original/img-3356.png/!!/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
    "src": "venue"
   },
   "2026-12-12-powell-disney-in-concert": {
@@ -2769,7 +2653,7 @@
   },
   "2027-01-10-orh-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase": {
    "none": true,
-   "checked": "2026-12-02"
+   "checked": "2026-12-12"
   },
   "2027-01-12-duck-the-retrograde": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/10/011227_TheRetrograde_Squarejpg.jpg",

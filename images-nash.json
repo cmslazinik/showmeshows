@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-11T10:38:36.726Z",
+ "updated": "2026-12-12T02:29:47.295Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -206,15 +206,6 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "drew and ellie holcomb": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/83/8a/23838a14-d9a9-25dd-4df6-ff181c64649b/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1851398985,
-   "link": "https://music.apple.com/us/artist/drew/1851398985",
-   "checked": "2026-12-08",
-   "last": "2026-12-11",
-   "pvNone": "2026-12-08"
-  },
   "echos": {
    "none": true,
    "checked": "2026-12-08"
@@ -238,18 +229,6 @@
   "emo night nashville": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "eric benet": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/01/9f/b3/019fb3ba-9d22-6202-cbee-33e8376868e3/dj.kwmmxrgz.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 175319,
-   "link": "https://music.apple.com/us/artist/eric-ben%C3%A9t/175319",
-   "checked": "2026-12-08",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/ac/be/99acbeb2-c7c3-5393-3787-0e121fbf0317/mzaf_1730273182148636485.plus.aac.p.m4a",
-    "t": "Spend My Life With You"
-   }
   },
   "eric burgett": {
    "none": true,
@@ -754,18 +733,6 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "sister hazel": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/f3/27/05/f3270550-399a-dae2-5324-7cb7ecf8b9fe/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 102426,
-   "link": "https://music.apple.com/us/artist/sister-hazel/102426",
-   "checked": "2026-12-08",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fa/4f/ee/fa4feee5-0ba0-7451-7323-6247af6df920/mzaf_5694468204397208100.plus.aac.p.m4a",
-    "t": "All for You (Full Band Version)"
-   }
-  },
   "slurry": {
    "none": true,
    "checked": "2026-12-08"
@@ -868,18 +835,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/6d/87/4c6d87b5-605b-f320-4ecd-e99e8fb9441c/mzaf_4289905154237330730.plus.aac.p.m4a",
     "t": "Sinseerly Yours"
-   }
-  },
-  "thievery corporation": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/90/4e/1f/904e1fdf-86c9-a1c0-f837-6e04313b960d/192641417856_Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 2726532,
-   "link": "https://music.apple.com/us/artist/thievery-corporation/2726532",
-   "checked": "2026-12-08",
-   "last": "2026-12-11",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/94/b4/38/94b43803-1b71-ba9b-abc8-b24a9beb2dce/mzaf_2448781904659132604.plus.aac.p.m4a",
-    "t": "Lebanese Blonde (Remastered 2022)"
    }
   },
   "three dog night": {
@@ -1001,30 +956,6 @@
   }
  },
  "shows": {
-  "2026-12-11-brooklynbowlnash-thievery-corporation": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-11-citywinerynash-sister-hazel": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-11-cmatheater-eric-ben-t": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-11-grandoleopry-grand-ole-opry": {
-   "img": "https://www.opry.com/assets/img/GOO_Opry100_AXS_General_678x399-c290ab053c.jpg",
-   "src": "venue"
-  },
-  "2026-12-11-schermerhorn-drew---ellie-holcomb": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-11-thirdlindsley-mike-farris": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "2026-12-12-basementeast-colour-revolt": {
    "none": true,
    "checked": "2026-12-08"
