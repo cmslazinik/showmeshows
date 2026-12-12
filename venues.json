@@ -246,7 +246,7 @@
     "lon": -90.461
   },
   "atomic": {
-    "name": "Atomic by Jamo (Garage / Lounge)",
+    "name": "Atomic by Jamo (Garage)",
     "addr": "4140 Manchester Ave, St. Louis, MO 63110",
     "hood": "The Grove",
     "area": "The Grove",
@@ -610,5 +610,14 @@
     "lon": -90.2603,
     "parking": "Free off-street lot (limited) plus street parking.",
     "ig": "drinkplatypus"
+  },
+  "atomic-lounge": {
+    "name": "Atomic Lounge (at Atomic by Jamo)",
+    "addr": "4140 Manchester Ave, St. Louis, MO 63110",
+    "hood": "The Grove",
+    "area": "The Grove",
+    "type": "Bar/Restaurant",
+    "lat": 38.6265,
+    "lon": -90.256
   }
 }

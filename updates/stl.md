@@ -23,7 +23,7 @@ Also watch for similar neighborhood bars with dated live shows (Cherokee St, Gra
 ## The Grove (its own area: `"area": "The Grove"`, `"hood": "The Grove"`) — check every run
 Manchester Ave's bar strip is its own scene, not South City. Check each venue's Instagram, Bandsintown or Songkick page and band sites:
 - Platypus (4501 Manchester Ave) — key `platypus`. Small bar with local and touring bands most weeks (low cover). Instagram @drinkplatypus; Bandsintown bandsintown.com/v/10259254-platypus. Skip karaoke, comedy open mics and DJ mixers.
-- Atomic by Jamo / Atomic Cowboy (4140 Manchester Ave) — key `atomic`.
+- Atomic by Jamo (4140 Manchester Ave) has TWO rooms; list each show under the right one: the Garage (ticketed band shows, usually 8 PM) — key `atomic`; the Lounge (small, often free early sets, usually 5:30–6 PM) — key `atomic-lounge`. Confirm each show and its room and time on the official ticket page (TicketWeb/Live Nation, which name the room), not just Songkick. Never list the same night twice unless both rooms really have shows, and always include the start time so people know a Lounge set is early.
 - The Gramophone (4243 Manchester Ave) — add as a venue (area "The Grove") only if it lists dated live shows again.
 - Any other Manchester Ave bar that starts posting dated live band shows: add it with area "The Grove".
 
