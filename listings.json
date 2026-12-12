@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T10:35:14Z",
+ "updated": "2026-12-12T10:34:34Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -3654,6 +3654,19 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2026-12-12-platypus-kelly-damann",
+   "date": "2026-12-12",
+   "time": "19:00",
+   "artist": "Kelly Damann: Songs About Switzerland album release",
+   "support": "Halcyon",
+   "venue": "platypus",
+   "price": "Ticketed",
+   "tickets": "https://officialhalcyon.com/",
+   "source": "https://officialhalcyon.com/",
+   "added": "2026-12-11",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2026-12-12-redflag-voodoo-glow-skulls",
    "date": "2026-12-12",
    "time": "19:30",
@@ -4392,19 +4405,6 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2026-12-19-pageant-el-monstero",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "El Monstero",
-   "support": "",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43444847-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444847-el-monstero-at-pageant",
-   "status": "soldout",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
    "id": "2026-12-19-factory-jon-pardi",
    "date": "2026-12-19",
    "time": "",
@@ -4456,6 +4456,22 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2026-12-19-delmar-funky-butt-brass-band-matinee",
+   "date": "2026-12-19",
+   "time": "15:00",
+   "timeNote": "doors",
+   "artist": "Funky Butt Brass Band (Matinee)",
+   "support": "",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600654EDA1BD30E",
+   "source": "https://www.thepageant.com/event/funky-butt-brass-band-121926-matinee/",
+   "added": "2026-12-12",
+   "genreGuess": "Funk/Jam",
+   "ages": "All ages",
+   "priceRange": "$15"
+  },
+  {
    "id": "2026-12-19-pops-tantric",
    "date": "2026-12-19",
    "time": "19:00",
@@ -4479,6 +4495,21 @@
    "source": "https://www.eventbrite.com/e/3rd-annual-shinsings-orchestra-sinatra-big-band-christmas-celebration-tickets-1993788771888",
    "added": "2026-11-12",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-12-19-pageant-el-monstero",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "artist": "El Monstero",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43444847-el-monstero-at-pageant",
+   "source": "https://www.thepageant.com/event/el-monstero-121926/",
+   "status": "soldout",
+   "genreGuess": "Cover/Tribute",
+   "ages": "All ages",
+   "priceRange": "$32.50 adv / $37.50 door"
   },
   {
    "id": "2026-12-19-offbroadway-kris-kringle---the-jolly-jingles",
@@ -4514,10 +4545,12 @@
    "support": "",
    "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43475351-funky-butt-brass-band-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43475351-funky-butt-brass-band-at-delmar-hall",
+   "tickets": "https://www.ticketmaster.com/event/0600654EDDC7D7B2",
+   "source": "https://www.thepageant.com/event/funky-butt-brass-band-121926/",
    "added": "2026-11-10",
-   "genreGuess": "Funk/Jam"
+   "genreGuess": "Funk/Jam",
+   "ages": "All ages",
+   "priceRange": "$25 adv / $30 door"
   },
   {
    "id": "2026-12-19-bob-alligator-wine",
@@ -4544,19 +4577,6 @@
    "genreGuess": "Latin"
   },
   {
-   "id": "2026-12-20-delmar-funky-butt-brass-band",
-   "date": "2026-12-20",
-   "time": "",
-   "artist": "Funky Butt Brass Band",
-   "support": "",
-   "venue": "delmar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43475330-funky-butt-brass-band-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43475330-funky-butt-brass-band-at-delmar-hall",
-   "added": "2026-11-10",
-   "genreGuess": "Funk/Jam"
-  },
-  {
    "id": "2026-12-20-powell-slso-mercy-holiday-celebration-with-norm-lewis",
    "date": "2026-12-20",
    "time": "14:00",
@@ -4568,6 +4588,21 @@
    "source": "https://slso.org/press-261110-holiday-concerts-26/",
    "added": "2026-11-10",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-20-delmar-funky-butt-brass-band",
+   "date": "2026-12-20",
+   "time": "15:00",
+   "artist": "Funky Butt Brass Band",
+   "support": "",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600654EDF61DA3E",
+   "source": "https://www.thepageant.com/event/funky-butt-brass-band-122026-matinee/",
+   "added": "2026-11-10",
+   "genreGuess": "Funk/Jam",
+   "ages": "All ages",
+   "priceRange": "$15"
   },
   {
    "id": "2026-12-20-sheldon-a-holiday-tribute-to-michael-bubl-",
@@ -4624,18 +4659,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-12-21-pageant-el-monstero",
-   "date": "2026-12-21",
-   "time": "",
-   "artist": "El Monstero",
-   "support": "",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43444852-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444852-el-monstero-at-pageant",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
    "id": "2026-12-21-wildey-opera-edwardsville-holiday-concert",
    "date": "2026-12-21",
    "time": "19:30",
@@ -4646,6 +4669,20 @@
    "tickets": "",
    "source": "https://www.riversandroutes.com/events/opera-edwardsville-holiday-concert-at-the-wildey-theatre/",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-21-pageant-el-monstero",
+   "date": "2026-12-21",
+   "time": "20:00",
+   "artist": "El Monstero",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006536AE31C38F",
+   "source": "https://www.thepageant.com/event/el-monstero-122126/",
+   "genreGuess": "Cover/Tribute",
+   "ages": "All ages",
+   "priceRange": "$32.50 adv / $37.50 door"
   },
   {
    "id": "2026-12-21-bob-soulard-blues-band",
@@ -7429,19 +7466,6 @@
    "price": "Ticketed",
    "tickets": "https://www.offbroadwaystl.com/shows/racing-mount-pleasant-18-may",
    "source": "https://www.offbroadwaystl.com/shows/racing-mount-pleasant-18-may",
-   "added": "2026-12-11",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-12-12-platypus-kelly-damann",
-   "date": "2026-12-12",
-   "time": "19:00",
-   "artist": "Kelly Damann: Songs About Switzerland album release",
-   "support": "Halcyon",
-   "venue": "platypus",
-   "price": "Ticketed",
-   "tickets": "https://officialhalcyon.com/",
-   "source": "https://officialhalcyon.com/",
    "added": "2026-12-11",
    "genreGuess": "Indie/Alt"
   }
