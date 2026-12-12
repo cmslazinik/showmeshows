@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-12T02:29:47.291Z",
+ "updated": "2026-12-12T12:53:39.888Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -1345,6 +1345,10 @@
    "none": true,
    "checked": "2026-12-06"
   },
+  "format x frqncy": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "forrest nolan": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e9/bb/d1/e9bbd162-90f5-54b7-cb6d-cc7f9d475ed9/00823375091196_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2432,6 +2436,10 @@
     "t": "Raining"
    }
   },
+  "molly santana": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "montana 700": {
    "none": true,
    "checked": "2026-12-06"
@@ -3160,6 +3168,10 @@
     "t": "Ritüel"
    }
   },
+  "she past away mizantrop tour 2027": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "shemekia copeland": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/40/0b/37/400b378d-c425-0c4c-797b-82ffcd0debf0/810020505610.png/400x400bb.jpg",
    "src": "apple",
@@ -3170,6 +3182,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/48/b3/6a/48b36a7a-6171-d5a0-77da-66a6d08b7be2/mzaf_7019580841063473361.plus.aac.p.m4a",
     "t": "Stay a Little Longer, Santa"
+   }
+  },
+  "sincere engineer": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e0/21/fa/e021fa84-987e-5f74-ff2a-dd38adf41758/187223020463.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1093059581,
+   "link": "https://music.apple.com/us/artist/sincere-engineer/1093059581",
+   "checked": "2026-12-12",
+   "last": "2027-03-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a5/fc/57/a5fc57f0-f913-11c1-f49f-9407b4336ef0/mzaf_23502192242359363.plus.aac.p.m4a",
+    "t": "Cooler"
    }
   },
   "sister wife sex strike": {
@@ -3569,6 +3593,18 @@
   "the handsome devilz": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "the hellp": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/00/c1/b5/00c1b53e-d86d-ca2a-4590-6037b988948b/075679593276.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1143680187,
+   "link": "https://music.apple.com/us/artist/the-hellp/1143680187",
+   "checked": "2026-12-12",
+   "last": "2027-05-09",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/1f/ae/de1fae27-daad-ebfd-632f-2f17c1010ca5/mzaf_15714218901412035552.plus.aac.p.m4a",
+    "t": "Here I Am"
+   }
   },
   "the high kings": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/96/85/2f/96852f28-8548-a1ea-07e5-eee089800b67/05099952134357.rgb.jpg/400x400bb.jpg",
@@ -4167,6 +4203,10 @@
    "img": "https://lh-st.com/wp-content/uploads/2026/08/12-12-2026-pinksqueeze.png",
    "src": "venue"
   },
+  "2026-12-12-metrochicago-hot-in-herre--2000-s-dance-party": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2026-12-12-metrochicago-hot-in-herre--2000s-dance-party": {
    "none": true,
    "checked": "2026-12-04"
@@ -4511,6 +4551,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2026-12-31-metrochicago-sparkling-queen---new-year-s-eve--all-building-event-": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2026-12-31-parkwest-dj-lex": {
    "none": true,
    "checked": "2026-12-05"
@@ -4615,6 +4659,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-08-metrochicago-bowie-ball": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-01-08-metrochicago-bowie-ball--david-bowie-s-80th-birthday--feat--heaven-malone": {
    "none": true,
    "checked": "2026-12-04"
@@ -4687,6 +4735,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-12-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud---15-year-anniversary-tour": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-01-12-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud-15-year-anniversary-tour": {
    "none": true,
    "checked": "2026-12-04"
@@ -4703,6 +4755,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-01-13-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud---15-year-anniversary-tour": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-01-13-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud-15-year-anniversary-tour": {
    "none": true,
    "checked": "2026-12-04"
@@ -4718,6 +4774,10 @@
   "2027-01-15-lincolnhall-swirlies--tomorrow-never-knows-2027-": {
    "img": "https://lh-st.com/wp-content/uploads/2026/10/01-15-2027-swirlies.png",
    "src": "venue"
+  },
+  "2027-01-15-metrochicago-format-x-frqncy--all-building-event-": {
+   "none": true,
+   "checked": "2026-12-12"
   },
   "2027-01-15-schubas-john-roseboro--tomorrow-never-knows-2027-": {
    "img": "https://lh-st.com/wp-content/uploads/2026/10/01-15-2027-john-roseboro.png",
@@ -4758,6 +4818,10 @@
   "2027-01-17-metrochicago-for-frankie": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "2027-01-17-metrochicago-for-frankie--all-building-event-": {
+   "none": true,
+   "checked": "2026-12-12"
   },
   "2027-01-17-schubas-presley-regier--sensitive-to-the-room-tour-": {
    "img": "https://lh-st.com/wp-content/uploads/2026/11/01-17-2027-presley-regier.png",
@@ -4907,6 +4971,10 @@
    "none": true,
    "checked": "2026-12-05"
   },
+  "2027-01-28-metrochicago-clarion": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-01-28-metrochicago-clarion--tomorrow-never-knows-festival-2027-": {
    "none": true,
    "checked": "2026-12-04"
@@ -4946,6 +5014,10 @@
   "2027-01-30-metrochicago-sons-of-the-silent-age--bowie-80": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-01-30-metrochicago-sons-of-the-silent-age--bowie-80---strung-out-on-heaven-s-high": {
+   "none": true,
+   "checked": "2026-12-12"
   },
   "2027-01-30-schubas-big-sis--tomorrow-never-knows-2027-": {
    "img": "https://lh-st.com/wp-content/uploads/2026/10/01-30-2027-big-sis.png",
@@ -5018,6 +5090,10 @@
   "2027-02-06-evanstonspace-lydia-loveless": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "2027-02-06-metrochicago-second-hand-news": {
+   "none": true,
+   "checked": "2026-12-12"
   },
   "2027-02-06-metrochicago-second-hand-news--rumours-50th-anniversary-": {
    "none": true,
@@ -5431,6 +5507,10 @@
    "img": "https://lh-st.com/wp-content/uploads/2026/11/03-06-2027-flower-face.png",
    "src": "venue"
   },
+  "2027-03-06-metrochicago-sincere-engineer": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-03-06-parkwest-the-robert-cray-band--all-over-again-tour": {
    "none": true,
    "checked": "2026-12-05"
@@ -5775,6 +5855,10 @@
    "none": true,
    "checked": "2026-12-06"
   },
+  "2027-04-04-metrochicago-molly-santana": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-04-04-subterranean-rasputina": {
    "none": true,
    "checked": "2026-12-06"
@@ -5931,6 +6015,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "2027-04-20-metrochicago-shadow-of-intent--reclaimer-10th-anniversary-north-american-tour": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-04-21-lincolnhall-beach-weather--new-aesthetic-tour-": {
    "none": true,
    "checked": "2026-12-06"
@@ -6059,6 +6147,10 @@
    "none": true,
    "checked": "2026-12-06"
   },
+  "2027-05-09-metrochicago-the-hellp": {
+   "none": true,
+   "checked": "2026-12-12"
+  },
   "2027-05-10-lincolnhall-lancey-foux": {
    "img": "https://lh-st.com/wp-content/uploads/2026/11/05-10-2027-lancey-foux.png",
    "src": "venue"
@@ -6102,6 +6194,10 @@
   "2027-06-04-metrochicago-she-past-away": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "2027-06-04-metrochicago-she-past-away---mizantrop-tour-2027": {
+   "none": true,
+   "checked": "2026-12-12"
   }
  },
  "generic": [
