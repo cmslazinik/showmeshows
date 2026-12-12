@@ -18,6 +18,7 @@ South City dive bars with live bands weekly — the owner especially wants these
 - CBGB St. Louis (3163 S Grand) — key `cbgb`
 - Pop's Blue Moon (5249 Pattison Ave) — key `popsbluemoon`
 - The Attic (4247 S Kingshighway) — key `attic`
+- Platypus (4501 Manchester Ave, The Grove) — key `platypus`. Small bar with local and touring bands most weeks (low cover). Check Instagram @drinkplatypus, Bandsintown (bandsintown.com/v/10259254-platypus), Shazam venue page and band sites. Skip karaoke, comedy open mics and DJ mixers.
 Also watch for similar neighborhood bars with dated live shows (Cherokee St, Gravois, South Grand, The Grove).
 
 ## Venue checklist (rotation on light days, all on deep days)
