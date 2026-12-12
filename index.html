@@ -969,7 +969,7 @@ function venueOf(s){
 function allShows(includePast){
   const list = CURATED.map(s => Object.assign({featured:false}, s, {origin:"listings"}));
   for (const a of state.approved) if ((CITY_OF_AREA[a.area]||"stl")===state.city) list.push(Object.assign({}, a, {origin:"submitted", tickets:a.tickets||a.url||""}));
-  return list.map(s => Object.assign(s,{v:venueOf(s), genre: OLD_GENRES[s.genre] || (GENRES.includes(s.genre)?s.genre:"Other")}))
+  return list.map(s => Object.assign(s,{v:venueOf(s), genre: !s.genre ? "" : (OLD_GENRES[s.genre] || (GENRES.includes(s.genre)?s.genre:""))}))
     .filter(s => includePast ? true : s.date >= TODAY)
     .sort((a,b) => (b.featured?1:0)-(a.featured?1:0) || a.date.localeCompare(b.date) || (a.time||"99").localeCompare(b.time||"99"));
 }
@@ -1313,7 +1313,7 @@ async function makeFlyer(s){
   outer: for (const nm of [170,150,130,110]) for (const ph of (img?[620,540,460,380,300]:[0])){ if (paint(ph,img?nm:nm+60,false)<=BOTTOM-70){ pick=[ph,img?nm:nm+60]; break outer; } }
   g.fillStyle=PAPER; g.fillRect(0,0,W,H);
   const endY=paint(pick[0],pick[1],true);
-  if (s.genre && endY+90<=BOTTOM){ g.font='34px "Special Elite"'; const gw=g.measureText(s.genre).width+44, gy=endY+20;
+  if (s.genre && s.genre!=="Other" && endY+90<=BOTTOM){ g.font='34px "Special Elite"'; const gw=g.measureText(s.genre).width+44, gy=endY+20;
     g.setLineDash([12,8]); g.strokeStyle=INK; g.lineWidth=4; g.strokeRect(72,gy,gw,64); g.setLineDash([]); g.fillStyle=INK; g.fillText(s.genre,94,gy+44); }
   // stamp sits just above Instagram's reply bar
   g.save(); g.translate(W/2,BOTTOM+70); g.rotate(-0.05); g.font='88px "Anton"'; const tw=g.measureText("SHOWMESHOWS.NET").width;
@@ -1591,7 +1591,7 @@ function showCard(s){
     ),
     el("div",{class:"side-tags"},
       stampsEl(s,st),
-      el("span",{class:"pill genre"+(GENRE_COLOR[s.genre]?" gc":""),style:GENRE_COLOR[s.genre]?"--g:"+GENRE_COLOR[s.genre]:null,text:s.genre}),
+      (s.genre && s.genre!=="Other") ? el("span",{class:"pill genre"+(GENRE_COLOR[s.genre]?" gc":""),style:GENRE_COLOR[s.genre]?"--g:"+GENRE_COLOR[s.genre]:null,text:s.genre}) : null,
       onSaleLabel(s) ? el("span",{class:"pill onsale",text:onSaleLabel(s)}) : null,
       st==="cancelled" ? null : url ? el("a",{class:"btn small tix",href:url,target:"_blank",rel:"noopener",text:s.price==="Free"||st==="soldout"?"Event info ↗":onSaleLabel(s)?"Ticket info ↗":"Get tickets ↗"}) : el("span",{class:"note",text:"Ticket link coming soon"})
     )
@@ -1791,6 +1791,11 @@ function renderAnnounced(range){
       el("a",{href:"#venue-"+s.v.key,text:s.v.name}),
       onSaleLabel(s) ? el("span",{class:"pill onsale",text:onSaleLabel(s)}) : null))),
     el("p",{class:"see-all"}, el("a",{href:"#new",text: fresh.length>MAX ? "See all "+fresh.length+" just announced →" : "See everything just announced →"}))));
+}
+// Hide genre chips that no upcoming show in this city has (genres only appear when a source states them)
+function updateGenreChips(){
+  const have=new Set(allShows(false).map(s=>s.genre).filter(Boolean));
+  document.querySelectorAll("#genre-chips .chip").forEach(b=>b.classList.toggle("hidden", !have.has(b.textContent) && !state.genres.has(b.textContent)));
 }
 function buildChips(){
   const box = $("#genre-chips");
@@ -2176,7 +2181,7 @@ function afterRender(v){
 }
 function render(){ sndStop();
   const v=state.view;
-  updateSavedCount(); ppCount(); updateCheapChip();
+  updateSavedCount(); ppCount(); updateCheapChip(); updateGenreChips();
   if (LIST_VIEWS.includes(v)) renderList();
   else if (v==="map") renderMap();
   else if (v==="venues") renderVenues();
