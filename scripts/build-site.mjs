@@ -15,7 +15,7 @@ const CITIES = [
   { key: "stl", slug: "st-louis", name: "St. Louis", long: "St. Louis & the Metro East", hash: "#stl", tz: "America/Chicago",
     listings: "listings.json", venues: "venues.json", images: "images.json",
     region: { "Metro East": "IL" }, defRegion: "MO",
-    areaNames: { City: "St. Louis City", County: "St. Louis County", "St. Charles": "St. Charles", "Metro East": "Metro East (IL)" } },
+    areaNames: { City: "St. Louis City", "The Grove": "The Grove (Manchester Ave)", County: "St. Louis County", "St. Charles": "St. Charles", "Metro East": "Metro East (IL)" } },
   { key: "denver", slug: "denver", name: "Denver", long: "Denver, Boulder & Red Rocks", hash: "#denver", tz: "America/Denver",
     listings: "listings-denver.json", venues: "venues-denver.json", images: "images-denver.json", region: {}, defRegion: "CO", areaNames: {} },
   { key: "kc", slug: "kansas-city", name: "Kansas City", long: "Kansas City & Lawrence", hash: "#kc", tz: "America/Chicago",

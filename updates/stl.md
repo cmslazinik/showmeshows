@@ -1,7 +1,7 @@
 # St. Louis + Metro East
 
 - Time zone: America/Chicago. Files: `listings.json`, `venues.json`.
-- Areas: "City" (St. Louis City), "County" (St. Louis County), "St. Charles" (St. Charles County), "Metro East" (Illinois side: Belleville, Edwardsville, Alton, Collinsville, Sauget, etc.).
+- Areas: "City" (St. Louis City), "The Grove" (Manchester Ave between Vandeventer and Kingshighway: use this instead of "City" for venues there), "County" (St. Louis County), "St. Charles" (St. Charles County), "Metro East" (Illinois side: Belleville, Edwardsville, Alton, Collinsville, Sauget, etc.).
 - Transit: MetroLink stations (e.g. "Grand MetroLink (about 10 min walk)").
 
 ## High-yield sources (every run)
@@ -18,8 +18,14 @@ South City dive bars with live bands weekly — the owner especially wants these
 - CBGB St. Louis (3163 S Grand) — key `cbgb`
 - Pop's Blue Moon (5249 Pattison Ave) — key `popsbluemoon`
 - The Attic (4247 S Kingshighway) — key `attic`
-- Platypus (4501 Manchester Ave, The Grove) — key `platypus`. Small bar with local and touring bands most weeks (low cover). Check Instagram @drinkplatypus, Bandsintown (bandsintown.com/v/10259254-platypus), Shazam venue page and band sites. Skip karaoke, comedy open mics and DJ mixers.
-Also watch for similar neighborhood bars with dated live shows (Cherokee St, Gravois, South Grand, The Grove).
+Also watch for similar neighborhood bars with dated live shows (Cherokee St, Gravois, South Grand).
+
+## The Grove (its own area: `"area": "The Grove"`, `"hood": "The Grove"`) — check every run
+Manchester Ave's bar strip is its own scene, not South City. Check each venue's Instagram, Bandsintown or Songkick page and band sites:
+- Platypus (4501 Manchester Ave) — key `platypus`. Small bar with local and touring bands most weeks (low cover). Instagram @drinkplatypus; Bandsintown bandsintown.com/v/10259254-platypus. Skip karaoke, comedy open mics and DJ mixers.
+- Atomic by Jamo / Atomic Cowboy (4140 Manchester Ave) — key `atomic`.
+- The Gramophone (4243 Manchester Ave) — add as a venue (area "The Grove") only if it lists dated live shows again.
+- Any other Manchester Ave bar that starts posting dated live band shows: add it with area "The Grove".
 
 ## Venue checklist (rotation on light days, all on deep days)
 - Clubs: The Golden Record, Pop's (Sauget), Atomic Cowboy, Hawthorn, Sinkhole, Fubar, Mississippi Underground (1441 N 2nd St, key `missunderground`, electronic/DJ — mississippi-underground.com, Songkick, SeatGeek), Broadway Oyster Bar, Sophie's.

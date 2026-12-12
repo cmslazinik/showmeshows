@@ -707,7 +707,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
           <div class="field"><label for="s-venue">Venue *</label><input id="s-venue" required maxlength="120" list="venue-names"><datalist id="venue-names"></datalist></div>
           <div class="field"><label for="s-addr">Venue address</label><input id="s-addr" maxlength="160"></div>
           <div class="field"><label for="s-area">Area *</label>
-            <select id="s-area" required><option value="">Choose…</option><option>City</option><option>County</option><option>St. Charles</option><option>Metro East</option></select></div>
+            <select id="s-area" required><option value="">Choose…</option><option>City</option><option>The Grove</option><option>County</option><option>St. Charles</option><option>Metro East</option></select></div>
           <div class="field"><label for="s-type">Type of place *</label>
             <select id="s-type" required><option value="">Choose…</option><option>Bar/Restaurant</option><option>Brewery</option><option>Club</option><option>Theater</option><option>Arena</option><option>Festival</option></select></div>
           <div class="field"><label for="s-genre">Genre *</label><select id="s-genre" required></select></div>
@@ -783,7 +783,7 @@ footer{border-top:4px solid var(--ink);padding:18px 0 40px;font-size:13px;color:
       <form id="sub-form" novalidate>
         <div class="field"><label for="sub-email">Email</label><input id="sub-email" type="email" required placeholder="you@example.com"></div>
         <div class="field"><label for="sub-area">Your side of town</label>
-          <select id="sub-area"><option value="">Everywhere</option><option>City</option><option>County</option><option>St. Charles</option><option>Metro East</option></select></div>
+          <select id="sub-area"><option value="">Everywhere</option><option>City</option><option>The Grove</option><option>County</option><option>St. Charles</option><option>Metro East</option></select></div>
         <button class="btn" type="submit" id="sub-btn">Sign me up</button>
         <p class="status" id="sub-status" role="status"></p>
       </form>
@@ -843,7 +843,7 @@ const OLD_GENRES = {"Indie/Punk":"Indie/Alt","Metal":"Metal/Hardcore","Country/A
 const CITIES = {
   stl: { name:"St. Louis", files:["venues.json","listings.json"],
     tag:"Every live show in St. Louis & the Metro East: clubs, bars, breweries, theaters, arenas, festivals.",
-    areas:["City","County","St. Charles","Metro East"], areaLabel:{City:"St. Louis City"},
+    areas:["City","The Grove","County","St. Charles","Metro East"], areaLabel:{City:"St. Louis City","The Grove":"The Grove (Manchester Ave)"},
     bounds:[[38.585,-90.325],[38.665,-90.175]], center:[38.63,-90.20], tz:"America/Chicago" },
   denver: { name:"Denver", files:["venues-denver.json","listings-denver.json"],
     tag:"Every live show in Denver, Boulder & the Front Range: clubs, bars, breweries, theaters, arenas, Red Rocks.",
@@ -1272,7 +1272,7 @@ async function makeFlyer(s){
   if (pic){ try{ img=await loadImg(pic.img); }catch(e){ img=null; } }
   const dateTxt=new Date(s.date+"T12:00:00").toLocaleDateString("en-US",{weekday:"short",month:"short",day:"numeric"}).toUpperCase();
   const timeTxt=s.time?fmtTime(s.time):"";
-  const area=[s.v.hood,s.v.area].filter(Boolean).join(" · ")+(cityName?" · "+cityName:"");
+  const area=[...new Set([s.v.hood,s.v.area].filter(Boolean))].join(" · ")+(cityName?" · "+cityName:"");
   // Lay everything out top to bottom; returns where it ended. draw=false only measures.
   function paint(photoH,nameMax,draw){
     let y=TOP;
@@ -1562,7 +1562,7 @@ function showCard(s){
           : (usualTime(s.v.key) ? el("span",{class:"time approx",title:"No time posted yet. This is when shows here usually start.",text:"Usually "+usualLabel(s.v.key)})
           : el("span",{class:"time approx",text:"Time TBA"})),
         el("a",{class:"venue",href:"#venue-"+s.v.key,text:s.v.name}),
-        el("span",{text:[s.v.hood,s.v.area].filter(Boolean).join(" · ")}),
+        el("span",{text:[...new Set([s.v.hood,s.v.area].filter(Boolean))].join(" · ")}),
         milesTo(s.v)!=null ? el("span",{class:"dist",text:milesTo(s.v).toFixed(1)+" mi"}) : null,
         vr.count ? el("a",{class:"stars-link",href:"#reviews",onclick:()=>{state.reviewVenue=s.v.key;},text:"★ "+vr.avg.toFixed(1)+" ("+vr.count+")","aria-label":s.v.name+" rated "+vr.avg.toFixed(1)+" out of 5 from "+vr.count+" reviews"}) : null
       ),
@@ -1963,7 +1963,7 @@ function renderVenuePage(){
     el("div",{class:"vpage-head"}, badge,
       el("div",{},
         el("h2",{class:"page-title",style:"margin:0",text:v.name}),
-        el("p",{class:"vpage-meta",text:[v.type, v.hood, areaLabel(v.area), v.cap?"capacity "+v.cap.toLocaleString():""].filter(Boolean).join(" · ")}),
+        el("p",{class:"vpage-meta",text:[v.type, v.hood===v.area?"":v.hood, areaLabel(v.area), v.cap?"capacity "+v.cap.toLocaleString():""].filter(Boolean).join(" · ")}),
         v.addr ? el("div",{class:"addr-box"},
           pinIc(),
           el("address",{class:"addr-text",text:v.addr}),
