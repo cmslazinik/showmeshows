@@ -1,7 +1,11 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-13T09:54:34.404Z",
+ "updated": "2026-12-13T12:21:00.460Z",
  "artists": {
+  "130 club": {
+   "none": true,
+   "checked": "2026-12-13"
+  },
   "2hollis": {
    "none": true,
    "checked": "2026-11-18"
@@ -304,6 +308,10 @@
   "bryan andrews": {
    "none": true,
    "checked": "2026-11-17"
+  },
+  "buena vista social club performed by cafe jaleo": {
+   "none": true,
+   "checked": "2026-12-13"
   },
   "carly rae jepsen": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/3d/65/fd3d6532-4c76-120a-2d2c-975c5d536810/mzi.lhmubcug.jpg/400x400bb.jpg",
@@ -609,6 +617,19 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/43/c2/22/43c22286-3cb2-36b5-a8aa-cd95fb679880/mzaf_15032411201293775654.plus.aac.p.m4a",
     "t": "Revolution (feat. Faustix & Imanos and Kai)"
    }
+  },
+  "dj boomer soul funk world hip hop": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/45/00/db450029-b943-d248-169d-3a4a39dce62b/5064150539471_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1604253453,
+   "link": "https://music.apple.com/us/artist/dj-boomer/1604253453",
+   "checked": "2026-12-13",
+   "last": "2026-12-18",
+   "pvNone": "2026-12-13"
+  },
+  "dj matty rob funk disco hip hop r and b electronic house": {
+   "none": true,
+   "checked": "2026-12-13"
   },
   "dogpark": {
    "none": true,
@@ -1137,6 +1158,18 @@
     "t": "California Rain"
    }
   },
+  "jason zerafa and friends holiday special": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/e2/b0/20e2b0d1-ed33-7b60-ca2e-881cdd4aabcb/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1868332700,
+   "link": "https://music.apple.com/us/artist/jason-zerafa/1868332700",
+   "checked": "2026-12-13",
+   "last": "2026-12-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f9/2a/2a/f92a2ac5-3882-9c67-14e7-714fae563e17/mzaf_15987022035767825094.plus.aac.p.m4a",
+    "t": "Another Sunny Day"
+   }
+  },
   "jesse and joy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/04/b8/f104b805-9295-99e1-9c65-2985ceeecdcb/mzi.vvlnoxph.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1221,6 +1254,10 @@
   "kaylee rose": {
    "none": true,
    "checked": "2026-11-19"
+  },
+  "latin night with dj reco": {
+   "none": true,
+   "checked": "2026-12-13"
   },
   "lazy summer": {
    "none": true,
@@ -1496,6 +1533,10 @@
     "t": "Like or Like Like"
    }
   },
+  "mitch freedom lo fi beats instrumental hip hop": {
+   "none": true,
+   "checked": "2026-12-13"
+  },
   "moontricks": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/58/be/42/58be427a-77f5-70af-ea13-ad7271d7bce4/WWR017.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1673,6 +1714,10 @@
     "t": "Hallelujah"
    }
   },
+  "phoenix rock lottery": {
+   "none": true,
+   "checked": "2026-12-13"
+  },
   "phyphr": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c6/2b/72c62b24-a5c1-7a73-0c3c-0aab8c51e70e/196922340918_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1702,6 +1747,15 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/12/16/68121697-e3e0-75d3-e8a8-477d60cea9c5/mzaf_8816255401714619490.plus.aac.p.m4a",
     "t": "LET THERE BE LIGHT"
    }
+  },
+  "popular underdog post suns game in the rose room": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/99/72/3b/99723b2a-7459-da13-24a8-e3d6f90b0bf7/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1879138072,
+   "link": "https://music.apple.com/us/artist/popular-underdog/1879138072",
+   "checked": "2026-12-13",
+   "last": "2026-12-23",
+   "pvNone": "2026-12-13"
   },
   "railroad earth": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f4/11/cf/f411cfd8-973c-57bb-3c9e-a04fcbf17eb9/mzi.ayhthpag.jpg/400x400bb.jpg",
@@ -2151,6 +2205,15 @@
     "t": "Into Your Arms"
    }
   },
+  "the man in black": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/61/85/17/618517f4-afee-71d2-9081-9e71e57bac49/8033210007677.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1002066401,
+   "link": "https://music.apple.com/us/artist/the-man-in-black/1002066401",
+   "checked": "2026-12-13",
+   "last": "2027-01-23",
+   "pvNone": "2026-12-13"
+  },
   "the milk carton kids": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/6e/60/dd6e60cd-282a-b2ce-b481-f97eaa04bcbe/194491216115.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2220,6 +2283,11 @@
   "the sways": {
    "none": true,
    "checked": "2026-11-18"
+  },
+  "the trl party the ultimate 2000s throwback party": {
+   "none": true,
+   "checked": "2026-12-13",
+   "skip": "event"
   },
   "the warning": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/21/4c/06/214c06c3-ded9-2f2c-17f1-b0f50dd56653/24UMGIM20617.rgb.jpg/400x400bb.jpg",
@@ -2462,6 +2530,10 @@
     "t": "Harpy Hare"
    }
   },
+  "ydg": {
+   "none": true,
+   "checked": "2026-12-13"
+  },
   "yuridia": {
    "none": true,
    "checked": "2026-11-18"
@@ -2598,6 +2670,14 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2026-12-17-valleybar-jason-zerafa---friends-holiday-special": {
+   "img": "https://i.ticketweb.com/i/00/13/69/33/53_Original.jpg?v=4",
+   "src": "venue"
+  },
+  "2026-12-17-valleybar-latin-night-with-dj-reco": {
+   "img": "https://i.ticketweb.com/i/00/13/64/44/73_Original.jpg?v=4",
+   "src": "venue"
+  },
   "2026-12-18-lastexit-llama": {
    "none": true,
    "checked": "2026-12-07"
@@ -2609,6 +2689,14 @@
   "2026-12-18-thunderbird-phyphr": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2026-12-18-valleybar-130-club--hip-hop---r-b-w--dj-pootiecat": {
+   "img": "https://i.ticketweb.com/i/00/13/66/74/53_Original.jpg?v=3",
+   "src": "venue"
+  },
+  "2026-12-18-valleybar-dj-boomer----soul---funk---world---hip-hop": {
+   "img": "https://i.ticketweb.com/i/00/13/66/74/43_Original.jpg?v=3",
+   "src": "venue"
   },
   "2026-12-18-valleybar-el-vez": {
    "none": true,
@@ -2642,6 +2730,14 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2026-12-19-valleybar-130-club--hip-hop---r-b-w--dj-acronym": {
+   "img": "https://i.ticketweb.com/i/00/13/66/74/73_Original.jpg?v=3",
+   "src": "venue"
+  },
+  "2026-12-19-valleybar-mitch-freedom----lo-fi---beats---instrumental-hip-hop": {
+   "img": "https://i.ticketweb.com/i/00/13/66/74/63_Original.jpg?v=3",
+   "src": "venue"
+  },
   "2026-12-19-vanburen-miniature-tigers": {
    "img": "https://images.sk-static.com/images/media/img/col6/20091111-045838-709438.jpg",
    "src": "venue"
@@ -2666,9 +2762,21 @@
    "none": true,
    "checked": "2026-12-12"
   },
+  "2026-12-23-valleybar-popular-underdog----post-suns-game-in-the-rose-room": {
+   "img": "https://i.ticketweb.com/i/00/13/67/55/63_Original.jpg?v=3",
+   "src": "venue"
+  },
   "2026-12-24-rhythmroom-bill-tarsha-and-the-rocket-88s": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2026-12-26-valleybar-130-club--hip-hop---r-b-w--dj-javin": {
+   "img": "https://i.ticketweb.com/i/00/13/66/75/13_Original.jpg?v=3",
+   "src": "venue"
+  },
+  "2026-12-26-valleybar-dj-matty-rob----funk---disco---hip-hop---r-b---electronic---house": {
+   "img": "https://i.ticketweb.com/i/00/13/66/74/93_Original.jpg?v=3",
+   "src": "venue"
   },
   "2026-12-26-walterwherehouse-chmura": {
    "none": true,
@@ -2753,6 +2861,10 @@
   "2027-01-08-walterstudios-neumonic": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-01-09-crescentballroom-buena-vista-social-club-performed-by-caf--jaleo": {
+   "img": "https://i.ticketweb.com/i/00/13/69/84/33_Original.jpg?v=5",
+   "src": "venue"
   },
   "2027-01-09-lastexit-echoes-in-ashes": {
    "none": true,
@@ -2870,6 +2982,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-01-23-crescentballroom-the-man-in-black--a-tribute-to-johnny-cash": {
+   "img": "https://i.ticketweb.com/i/00/13/03/28/04_Original.jpg?v=4",
+   "src": "venue"
+  },
   "2027-01-23-hancepark-diplo": {
    "none": true,
    "checked": "2026-12-07"
@@ -2881,6 +2997,10 @@
   "2027-01-23-rhythmroom-jimi-primetime-smith": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-01-23-vanburen-ydg": {
+   "img": "https://s1.ticketm.net/dam/a/22f/b93f3e1b-a05a-4f2b-a6c9-c74d036a922f_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-01-23-walterstudios-growl": {
    "img": "https://images.sk-static.com/images/media/img/col6/20130125-064138-386069.jpg",
@@ -2914,6 +3034,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-01-29-crescentballroom-the-trl-party---the-ultimate-2000s-throwback-party": {
+   "img": "https://i.ticketweb.com/i/00/13/67/76/43_Original.jpg?v=6",
+   "src": "venue"
+  },
   "2027-01-29-orpheumphx-morgan-james": {
    "none": true,
    "checked": "2026-12-07"
@@ -2925,6 +3049,10 @@
   "2027-01-29-vanburen-alleycvt": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-01-30-crescentballroom-phoenix-rock-lottery": {
+   "img": "https://i.ticketweb.com/i/00/13/68/31/03_Original.jpg?v=6",
+   "src": "venue"
   },
   "2027-01-30-orpheumphx-morgan-james": {
    "none": true,
