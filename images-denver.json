@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-12T02:29:34.038Z",
+ "updated": "2026-12-13T09:54:34.395Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -279,17 +279,6 @@
     "t": "Same"
    }
   },
-  "big richard": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ab/c9/d7/abc9d7f6-abd4-88fe-3cc1-32dcd13803f3/195269193102.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/big-richard/1609550687",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1f/56/b6/1f56b61f-36a5-e58f-8b04-d62d24343d14/mzaf_14753540136731523774.plus.aac.p.m4a",
-    "t": "Millionaire"
-   }
-  },
   "bigxthaplug": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/d9/a2/cbd9a26d-f54a-5717-ca77-f36d6ea29bce/ticket.htsozwea.png/400x400bb.jpg",
    "src": "apple",
@@ -365,10 +354,6 @@
    "none": true,
    "checked": "2026-11-17",
    "skip": "event"
-  },
-  "boulder philharmonic": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "boy throb": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/ed/37/31ed3711-debb-deda-0f53-8cafd7f95304/1200214200008.jpg/400x400bb.jpg",
@@ -466,14 +451,6 @@
     "t": "Saudade"
    }
   },
-  "canvas": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/0d/b9/ca/0db9ca36-ca42-9bdf-7b56-9d04b9505293/859788047116_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/canvas/1259995689",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pvNone": "2026-11-24"
-  },
   "carly rae jepsen": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/3d/65/fd3d6532-4c76-120a-2d2c-975c5d536810/mzi.lhmubcug.jpg/400x400bb.jpg",
    "src": "apple",
@@ -541,10 +518,6 @@
     "t": "Crazier Things"
    }
   },
-  "chez": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "chris tomlin": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0b/af/9a/0baf9a71-6ffe-bef8-d96e-583477ff429e/20UMGIM52447.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -574,10 +547,6 @@
    "checked": "2026-11-20",
    "last": "2027-02-27",
    "pvNone": "2026-11-25"
-  },
-  "clementine": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "cloonee": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/0a/60/4c0a608d-d45c-e672-81b5-90649f849a69/cover.jpg/400x400bb.jpg",
@@ -611,7 +580,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-12",
+   "last": "2026-12-13",
    "pvNone": "2026-11-23"
   },
   "colorado symphony": {
@@ -619,7 +588,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-symphony/29769512",
    "checked": "2026-11-18",
-   "last": "2026-12-12",
+   "last": "2026-12-13",
    "pvNone": "2026-11-24"
   },
   "colorado symphony with yumi hwang williams": {
@@ -637,14 +606,6 @@
    "checked": "2026-11-21",
    "last": "2027-02-28",
    "pvNone": "2026-11-25"
-  },
-  "compass resonance": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/00/68/04/006804bc-de73-90a6-9d18-c352d3e16922/880040427322.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/compass-resonance/1893076948",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pvNone": "2026-11-24"
   },
   "conrad taylor 360 in the round": {
    "none": true,
@@ -734,10 +695,6 @@
     "t": "Stay Up Late"
    }
   },
-  "darkoe": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "daughtry": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c8/db/22/c8db2209-11c4-5036-40ed-e62095e7ba16/mzi.tnjynuaq.jpg/400x400bb.jpg",
    "src": "apple",
@@ -783,17 +740,6 @@
     "t": "Private Lives"
    }
   },
-  "deathchant": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b0/1a/c3/b01ac3bb-06fc-0aa4-722a-33dc93b7b63b/840200503471_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/deathchant/1446324998",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8b/3a/cb/8b3acbb4-f58a-aac0-50ac-e2c9bea9da6a/mzaf_7564289711670368152.plus.aac.p.m4a",
-    "t": "Enemy"
-   }
-  },
   "delta sleep": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/be/79/c4/be79c46c-cf5f-d31a-0c8f-e7b77d454fa0/192562547618.jpg/400x400bb.jpg",
    "src": "apple",
@@ -813,14 +759,6 @@
   "denver rock orchestra": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "depeche mode psychedelic furs and new order tributes": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/95/d5/54/95d554e6-02a9-079c-c01b-dba663d8e0ca/886443828223.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/depeche-mode/148377",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pvNone": "2026-11-24"
   },
   "dev": {
    "none": true,
@@ -845,14 +783,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "don broco and windwaker": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/05/97/e0/0597e0d2-234b-b15b-e84b-d37d6fd92d64/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/don-broco/307317604",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pvNone": "2026-11-24"
-  },
   "don omar": {
    "none": true,
    "checked": "2026-11-19"
@@ -865,10 +795,6 @@
   "drew s blues and boogaloos feat derek banach": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "drop dead gorgeous": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "duffrey": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/fd/3d/7dfd3d71-7419-a772-8eac-cdb1e6ca3828/193872248967_cover.jpg/400x400bb.jpg",
@@ -1010,17 +936,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "finn o sullivan": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/32/63/41326350-5a7a-ec00-f0f8-a0200b726fd8/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/finn-osullivan/1490465405",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ea/fe/f0/eafef0fe-0b66-ec81-a145-75f7f8eef5fb/mzaf_15740401934058663849.plus.aac.p.m4a",
-    "t": "When the Power Comes Back on (feat. Declan Kennedy)"
-   }
-  },
   "fkj": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e4/ee/fd/e4eefd33-ca8e-70aa-b5ea-33ac0ac06dc9/5056167126379.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1050,10 +965,6 @@
   "fruition": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "gabriel mervine quintet": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "gimme gimme disco": {
    "none": true,
@@ -1391,10 +1302,6 @@
     "t": "La Curiosidad"
    }
   },
-  "jazzetry": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "jd mcpherson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fc/7b/49/fc7b4986-57a6-8d47-4128-4e372defe8f4/607396644834.png/400x400bb.jpg",
    "src": "apple",
@@ -1642,11 +1549,6 @@
     "t": "No Homo"
    }
   },
-  "lespecial presents": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
-  },
   "little stranger": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ca/d6/5e/cad65ec9-f1a1-f168-f9c9-964702821ac7/197077574531_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1699,10 +1601,6 @@
   "lumasi and chmura": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "lyny": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "maaps": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/38/26/84/382684e4-bd5d-d639-cd4a-b506a6848bb2/7300347648938.jpg/400x400bb.jpg",
@@ -1901,17 +1799,6 @@
     "t": "My Love Is Like...Wo"
    }
   },
-  "naethan apollo": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/7b/85/ab/7b85ab72-9b65-7f0f-db6a-2314966224b5/709401297230_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/naethan-apollo/1519309327",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cc/a2/f9/cca2f9d3-04b0-989c-7d35-5edede842edc/mzaf_15983969479055068189.plus.aac.p.m4a",
-    "t": "The Eye Color Ballad"
-   }
-  },
   "neal francis": {
    "none": true,
    "checked": "2026-11-21"
@@ -2004,10 +1891,6 @@
   "nothing but thieves": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "open house feat kenyon": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "open house feat oliver blank": {
    "none": true,
@@ -2253,17 +2136,6 @@
     "t": "Crying With You"
    }
   },
-  "railbenders": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/b5/f6/e2/mzi.awbuixiy.tif/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/railbenders/19251273",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/66/a5/6c/66a56cd6-ffc5-dd49-2e51-82ab8c3a99a7/mzaf_6174017441276940226.plus.aac.p.m4a",
-    "t": "I-70 Westbound"
-   }
-  },
   "railroad earth": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/f4/11/cf/f411cfd8-973c-57bb-3c9e-a04fcbf17eb9/mzi.ayhthpag.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2323,10 +2195,6 @@
     "t": "I Won’t Cry"
    }
   },
-  "reprise": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "richard thompson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/84/fa/fe/84fafe4c-a216-e110-2669-d7b7d679af81/886444698627.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2352,10 +2220,6 @@
   "riley and leisure hour": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "ripe": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "robby east": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f4/96/7d/f4967dd3-c451-aa4b-0791-bf49e56a6550/5039060858295.png/400x400bb.jpg",
@@ -2563,10 +2427,6 @@
     "t": "Deep in Thot"
    }
   },
-  "spafford": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "squash": {
    "none": true,
    "checked": "2026-11-21"
@@ -2726,17 +2586,6 @@
     "t": "Smoko"
    }
   },
-  "the copper children": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/6f/47/c1/6f47c100-b3e3-1970-3203-fc0085e807a7/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-copper-children/1115781409",
-   "checked": "2026-11-21",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/7c/44/f4/7c44f4e6-692b-0045-e024-70a45e45a273/mzaf_9089810564366413174.plus.aac.p.m4a",
-    "t": "Drugs & Liquor"
-   }
-  },
   "the disco biscuits": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/dd/92/51/mzi.ryppnjfb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2862,17 +2711,6 @@
     "t": "Habit 2016 (feat. Collie Buddz & Bobby Hustle)"
    }
   },
-  "the okee dokee brothers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/77/2e/e7/772ee70e-4220-781c-058e-3c92e2755acd/dj.mfiauipq.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-okee-dokee-brothers/291052552",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f8/43/81/f843812b-ab31-725b-b032-b4c4ee761e60/mzaf_6810483394561359974.plus.aac.p.m4a",
-    "t": "Baby Mine"
-   }
-  },
   "the plot in you": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/7f/a7/ec/7fa7ec70-c31b-1eba-7f59-bdb2a9bc363e/886445450606.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2898,17 +2736,6 @@
   "the powell brothers honor coltrane and miles": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "the rock and roll playhouse": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/29/20/322920dc-3c1e-eddb-f26d-9984e4494fd3/24UMGIM63028.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-rock-and-roll-playhouse/1704944011",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/61/5b/33615b63-3875-c2df-e975-6d46b7d78e0f/mzaf_9213010952818159532.plus.aac.p.m4a",
-    "t": "The Rock and Roll Playhouse Anthem"
-   }
   },
   "the sheepdogs": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/26/a1/b726a142-b9d6-c3a8-398a-e8f941797675/075679967794.jpg/400x400bb.jpg",
@@ -3223,136 +3050,9 @@
   "zach seabaugh": {
    "none": true,
    "checked": "2026-11-21"
-  },
-  "zulan": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/79/1f/ea/791feaff-e47a-51d6-307f-76cc9e0ed129/198704454776_Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/zulan/1807249833",
-   "checked": "2026-11-18",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/cf/45/f4cf45f3-c079-d848-ead2-327d0b95ba87/mzaf_16344750458244708072.plus.aac.p.m4a",
-    "t": "Forever"
-   }
   }
  },
  "shows": {
-  "2026-12-12-blackbox-canvas": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-blackbox-darkoe--bassik-x-willyb--lounge-": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-bluebird-the-rock-and-roll-playhouse": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-boettcher-colorado-symphony--a-colorado-christmas": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-bouldertheater-ripe": {
-   "img": "https://www.jambase.com/wp-content/uploads/2017/02/boulder-theater-boulder-theater-7007v.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-caribou-spafford": {
-   "img": "https://images.humanitix.com/i/af73476a-46ee-4326-baf6-9b7adbaad691.png@seo-500.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-cervantes-lespecial-presents--lespectacle": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-dairy-compass-resonance--sweeter-than-roses-with-taylor-raven": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-fillmore-don-broco---windwaker": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-foxboulder-big-richard": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-fumcboulder-boulder-philharmonic--the-new-four-seasons---vivaldi-recomposed": {
-   "img": "https://assets.getcuebox.com/cdn-cgi/image/format=jpeg,width=1200,height=630,fit=cover,gravity=auto/https://assets.getcuebox.com/LPSW5JKM/33_20261105T212152Z.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-globehall-the-copper-children": {
-   "img": "https://globehall.com/wp-content/uploads/2026/10/the-copper-children-ft-sets-by-andy-babb-the-big-beautiful-band-lara-elle-and-a-late-night-dance-party-w-scott-nice.jpeg",
-   "src": "venue"
-  },
-  "2026-12-12-gothic-railbenders": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-hidive-deathchant": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-larimer-finn-o-sullivan": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-larimer-open-house-feat--kenyon": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-lostlake-clementine": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-marquis-naethan-apollo": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-mission-lyny": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-nocturne-gabriel-mervine-quintet": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-ogden-zulan": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-ophelias-reprise": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-oriental-depeche-mode--psychedelic-furs---new-order-tributes--dm101--heaven--low-life": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-otherside-chez": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-summit-drop-dead-gorgeous": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-12-swallowhill-the-okee-dokee-brothers": {
-   "img": "https://swallowhillmusic.org/wp-content/uploads/2026/09/16339425-b8a4-4901-bc60-8993d11705bd.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-swallowhill-the-okee-dokee-brothers--evening-show-": {
-   "img": "https://swallowhillmusic.org/wp-content/uploads/2026/09/16339425-b8a4-4901-bc60-8993d11705bd.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-trident-jazzetry": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-13-boettcher-colorado-symphony--a-colorado-christmas": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY26-A-Colorado-Christmas-720x400-1.jpg",
    "src": "venue"
@@ -3695,7 +3395,7 @@
   },
   "2026-12-23-roxybroadway-open-jazz-jam": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-13"
   },
   "2026-12-23-stampede-ladies-night---noche-sonidera": {
    "img": "https://i.ticketweb.com/i/00/12/87/25/04_Edp.jpg?v=4",
@@ -5019,7 +4719,7 @@
   },
   "2027-05-24-redrocks-chris-tomlin-worship-under-the-stars": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-13"
   },
   "2027-05-25-redrocks-crowded-house---the-far-beyond-tour-2027": {
    "none": true,
@@ -5039,7 +4739,7 @@
   },
   "2027-06-03-redrocks-hermanos-guti-rrez": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-13"
   },
   "2027-06-07-redrocks-stick-figure": {
    "none": true,

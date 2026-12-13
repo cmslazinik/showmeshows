@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-12T02:29:34.043Z",
+ "updated": "2026-12-13T09:54:34.400Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -331,10 +331,6 @@
    "none": true,
    "checked": "2026-11-27"
   },
-  "holiday harmonies 2026": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "home free": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/7e/af/9a7eaf66-4494-a08b-fc0d-12cc4f79787e/886444416108.jpg/400x400bb.jpg",
    "src": "apple",
@@ -510,7 +506,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-jazz-orchestra/304351156",
    "checked": "2026-11-17",
-   "last": "2026-12-12",
+   "last": "2027-03-26",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/42/fc/e3/42fce39a-e16a-7098-6606-2774bae8b139/mzaf_13073755851286385830.plus.aac.p.m4a",
     "t": "One O'clock Jump"
@@ -536,17 +532,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/93/bf/99/93bf993b-ce92-1625-925d-97c11d619f1c/mzaf_10371658847105568831.plus.aac.p.m4a",
     "t": "Songbird"
-   }
-  },
-  "king s x": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/70/fd/6a/mzi.fslyylga.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kings-x/157250",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/f9/21/b6f921b8-45ac-a516-4437-b1074394e233/mzaf_4693104555886641280.plus.aac.p.m4a",
-    "t": "It's Love"
    }
   },
   "ku symphony orchestra with liberty north high school": {
@@ -1152,25 +1137,10 @@
     "t": "Hotel California"
    }
   },
-  "the slide syndikcate": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/83/15/2c/83152c34-8c07-01ba-135b-532b74e34845/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-slide-syndikcate/1879395493",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/e9/e7/36e9e7c2-21d3-e153-7546-6fa952c8aab3/mzaf_11427588409396287687.plus.aac.p.m4a",
-    "t": "Blindman, Blindman"
-   }
-  },
   "the taylor party": {
    "none": true,
    "checked": "2026-11-20",
    "skip": "event"
-  },
-  "the third annual dead bettys holiday spectacular": {
-   "none": true,
-   "checked": "2026-11-20"
   },
   "tinashe": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/1c/5e/431c5e0f-140b-bf2f-9678-8790c369987a/886444673228.jpg/400x400bb.jpg",
@@ -1305,26 +1275,6 @@
   }
  },
  "shows": {
-  "2026-12-12-blueroomkc-the-slide-syndikcate": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885734%252F2197883838193%252F1%252Foriginal.20261015-175322%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Dd3bddac304cf61861b06b456832e8026&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-12-bottleneck-the-third-annual-dead-bettys-holiday-spectacular": {
-   "none": true,
-   "checked": "2026-12-10"
-  },
-  "2026-12-12-kcfolly-holiday-harmonies-2026": {
-   "img": "https://follytheater.org/wp-content/uploads/2026/07/92425bf3-294e-4c1b-add1-3fda1e683e36.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-kctruman-king-s-x": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-libertyhall-kansas-city-jazz-orchestra": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-13-kauffman-christmas-at-the-kauffman-center": {
    "none": true,
    "checked": "2026-12-04"

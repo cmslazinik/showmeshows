@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-12T02:29:47.281Z",
+ "updated": "2026-12-13T09:54:34.404Z",
  "artists": {
   "2hollis": {
    "none": true,
@@ -58,10 +58,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/0c/c1/650cc180-93e4-6cbc-d9c5-989ca50283fc/mzaf_2271400400422685507.plus.aac.p.m4a",
     "t": "Pretty Baby"
    }
-  },
-  "alice cooper s christmas pudding": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "alleycvt": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bd/63/35/bd63359b-256d-2855-b6c7-91fd15cde292/artwork.jpg/400x400bb.jpg",
@@ -122,11 +118,6 @@
     "t": "The Whiskey Made Me Do It"
    }
   },
-  "arizona hip hop festival": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
-  },
   "ashe": {
    "none": true,
    "checked": "2026-11-18"
@@ -185,17 +176,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/f3/30/6cf33065-eb26-cd85-7cbd-6989855b8c0a/mzaf_6276803003098130536.plus.aac.p.m4a",
     "t": "Cali Girl"
-   }
-  },
-  "barely alive": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/c7/55/87/c75587ed-2917-4518-33f5-81defc16e120/075679899712.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/barely-alive/634813449",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6b/0f/d8/6b0fd848-47cd-2273-de8a-4d235b32926b/mzaf_6735596829624553698.plus.aac.p.m4a",
-    "t": "HANDS UP"
    }
   },
   "beach bunny": {
@@ -925,10 +905,6 @@
     "t": "Hit The Ground"
    }
   },
-  "gimme gimme disco": {
-   "none": true,
-   "checked": "2026-12-02"
-  },
   "girl ultra": {
    "none": true,
    "checked": "2026-11-18"
@@ -1160,11 +1136,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fc/3e/4d/fc3e4dc4-4883-2740-5943-97172543b4a1/mzaf_3392638748706986804.plus.aac.p.m4a",
     "t": "California Rain"
    }
-  },
-  "jaripeo night presents": {
-   "none": true,
-   "checked": "2026-11-29",
-   "skip": "event"
   },
   "jesse and joy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/04/b8/f104b805-9295-99e1-9c65-2985ceeecdcb/mzi.vvlnoxph.jpg/400x400bb.jpg",
@@ -1429,17 +1400,6 @@
     "t": "Aoi, Koi, Daidaiiro No Hi"
    }
   },
-  "massane": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8a/fd/ca/8afdca1f-e37c-3361-88dc-2da3cd255b80/5039060492994.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/massane/1501382966",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4c/dc/da/4cdcda21-39c3-bf26-2d34-934009726096/mzaf_11333391167058124691.plus.aac.p.m4a",
-    "t": "Look into My Eyes (feat. Moglii)"
-   }
-  },
   "mc4d": {
    "none": true,
    "checked": "2026-11-18"
@@ -1610,17 +1570,6 @@
     "t": "How You Remind Me"
    }
   },
-  "nimino": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f8/79/f5/f879f56a-9248-4b12-264e-3920854310f8/197187256372.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/nimino/955907712",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/dd/ac/3eddac15-e841-e24e-6ab1-eaaa237eee97/mzaf_18370064703117536721.plus.aac.p.m4a",
-    "t": "I Only Smoke When I Drink"
-   }
-  },
   "noah gundersen": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/d7/77/20/d777206c-568e-0ab0-fd9c-a48207fb2ebd/886443637542.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1657,17 +1606,6 @@
   "nothing but thieves": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "oliver hazard": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/ac/e5/6e/ace56e96-53f8-a45b-05ce-eaf968a884ea/OLIVER_HAZARD_ALBUM_COVER_FINAL_1.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/oliver-hazard/1304041365",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/61/56/4f/61564fad-08a8-d4ee-ca55-01b23a2b2017/mzaf_13755271627907366304.plus.aac.p.m4a",
-    "t": "Dandelion"
-   }
   },
   "oscar lindsey": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/67/5a/1c675af1-d69b-ce51-4e31-aff9c83a503e/810090099743_Cover.jpg/400x400bb.jpg",
@@ -2268,17 +2206,6 @@
     "t": "Left Behind"
    }
   },
-  "the rock and roll playhouse": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/32/29/20/322920dc-3c1e-eddb-f26d-9984e4494fd3/24UMGIM63028.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-rock-and-roll-playhouse/1704944011",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/33/61/5b/33615b63-3875-c2df-e975-6d46b7d78e0f/mzaf_9213010952818159532.plus.aac.p.m4a",
-    "t": "The Rock and Roll Playhouse Anthem"
-   }
-  },
   "the sugar thieves": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e6/c9/ca/e6c9ca94-36d9-4538-6344-65d056e38499/191018968489.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2558,17 +2485,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "zingara": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8d/5a/54/8d5a54cb-4fc8-c6d0-23af-b9e5ba29918c/195729340121_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/zingara/1554855886",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/b8/06/ddb8069f-924b-9955-2a1e-56d3a08bda57/mzaf_1429014738578629381.plus.aac.p.m4a",
-    "t": "Deeper"
-   }
-  },
   "znora": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/fa/8b/fdfa8bef-8ae2-3d53-cbaa-1e4427d94d55/198999745566.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2583,46 +2499,6 @@
  },
  "shows": {
   "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-celebrityphx-alice-cooper-s-christmas-pudding": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-crescentballroom-jaripeo-night-presents--noche-tribalera": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
-  "2026-12-12-ninthjackson-arizona-hip-hop-festival": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-rebellounge-gimme-gimme-disco": {
-   "none": true,
-   "checked": "2026-12-12"
-  },
-  "2026-12-12-rebellounge-the-rock-and-roll-playhouse": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-sunbartempe-barely-alive": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-valleybar-oliver-hazard": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-vanburen-massane": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-vanburen-nimino": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-walterwherehouse-zingara": {
    "none": true,
    "checked": "2026-12-07"
   },

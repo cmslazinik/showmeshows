@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-12T12:53:39.888Z",
+ "updated": "2026-12-13T09:54:34.412Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -433,18 +433,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/50/97/7a509796-3453-5794-e76f-cd25bfc0564e/mzaf_16429203477070581981.plus.aac.p.m4a",
     "t": "World Apart"
-   }
-  },
-  "bird and byron": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/c8/64/27c8642e-2163-d9da-11a8-127ad4864903/859774895530.png/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1500528052,
-   "link": "https://music.apple.com/us/artist/bird-and-byron/1500528052",
-   "checked": "2026-12-05",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/5b/dd/3a5bdd67-9671-c8c1-80fe-9fc98ea02675/mzaf_3902048592761246528.plus.aac.p.m4a",
-    "t": "I'll Always Be There"
    }
   },
   "bleech 9": {
@@ -986,10 +974,6 @@
    "none": true,
    "checked": "2026-12-07"
   },
-  "detroit cobras": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "devvy dub": {
    "none": true,
    "checked": "2026-12-07"
@@ -1176,10 +1160,6 @@
     "t": "Dive (Ellie's Version)"
    }
   },
-  "elrow": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "emily cavanagh": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2e/19/5d/2e195da1-f84e-4757-d5f5-e519ed0e92a6/707541549394.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1224,22 +1204,6 @@
    "none": true,
    "checked": "2026-12-04"
   },
-  "face to face": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "facs": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/41/18/54/41185408-3a2b-43a3-83e5-0d6f6fdf8838/630125982419.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1295170358,
-   "link": "https://music.apple.com/us/artist/facs/1295170358",
-   "checked": "2026-12-05",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/22/57/3e/22573e23-bc30-1afc-e91e-e7c4b54577b1/mzaf_12110959986162184073.plus.aac.p.m4a",
-    "t": "When You Say"
-   }
-  },
   "fancy hagood": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/28/98/29/289829e5-42b5-03c1-b38b-acecfc00577d/024543399933.png/400x400bb.jpg",
    "src": "apple",
@@ -1263,10 +1227,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/14/7b/26/147b2629-dd8f-d056-7ef7-c066b8b19c38/mzaf_10214561987714766452.plus.aac.p.m4a",
     "t": "When I See U"
    }
-  },
-  "fareed haque tony monaco trio featuring tommy campbell": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "feeble little horse": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/c2/73/86c27309-6d66-2f09-06a7-5126fddddd56/463.jpg/400x400bb.jpg",
@@ -1594,11 +1554,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/cd/cb/4ecdcb32-66a1-418e-4e4f-db995f72c35f/mzaf_5958620295346019882.plus.aac.p.m4a",
     "t": "Puppy Princess"
    }
-  },
-  "hot in herre": {
-   "none": true,
-   "checked": "2026-12-04",
-   "skip": "event"
   },
   "hotel fiction": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5c/a6/f1/5ca6f190-da46-b31b-a45e-00d448e2e137/859765253202_cover.jpg/400x400bb.jpg",
@@ -2028,15 +1983,6 @@
   "lasso": {
    "none": true,
    "checked": "2026-12-08"
-  },
-  "late night thoughts": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9a/94/8b/9a948bd2-7562-351f-0d05-c609b0c88daf/956563.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1872437713,
-   "link": "https://music.apple.com/us/artist/late-night-thoughts/1872437713",
-   "checked": "2026-12-05",
-   "last": "2026-12-12",
-   "pvNone": "2026-12-05"
   },
   "led zeppelin 2": {
    "none": true,
@@ -2718,18 +2664,6 @@
     "t": "Shirt"
    }
   },
-  "pinksqueeze": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/60/a9/8c/60a98c48-9cf0-05cf-426c-1de1622452d9/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1483124192,
-   "link": "https://music.apple.com/us/artist/pinksqueeze/1483124192",
-   "checked": "2026-12-05",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview122/v4/4e/3b/9f/4e3b9fed-f898-ae20-dc9d-5632fe5334df/mzaf_3620618795085689586.plus.aac.p.m4a",
-    "t": "Stacy's Mom (Sapphic Version)"
-   }
-  },
   "piss": {
    "none": true,
    "checked": "2026-12-08"
@@ -3336,10 +3270,6 @@
     "t": "To See and Breathe"
    }
   },
-  "straight no chaser": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "strongboi": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/33/97/c133976b-d4c6-8eff-695a-635f1d016d9f/5059449108285.png/400x400bb.jpg",
    "src": "apple",
@@ -3485,10 +3415,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/cc/1c/b8cc1ca9-4815-5846-e265-3eb78330fa61/mzaf_2077989054297313204.plus.aac.p.m4a",
     "t": "Twist My Tongue"
    }
-  },
-  "temples": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "thao": {
    "none": true,
@@ -4020,18 +3946,6 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "weekend nachos": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/88/b3/1388b3d6-25b6-f8b3-1f69-b795a282dc66/mzi.qmzcunlo.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 281319703,
-   "link": "https://music.apple.com/us/artist/weekend-nachos/281319703",
-   "checked": "2026-12-05",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c9/95/84/c995843c-f302-89af-93c0-4ce39c7365b2/mzaf_15263032607770418818.plus.aac.p.m4a",
-    "t": "The Meeting"
-   }
-  },
   "westlife": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/41/b5/4a/41b54af0-6301-c288-eff6-488262bf8fac/886970198226.jpg/400x400bb.jpg",
    "src": "apple",
@@ -4179,58 +4093,6 @@
   }
  },
  "shows": {
-  "2026-12-12-beatkitchen-bird-and-byron": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-12-chicagotheatre-straight-no-chaser": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-12-concordmusichall-face-to-face": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-12-emptybottle-facs": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-12-greenmill-fareed-haque-tony-monaco-trio-featuring-tommy-campbell": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-12-lincolnhall-pinksqueeze": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-12-2026-pinksqueeze.png",
-   "src": "venue"
-  },
-  "2026-12-12-metrochicago-hot-in-herre--2000-s-dance-party": {
-   "none": true,
-   "checked": "2026-12-12"
-  },
-  "2026-12-12-metrochicago-hot-in-herre--2000s-dance-party": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-12-radiuschicago-elrow": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-12-reggieschicago-detroit-cobras": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-12-schubas-late-night-thoughts": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-12-2026-late-night-thoughts.png",
-   "src": "venue"
-  },
-  "2026-12-12-subterranean-weekend-nachos": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
-  "2026-12-12-thaliahall-temples": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
   "2026-12-13-emptybottle-rat-tally": {
    "none": true,
    "checked": "2026-12-04"

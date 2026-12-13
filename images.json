@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-12T10:34:56.800Z",
+ "updated": "2026-12-13T09:54:31.962Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -224,17 +224,6 @@
    "last": "2026-12-26",
    "pvNone": "2026-11-24"
   },
-  "brett eldredge": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/b0/45/d2/b045d2b3-77af-13e9-8437-17e87c2f3e32/075679950024.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/brett-eldredge/351352781",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ac/07/2a/ac072ac3-57bd-bcf1-64ae-2314116a4c35/mzaf_10343657881490904072.plus.aac.p.m4a",
-    "t": "Wanna Be That Song"
-   }
-  },
   "brian culbertson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bb/21/30/bb2130d8-b1eb-912b-00fc-610f6946588c/859711863059_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -359,17 +348,6 @@
     "t": "Mattresses Underwater"
    }
   },
-  "corey kent": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/3c/cc/47/3ccc47f3-16ed-9e6b-6eb9-158c9e24956f/889211127733.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/corey-kent/1171544097",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/26/4d/11/264d11df-496f-37ac-1aea-297024cdafc9/mzaf_9472839467686328578.plus.aac.p.m4a",
-    "t": "Empty Words"
-   }
-  },
   "corey smith": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/eb/15/e1/eb15e18d-a477-7711-caab-b0b65346cea4/197999047618_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -447,17 +425,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b8/b8/f6/b8b8f6c8-6454-b890-2c24-a3a5accb8140/mzaf_2387411564822166257.plus.aac.p.m4a",
     "t": "Problems"
-   }
-  },
-  "deathpact": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/54/c6/38/54c638d0-95d5-5a11-f2dc-6b50bd47e6af/810012539258.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/deathpact/1392493835",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/cf/96/66cf9633-2f39-02ab-336c-3bad4dbe891c/mzaf_6046392245233697916.plus.aac.p.m4a",
-    "t": "SOOTHSAYER"
    }
   },
   "denise thimes": {
@@ -601,10 +568,6 @@
     "t": "Falling In Love Tonight"
    }
   },
-  "for king country": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "frank turner and the sleeping souls": {
    "none": true,
    "checked": "2026-11-20"
@@ -738,17 +701,6 @@
    "last": "2027-01-16",
    "pvNone": "2026-11-24"
   },
-  "holy posers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/27/b9/8e/27b98edd-1429-82c0-4d13-3e91bac1ba3f/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/holy-posers/1376578219",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/86/84/ff/8684ffdf-a199-5297-167c-00aeb645cb67/mzaf_10596280173087566439.plus.aac.p.m4a",
-    "t": "Little Every Day"
-   }
-  },
   "hotel fiction": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/5c/a6/f1/5ca6f190-da46-b31b-a45e-00d448e2e137/859765253202_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -830,10 +782,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c6/8b/fd/c68bfd69-87cd-4b50-9a00-64ed9429b446/mzaf_1320149172442532132.plus.aac.p.m4a",
     "t": "Everybody's Waitin' for: The Man with the Bag (feat. Veronica Swift)"
    }
-  },
-  "jim manley": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "john hollier and the reverie": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b3/4f/10/b34f10de-cce5-32e7-3676-17f82db3e54d/1963621166298_cover.jpg/400x400bb.jpg",
@@ -936,10 +884,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "kelly damann": {
-   "none": true,
-   "checked": "2026-12-12"
-  },
   "kill the drummer": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/79/49/42794977-1052-c8fd-08e1-a6d3d474cf50/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -962,10 +906,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/f9/21/b6f921b8-45ac-a516-4437-b1074394e233/mzaf_4693104555886641280.plus.aac.p.m4a",
     "t": "It's Love"
    }
-  },
-  "koffin kats": {
-   "none": true,
-   "checked": "2026-11-23"
   },
   "kpop night": {
    "none": true,
@@ -1304,10 +1244,6 @@
     "t": "Summer 91 (Looking Back)"
    }
   },
-  "nouget and pothead usa": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "october london": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/80/18/42/80184271-4caf-b74d-df3c-b45f58b66b49/888915283172_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1345,17 +1281,6 @@
     "t": "Never Fly Away"
    }
   },
-  "pedestrian deposit": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/63/df/dd/63dfdd3c-1294-5160-673a-d84af8996b18/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/pedestrian-deposit/1075907524",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/ea/c0/f3/eac0f378-3d2c-b4f1-e458-d4fce9d6c7d8/mzaf_6589657869777636204.plus.aac.p.m4a",
-    "t": "Crow Theory"
-   }
-  },
   "penelope road": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a3/01/0d/a3010d87-423a-a5a2-a2d1-3839b270a6ae/093624830894.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1377,10 +1302,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2f/45/9e/2f459e53-5657-035f-393a-7483fd942f54/mzaf_10983033026438036258.plus.aac.p.m4a",
     "t": "Stone Love"
    }
-  },
-  "pianist peter t noonan": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "pigeons playing ping pong": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/b6/3c/02b63ccf-f987-cc11-b970-1c61cb57dd60/888295102223.jpg/400x400bb.jpg",
@@ -1411,10 +1332,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/6e/ce/b76eced6-a87c-4869-cb33-7829db5564fa/mzaf_12619237161289082596.plus.aac.p.m4a",
     "t": "Public Image"
    }
-  },
-  "punk rock christmas": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "racing mount pleasant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b9/2d/4b/b92d4b0b-d8d8-fdee-b14b-2a9de71e1b2d/198704605284_Cover.jpg/400x400bb.jpg",
@@ -2042,17 +1959,6 @@
     "t": "What You Want"
    }
   },
-  "voodoo glow skulls": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/19/5c/2a/195c2a65-b559-5dff-5116-3790f6c0f5a2/0045778645466.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/voodoo-glow-skulls/19514065",
-   "checked": "2026-11-17",
-   "last": "2026-12-12",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/6b/14/e46b1438-3826-dbbd-986e-0cae49945ebf/mzaf_1893703621045808029.plus.aac.p.m4a",
-    "t": "Shoot the Moon"
-   }
-  },
   "voodoo talking heads": {
    "none": true,
    "checked": "2026-11-18"
@@ -2179,73 +2085,9 @@
   }
  },
  "shows": {
-  "2026-12-12-atomic-holy-posers": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-bob-all-roostered-up": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-enterprise-for-king---country--a-drummer-boy-christmas": {
-   "img": "https://images.discotech.me/events/None/de6637ef-1012-4cca-afd3-13a4b35b0ec7.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-factory-corey-kent": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-fox-brett-eldredge": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-jazzstl-jim-manley--a-very-manley-christmas": {
-   "img": "https://www.metrotix.com/assets/img/JSL_JimManley_spotlight-eb678765af.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-missunderground-deathpact": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-offbroadway-pedestrian-deposit": {
-   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6ad8fc7e60ed587d55d63219_26-12-12_PedestrianDeposit_FBEvent.jpeg",
-   "src": "venue"
-  },
-  "2026-12-12-orh-nouget---pothead-usa": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-pageant-punk-rock-christmas": {
-   "img": "https://www.thepageant.com/wp-content/uploads/2026/09/121226_PRXmas_website.jpg",
-   "src": "venue"
-  },
-  "2026-12-12-platypus-kelly-damann": {
-   "img": "https://images.zoogletools.com/s:bzglfiles/u/1122519/7e551d6b285d9bb37cbf4e22b62824c2e668beab/original/img-3356.png/!!/meta%3AeyJzcmNCdWNrZXQiOiJiemdsZmlsZXMifQ%3D%3D.png",
-   "src": "venue"
-  },
-  "2026-12-12-powell-disney-in-concert": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-powell-the-muppet-christmas-carol-in-concert--st--louis-symphony-orchestra-": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-redflag-koffin-kats": {
-   "none": true,
-   "checked": "2026-12-03"
-  },
-  "2026-12-12-redflag-voodoo-glow-skulls": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-12-sheldon-pianist-peter-t--noonan--2-big-nights": {
-   "img": "https://www.metrotix.com/assets/img/PeterNoonan2026_spotlight-2746d34514.jpg",
-   "src": "venue"
-  },
   "2026-12-13-citywinery-glenn-jones": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-13"
   },
   "2026-12-13-darkroom-sarah-politte": {
    "img": "https://www.metrotix.com/assets/img/SarahPolitte_spotlight-e6409f4c64.jpg",
@@ -2289,7 +2131,7 @@
   },
   "2026-12-14-citywinery-king-s-x": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-13"
   },
   "2026-12-14-duck-guilt-trip": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/08/121426_GuiltTrip_Square.jpg",
@@ -2349,7 +2191,7 @@
   },
   "2026-12-17-citywinery-october-london": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-13"
   },
   "2026-12-17-familyarena-the-gatlin-brothers": {
    "none": true,
@@ -2457,7 +2299,7 @@
   },
   "2026-12-19-duck-the-hirelings": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2026-12-13"
   },
   "2026-12-19-factory-jon-pardi": {
    "none": true,
