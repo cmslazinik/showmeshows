@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-14T10:35:00.708Z",
+ "updated": "2026-12-14T11:19:20.592Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -267,6 +267,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/48/31/6e4831f1-67fc-91b0-1d1d-3f202bbf9628/mzaf_6136827286633868093.plus.aac.p.m4a",
     "t": "Shining On"
    }
+  },
+  "big head todd and the monsters": {
+   "none": true,
+   "checked": "2026-12-14"
   },
   "bigxthaplug": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/d9/a2/cbd9a26d-f54a-5717-ca77-f36d6ea29bce/ticket.htsozwea.png/400x400bb.jpg",
@@ -1100,6 +1104,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/df/28/27/df282748-5c7e-d0cc-342b-5ca1c9cf1101/mzaf_11827150238351884595.plus.aac.p.m4a",
     "t": "Behold The North Star"
+   }
+  },
+  "heilung": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f1/46/99/f14699d8-4ba8-8ef1-b159-2cb772bc9c35/192562090886.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 536814752,
+   "link": "https://music.apple.com/us/artist/heilung/536814752",
+   "checked": "2026-12-14",
+   "last": "2027-06-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f3/41/db/f341db8e-0ee9-0d36-8c84-da5d4a73cae3/mzaf_12428341106089873646.plus.aac.p.m4a",
+    "t": "Norupo"
    }
   },
   "henge": {
@@ -4649,6 +4665,14 @@
   "2027-06-11-redrocks-brit-floyd": {
    "none": true,
    "checked": "2026-12-10"
+  },
+  "2027-06-12-redrocks-big-head-todd-and-the-monsters": {
+   "none": true,
+   "checked": "2026-12-14"
+  },
+  "2027-06-13-redrocks-heilung": {
+   "none": true,
+   "checked": "2026-12-14"
   }
  },
  "generic": [
