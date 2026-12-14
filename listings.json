@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:34:34Z",
+ "updated": "2026-12-14T10:34:39Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -4097,7 +4097,7 @@
    "venue": "pageant",
    "price": "Ticketed",
    "tickets": "https://www.songkick.com/concerts/43444842-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444842-el-monstero-at-pageant",
+   "source": "https://www.thepageant.com/calendar/",
    "status": "soldout",
    "genreGuess": "Cover/Tribute"
   },
@@ -4360,8 +4360,8 @@
    "support": "",
    "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43475263-funky-butt-brass-band-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43475263-funky-butt-brass-band-at-delmar-hall",
+   "tickets": "https://www.ticketmaster.com/event/0600654ED868D070",
+   "source": "https://www.thepageant.com/calendar/",
    "added": "2026-11-10",
    "genreGuess": "Funk/Jam"
   },
@@ -4424,8 +4424,8 @@
    "support": "",
    "venue": "duck",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43525243-hirelings-at-blueberry-hill-duck-room",
-   "source": "https://www.songkick.com/concerts/43525243-hirelings-at-blueberry-hill-duck-room",
+   "tickets": "https://www.etix.com/ticket/p/77995833/",
+   "source": "https://www.thepageant.com/calendar/",
    "added": "2026-11-23",
    "genreGuess": "Other"
   },
@@ -4704,8 +4704,8 @@
    "support": "",
    "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43444854-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444854-el-monstero-at-pageant",
+   "tickets": "https://www.ticketmaster.com/event/06006536AE38C3B3",
+   "source": "https://www.thepageant.com/calendar/",
    "genreGuess": "Cover/Tribute"
   },
   {
@@ -4728,8 +4728,8 @@
    "support": "",
    "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43444855-el-monstero-at-pageant",
-   "source": "https://www.songkick.com/concerts/43444855-el-monstero-at-pageant",
+   "tickets": "https://www.ticketmaster.com/event/06006536AE41C3DA",
+   "source": "https://www.thepageant.com/calendar/",
    "genreGuess": "Cover/Tribute"
   },
   {
@@ -4740,10 +4740,11 @@
    "support": "",
    "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43475735-funky-butt-brass-band-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43475735-funky-butt-brass-band-at-delmar-hall",
+   "tickets": "https://www.ticketmaster.com/event/0600654EE1DCDD76",
+   "source": "https://www.thepageant.com/calendar/",
    "added": "2026-11-10",
-   "genreGuess": "Funk/Jam"
+   "genreGuess": "Funk/Jam",
+   "status": "soldout"
   },
   {
    "id": "2026-12-23-bob-emily-wallace",
@@ -4779,7 +4780,8 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/event/06006536AE49C404?brand=thepageant&camefrom=cfc_pageant_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=5",
-   "genreGuess": "Cover/Tribute"
+   "genreGuess": "Cover/Tribute",
+   "status": "soldout"
   },
   {
    "id": "2026-12-26-delmar-dr--zhivegas-x-prince---the-revolution-tribute",
