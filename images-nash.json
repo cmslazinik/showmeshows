@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-13T09:54:34.450Z",
+ "updated": "2026-12-14T10:37:15.109Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -41,18 +41,6 @@
   "ashley cooke": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "ashley mcbryde": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/54/4f/ae/544faec7-bb68-4a86-94f9-d620fadc9888/093624907701.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 452128870,
-   "link": "https://music.apple.com/us/artist/ashley-mcbryde/452128870",
-   "checked": "2026-12-08",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/68/25/c0/6825c069-c149-c4da-c03c-d8d287c258aa/mzaf_11848631556674282091.plus.aac.p.m4a",
-    "t": "One Night Standards"
-   }
   },
   "babyfxce e": {
    "none": true,
@@ -178,10 +166,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "dax": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "demola live": {
    "none": true,
    "checked": "2026-12-10"
@@ -205,10 +189,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cd/80/16/cd801645-b531-9db9-e7ce-0845aeba8d4e/mzaf_3873136040065945192.plus.aac.p.m4a",
     "t": "Jack & Jill Daniel's"
    }
-  },
-  "eric burgett": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "eric gales": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/2b/37/33/2b3733b4-df90-0aa0-3d4b-9c94a4628e52/810020504330.png/400x400bb.jpg",
@@ -363,18 +343,6 @@
   "john oliver live": {
    "none": true,
    "checked": "2026-12-09"
-  },
-  "john r miller": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a2/19/e9/a219e9a4-6681-92cc-7124-971f0134c67d/20CRGIM25348.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1345671393,
-   "link": "https://music.apple.com/us/artist/john-r-miller/1345671393",
-   "checked": "2026-12-08",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/cb/c0/bd/cbc0bd23-0bbf-e681-f10c-35a4a231238c/mzaf_2993872946189219614.plus.aac.p.m4a",
-    "t": "Shenandoah Shakedown"
-   }
   },
   "joseph gallant and chad michael jervis": {
    "none": true,
@@ -665,10 +633,6 @@
    "none": true,
    "checked": "2026-12-08"
   },
-  "sheldon smith": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "sidecar": {
    "none": true,
    "checked": "2026-12-08"
@@ -692,10 +656,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/9d/b1/1a9db19c-bda7-555b-d94d-8a0bd11423c5/mzaf_15984074185715943689.plus.aac.p.m4a",
     "t": "NOT MAD ENOUGH"
    }
-  },
-  "son volt": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "stella lefty": {
    "none": true,
@@ -803,7 +763,7 @@
    "appleId": 192637549,
    "link": "https://music.apple.com/us/artist/tommee-profitt/192637549",
    "checked": "2026-12-08",
-   "last": "2026-12-13",
+   "last": "2027-03-24",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fb/6d/11/fb6d1128-cd2f-520b-535f-40ea677a82ec/mzaf_6103332666881433560.plus.aac.p.m4a",
     "t": "Little Drummer Boy (What Can I Give) [Live]"
@@ -865,10 +825,6 @@
     "t": "Orchard"
    }
   },
-  "writers round": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "wynonna judd": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/c1/6c/d9c16c2f-1b96-caf1-348e-def342e0b93c/889211409532.png/400x400bb.jpg",
    "src": "apple",
@@ -884,42 +840,6 @@
   }
  },
  "shows": {
-  "2026-12-13-basementeast-john-r-miller": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-bluebirdcafe-eric-burgett": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-bridgestonearena-tommee-profitt--the-birth-of-a-king": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-brooklynbowlnash-dax": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-citywinerynash-son-volt": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-eastsidebowl-sheldon-smith": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-grandoleopry-ashley-mcbryde": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-listeningroom-writers--round--victoria-banks--tenille-townes--carolyn-dawn-johnson": {
-   "img": "https://listeningroomcafe.com/wp-content/uploads/2026/06/tmp2_do8w4z.webp",
-   "src": "venue"
-  },
-  "2026-12-13-skullsrainbow-heidi-burson": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "2026-12-14-basementnash-sidecar": {
    "none": true,
    "checked": "2026-12-08"

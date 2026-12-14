@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-13T09:54:34.395Z",
+ "updated": "2026-12-14T10:35:00.708Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -266,17 +266,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6e/48/31/6e4831f1-67fc-91b0-1d1d-3f202bbf9628/mzaf_6136827286633868093.plus.aac.p.m4a",
     "t": "Shining On"
-   }
-  },
-  "big ol pig": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/63/1e/d1/631ed1f4-4ee7-78c3-bf4f-b070fede5689/923109.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/big-ol-pig/1851810855",
-   "checked": "2026-11-18",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/99/bd/98/99bd98be-3274-eb7c-8521-00943be89da3/mzaf_3051531927926419730.plus.aac.p.m4a",
-    "t": "Same"
    }
   },
   "bigxthaplug": {
@@ -580,7 +569,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-13",
+   "last": "2026-12-16",
    "pvNone": "2026-11-23"
   },
   "colorado symphony": {
@@ -588,7 +577,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-symphony/29769512",
    "checked": "2026-11-18",
-   "last": "2026-12-13",
+   "last": "2026-12-17",
    "pvNone": "2026-11-24"
   },
   "colorado symphony with yumi hwang williams": {
@@ -713,17 +702,6 @@
   "dead floyd": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "dead poet society": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/64/09/576409b1-a271-2aa6-a8d9-606af6a414b6/5401148003000_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/dead-poet-society/583985425",
-   "checked": "2026-11-18",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e7/fe/bd/e7febd4b-d65c-3fa2-72b4-4896804f0deb/mzaf_1381933394841181959.plus.aac.p.m4a",
-    "t": "Hollywood On Fire"
-   }
   },
   "deadphish orchestra": {
    "none": true,
@@ -1702,17 +1680,6 @@
     "t": "Symphony of Destruction"
    }
   },
-  "mercy club": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/39/af/57/39af570c-352f-ae45-2a31-ed659cfd2f53/198026701800.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mercy-club/1635759883",
-   "checked": "2026-11-18",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/f2/c5/d3/f2c5d38b-1de7-561c-043b-9c4a707ed0ef/mzaf_12450430376057460653.plus.aac.p.m4a",
-    "t": "(Devil) Wasting Your Time"
-   }
-  },
   "meshuggah": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/b4/02/f3/mzi.jvtibiiu.tif/400x400bb.jpg",
    "src": "apple",
@@ -1745,14 +1712,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/83/50/3c83507f-9613-1644-f138-d07e062d2d51/mzaf_6079345186185959763.plus.aac.p.m4a",
     "t": "Pressure"
    }
-  },
-  "miss may i x born of osiris": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/81/7e/5c/817e5c65-55f1-10d8-6976-b15b71f91968/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/miss-may-i/253411523",
-   "checked": "2026-11-18",
-   "last": "2026-12-13",
-   "pvNone": "2026-11-24"
   },
   "mod sun": {
    "none": true,
@@ -2759,10 +2718,6 @@
     "t": "Burn It Down"
    }
   },
-  "the steve denny quintet": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "the sways": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/ee/bd/01/mzi.udpboopt.tif/400x400bb.jpg",
    "src": "apple",
@@ -2841,17 +2796,6 @@
     "t": "Habits (Stay High)"
    }
   },
-  "trace bundy": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/43/24/3f/43243f77-c532-e8a3-e214-976b089f5b30/677516546324_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/trace-bundy/6406479",
-   "checked": "2026-11-18",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b1/9b/3d/b19b3d46-f8ee-c365-b4ec-aaa79edcb91a/mzaf_9924739802550674723.plus.aac.p.m4a",
-    "t": "Sweet Child O' Mine"
-   }
-  },
   "trever m keith and lilly hiatt": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/11/70/3d117048-36af-48ba-dfb2-1fbc335f2027/8721465905557.png/400x400bb.jpg",
    "src": "apple",
@@ -2859,17 +2803,6 @@
    "checked": "2026-11-21",
    "last": "2027-03-09",
    "pvNone": "2026-11-25"
-  },
-  "trivium": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/14/52/34/145234ba-2cca-ca87-4b82-c13ef5b9236f/mzi.bdcewbho.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/trivium/47123955",
-   "checked": "2026-11-18",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d4/60/39/d4603964-3ac1-8605-efb5-cac1f8b2111c/mzaf_16858074978637676413.plus.aac.p.m4a",
-    "t": "The Haunting Never Ends"
-   }
   },
   "turnpike troubadours": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/85/ff/ba/85ffbab3-54c6-58fd-1420-ec2bdcf8d006/Cover.jpg/400x400bb.jpg",
@@ -3053,46 +2986,6 @@
   }
  },
  "shows": {
-  "2026-12-13-boettcher-colorado-symphony--a-colorado-christmas": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/FY26-A-Colorado-Christmas-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-13-bouldertheater-trace-bundy--18th-annual-acoustic-holiday": {
-   "img": "https://www.gratefulweb.com/wp-content/uploads/2026/09/unnamed-10.jpg",
-   "src": "venue"
-  },
-  "2026-12-13-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-globehall-big-ol--pig": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-larimer-mercy-club": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-larumba-salsa-sundays-at-la-rumba": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20110415-105333-492202.jpg",
-   "src": "venue"
-  },
-  "2026-12-13-mission-trivium": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-nocturne-the-steve-denny-quintet--songs-of-winter": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-ogden-dead-poet-society": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-13-summit-miss-may-i-x-born-of-osiris": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "2026-12-14-dairy-boco-flamenco-presents-flamenco-jazz-with-alicia-cami-a": {
    "none": true,
    "checked": "2026-12-08"

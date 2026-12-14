@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-13T09:54:34.400Z",
+ "updated": "2026-12-14T10:35:09.894Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -149,10 +149,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/2c/cf/a4/2ccfa40f-ea54-44af-cf5a-309dc2807951/mzaf_15773356795556192400.plus.aac.p.m4a",
     "t": "Going Down the Road Feeling Bad"
    }
-  },
-  "christmas at the kauffman center": {
-   "none": true,
-   "checked": "2026-12-04"
   },
   "classic albums live": {
    "none": true,
@@ -353,10 +349,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/de/a8/85/dea88590-460f-70f8-7eab-3839844e1fa7/mzaf_1551616307750841033.plus.aac.p.m4a",
     "t": "Mothership"
    }
-  },
-  "hudson electric": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "hum": {
    "none": true,
@@ -822,17 +814,6 @@
    "checked": "2026-11-17",
    "skip": "event"
   },
-  "preservation hall jazz band": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/41/e5/63/41e5638e-e1dc-4e04-4eb8-8e56a735d97b/mzi.kwdtgnye.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/preservation-hall-jazz-band/2135649",
-   "checked": "2026-11-17",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/bc/49/e4bc4911-af5e-cf52-349a-abc8d13f9d14/mzaf_5806941591175287433.plus.aac.p.m4a",
-    "t": "When the Saints Go Marching In"
-   }
-  },
   "prof": {
    "none": true,
    "checked": "2026-11-27"
@@ -1275,18 +1256,6 @@
   }
  },
  "shows": {
-  "2026-12-13-kauffman-christmas-at-the-kauffman-center": {
-   "none": true,
-   "checked": "2026-12-04"
-  },
-  "2026-12-13-kcfolly-preservation-hall-jazz-band": {
-   "img": "https://follytheater.org/wp-content/uploads/2026/09/7817ddbf-b8d5-4ad4-adc7-3fb6446ff58f.jpg",
-   "src": "venue"
-  },
-  "2026-12-13-kcreplay-hudson-electric": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-14-blueroomkc-monday-night-jam-session": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885748%252F2197883838193%252F1%252Foriginal.20261015-175340%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D8aa776bb27fcd40ee983508d33f5bc73&w=940&q=75",
    "src": "venue"
@@ -1417,7 +1386,7 @@
   },
   "2027-01-08-granadalawrence-queens-of-country": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-01-08-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony": {
    "none": true,
@@ -1441,7 +1410,7 @@
   },
   "2027-01-14-kctruman-nardo-wick": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-01-15-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart": {
    "none": true,
@@ -1545,11 +1514,11 @@
   },
   "2027-01-30-kauffman-twilight-in-concert": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-01-30-kctruman-reggaeton-rave": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-01-30-knuckleheads-eric-johanson": {
    "none": true,
@@ -1757,7 +1726,7 @@
   },
   "2027-03-05-granadalawrence-nirvana-grunge-night": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-03-05-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life": {
    "none": true,
@@ -1809,7 +1778,7 @@
   },
   "2027-03-09-kctruman-comehelpglo": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-03-10-kauffman-pink-martini": {
    "none": true,
@@ -1829,7 +1798,7 @@
   },
   "2027-03-13-granadalawrence-2000-s-rave": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-03-13-kauffman-kansas-city-symphony--tropical-rock-for-five-o-clock-somewhere--jimmy-buffett-and-friends": {
    "none": true,
@@ -1865,7 +1834,7 @@
   },
   "2027-03-20-granadalawrence-power-trip": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-03-20-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
@@ -2001,7 +1970,7 @@
   },
   "2027-04-13-granadalawrence-b-a": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-04-13-kauffman-lang-lang": {
    "none": true,
@@ -2041,7 +2010,7 @@
   },
   "2027-04-21-granadalawrence-shadow-of-intent": {
    "none": true,
-   "checked": "2026-12-04"
+   "checked": "2026-12-14"
   },
   "2027-04-23-bottleneck-howling-giant": {
    "none": true,
@@ -2146,6 +2115,7 @@
  },
  "generic": [
   "https://assets.livenationcdn.com/map-images/KovZpZAE7eeA_MAP.png",
-  "https://www.kauffmancenter.org/wp-content/uploads/2024/04/Rectangle-92.jpg"
+  "https://www.kauffmancenter.org/wp-content/uploads/2024/04/Rectangle-92.jpg",
+  "https://www.thetrumankc.com/assets/img/default-c9014c47ae.png"
  ]
 }

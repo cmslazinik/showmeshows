@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-13T12:21:00.460Z",
+ "updated": "2026-12-14T10:35:09.901Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -140,14 +140,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/81/5d/dd/815ddd64-4133-12e2-6c76-ce9e38816213/mzaf_9569923362892793745.plus.aac.p.m4a",
     "t": "sometimes (i love you)"
    }
-  },
-  "autumn": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/17/e4/42/mzi.mflgxcgc.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/autumn/1544458654",
-   "checked": "2026-11-17",
-   "last": "2026-12-13",
-   "pvNone": "2026-11-24"
   },
   "babes in canyon": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/79/a3/7f/79a37f37-e6b8-5a0a-6a3b-0663ea4e963e/artwork.jpg/400x400bb.jpg",
@@ -379,17 +371,6 @@
   "chris simpson": {
    "none": true,
    "checked": "2026-11-17"
-  },
-  "chrissy chlapecka": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/1d/35/541d35a2-dd0d-bbbc-6d99-8e02524586df/656465376848_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/chrissy-chlapecka/1663699402",
-   "checked": "2026-11-17",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b6/12/00/b61200b3-7ff0-010e-eb5a-0e666dca2e4e/mzaf_10257595990423095919.plus.aac.p.m4a",
-    "t": "Passionfruit"
-   }
   },
   "chvrches": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/27/55/222755ea-c652-807f-e95f-7a0812265dc9/5056167164074.jpg/400x400bb.jpg",
@@ -1020,10 +1001,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "harbour": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "haute and freddy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/81/ab/a981ab03-874c-0400-caea-d6146b9ba6c0/075679595843.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1134,17 +1111,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/4a/a2/664aa284-d579-2b9e-a2f9-8027586ebc3d/mzaf_7690339946183669666.plus.aac.p.m4a",
     "t": "Caffeine"
-   }
-  },
-  "jake shimabukuro": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/f0/10/mzi.thgsexoz.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/jake-shimabukuro/11936963",
-   "checked": "2026-11-17",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/34/86/21/348621ca-7beb-bc74-31a8-e649aa4a519d/mzaf_17819549725972314781.plus.aac.p.m4a",
-    "t": "Under The Sea"
    }
   },
   "james marriott": {
@@ -1420,7 +1386,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/marmalade-skies/1539711980",
    "checked": "2026-11-17",
-   "last": "2026-12-13",
+   "last": "2027-02-07",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/6c/7b/f5/6c7bf5db-7aa4-7eee-355e-6de54af48de8/mzaf_2912516021031241809.plus.aac.p.m4a",
     "t": "Drowned My Phone"
@@ -1930,10 +1896,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "strike": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "sueno": {
    "none": true,
    "checked": "2026-11-19"
@@ -1970,17 +1932,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/07/8c/ff/078cff27-edb4-7302-6649-60dda1dc7c40/mzaf_17303215960357202210.plus.aac.p.m4a",
     "t": "Happiness is Just a Myth"
-   }
-  },
-  "syd": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bc/8b/72/bc8b7213-692c-8981-b050-abf66815253e/886446326498.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/syd/504550699",
-   "checked": "2026-11-17",
-   "last": "2026-12-13",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fd/6f/f5/fd6ff58c-ecc7-5a1b-ec98-c60112cd5a48/mzaf_17939601091622741464.plus.aac.p.m4a",
-    "t": "Body"
    }
   },
   "sylvan esso": {
@@ -2571,34 +2522,6 @@
  },
  "shows": {
   "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-13-crescentballroom-strike": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-13-mimtheater-jake-shimabukuro": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-13-ninthjackson-autumn": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-13-rebellounge-chrissy-chlapecka": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-13-rhythmroom-marmalade-skies": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-13-valleybar-harbour": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20121007-124140-508177.jpg",
-   "src": "venue"
-  },
-  "2026-12-13-vanburen-syd": {
    "none": true,
    "checked": "2026-12-07"
   },
