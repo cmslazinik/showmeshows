@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T11:19:22Z",
+ "updated": "2026-12-14T11:18:50Z",
  "note": "Denver-area listings, refreshed every morning by a scheduled task.",
  "lastDeep": "2026-11-21",
  "shows": [
@@ -5191,32 +5191,6 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-12-10-marquis-baby-jane--us-",
-   "date": "2026-12-10",
-   "time": "19:00",
-   "artist": "Baby Jane (US)",
-   "support": "",
-   "venue": "marquis",
-   "price": "Ticketed",
-   "tickets": "https://www.marquistheater.com/",
-   "source": "https://songkick.com/venues/224-marquis-theater/calendar",
-   "added": "2026-11-12",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2026-12-10-paramount-clay-walker",
-   "date": "2026-12-10",
-   "time": "19:30",
-   "artist": "Clay Walker",
-   "support": "",
-   "venue": "paramount",
-   "price": "Ticketed",
-   "tickets": "https://www.paramountdenver.com/",
-   "source": "https://www.songkick.com/venues/1171-paramount-theatre/calendar",
-   "added": "2026-11-12",
-   "genreGuess": "Country"
-  },
-  {
    "id": "2026-12-10-foxboulder-reprise--a-phish-experience",
    "date": "2026-12-10",
    "time": "",
@@ -5281,6 +5255,32 @@
    "source": "https://www.tridentcafe.com/events",
    "added": "2026-11-12",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2026-12-10-marquis-baby-jane--us-",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "artist": "Baby Jane (US)",
+   "support": "",
+   "venue": "marquis",
+   "price": "Ticketed",
+   "tickets": "https://www.marquistheater.com/",
+   "source": "https://songkick.com/venues/224-marquis-theater/calendar",
+   "added": "2026-11-12",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-12-10-paramount-clay-walker",
+   "date": "2026-12-10",
+   "time": "19:30",
+   "artist": "Clay Walker",
+   "support": "",
+   "venue": "paramount",
+   "price": "Ticketed",
+   "tickets": "https://www.paramountdenver.com/",
+   "source": "https://www.songkick.com/venues/1171-paramount-theatre/calendar",
+   "added": "2026-11-12",
+   "genreGuess": "Country"
   },
   {
    "id": "2026-12-10-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
@@ -5472,20 +5472,6 @@
    "genreGuess": "Cover/Tribute"
   },
   {
-   "id": "2026-12-11-mission-nimino",
-   "date": "2026-12-11",
-   "time": "21:00",
-   "artist": "nimino",
-   "support": "",
-   "venue": "mission",
-   "price": "Ticketed",
-   "tickets": "https://www.missionballroom.com/",
-   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12",
-   "ages": "16+",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
    "id": "2026-12-11-longmontmuseum-boulder-philharmonic-wind-quintet--winter--wind-erland",
    "date": "2026-12-11",
    "time": "14:30",
@@ -5622,6 +5608,20 @@
    "genreGuess": "R&B/Soul"
   },
   {
+   "id": "2026-12-11-mission-nimino",
+   "date": "2026-12-11",
+   "time": "21:00",
+   "artist": "nimino",
+   "support": "",
+   "venue": "mission",
+   "price": "Ticketed",
+   "tickets": "https://www.missionballroom.com/",
+   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
+   "added": "2026-11-12",
+   "ages": "16+",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
    "id": "2026-12-11-blackbox-d-tre-ep-release-party",
    "date": "2026-12-11",
    "time": "21:00",
@@ -5754,20 +5754,6 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-12-mission-lyny",
-   "date": "2026-12-12",
-   "time": "20:30",
-   "artist": "LYNY",
-   "support": "NERO, Lizzy Jane, Rohaan",
-   "venue": "mission",
-   "price": "Ticketed",
-   "tickets": "https://www.missionballroom.com/",
-   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12",
-   "ages": "16+",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
    "id": "2026-12-12-marquis-naethan-apollo",
    "date": "2026-12-12",
    "time": "",
@@ -5805,20 +5791,6 @@
    "source": "https://www.songkick.com/venues/2916273-ophelias-electric-soapbox/calendar",
    "added": "2026-11-12",
    "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2026-12-12-bouldertheater-ripe",
-   "date": "2026-12-12",
-   "time": "20:00",
-   "artist": "Ripe",
-   "support": "",
-   "venue": "bouldertheater",
-   "price": "Ticketed",
-   "tickets": "https://www.bouldertheater.com/calendar",
-   "source": "https://www.jambase.com/venue/boulder-theater",
-   "added": "2026-11-12",
-   "ages": "All ages",
-   "genreGuess": "Funk/Jam"
   },
   {
    "id": "2026-12-12-bluebird-the-rock-and-roll-playhouse",
@@ -5971,6 +5943,20 @@
    "added": "2026-11-12"
   },
   {
+   "id": "2026-12-12-bouldertheater-ripe",
+   "date": "2026-12-12",
+   "time": "20:00",
+   "artist": "Ripe",
+   "support": "",
+   "venue": "bouldertheater",
+   "price": "Ticketed",
+   "tickets": "https://www.bouldertheater.com/calendar",
+   "source": "https://www.jambase.com/venue/boulder-theater",
+   "added": "2026-11-12",
+   "ages": "All ages",
+   "genreGuess": "Funk/Jam"
+  },
+  {
    "id": "2026-12-12-caribou-spafford",
    "date": "2026-12-12",
    "time": "20:00",
@@ -6009,6 +5995,20 @@
    "source": "https://globehall.com/events/",
    "added": "2026-11-21",
    "genreGuess": "Other"
+  },
+  {
+   "id": "2026-12-12-mission-lyny",
+   "date": "2026-12-12",
+   "time": "20:30",
+   "artist": "LYNY",
+   "support": "NERO, Lizzy Jane, Rohaan",
+   "venue": "mission",
+   "price": "Ticketed",
+   "tickets": "https://www.missionballroom.com/",
+   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
+   "added": "2026-11-12",
+   "ages": "16+",
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-12-12-otherside-chez",
@@ -6117,20 +6117,6 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-13-mission-trivium",
-   "date": "2026-12-13",
-   "time": "18:35",
-   "artist": "Trivium",
-   "support": "In Flames, Orbit Culture, Frozen Soul",
-   "venue": "mission",
-   "price": "Ticketed",
-   "tickets": "https://www.missionballroom.com/",
-   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12",
-   "ages": "16+",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
    "id": "2026-12-13-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
    "date": "2026-12-13",
    "time": "13:00",
@@ -6170,6 +6156,20 @@
    "ages": "16+",
    "added": "2026-11-12",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-12-13-mission-trivium",
+   "date": "2026-12-13",
+   "time": "18:35",
+   "artist": "Trivium",
+   "support": "In Flames, Orbit Culture, Frozen Soul",
+   "venue": "mission",
+   "price": "Ticketed",
+   "tickets": "https://www.missionballroom.com/",
+   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
+   "added": "2026-11-12",
+   "ages": "16+",
+   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-12-13-larumba-salsa-sundays-at-la-rumba",
@@ -6254,19 +6254,6 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-16-bouldertheater-face-vocal-band",
-   "date": "2026-12-16",
-   "time": "19:30",
-   "artist": "Face Vocal Band",
-   "support": "",
-   "venue": "bouldertheater",
-   "price": "Ticketed",
-   "tickets": "https://www.bouldertheater.com/calendar",
-   "source": "https://www.jambase.com/venue/boulder-theater",
-   "added": "2026-11-12",
-   "genreGuess": "Other"
-  },
-  {
    "id": "2026-12-16-stampede-ladies-night---noche-sonidera",
    "date": "2026-12-16",
    "time": "",
@@ -6320,6 +6307,19 @@
    "genreGuess": "Jazz"
   },
   {
+   "id": "2026-12-16-bouldertheater-face-vocal-band",
+   "date": "2026-12-16",
+   "time": "19:30",
+   "artist": "Face Vocal Band",
+   "support": "",
+   "venue": "bouldertheater",
+   "price": "Ticketed",
+   "tickets": "https://www.bouldertheater.com/calendar",
+   "source": "https://www.jambase.com/venue/boulder-theater",
+   "added": "2026-11-12",
+   "genreGuess": "Other"
+  },
+  {
    "id": "2026-12-16-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
    "date": "2026-12-16",
    "time": "19:30",
@@ -6345,20 +6345,6 @@
    "source": "https://coloradosymphony.org/view-all-events/",
    "added": "2026-11-12",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-12-17-mission-dexter-and-the-moonrocks",
-   "date": "2026-12-17",
-   "time": "20:00",
-   "artist": "Dexter and The Moonrocks",
-   "support": "Cigarettes @ Sunset",
-   "venue": "mission",
-   "price": "Ticketed",
-   "tickets": "https://www.missionballroom.com/",
-   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
-   "added": "2026-11-12",
-   "ages": "16+",
-   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-12-17-etown-jason-carter-band",
@@ -6399,6 +6385,20 @@
    "added": "2026-11-12",
    "priceRange": "From $40",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-17-mission-dexter-and-the-moonrocks",
+   "date": "2026-12-17",
+   "time": "20:00",
+   "artist": "Dexter and The Moonrocks",
+   "support": "Cigarettes @ Sunset",
+   "venue": "mission",
+   "price": "Ticketed",
+   "tickets": "https://www.missionballroom.com/",
+   "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
+   "added": "2026-11-12",
+   "ages": "16+",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-12-17-larimer-sry4u",
@@ -6524,19 +6524,6 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2026-12-18-lostlake-low-key-genius",
-   "date": "2026-12-18",
-   "time": "20:00",
-   "artist": "Low Key Genius",
-   "support": "Blue Mesa, In The Variant",
-   "venue": "lostlake",
-   "price": "Ticketed",
-   "tickets": "https://www.lostlakelounge.com/",
-   "source": "https://www.songkick.com/venues/1016861-lost-lake-lounge/calendar",
-   "added": "2026-11-12",
-   "genreGuess": "Indie/Alt"
-  },
-  {
    "id": "2026-12-18-nocturne-nocturne-holiday-sessions--peter-sommer-septet",
    "date": "2026-12-18",
    "time": "",
@@ -6617,6 +6604,19 @@
    "added": "2026-11-12",
    "priceRange": "From $40",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-18-lostlake-low-key-genius",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "artist": "Low Key Genius",
+   "support": "Blue Mesa, In The Variant",
+   "venue": "lostlake",
+   "price": "Ticketed",
+   "tickets": "https://www.lostlakelounge.com/",
+   "source": "https://www.songkick.com/venues/1016861-lost-lake-lounge/calendar",
+   "added": "2026-11-12",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-12-18-cervantes-billy-failing-s-holiday-sleigh-ride",
@@ -11464,6 +11464,30 @@
    "source": "https://www.redrocksonline.com/events",
    "added": "2026-12-10",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-06-12-redrocks-big-head-todd-and-the-monsters",
+   "date": "2027-06-12",
+   "time": "18:00",
+   "artist": "Big Head Todd and the Monsters",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1730159/big-head-todd-and-the-monsters-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-14"
+  },
+  {
+   "id": "2027-06-13-redrocks-heilung",
+   "date": "2027-06-13",
+   "time": "19:00",
+   "artist": "Heilung",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1722566/heilung-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-14"
   }
  ]
 }
