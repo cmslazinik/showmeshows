@@ -1,4 +1,8 @@
 {
- "note": "Instagram handles for artists in weekly posts (lowercase artist name -> handle, no @). Only from the artist's own website or verified profile.",
- "artists": {}
+  "note": "Instagram handles for artists in weekly posts (lowercase artist name -> handle, no @). Only from the artist's own website or verified profile.",
+  "artists": {
+    "pentatonix": "ptxofficial",
+    "umphrey's mcgee": "umphreysmcgee",
+    "greensky bluegrass": "greenskybluegrass"
+  }
 }
