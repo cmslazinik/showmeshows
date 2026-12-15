@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:52:30Z",
+ "updated": "2026-12-15T12:53:13Z",
  "note": "Chicago listings. Refreshed by the Chicago scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -1440,7 +1440,7 @@
    "added": "2026-12-04",
    "ages": "18+",
    "priceRange": "$18–$20 adv / $22 day of",
-   "genreGuess": "Electronic/DJ"
+   "genre": "Electronic/DJ"
   },
   {
    "id": "2026-12-12-metrochicago-hot-in-herre--2000-s-dance-party",
@@ -2198,6 +2198,19 @@
    "genreGuess": "Punk/Emo"
   },
   {
+   "id": "2026-12-19-thaliahall-saba",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "artist": "Saba",
+   "support": "",
+   "venue": "thaliahall",
+   "price": "Ticketed",
+   "tickets": "https://www.thaliahallchicago.com/",
+   "source": "https://www.livenation.com/venue/KovZpZAJntvA/thalia-hall-events",
+   "added": "2026-12-04",
+   "genreGuess": "Hip-Hop/Rap"
+  },
+  {
    "id": "2026-12-19-metrochicago-nocturna--winter-ball",
    "date": "2026-12-19",
    "time": "22:00",
@@ -2238,19 +2251,6 @@
    "source": "https://www.songkick.com/concerts/43370382-saint-pepsi-at-subterranean",
    "added": "2026-12-04",
    "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-12-19-thaliahall-saba",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "artist": "Saba",
-   "support": "",
-   "venue": "thaliahall",
-   "price": "Ticketed",
-   "tickets": "https://www.thaliahallchicago.com/",
-   "source": "https://www.livenation.com/venue/KovZpZAJntvA/thalia-hall-events",
-   "added": "2026-12-04",
-   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2026-12-20-schubas-bike-routes",
@@ -2522,7 +2522,6 @@
    "id": "2026-12-31-metrochicago-sparkling-queen---new-year-s-eve",
    "date": "2026-12-31",
    "time": "21:00",
-   "timeNote": "doors",
    "artist": "Sparkling Queen!: New Year's Eve",
    "support": "",
    "venue": "metrochicago",
@@ -2559,18 +2558,6 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-12-31-metrochicago-sparkling-queen---new-year-s-eve--all-building-event-",
-   "date": "2026-12-31",
-   "time": "21:00",
-   "artist": "Sparkling Queen!: New Year's Eve (All-Building Event)",
-   "support": "",
-   "venue": "metrochicago",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/83153429/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
   },
   {
    "id": "2026-12-31-avondalemusichall-dj-slugo",
@@ -2879,7 +2866,7 @@
    "source": "https://www.metrochicago.com/events",
    "added": "2026-12-04",
    "ages": "18+",
-   "genreGuess": "Cover/Tribute"
+   "genre": "Cover/Tribute"
   },
   {
    "id": "2027-01-08-schubas-clark-street-jams",
@@ -2894,19 +2881,6 @@
    "added": "2026-12-05",
    "ages": "21+",
    "genreGuess": "Funk/Jam"
-  },
-  {
-   "id": "2027-01-08-metrochicago-bowie-ball",
-   "date": "2027-01-08",
-   "time": "21:00",
-   "artist": "Bowie Ball",
-   "support": "",
-   "venue": "metrochicago",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/61269313/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
   },
   {
    "id": "2027-01-08-avondalemusichall-autumn",
@@ -2972,19 +2946,6 @@
    "source": "https://www.songkick.com/concerts/43422644-led-zeppelin-2-at-house-of-blues-chicago",
    "added": "2026-12-04",
    "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2027-01-08-lincolnhall-the-blood-club",
-   "date": "2027-01-08",
-   "time": "",
-   "artist": "The Blood Club",
-   "support": "",
-   "venue": "lincolnhall",
-   "price": "Ticketed",
-   "tickets": "https://lh-st.com/shows/",
-   "source": "https://www.songkick.com/concerts/43542660-blood-club-at-lincoln-hall",
-   "added": "2026-12-04",
-   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2027-01-09-lincolnhall-horsegirl",
@@ -3186,8 +3147,7 @@
   {
    "id": "2027-01-12-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud-15-year-anniversary-tour",
    "date": "2027-01-12",
-   "time": "19:00",
-   "timeNote": "doors",
+   "time": "20:00",
    "artist": "Portugal. The Man: In the Mountain In The Cloud 15 Year Anniversary Tour",
    "support": "Anthony Green",
    "venue": "metrochicago",
@@ -3199,22 +3159,9 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-01-12-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud---15-year-anniversary-tour",
-   "date": "2027-01-12",
-   "time": "20:00",
-   "artist": "Portugal. The Man: In the Mountain In The Cloud – 15 Year Anniversary Tour",
-   "support": "",
-   "venue": "metrochicago",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/73680620/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
-  },
-  {
    "id": "2027-01-13-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud-15-year-anniversary-tour",
    "date": "2027-01-13",
-   "time": "19:00",
-   "timeNote": "doors",
+   "time": "20:00",
    "artist": "Portugal. The Man: In the Mountain In The Cloud 15 Year Anniversary Tour",
    "support": "Anthony Green",
    "venue": "metrochicago",
@@ -3225,19 +3172,6 @@
    "ages": "18+",
    "status": "soldout",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-01-13-metrochicago-portugal--the-man--in-the-mountain-in-the-cloud---15-year-anniversary-tour",
-   "date": "2027-01-13",
-   "time": "20:00",
-   "artist": "Portugal. The Man: In the Mountain In The Cloud – 15 Year Anniversary Tour",
-   "support": "",
-   "venue": "metrochicago",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/44359293/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12",
-   "status": "soldout"
   },
   {
    "id": "2027-01-13-beatkitchen-missio",
@@ -3477,18 +3411,6 @@
    "added": "2026-12-05",
    "ages": "21+",
    "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2027-01-17-metrochicago-for-frankie--all-building-event-",
-   "date": "2027-01-17",
-   "time": "21:00",
-   "artist": "For Frankie (All-Building Event)",
-   "support": "",
-   "venue": "metrochicago",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/37351352/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
   },
   {
    "id": "2027-01-17-subterranean-josh-conway",
@@ -4080,8 +4002,7 @@
   {
    "id": "2027-01-30-metrochicago-sons-of-the-silent-age--bowie-80",
    "date": "2027-01-30",
-   "time": "18:00",
-   "timeNote": "doors",
+   "time": "19:00",
    "artist": "Sons of the Silent Age: Bowie 80",
    "support": "Michael Shannon & Jason Narducy",
    "venue": "metrochicago",
@@ -4089,20 +4010,7 @@
    "tickets": "https://www.etix.com/ticket/p/67077345/?partner_id=100",
    "source": "https://www.metrochicago.com/events",
    "ages": "All ages",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2027-01-30-metrochicago-sons-of-the-silent-age--bowie-80---strung-out-on-heaven-s-high",
-   "date": "2027-01-30",
-   "time": "19:00",
-   "artist": "Sons of the Silent Age: Bowie 80 – Strung Out on Heaven's High",
-   "support": "",
-   "venue": "metrochicago",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/67077345/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
+   "genre": "Cover/Tribute"
   },
   {
    "id": "2027-01-30-victheatre-richard-thompson---band",
@@ -4347,8 +4255,7 @@
   {
    "id": "2027-02-06-metrochicago-second-hand-news--rumours-50th-anniversary-",
    "date": "2027-02-06",
-   "time": "19:00",
-   "timeNote": "doors",
+   "time": "20:00",
    "artist": "Second Hand News (Rumours 50th anniversary)",
    "support": "",
    "venue": "metrochicago",
@@ -4356,20 +4263,7 @@
    "tickets": "https://www.etix.com/ticket/p/94587989/?partner_id=100",
    "source": "https://www.metrochicago.com/events",
    "ages": "18+",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2027-02-06-metrochicago-second-hand-news",
-   "date": "2027-02-06",
-   "time": "20:00",
-   "artist": "Second Hand News",
-   "support": "",
-   "venue": "metrochicago",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/94587989/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
+   "genre": "Cover/Tribute"
   },
   {
    "id": "2027-02-06-concordmusichall-spencer-brown",
@@ -7405,8 +7299,7 @@
   {
    "id": "2027-04-20-metrochicago-shadow-of-intent",
    "date": "2027-04-20",
-   "time": "18:00",
-   "timeNote": "doors",
+   "time": "19:00",
    "artist": "Shadow of Intent",
    "support": "Archspire, Disembodied Tyrant, Enterprise Earth",
    "venue": "metrochicago",
@@ -7415,18 +7308,6 @@
    "source": "https://www.metrochicago.com/events",
    "ages": "18+",
    "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2027-04-20-metrochicago-shadow-of-intent--reclaimer-10th-anniversary-north-american-tour",
-   "date": "2027-04-20",
-   "time": "19:00",
-   "artist": "Shadow of Intent: Reclaimer 10th Anniversary North American Tour",
-   "support": "",
-   "venue": "metrochicago",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/31564097/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
   },
   {
    "id": "2027-04-21-metrochicago-the-chats",
@@ -8004,8 +7885,7 @@
   {
    "id": "2027-06-04-metrochicago-she-past-away",
    "date": "2027-06-04",
-   "time": "19:00",
-   "timeNote": "doors",
+   "time": "20:00",
    "artist": "She Past Away",
    "support": "",
    "venue": "metrochicago",
@@ -8014,18 +7894,6 @@
    "source": "https://www.metrochicago.com/events",
    "ages": "18+",
    "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2027-06-04-metrochicago-she-past-away---mizantrop-tour-2027",
-   "date": "2027-06-04",
-   "time": "20:00",
-   "artist": "She Past Away – Mizantrop Tour 2027",
-   "support": "",
-   "venue": "metrochicago",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/98746918/?partner_id=100",
-   "source": "https://www.metrochicago.com/events",
-   "added": "2026-12-12"
   }
  ],
  "lastDeep": "2026-12-05"
