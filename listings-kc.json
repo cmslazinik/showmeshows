@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:52:39Z",
+ "updated": "2026-12-15T11:52:38Z",
  "note": "Kansas City listings. Refreshed by the Kansas City scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -3596,6 +3596,18 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-02-12-kctruman-houndmouth",
+   "date": "2027-02-12",
+   "time": "",
+   "artist": "Houndmouth",
+   "support": "",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
+  },
+  {
    "id": "2027-02-12-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon",
    "date": "2027-02-12",
    "time": "20:00",
@@ -4224,8 +4236,8 @@
    "support": "Spite, Callous Daoboys",
    "venue": "kctruman",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43511601-boundaries-at-truman",
-   "source": "https://www.songkick.com/venues/3600214-truman/calendar",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-14",
    "genreGuess": "Metal/Hardcore"
   },
@@ -4375,8 +4387,8 @@
    "support": "Daisy Grenade",
    "venue": "kctruman",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43511613-beach-bunny-at-truman",
-   "source": "https://www.songkick.com/venues/3600214-truman/calendar",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-14",
    "genreGuess": "Indie/Alt"
   },
@@ -4401,8 +4413,8 @@
    "support": "",
    "venue": "kctruman",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/3600214-truman/calendar",
-   "source": "https://www.songkick.com/venues/3600214-truman/calendar",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-27",
    "genreGuess": "Metal/Hardcore"
   },
@@ -4484,6 +4496,18 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-03-30-kctruman-david-kushner",
+   "date": "2027-03-30",
+   "time": "",
+   "artist": "David Kushner",
+   "support": "",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
+  },
+  {
    "id": "2027-04-01-kctruman-elderbrook",
    "date": "2027-04-01",
    "time": "",
@@ -4491,8 +4515,8 @@
    "support": "Arlo and Rules",
    "venue": "kctruman",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43467205-elderbrook-at-truman",
-   "source": "https://www.songkick.com/venues/3600214-truman/calendar",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-14",
    "genreGuess": "Electronic/DJ"
   },
@@ -4780,6 +4804,18 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2027-04-17-kctruman-movements",
+   "date": "2027-04-17",
+   "time": "",
+   "artist": "Movements",
+   "support": "Free Throw, Wayside, Bike Routes",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
+  },
+  {
    "id": "2027-04-17-midwesttrust-rodney-marsalis-with-bach-aria-soloists--from-bach-to-bernstein",
    "date": "2027-04-17",
    "time": "19:30",
@@ -5011,8 +5047,8 @@
    "support": "",
    "venue": "kctruman",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/3600214-truman/calendar",
-   "source": "https://www.songkick.com/venues/3600214-truman/calendar",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-27",
    "genreGuess": "Pop"
   },
@@ -5090,6 +5126,18 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2027-05-09-kctruman-couch",
+   "date": "2027-05-09",
+   "time": "",
+   "artist": "Couch",
+   "support": "BAILEN",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
+  },
+  {
    "id": "2027-05-09-kauffman-kansas-city-symphony--songs-of-the-sea--britten---vaughan-williams",
    "date": "2027-05-09",
    "time": "14:00",
@@ -5138,6 +5186,18 @@
    "source": "https://www.songkick.com/venues/16906-midland-theatre/calendar",
    "added": "2026-11-27",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-05-19-kctruman-carpenter-brut",
+   "date": "2027-05-19",
+   "time": "",
+   "artist": "Carpenter Brut",
+   "support": "Drab Majesty, Sacred Skin",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
   },
   {
    "id": "2027-05-19-kauffman-kansas-city-symphony--baroque-at-7-00---brandenburg-finale",
