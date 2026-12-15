@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-14T10:35:00.700Z",
+ "updated": "2026-12-15T11:52:52.720Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -613,10 +613,6 @@
    "none": true,
    "checked": "2026-11-17"
   },
-  "guilt trip": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "gyasi": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1e/38/34/1e3834a1-d57b-b4a5-2417-5f2587eeba95/634457105263.png/400x400bb.jpg",
    "src": "apple",
@@ -843,17 +839,6 @@
     "t": "Dirty Secrets"
    }
   },
-  "king s x": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/70/fd/6a/mzi.fslyylga.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kings-x/157250",
-   "checked": "2026-11-23",
-   "last": "2026-12-14",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b6/f9/21/b6f921b8-45ac-a516-4437-b1074394e233/mzaf_4693104555886641280.plus.aac.p.m4a",
-    "t": "It's Love"
-   }
-  },
   "kpop night": {
    "none": true,
    "checked": "2026-11-17"
@@ -949,10 +934,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3f/17/ab/3f17abde-eead-04eb-de25-612e184b5e5b/mzaf_3090088274043413076.plus.aac.p.m4a",
     "t": "Sex on the Floor"
    }
-  },
-  "marbin": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "marc broussard": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9a/bd/b6/mzi.twidxjts.jpg/400x400bb.jpg",
@@ -1260,10 +1241,6 @@
   "pink talking fish": {
    "none": true,
    "checked": "2026-11-19"
-  },
-  "porcelain": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "public image ltd": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/91/36/eb/9136eb83-208c-f9a5-37d0-1cff4672913f/dj.mbmyeirs.jpg/400x400bb.jpg",
@@ -2009,26 +1986,6 @@
   }
  },
  "shows": {
-  "2026-12-14-bob-soulard-blues-band": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-14-citywinery-king-s-x": {
-   "none": true,
-   "checked": "2026-12-13"
-  },
-  "2026-12-14-duck-guilt-trip": {
-   "img": "https://blueberryhill.com/wp-content/uploads/2026/08/121426_GuiltTrip_Square.jpg",
-   "src": "venue"
-  },
-  "2026-12-14-moshmellow-marbin": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-14-sinkhole-porcelain": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-15-bob-eric-lysaght": {
    "none": true,
    "checked": "2026-12-07"
@@ -2559,7 +2516,7 @@
   },
   "2027-02-11-orh-ward-davis": {
    "none": true,
-   "checked": "2026-12-05"
+   "checked": "2026-12-15"
   },
   "2027-02-11-sheldon-julie-fowlis": {
    "img": "https://www.metrotix.com/assets/img/JulieFowlis_spotlight-f9e014f576.jpg",

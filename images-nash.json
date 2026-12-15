@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-14T10:37:15.109Z",
+ "updated": "2026-12-15T11:55:31.953Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -28,7 +28,7 @@
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-14",
+   "last": "2026-12-15",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -169,10 +169,6 @@
   "demola live": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "distant": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "emancipator and lapa": {
    "none": true,
@@ -372,18 +368,6 @@
     "t": "Nothing Else Matters (feat. Mon Rovîa) [Apple Music Sessions]"
    }
   },
-  "kathy mattea": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ed/e1/b0/ede1b092-aa60-0a73-dac0-ed19fd60af98/00731451805929.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 83887,
-   "link": "https://music.apple.com/us/artist/kathy-mattea/83887",
-   "checked": "2026-12-08",
-   "last": "2026-12-14",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/9d/2b/63/9d2b638b-f9fa-c8dd-477b-8ac61c638082/mzaf_5223176515035102253.plus.aac.p.m4a",
-    "t": "Eighteen Wheels And A Dozen Roses"
-   }
-  },
   "keller williams": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/e2/5e/bee25e15-16ae-ca11-6776-96daf701c480/s05.txkgxjzd.jpg/400x400bb.jpg",
    "src": "apple",
@@ -529,18 +513,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "october london": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/80/18/42/80184271-4caf-b74d-df3c-b45f58b66b49/888915283172_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1125515360,
-   "link": "https://music.apple.com/us/artist/october-london/1125515360",
-   "checked": "2026-12-08",
-   "last": "2026-12-14",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6f/81/10/6f8110e9-6204-afda-cd16-92d8559426b2/mzaf_13726084416916805157.plus.aac.p.m4a",
-    "t": "Silent Treatment"
-   }
-  },
   "old crow medicine show": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9f/ee/13/mzi.upwwipyn.jpg/400x400bb.jpg",
    "src": "apple",
@@ -630,10 +602,6 @@
    }
   },
   "shannon mcnally": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "sidecar": {
    "none": true,
    "checked": "2026-12-08"
   },
@@ -840,30 +808,6 @@
   }
  },
  "shows": {
-  "2026-12-14-basementnash-sidecar": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-14-bluebirdcafe-blue-monday": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-14-citywinerynash-october-london": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-14-eastsidebowl-distant": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-14-grandoleopry-kathy-mattea": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-14-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
   "2026-12-15-basementeast-john-corabi-and-brother-cane": {
    "none": true,
    "checked": "2026-12-08"

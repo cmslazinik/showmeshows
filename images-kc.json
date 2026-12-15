@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-14T10:35:09.894Z",
+ "updated": "2026-12-15T11:53:27.334Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -123,6 +123,18 @@
    "none": true,
    "checked": "2026-11-17"
   },
+  "carpenter brut": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/67/b9/f367b929-406d-ef08-6b62-a4322c62c8da/00602557606782.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 593656958,
+   "link": "https://music.apple.com/us/artist/carpenter-brut/593656958",
+   "checked": "2026-12-15",
+   "last": "2027-05-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/72/ae/a2/72aea230-30e7-4452-0d87-21ce81bd10f2/mzaf_8745873185334459416.plus.aac.p.m4a",
+    "t": "Turbo Killer"
+   }
+  },
   "casey donahew": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/15/ba/0015ba17-5d33-d943-e774-c67f9973bd82/859731574355_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -174,6 +186,10 @@
     "t": "Cape Canaveral"
    }
   },
+  "couch": {
+   "none": true,
+   "checked": "2026-12-15"
+  },
   "crimewave": {
    "none": true,
    "checked": "2026-11-20",
@@ -186,6 +202,10 @@
   "cyclops": {
    "none": true,
    "checked": "2026-11-17"
+  },
+  "david kushner": {
+   "none": true,
+   "checked": "2026-12-15"
   },
   "dead original": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9d/bd/1c/9dbd1cb2-4508-8ea3-1db5-b4f16778758d/019213106010.jpg/400x400bb.jpg",
@@ -336,6 +356,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/b4/fe/80b4fe3b-7aae-f9e4-27db-af13b4975ce9/mzaf_16093817629052072437.plus.aac.p.m4a",
     "t": "Sea Shanty Medley"
+   }
+  },
+  "houndmouth": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6d/b9/fb/6db9fb9b-6570-e752-8afd-a0a57f8222cf/cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 552021268,
+   "link": "https://music.apple.com/us/artist/houndmouth/552021268",
+   "checked": "2026-12-15",
+   "last": "2027-02-12",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/fd/7a/3cfd7a2d-690d-ef4a-8875-b135f06fbd9c/mzaf_8193914045902785988.plus.aac.p.m4a",
+    "t": "Sedona"
    }
   },
   "howling giant": {
@@ -671,6 +703,10 @@
   "monteverdi choir and english baroque soloists": {
    "none": true,
    "checked": "2026-11-20"
+  },
+  "movements": {
+   "none": true,
+   "checked": "2026-12-15"
   },
   "mtc kids jam": {
    "none": true,
@@ -1256,10 +1292,6 @@
   }
  },
  "shows": {
-  "2026-12-14-blueroomkc-monday-night-jam-session": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885748%252F2197883838193%252F1%252Foriginal.20261015-175340%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D8aa776bb27fcd40ee983508d33f5bc73&w=940&q=75",
-   "src": "venue"
-  },
   "2026-12-15-kcfolly-bach-s-musical-offering--chamber-music-society-of-lincoln-center-": {
    "img": "https://chambermusic.org/wp-content/uploads/2026/03/2612_bachoffering.jpg",
    "src": "venue"
@@ -1612,6 +1644,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-02-12-kctruman-houndmouth": {
+   "none": true,
+   "checked": "2026-12-15"
+  },
   "2027-02-13-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
    "checked": "2026-12-07"
@@ -1888,6 +1924,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-03-30-kctruman-david-kushner": {
+   "none": true,
+   "checked": "2026-12-15"
+  },
   "2027-03-30-kcuptown-nathaniel-rateliff---the-night-sweats": {
    "none": true,
    "checked": "2026-12-07"
@@ -1992,6 +2032,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-04-17-kctruman-movements": {
+   "none": true,
+   "checked": "2026-12-15"
+  },
   "2027-04-17-midwesttrust-rodney-marsalis-with-bach-aria-soloists--from-bach-to-bernstein": {
    "none": true,
    "checked": "2026-12-07"
@@ -2092,6 +2136,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-05-09-kctruman-couch": {
+   "none": true,
+   "checked": "2026-12-15"
+  },
   "2027-05-11-kcmidland-remi-wolf": {
    "none": true,
    "checked": "2026-12-07"
@@ -2107,6 +2155,10 @@
   "2027-05-19-kauffman-kansas-city-symphony--baroque-at-7-00---brandenburg-finale": {
    "none": true,
    "checked": "2026-12-10"
+  },
+  "2027-05-19-kctruman-carpenter-brut": {
+   "none": true,
+   "checked": "2026-12-15"
   },
   "2027-05-21-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony": {
    "none": true,

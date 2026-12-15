@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-14T11:19:20.592Z",
+ "updated": "2026-12-15T11:52:52.732Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -342,11 +342,6 @@
   "bo staloch": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "boco flamenco presents flamenco jazz with alicia camina": {
-   "none": true,
-   "checked": "2026-11-17",
-   "skip": "event"
   },
   "boy throb": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/31/ed/37/31ed3711-debb-deda-0f53-8cafd7f95304/1200214200008.jpg/400x400bb.jpg",
@@ -3002,10 +2997,6 @@
   }
  },
  "shows": {
-  "2026-12-14-dairy-boco-flamenco-presents-flamenco-jazz-with-alicia-cami-a": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "2026-12-15-blackbox-sub-mission-electronic-tuesdays--sprouted": {
    "none": true,
    "checked": "2026-12-08"
