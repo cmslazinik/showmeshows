@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-16T10:36:03.700Z",
+ "updated": "2026-12-16T12:18:43.454Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -84,6 +84,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/77/88/7a/77887aac-41bd-a4f3-79ce-feb361944128/mzaf_3464734288993771022.plus.aac.p.m4a",
     "t": "Daydreams"
    }
+  },
+  "always music in the air": {
+   "none": true,
+   "checked": "2026-12-16"
   },
   "ana popovic": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/ac/a2/3c/aca23ce0-734c-98df-6b08-03382bf8df56/725543003027_cover.tif/400x400bb.jpg",
@@ -902,6 +906,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/28/d6/20/28d620ca-e8fd-b049-9837-647b74c6fa1e/mzaf_13120188357731912785.plus.aac.p.m4a",
     "t": "Paris (Ooh La La)"
    }
+  },
+  "grateful dead night featuring the noodles": {
+   "none": true,
+   "checked": "2026-12-16"
   },
   "grateful shred": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/73/c3/39/73c33935-a50d-8b67-ff6f-93b192356459/859774609427_cover.jpg/400x400bb.jpg",
@@ -2729,6 +2737,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-01-15-crescentballroom-grateful-dead-night-featuring-the-noodles": {
+   "img": "https://i.ticketweb.com/i/00/13/70/44/73_Original.jpg?v=4",
+   "src": "venue"
+  },
   "2027-01-15-mesaamp-8123-fest": {
    "img": "https://cdn.prod.website-files.com/6185bd2e92e40fe11e0d68a2/6a550d6b9bf552734c56c13e_8123fest2027_webclipping.jpg",
    "src": "venue"
@@ -2800,6 +2812,10 @@
   "2027-01-20-azfinancial-the-piano-guys": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-01-20-crescentballroom-always-music-in-the-air--a-tribute-to-david-lynch": {
+   "img": "https://i.ticketweb.com/i/00/13/70/43/03_Original.jpg?v=3",
+   "src": "venue"
   },
   "2027-01-20-rebellounge-the-drowns": {
    "none": true,
