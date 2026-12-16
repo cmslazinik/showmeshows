@@ -1,31 +1,7 @@
 {
- "updated": "2026-12-14T10:34:39Z",
+ "updated": "2026-12-16T10:35:05Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
-  {
-   "id": "2026-11-10-delmar-hurricane-wisdom",
-   "date": "2026-11-10",
-   "time": "",
-   "artist": "Hurricane Wisdom",
-   "support": "",
-   "venue": "delmar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43371375-hurricane-wisdom-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43371375-hurricane-wisdom-at-delmar-hall",
-   "genreGuess": "Hip-Hop/Rap"
-  },
-  {
-   "id": "2026-11-10-pops-mushroomhead---fear-factory",
-   "date": "2026-11-10",
-   "time": "",
-   "artist": "Mushroomhead & Fear Factory",
-   "support": "",
-   "venue": "pops",
-   "price": "Ticketed",
-   "tickets": "https://www.popsrocks.com/concerts/mushroomhead-x-fear-factory-soul-of-a-new-war-machine-tour",
-   "source": "https://www.popsrocks.com/",
-   "genreGuess": "Metal/Hardcore"
-  },
   {
    "id": "2026-11-10-hawthorn-clara-la-san",
    "date": "2026-11-10",
@@ -76,40 +52,28 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-11-11-factory-311",
-   "date": "2026-11-11",
+   "id": "2026-11-10-delmar-hurricane-wisdom",
+   "date": "2026-11-10",
    "time": "",
-   "artist": "311",
+   "artist": "Hurricane Wisdom",
    "support": "",
-   "venue": "factory",
+   "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/311-saint-louis-missouri-11-11-2026/event/210064FFCEBA6C44",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Rock"
+   "tickets": "https://www.songkick.com/concerts/43371375-hurricane-wisdom-at-delmar-hall",
+   "source": "https://www.songkick.com/concerts/43371375-hurricane-wisdom-at-delmar-hall",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2026-11-11-golden-sanity-slip",
-   "date": "2026-11-11",
+   "id": "2026-11-10-pops-mushroomhead---fear-factory",
+   "date": "2026-11-10",
    "time": "",
-   "artist": "Sanity Slip",
-   "support": "Ballista",
-   "venue": "golden",
+   "artist": "Mushroomhead & Fear Factory",
+   "support": "",
+   "venue": "pops",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43428027-sanity-slip-at-golden-record",
-   "source": "https://www.songkick.com/concerts/43428027-sanity-slip-at-golden-record",
+   "tickets": "https://www.popsrocks.com/concerts/mushroomhead-x-fear-factory-soul-of-a-new-war-machine-tour",
+   "source": "https://www.popsrocks.com/",
    "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2026-11-11-sinkhole-tagua-tagua",
-   "date": "2026-11-11",
-   "time": "",
-   "artist": "Tagua Tagua",
-   "support": "Orlas, kitz row",
-   "venue": "sinkhole",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43348378-tagua-tagua-at-sinkhole",
-   "source": "https://www.songkick.com/concerts/43348378-tagua-tagua-at-sinkhole",
-   "genreGuess": "Latin"
   },
   {
    "id": "2026-11-11-bob-emily-wallace",
@@ -172,76 +136,40 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-11-12-factory-cheap-trick",
-   "date": "2026-11-12",
+   "id": "2026-11-11-factory-311",
+   "date": "2026-11-11",
    "time": "",
-   "artist": "Cheap Trick",
-   "support": "The Band Feel",
+   "artist": "311",
+   "support": "",
    "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/cheap-trick-all-washed-up-tour-saint-louis-missouri-11-12-2026/event/210064EE50D22EE6",
+   "tickets": "https://www.ticketmaster.com/311-saint-louis-missouri-11-11-2026/event/210064FFCEBA6C44",
    "source": "https://thefactorystl.com/",
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-12-atomic-dj-mahf",
-   "date": "2026-11-12",
+   "id": "2026-11-11-golden-sanity-slip",
+   "date": "2026-11-11",
    "time": "",
-   "artist": "DJ Mahf",
-   "support": "",
-   "venue": "atomic-lounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43387482-dj-mahf-at-atomic-lounge-atomic-by-jamo",
-   "source": "https://www.songkick.com/concerts/43387482-dj-mahf-at-atomic-lounge-atomic-by-jamo",
-   "genreGuess": "Hip-Hop/Rap"
-  },
-  {
-   "id": "2026-11-12-sophies-enoch-raavi--echoes-of-the-soul",
-   "date": "2026-11-12",
-   "time": "",
-   "artist": "Enoch Raavi: Echoes of the Soul",
-   "support": "",
-   "venue": "sophies",
-   "price": "Ticketed",
-   "tickets": "https://www.grandcenter.org/event/echoes-of-the-soul-a-collection-of-neo-classic-soul-tunes-w-enoch-raavi/",
-   "source": "https://www.grandcenter.org/event/echoes-of-the-soul-a-collection-of-neo-classic-soul-tunes-w-enoch-raavi/",
-   "genreGuess": "R&B/Soul"
-  },
-  {
-   "id": "2026-11-12-moshmellow-fraxiom",
-   "date": "2026-11-12",
-   "time": "",
-   "artist": "Fraxiom",
-   "support": "Kristopher Lay, Nyara",
-   "venue": "moshmellow",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43383424-fraxiom-at-moshmellow",
-   "source": "https://www.songkick.com/concerts/43383424-fraxiom-at-moshmellow",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-11-12-atomic-squeaky-feet",
-   "date": "2026-11-12",
-   "time": "",
-   "artist": "Squeaky Feet",
-   "support": "",
-   "venue": "atomic",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43417475-squeaky-feet-at-atomic-garage",
-   "source": "https://www.songkick.com/concerts/43417475-squeaky-feet-at-atomic-garage",
-   "genreGuess": "Funk/Jam"
-  },
-  {
-   "id": "2026-11-12-golden-zepparella",
-   "date": "2026-11-12",
-   "time": "",
-   "artist": "Zepparella",
-   "support": "",
+   "artist": "Sanity Slip",
+   "support": "Ballista",
    "venue": "golden",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43422302-zepparella-at-golden-record",
-   "source": "https://www.songkick.com/concerts/43422302-zepparella-at-golden-record",
-   "genreGuess": "Cover/Tribute"
+   "tickets": "https://www.songkick.com/concerts/43428027-sanity-slip-at-golden-record",
+   "source": "https://www.songkick.com/concerts/43428027-sanity-slip-at-golden-record",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
+   "id": "2026-11-11-sinkhole-tagua-tagua",
+   "date": "2026-11-11",
+   "time": "",
+   "artist": "Tagua Tagua",
+   "support": "Orlas, kitz row",
+   "venue": "sinkhole",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43348378-tagua-tagua-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43348378-tagua-tagua-at-sinkhole",
+   "genreGuess": "Latin"
   },
   {
    "id": "2026-11-12-bob-phil---co",
@@ -316,64 +244,76 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2026-11-13-sinkhole-big-bill",
-   "date": "2026-11-13",
+   "id": "2026-11-12-factory-cheap-trick",
+   "date": "2026-11-12",
    "time": "",
-   "artist": "Big Bill",
-   "support": "Front Flip",
-   "venue": "sinkhole",
+   "artist": "Cheap Trick",
+   "support": "The Band Feel",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43438971-big-bill-at-sinkhole",
-   "source": "https://www.songkick.com/concerts/43438971-big-bill-at-sinkhole",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketmaster.com/cheap-trick-all-washed-up-tour-saint-louis-missouri-11-12-2026/event/210064EE50D22EE6",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-13-wildey-heartsfield",
-   "date": "2026-11-13",
+   "id": "2026-11-12-atomic-dj-mahf",
+   "date": "2026-11-12",
    "time": "",
-   "artist": "Heartsfield",
+   "artist": "DJ Mahf",
    "support": "",
-   "venue": "wildey",
+   "venue": "atomic-lounge",
    "price": "Ticketed",
-   "tickets": "",
-   "source": "https://www.riversandroutes.com/events/heartsfield-at-the-wildey-theatre/",
-   "genreGuess": "Country"
-  },
-  {
-   "id": "2026-11-13-pops-kottonmouth-kings",
-   "date": "2026-11-13",
-   "time": "",
-   "artist": "Kottonmouth Kings",
-   "support": "",
-   "venue": "pops",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/kottonmouth-kings-pops-concert-venue-tickets/14353704?pl=pops",
-   "source": "https://www.popsrocks.com/",
+   "tickets": "https://www.songkick.com/concerts/43387482-dj-mahf-at-atomic-lounge-atomic-by-jamo",
+   "source": "https://www.songkick.com/concerts/43387482-dj-mahf-at-atomic-lounge-atomic-by-jamo",
    "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2026-11-13-factory-scott-bradlee-s-postmodern-jukebox",
-   "date": "2026-11-13",
+   "id": "2026-11-12-sophies-enoch-raavi--echoes-of-the-soul",
+   "date": "2026-11-12",
    "time": "",
-   "artist": "Scott Bradlee's Postmodern Jukebox",
+   "artist": "Enoch Raavi: Echoes of the Soul",
    "support": "",
-   "venue": "factory",
+   "venue": "sophies",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-saint-louis-missouri-11-13-2026/event/210064A4CDB958DA",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Pop"
+   "tickets": "https://www.grandcenter.org/event/echoes-of-the-soul-a-collection-of-neo-classic-soul-tunes-w-enoch-raavi/",
+   "source": "https://www.grandcenter.org/event/echoes-of-the-soul-a-collection-of-neo-classic-soul-tunes-w-enoch-raavi/",
+   "genreGuess": "R&B/Soul"
   },
   {
-   "id": "2026-11-13-pageant-the-amity-affliction",
-   "date": "2026-11-13",
+   "id": "2026-11-12-moshmellow-fraxiom",
+   "date": "2026-11-12",
    "time": "",
-   "artist": "The Amity Affliction",
-   "support": "blessthefall, Orthodox, Buried In Spring",
-   "venue": "pageant",
+   "artist": "Fraxiom",
+   "support": "Kristopher Lay, Nyara",
+   "venue": "moshmellow",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060064E6CCEBB814",
-   "source": "https://www.songkick.com/festivals/3796241-amity-affliction-houses-of-cards/id/43323922-the-amity-affliction-houses-of-cards-2026",
-   "genreGuess": "Metal/Hardcore"
+   "tickets": "https://www.songkick.com/concerts/43383424-fraxiom-at-moshmellow",
+   "source": "https://www.songkick.com/concerts/43383424-fraxiom-at-moshmellow",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-11-12-atomic-squeaky-feet",
+   "date": "2026-11-12",
+   "time": "",
+   "artist": "Squeaky Feet",
+   "support": "",
+   "venue": "atomic",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43417475-squeaky-feet-at-atomic-garage",
+   "source": "https://www.songkick.com/concerts/43417475-squeaky-feet-at-atomic-garage",
+   "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2026-11-12-golden-zepparella",
+   "date": "2026-11-12",
+   "time": "",
+   "artist": "Zepparella",
+   "support": "",
+   "venue": "golden",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43422302-zepparella-at-golden-record",
+   "source": "https://www.songkick.com/concerts/43422302-zepparella-at-golden-record",
+   "genreGuess": "Cover/Tribute"
   },
   {
    "id": "2026-11-13-bob-taylor-steele",
@@ -539,78 +479,64 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-14-factory-charles-wesley-godwin",
-   "date": "2026-11-14",
+   "id": "2026-11-13-sinkhole-big-bill",
+   "date": "2026-11-13",
    "time": "",
-   "artist": "Charles Wesley Godwin",
-   "support": "Tyler Nance",
-   "venue": "factory",
+   "artist": "Big Bill",
+   "support": "Front Flip",
+   "venue": "sinkhole",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/charles-wesley-godwin-the-christian-name-saint-louis-missouri-11-14-2026/event/210064B1AC961EBB",
-   "source": "https://thefactorystl.com/",
+   "tickets": "https://www.songkick.com/concerts/43438971-big-bill-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43438971-big-bill-at-sinkhole",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-11-13-wildey-heartsfield",
+   "date": "2026-11-13",
+   "time": "",
+   "artist": "Heartsfield",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "",
+   "source": "https://www.riversandroutes.com/events/heartsfield-at-the-wildey-theatre/",
    "genreGuess": "Country"
   },
   {
-   "id": "2026-11-14-synoptic-magic-tuber-stringband",
-   "date": "2026-11-14",
+   "id": "2026-11-13-pops-kottonmouth-kings",
+   "date": "2026-11-13",
    "time": "",
-   "artist": "Magic Tuber Stringband",
+   "artist": "Kottonmouth Kings",
    "support": "",
-   "venue": "synoptic",
+   "venue": "pops",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43403222-magic-tuber-stringband-at-synoptic-frequencies",
-   "source": "https://www.songkick.com/concerts/43403222-magic-tuber-stringband-at-synoptic-frequencies",
-   "genreGuess": "Singer-Songwriter"
+   "tickets": "https://www.ticketweb.com/event/kottonmouth-kings-pops-concert-venue-tickets/14353704?pl=pops",
+   "source": "https://www.popsrocks.com/",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2026-11-14-golden-orange",
-   "date": "2026-11-14",
+   "id": "2026-11-13-factory-scott-bradlee-s-postmodern-jukebox",
+   "date": "2026-11-13",
    "time": "",
-   "artist": "Orange",
+   "artist": "Scott Bradlee's Postmodern Jukebox",
    "support": "",
-   "venue": "golden",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43459111-orange-at-golden-record",
-   "source": "https://www.songkick.com/concerts/43459111-orange-at-golden-record",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketmaster.com/scott-bradlees-postmodern-jukebox-the-future-saint-louis-missouri-11-13-2026/event/210064A4CDB958DA",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Pop"
   },
   {
-   "id": "2026-11-14-atomic-sqwerv",
-   "date": "2026-11-14",
+   "id": "2026-11-13-pageant-the-amity-affliction",
+   "date": "2026-11-13",
    "time": "",
-   "artist": "Sqwerv",
-   "support": "",
-   "venue": "atomic",
+   "artist": "The Amity Affliction",
+   "support": "blessthefall, Orthodox, Buried In Spring",
+   "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43335874-sqwerv-at-atomic-garage",
-   "source": "https://www.songkick.com/concerts/43335874-sqwerv-at-atomic-garage",
-   "genreGuess": "Funk/Jam"
-  },
-  {
-   "id": "2026-11-14-powell-st--louis-symphony-orchestra--shostakovich-s-eighth",
-   "date": "2026-11-14",
-   "time": "",
-   "artist": "St. Louis Symphony Orchestra: Shostakovich's Eighth",
-   "support": "",
-   "venue": "powell",
-   "price": "Ticketed",
-   "tickets": "https://slso.org/",
-   "source": "https://www.rateyourseats.com/tickets/events/st-louis-symphony-orchestra-shostakovichs-eighth-tickets-st-louis-powell-symphony-hall-november-14-2026-7153409",
-   "added": "2026-11-11",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-11-14-sinkhole-hyper-tensions",
-   "date": "2026-11-14",
-   "time": "",
-   "artist": "Hyper Tensions",
-   "support": "",
-   "venue": "sinkhole",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43510027-hyper-tensions-at-sinkhole",
-   "source": "https://www.songkick.com/concerts/43510027-hyper-tensions-at-sinkhole",
-   "added": "2026-11-12",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketmaster.com/event/060064E6CCEBB814",
+   "source": "https://www.songkick.com/festivals/3796241-amity-affliction-houses-of-cards/id/43323922-the-amity-affliction-houses-of-cards-2026",
+   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-11-14-bob-all-roostered-up",
@@ -774,17 +700,78 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-15-powell-st--louis-symphony-orchestra--shostakovich-s-eighth",
-   "date": "2026-11-15",
+   "id": "2026-11-14-factory-charles-wesley-godwin",
+   "date": "2026-11-14",
+   "time": "",
+   "artist": "Charles Wesley Godwin",
+   "support": "Tyler Nance",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/charles-wesley-godwin-the-christian-name-saint-louis-missouri-11-14-2026/event/210064B1AC961EBB",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2026-11-14-synoptic-magic-tuber-stringband",
+   "date": "2026-11-14",
+   "time": "",
+   "artist": "Magic Tuber Stringband",
+   "support": "",
+   "venue": "synoptic",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43403222-magic-tuber-stringband-at-synoptic-frequencies",
+   "source": "https://www.songkick.com/concerts/43403222-magic-tuber-stringband-at-synoptic-frequencies",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2026-11-14-golden-orange",
+   "date": "2026-11-14",
+   "time": "",
+   "artist": "Orange",
+   "support": "",
+   "venue": "golden",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43459111-orange-at-golden-record",
+   "source": "https://www.songkick.com/concerts/43459111-orange-at-golden-record",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-11-14-atomic-sqwerv",
+   "date": "2026-11-14",
+   "time": "",
+   "artist": "Sqwerv",
+   "support": "",
+   "venue": "atomic",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43335874-sqwerv-at-atomic-garage",
+   "source": "https://www.songkick.com/concerts/43335874-sqwerv-at-atomic-garage",
+   "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2026-11-14-powell-st--louis-symphony-orchestra--shostakovich-s-eighth",
+   "date": "2026-11-14",
    "time": "",
    "artist": "St. Louis Symphony Orchestra: Shostakovich's Eighth",
    "support": "",
    "venue": "powell",
    "price": "Ticketed",
    "tickets": "https://slso.org/",
-   "source": "https://www.rateyourseats.com/tickets/events/st-louis-symphony-orchestra-shostakovichs-eighth-tickets-st-louis-powell-symphony-hall-november-15-2026-7153411",
+   "source": "https://www.rateyourseats.com/tickets/events/st-louis-symphony-orchestra-shostakovichs-eighth-tickets-st-louis-powell-symphony-hall-november-14-2026-7153409",
    "added": "2026-11-11",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-11-14-sinkhole-hyper-tensions",
+   "date": "2026-11-14",
+   "time": "",
+   "artist": "Hyper Tensions",
+   "support": "",
+   "venue": "sinkhole",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43510027-hyper-tensions-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43510027-hyper-tensions-at-sinkhole",
+   "added": "2026-11-12",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-11-15-evangelines-miss-jubilee---the-yas-yas-boys--hot-swing-jazz-brunch-",
@@ -965,28 +952,17 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-11-16-factory-jason-bonham-s-led-zeppelin-evening",
-   "date": "2026-11-16",
+   "id": "2026-11-15-powell-st--louis-symphony-orchestra--shostakovich-s-eighth",
+   "date": "2026-11-15",
    "time": "",
-   "artist": "Jason Bonham's Led Zeppelin Evening",
+   "artist": "St. Louis Symphony Orchestra: Shostakovich's Eighth",
    "support": "",
-   "venue": "factory",
+   "venue": "powell",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-saint-louis-missouri-11-16-2026/event/2100652B1E4F6A62",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2026-11-16-enterprise-journey",
-   "date": "2026-11-16",
-   "time": "",
-   "artist": "Journey",
-   "support": "",
-   "venue": "enterprise",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43293863-journey-at-enterprise-center",
-   "source": "https://www.songkick.com/concerts/43293863-journey-at-enterprise-center",
-   "genreGuess": "Rock"
+   "tickets": "https://slso.org/",
+   "source": "https://www.rateyourseats.com/tickets/events/st-louis-symphony-orchestra-shostakovichs-eighth-tickets-st-louis-powell-symphony-hall-november-15-2026-7153411",
+   "added": "2026-11-11",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-11-16-moodlounge-454",
@@ -1065,15 +1041,27 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-17-factory-little-feat",
-   "date": "2026-11-17",
+   "id": "2026-11-16-factory-jason-bonham-s-led-zeppelin-evening",
+   "date": "2026-11-16",
    "time": "",
-   "artist": "Little Feat",
+   "artist": "Jason Bonham's Led Zeppelin Evening",
    "support": "",
    "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/little-feat-the-last-farewell-tour-saint-louis-missouri-11-17-2026/event/2100648FD3D92DD5",
+   "tickets": "https://www.ticketmaster.com/jason-bonhams-led-zeppelin-evening-saint-louis-missouri-11-16-2026/event/2100652B1E4F6A62",
    "source": "https://thefactorystl.com/",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2026-11-16-enterprise-journey",
+   "date": "2026-11-16",
+   "time": "",
+   "artist": "Journey",
+   "support": "",
+   "venue": "enterprise",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43293863-journey-at-enterprise-center",
+   "source": "https://www.songkick.com/concerts/43293863-journey-at-enterprise-center",
    "genreGuess": "Rock"
   },
   {
@@ -1131,29 +1119,16 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-11-18-factory-bitch-cabal-feat--wednesday---mannequin-pussy",
-   "date": "2026-11-18",
+   "id": "2026-11-17-factory-little-feat",
+   "date": "2026-11-17",
    "time": "",
-   "artist": "Bitch Cabal feat. Wednesday & Mannequin Pussy",
-   "support": "Snõõper",
+   "artist": "Little Feat",
+   "support": "",
    "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/bitch-cabal-feat-wednesday-mannequin-pussy-saint-louis-missouri-11-18-2026/event/210064D5F0AF6B3E",
+   "tickets": "https://www.ticketmaster.com/little-feat-the-last-farewell-tour-saint-louis-missouri-11-17-2026/event/2100648FD3D92DD5",
    "source": "https://thefactorystl.com/",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-11-18-powell-the-black-jacket-symphony-presents-led-zeppelin-iv",
-   "date": "2026-11-18",
-   "time": "",
-   "artist": "The Black Jacket Symphony Presents Led Zeppelin IV",
-   "support": "",
-   "venue": "powell",
-   "price": "Ticketed",
-   "tickets": "https://slso.org/event/the-black-jacket-symphony-presents-led-zeppelin-iv/",
-   "source": "https://fox2now.com/news/missouri/more-shows-announced-for-the-st-louis-symphonys-147th-season/amp/",
-   "added": "2026-11-11",
-   "genreGuess": "Cover/Tribute"
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-11-18-bob-emily-wallace",
@@ -1246,16 +1221,29 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-11-19-factory-the-orchestra-starring-elo-former-members",
-   "date": "2026-11-19",
+   "id": "2026-11-18-factory-bitch-cabal-feat--wednesday---mannequin-pussy",
+   "date": "2026-11-18",
    "time": "",
-   "artist": "The Orchestra starring ELO Former Members",
-   "support": "",
+   "artist": "Bitch Cabal feat. Wednesday & Mannequin Pussy",
+   "support": "Snõõper",
    "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/the-orchestra-starring-elo-former-members-saint-louis-missouri-11-19-2026/event/210064E2FED554F4",
+   "tickets": "https://www.ticketmaster.com/bitch-cabal-feat-wednesday-mannequin-pussy-saint-louis-missouri-11-18-2026/event/210064D5F0AF6B3E",
    "source": "https://thefactorystl.com/",
-   "genreGuess": "Rock"
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-11-18-powell-the-black-jacket-symphony-presents-led-zeppelin-iv",
+   "date": "2026-11-18",
+   "time": "",
+   "artist": "The Black Jacket Symphony Presents Led Zeppelin IV",
+   "support": "",
+   "venue": "powell",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/the-black-jacket-symphony-presents-led-zeppelin-iv/",
+   "source": "https://fox2now.com/news/missouri/more-shows-announced-for-the-st-louis-symphonys-147th-season/amp/",
+   "added": "2026-11-11",
+   "genreGuess": "Cover/Tribute"
   },
   {
    "id": "2026-11-19-bob-drew-lance---friends",
@@ -1347,77 +1335,16 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-11-20-wildey-anthology--allman-brothers-band-tribute-",
-   "date": "2026-11-20",
+   "id": "2026-11-19-factory-the-orchestra-starring-elo-former-members",
+   "date": "2026-11-19",
    "time": "",
-   "artist": "Anthology (Allman Brothers Band tribute)",
+   "artist": "The Orchestra starring ELO Former Members",
    "support": "",
-   "venue": "wildey",
-   "genre": "Cover/Tribute",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "",
-   "source": "https://www.riversandroutes.com/events/anthology-at-the-wildey-theatre/"
-  },
-  {
-   "id": "2026-11-20-pops-black-stone-cherry--bonfire-nights-acoustic-",
-   "date": "2026-11-20",
-   "time": "",
-   "artist": "Black Stone Cherry (Bonfire Nights acoustic)",
-   "support": "",
-   "venue": "pops",
-   "price": "Ticketed",
-   "tickets": "https://www.popsrocks.com/concerts/black-stone-cherrys-bonfire-nights-an-acoustic-evening",
-   "source": "https://www.popsrocks.com/",
+   "tickets": "https://www.ticketmaster.com/the-orchestra-starring-elo-former-members-saint-louis-missouri-11-19-2026/event/210064E2FED554F4",
+   "source": "https://thefactorystl.com/",
    "genreGuess": "Rock"
-  },
-  {
-   "id": "2026-11-20-golden-don-trip",
-   "date": "2026-11-20",
-   "time": "",
-   "artist": "Don Trip",
-   "support": "Tha Landlord",
-   "venue": "golden",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43364899-don-trip-at-golden-record",
-   "source": "https://www.songkick.com/concerts/43364899-don-trip-at-golden-record",
-   "genreGuess": "Hip-Hop/Rap"
-  },
-  {
-   "id": "2026-11-20-atomic-justin-rose",
-   "date": "2026-11-20",
-   "time": "",
-   "artist": "Justin Rose",
-   "support": "",
-   "venue": "atomic-lounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43407356-justin-rose-at-atomic-lounge-atomic-by-jamo",
-   "source": "https://www.songkick.com/concerts/43407356-justin-rose-at-atomic-lounge-atomic-by-jamo",
-   "genreGuess": "Blues"
-  },
-  {
-   "id": "2026-11-20-citywinery-patti-austin",
-   "date": "2026-11-20",
-   "time": "",
-   "artist": "Patti Austin",
-   "support": "",
-   "venue": "citywinery",
-   "price": "Ticketed",
-   "tickets": "https://citywinery.com/pages/genre/patti-austin-st-louis-multishow",
-   "source": "https://citywinery.com/pages/events/st-louis",
-   "genreGuess": "Jazz"
-  },
-  {
-   "id": "2026-11-20-powell-st--louis-symphony-orchestra--a-salute-to-america",
-   "date": "2026-11-20",
-   "time": "",
-   "artist": "St. Louis Symphony Orchestra: A Salute to America",
-   "support": "",
-   "venue": "powell",
-   "price": "Ticketed",
-   "tickets": "https://slso.org/",
-   "source": "https://www.rateyourseats.com/tickets/events/st-louis-symphony-orchestra-a-salute-to-america-tickets-st-louis-powell-symphony-hall-november-20-2026-7153434",
-   "added": "2026-11-11",
-   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-11-20-bob-2-pedros",
@@ -1562,89 +1489,77 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2026-11-21-ryse-ian-asher",
-   "date": "2026-11-21",
+   "id": "2026-11-20-wildey-anthology--allman-brothers-band-tribute-",
+   "date": "2026-11-20",
    "time": "",
-   "artist": "Ian Asher",
+   "artist": "Anthology (Allman Brothers Band tribute)",
    "support": "",
-   "venue": "ryse",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43439073-ian-asher-at-ryse-nightclub",
-   "source": "https://www.songkick.com/concerts/43439073-ian-asher-at-ryse-nightclub",
-   "genreGuess": "Electronic/DJ"
+   "tickets": "",
+   "source": "https://www.riversandroutes.com/events/anthology-at-the-wildey-theatre/"
   },
   {
-   "id": "2026-11-21-atomic-murder-city-players",
-   "date": "2026-11-21",
+   "id": "2026-11-20-pops-black-stone-cherry--bonfire-nights-acoustic-",
+   "date": "2026-11-20",
    "time": "",
-   "artist": "Murder City Players",
-   "support": "",
-   "venue": "atomic",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43477585-murder-city-players-at-atomic-garage",
-   "source": "https://www.songkick.com/concerts/43477585-murder-city-players-at-atomic-garage",
-   "genreGuess": "Reggae/Ska"
-  },
-  {
-   "id": "2026-11-21-moshmellow-ok-goodnight",
-   "date": "2026-11-21",
-   "time": "",
-   "artist": "Ok Goodnight",
-   "support": "Snooze",
-   "venue": "moshmellow",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43309845-ok-goodnight-at-moshmellow",
-   "source": "https://www.songkick.com/concerts/43309845-ok-goodnight-at-moshmellow",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-11-21-sinkhole-packaging",
-   "date": "2026-11-21",
-   "time": "",
-   "artist": "Packaging",
-   "support": "Discus",
-   "venue": "sinkhole",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43263385-packaging-at-sinkhole",
-   "source": "https://www.songkick.com/concerts/43263385-packaging-at-sinkhole",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-11-21-pops-the-77-experience",
-   "date": "2026-11-21",
-   "time": "",
-   "artist": "The 77 Experience",
+   "artist": "Black Stone Cherry (Bonfire Nights acoustic)",
    "support": "",
    "venue": "pops",
    "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/the-77-experience-pops-concert-venue-tickets/15029383?pl=pops",
+   "tickets": "https://www.popsrocks.com/concerts/black-stone-cherrys-bonfire-nights-an-acoustic-evening",
    "source": "https://www.popsrocks.com/",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2026-11-21-avagarden-whipped-cream",
-   "date": "2026-11-21",
-   "time": "",
-   "artist": "Whipped Cream",
-   "support": "",
-   "venue": "avagarden",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43387992-whipped-cream-at-ava-garden-bar",
-   "source": "https://www.songkick.com/concerts/43387992-whipped-cream-at-ava-garden-bar",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-11-21-crackfox-en-esch",
-   "date": "2026-11-21",
-   "time": "",
-   "artist": "En Esch",
-   "support": "Die So Fluid",
-   "venue": "crackfox",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43504257-en-esch-at-crack-fox",
-   "source": "https://www.songkick.com/concerts/43504257-en-esch-at-crack-fox",
-   "added": "2026-11-10",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-11-20-golden-don-trip",
+   "date": "2026-11-20",
+   "time": "",
+   "artist": "Don Trip",
+   "support": "Tha Landlord",
+   "venue": "golden",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43364899-don-trip-at-golden-record",
+   "source": "https://www.songkick.com/concerts/43364899-don-trip-at-golden-record",
+   "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2026-11-20-atomic-justin-rose",
+   "date": "2026-11-20",
+   "time": "",
+   "artist": "Justin Rose",
+   "support": "",
+   "venue": "atomic-lounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43407356-justin-rose-at-atomic-lounge-atomic-by-jamo",
+   "source": "https://www.songkick.com/concerts/43407356-justin-rose-at-atomic-lounge-atomic-by-jamo",
+   "genreGuess": "Blues"
+  },
+  {
+   "id": "2026-11-20-citywinery-patti-austin",
+   "date": "2026-11-20",
+   "time": "",
+   "artist": "Patti Austin",
+   "support": "",
+   "venue": "citywinery",
+   "price": "Ticketed",
+   "tickets": "https://citywinery.com/pages/genre/patti-austin-st-louis-multishow",
+   "source": "https://citywinery.com/pages/events/st-louis",
+   "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-20-powell-st--louis-symphony-orchestra--a-salute-to-america",
+   "date": "2026-11-20",
+   "time": "",
+   "artist": "St. Louis Symphony Orchestra: A Salute to America",
+   "support": "",
+   "venue": "powell",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/",
+   "source": "https://www.rateyourseats.com/tickets/events/st-louis-symphony-orchestra-a-salute-to-america-tickets-st-louis-powell-symphony-hall-november-20-2026-7153434",
+   "added": "2026-11-11",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-11-21-bob-all-roostered-up",
@@ -1784,6 +1699,91 @@
    "genreGuess": "Blues"
   },
   {
+   "id": "2026-11-21-ryse-ian-asher",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "Ian Asher",
+   "support": "",
+   "venue": "ryse",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43439073-ian-asher-at-ryse-nightclub",
+   "source": "https://www.songkick.com/concerts/43439073-ian-asher-at-ryse-nightclub",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-11-21-atomic-murder-city-players",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "Murder City Players",
+   "support": "",
+   "venue": "atomic",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43477585-murder-city-players-at-atomic-garage",
+   "source": "https://www.songkick.com/concerts/43477585-murder-city-players-at-atomic-garage",
+   "genreGuess": "Reggae/Ska"
+  },
+  {
+   "id": "2026-11-21-moshmellow-ok-goodnight",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "Ok Goodnight",
+   "support": "Snooze",
+   "venue": "moshmellow",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43309845-ok-goodnight-at-moshmellow",
+   "source": "https://www.songkick.com/concerts/43309845-ok-goodnight-at-moshmellow",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-11-21-sinkhole-packaging",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "Packaging",
+   "support": "Discus",
+   "venue": "sinkhole",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43263385-packaging-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43263385-packaging-at-sinkhole",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-11-21-pops-the-77-experience",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "The 77 Experience",
+   "support": "",
+   "venue": "pops",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-77-experience-pops-concert-venue-tickets/15029383?pl=pops",
+   "source": "https://www.popsrocks.com/",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2026-11-21-avagarden-whipped-cream",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "Whipped Cream",
+   "support": "",
+   "venue": "avagarden",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43387992-whipped-cream-at-ava-garden-bar",
+   "source": "https://www.songkick.com/concerts/43387992-whipped-cream-at-ava-garden-bar",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-11-21-crackfox-en-esch",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "En Esch",
+   "support": "Die So Fluid",
+   "venue": "crackfox",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43504257-en-esch-at-crack-fox",
+   "source": "https://www.songkick.com/concerts/43504257-en-esch-at-crack-fox",
+   "added": "2026-11-10",
+   "genreGuess": "Rock"
+  },
+  {
    "id": "2026-11-22-evangelines-jim-manley-jazz-brunch",
    "date": "2026-11-22",
    "time": "11:30",
@@ -1869,54 +1869,6 @@
    "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
    "source": "https://www.broadwayoysterbar.com/musicsched.html",
    "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2026-11-25-wildey-anthology--allman-brothers-band-tribute-",
-   "date": "2026-11-25",
-   "time": "",
-   "artist": "Anthology (Allman Brothers Band tribute)",
-   "support": "",
-   "venue": "wildey",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "",
-   "source": "https://www.riversandroutes.com/events/anthology-at-the-wildey-theatre-1/"
-  },
-  {
-   "id": "2026-11-25-elvolcan-la-fiera-de-ojinaga",
-   "date": "2026-11-25",
-   "time": "",
-   "artist": "La Fiera de Ojinaga",
-   "support": "",
-   "venue": "elvolcan",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43499069-la-fiera-de-ojinaga-at-el-volcan-discoteque",
-   "source": "https://www.songkick.com/concerts/43499069-la-fiera-de-ojinaga-at-el-volcan-discoteque",
-   "genreGuess": "Latin"
-  },
-  {
-   "id": "2026-11-25-delmar-playadors",
-   "date": "2026-11-25",
-   "time": "",
-   "artist": "Playadors",
-   "support": "",
-   "venue": "delmar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43463484-playadors-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43463484-playadors-at-delmar-hall",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2026-11-25-factory-trivium",
-   "date": "2026-11-25",
-   "time": "",
-   "artist": "Trivium",
-   "support": "In Flames, Frozen Soul",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-saint-louis-missouri-11-25-2026/event/210064EE501D2E87",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-11-25-bob-emily-wallace",
@@ -2008,52 +1960,52 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-11-27-citywinery-after-7",
-   "date": "2026-11-27",
+   "id": "2026-11-25-wildey-anthology--allman-brothers-band-tribute-",
+   "date": "2026-11-25",
    "time": "",
-   "artist": "After 7",
+   "artist": "Anthology (Allman Brothers Band tribute)",
    "support": "",
-   "venue": "citywinery",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://citywinery.com/pages/genre/after-7-st-louis-multishow",
-   "source": "https://citywinery.com/pages/events/st-louis",
-   "genreGuess": "Hip-Hop/Rap"
+   "tickets": "",
+   "source": "https://www.riversandroutes.com/events/anthology-at-the-wildey-theatre-1/"
   },
   {
-   "id": "2026-11-27-bluestrawberry-kat-edmonson",
-   "date": "2026-11-27",
+   "id": "2026-11-25-elvolcan-la-fiera-de-ojinaga",
+   "date": "2026-11-25",
    "time": "",
-   "artist": "Kat Edmonson",
+   "artist": "La Fiera de Ojinaga",
    "support": "",
-   "venue": "bluestrawberry",
+   "venue": "elvolcan",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43422563-kat-edmonson-at-blue-strawberry",
-   "source": "https://www.songkick.com/concerts/43422563-kat-edmonson-at-blue-strawberry",
-   "genreGuess": "Jazz"
+   "tickets": "https://www.songkick.com/concerts/43499069-la-fiera-de-ojinaga-at-el-volcan-discoteque",
+   "source": "https://www.songkick.com/concerts/43499069-la-fiera-de-ojinaga-at-el-volcan-discoteque",
+   "genreGuess": "Latin"
   },
   {
-   "id": "2026-11-27-factory-sabaton",
-   "date": "2026-11-27",
+   "id": "2026-11-25-delmar-playadors",
+   "date": "2026-11-25",
    "time": "",
-   "artist": "Sabaton",
-   "support": "Pop Evil, Wings of Steel",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/sabaton-legends-on-tour-saint-louis-missouri-11-27-2026/event/2100632BB3A10AC9",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2026-11-27-delmar-windwaker",
-   "date": "2026-11-27",
-   "time": "",
-   "artist": "Don Broco",
-   "support": "Windwaker",
+   "artist": "Playadors",
+   "support": "",
    "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060064FBC2D60CA5?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
-   "source": "https://www.thepageant.com/calendar",
-   "genreGuess": "Rock"
+   "tickets": "https://www.songkick.com/concerts/43463484-playadors-at-delmar-hall",
+   "source": "https://www.songkick.com/concerts/43463484-playadors-at-delmar-hall",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-11-25-factory-trivium",
+   "date": "2026-11-25",
+   "time": "",
+   "artist": "Trivium",
+   "support": "In Flames, Frozen Soul",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/trivium-crown-in-the-grave-world-saint-louis-missouri-11-25-2026/event/210064EE501D2E87",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-11-27-bob-steve-reeb",
@@ -2172,76 +2124,52 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-11-28-factory-bill-murray---his-blood-brothers",
-   "date": "2026-11-28",
+   "id": "2026-11-27-citywinery-after-7",
+   "date": "2026-11-27",
    "time": "",
-   "artist": "Bill Murray & His Blood Brothers",
+   "artist": "After 7",
    "support": "",
-   "venue": "factory",
+   "venue": "citywinery",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/bill-murray-his-blood-brothers-saint-louis-missouri-11-28-2026/event/210064E1C5BE4210",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Rock"
+   "tickets": "https://citywinery.com/pages/genre/after-7-st-louis-multishow",
+   "source": "https://citywinery.com/pages/events/st-louis",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2026-11-28-wildey-grand-allusion--styx-tribute-",
-   "date": "2026-11-28",
+   "id": "2026-11-27-bluestrawberry-kat-edmonson",
+   "date": "2026-11-27",
    "time": "",
-   "artist": "Grand Allusion (Styx tribute)",
+   "artist": "Kat Edmonson",
    "support": "",
-   "venue": "wildey",
-   "genre": "Cover/Tribute",
+   "venue": "bluestrawberry",
    "price": "Ticketed",
-   "tickets": "",
-   "source": "https://www.riversandroutes.com/events/grand-allusion-a-styx-tribute-band-at-the-wildey-theatre/"
-  },
-  {
-   "id": "2026-11-28-pageant-hard-promises",
-   "date": "2026-11-28",
-   "time": "",
-   "artist": "Hard Promises",
-   "support": "",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43373409-hard-promises-at-pageant",
-   "source": "https://www.songkick.com/concerts/43373409-hard-promises-at-pageant",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2026-11-28-hihat-ish-ensemble",
-   "date": "2026-11-28",
-   "time": "",
-   "artist": "Ish Ensemble",
-   "support": "",
-   "venue": "hihat",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43446967-ish-ensemble-at-hihat",
-   "source": "https://www.songkick.com/concerts/43446967-ish-ensemble-at-hihat",
+   "tickets": "https://www.songkick.com/concerts/43422563-kat-edmonson-at-blue-strawberry",
+   "source": "https://www.songkick.com/concerts/43422563-kat-edmonson-at-blue-strawberry",
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-28-delmar-sean-canan-s-voodoo-players",
-   "date": "2026-11-28",
+   "id": "2026-11-27-factory-sabaton",
+   "date": "2026-11-27",
    "time": "",
-   "artist": "Sean Canan's Voodoo Players",
-   "support": "",
-   "venue": "delmar",
+   "artist": "Sabaton",
+   "support": "Pop Evil, Wings of Steel",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43383263-sean-canans-voodoo-players-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43383263-sean-canans-voodoo-players-at-delmar-hall",
-   "genreGuess": "Cover/Tribute"
+   "tickets": "https://www.ticketmaster.com/sabaton-legends-on-tour-saint-louis-missouri-11-27-2026/event/2100632BB3A10AC9",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Metal/Hardcore"
   },
   {
-   "id": "2026-11-28-golden-the-conformists",
-   "date": "2026-11-28",
+   "id": "2026-11-27-delmar-windwaker",
+   "date": "2026-11-27",
    "time": "",
-   "artist": "The Conformists",
-   "support": "imelda marcos, Radiator Greys",
-   "venue": "golden",
+   "artist": "Don Broco",
+   "support": "Windwaker",
+   "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43414242-conformists-at-golden-record",
-   "source": "https://www.songkick.com/concerts/43414242-conformists-at-golden-record",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketmaster.com/event/060064FBC2D60CA5?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/calendar",
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-11-28-bob-all-roostered-up",
@@ -2358,29 +2286,76 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2026-11-29-pops-bazooka-joe-reunion-show",
-   "date": "2026-11-29",
+   "id": "2026-11-28-factory-bill-murray---his-blood-brothers",
+   "date": "2026-11-28",
    "time": "",
-   "artist": "Bazooka Joe Reunion Show",
+   "artist": "Bill Murray & His Blood Brothers",
    "support": "",
-   "venue": "pops",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/bazooka-joe-reunion-show-pops-concert-venue-tickets/15031573?pl=pops",
-   "source": "https://www.popsrocks.com/",
+   "tickets": "https://www.ticketmaster.com/bill-murray-his-blood-brothers-saint-louis-missouri-11-28-2026/event/210064E1C5BE4210",
+   "source": "https://thefactorystl.com/",
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-29-powell-st--louis-symphony-orchestra--pictures-at-an-exhibition",
-   "date": "2026-11-29",
+   "id": "2026-11-28-wildey-grand-allusion--styx-tribute-",
+   "date": "2026-11-28",
    "time": "",
-   "artist": "St. Louis Symphony Orchestra: Pictures at an Exhibition",
+   "artist": "Grand Allusion (Styx tribute)",
    "support": "",
-   "venue": "powell",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://slso.org/",
-   "source": "https://www.tickpick.com/buy-st-louis-symphony-orchestra-pictures-at-an-exhibition-tickets-powell-symphony-hall-11-29-26-3pm/8058357/",
-   "added": "2026-11-11",
-   "genreGuess": "Classical/Orchestra"
+   "tickets": "",
+   "source": "https://www.riversandroutes.com/events/grand-allusion-a-styx-tribute-band-at-the-wildey-theatre/"
+  },
+  {
+   "id": "2026-11-28-pageant-hard-promises",
+   "date": "2026-11-28",
+   "time": "",
+   "artist": "Hard Promises",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43373409-hard-promises-at-pageant",
+   "source": "https://www.songkick.com/concerts/43373409-hard-promises-at-pageant",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2026-11-28-hihat-ish-ensemble",
+   "date": "2026-11-28",
+   "time": "",
+   "artist": "Ish Ensemble",
+   "support": "",
+   "venue": "hihat",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43446967-ish-ensemble-at-hihat",
+   "source": "https://www.songkick.com/concerts/43446967-ish-ensemble-at-hihat",
+   "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-28-delmar-sean-canan-s-voodoo-players",
+   "date": "2026-11-28",
+   "time": "",
+   "artist": "Sean Canan's Voodoo Players",
+   "support": "",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43383263-sean-canans-voodoo-players-at-delmar-hall",
+   "source": "https://www.songkick.com/concerts/43383263-sean-canans-voodoo-players-at-delmar-hall",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2026-11-28-golden-the-conformists",
+   "date": "2026-11-28",
+   "time": "",
+   "artist": "The Conformists",
+   "support": "imelda marcos, Radiator Greys",
+   "venue": "golden",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43414242-conformists-at-golden-record",
+   "source": "https://www.songkick.com/concerts/43414242-conformists-at-golden-record",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-11-29-evangelines-miss-jubilee---the-yas-yas-boys--hot-swing-jazz-brunch-",
@@ -2486,6 +2461,31 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2026-11-29-pops-bazooka-joe-reunion-show",
+   "date": "2026-11-29",
+   "time": "",
+   "artist": "Bazooka Joe Reunion Show",
+   "support": "",
+   "venue": "pops",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/bazooka-joe-reunion-show-pops-concert-venue-tickets/15031573?pl=pops",
+   "source": "https://www.popsrocks.com/",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-11-29-powell-st--louis-symphony-orchestra--pictures-at-an-exhibition",
+   "date": "2026-11-29",
+   "time": "",
+   "artist": "St. Louis Symphony Orchestra: Pictures at an Exhibition",
+   "support": "",
+   "venue": "powell",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/",
+   "source": "https://www.tickpick.com/buy-st-louis-symphony-orchestra-pictures-at-an-exhibition-tickets-powell-symphony-hall-11-29-26-3pm/8058357/",
+   "added": "2026-11-11",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
    "id": "2026-11-30-bob-soulard-blues-band",
    "date": "2026-11-30",
    "time": "20:00",
@@ -2496,18 +2496,6 @@
    "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
    "source": "https://www.broadwayoysterbar.com/musicsched.html",
    "genreGuess": "Blues"
-  },
-  {
-   "id": "2026-12-01-fubar-the-crimson-armada",
-   "date": "2026-12-01",
-   "time": "",
-   "artist": "The Crimson Armada",
-   "support": "",
-   "venue": "fubar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43471844-crimson-armada-at-fubar",
-   "source": "https://www.songkick.com/concerts/43471844-crimson-armada-at-fubar",
-   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-12-01-sheldon-andy-waggoner---friends",
@@ -2548,16 +2536,16 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-02-wildey-grand-allusion--styx-tribute-",
-   "date": "2026-12-02",
+   "id": "2026-12-01-fubar-the-crimson-armada",
+   "date": "2026-12-01",
    "time": "",
-   "artist": "Grand Allusion (Styx tribute)",
+   "artist": "The Crimson Armada",
    "support": "",
-   "venue": "wildey",
-   "genre": "Cover/Tribute",
+   "venue": "fubar",
    "price": "Ticketed",
-   "tickets": "",
-   "source": "https://www.riversandroutes.com/events/grand-allusion-a-styx-tribute-band-at-the-wildey-theatre-1/"
+   "tickets": "https://www.songkick.com/concerts/43471844-crimson-armada-at-fubar",
+   "source": "https://www.songkick.com/concerts/43471844-crimson-armada-at-fubar",
+   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-12-02-bob-emily-wallace",
@@ -2672,28 +2660,16 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-12-03-sheldon-los-lobos",
-   "date": "2026-12-03",
+   "id": "2026-12-02-wildey-grand-allusion--styx-tribute-",
+   "date": "2026-12-02",
    "time": "",
-   "artist": "Los Lobos",
+   "artist": "Grand Allusion (Styx tribute)",
    "support": "",
-   "venue": "sheldon",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43395301-los-lobos-at-sheldon-concert-hall",
-   "source": "https://www.songkick.com/concerts/43395301-los-lobos-at-sheldon-concert-hall",
-   "genreGuess": "Latin"
-  },
-  {
-   "id": "2026-12-03-chaifetz-sam-barber",
-   "date": "2026-12-03",
-   "time": "",
-   "artist": "Sam Barber",
-   "support": "Josiah and the Bonnevilles, Wild Horses",
-   "venue": "chaifetz",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43152831-sam-barber-at-chaifetz-arena",
-   "source": "https://www.songkick.com/concerts/43152831-sam-barber-at-chaifetz-arena",
-   "genreGuess": "Country"
+   "tickets": "",
+   "source": "https://www.riversandroutes.com/events/grand-allusion-a-styx-tribute-band-at-the-wildey-theatre-1/"
   },
   {
    "id": "2026-12-03-jazzstl-the-baylor-project",
@@ -2772,53 +2748,28 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-04-delmar-anthony-gomes",
-   "date": "2026-12-04",
+   "id": "2026-12-03-sheldon-los-lobos",
+   "date": "2026-12-03",
    "time": "",
-   "artist": "Anthony Gomes",
+   "artist": "Los Lobos",
    "support": "",
-   "venue": "delmar",
+   "venue": "sheldon",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43383322-anthony-gomes-at-delmar-hall",
-   "source": "https://www.songkick.com/concerts/43383322-anthony-gomes-at-delmar-hall",
-   "status": "soldout",
-   "genreGuess": "Blues"
+   "tickets": "https://www.songkick.com/concerts/43395301-los-lobos-at-sheldon-concert-hall",
+   "source": "https://www.songkick.com/concerts/43395301-los-lobos-at-sheldon-concert-hall",
+   "genreGuess": "Latin"
   },
   {
-   "id": "2026-12-04-stifel-cole-swindell",
-   "date": "2026-12-04",
+   "id": "2026-12-03-chaifetz-sam-barber",
+   "date": "2026-12-03",
    "time": "",
-   "artist": "Cole Swindell",
-   "support": "",
-   "venue": "stifel",
+   "artist": "Sam Barber",
+   "support": "Josiah and the Bonnevilles, Wild Horses",
+   "venue": "chaifetz",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43470861-cole-swindell-at-stifel-theatre",
-   "source": "https://www.songkick.com/concerts/43470861-cole-swindell-at-stifel-theatre",
+   "tickets": "https://www.songkick.com/concerts/43152831-sam-barber-at-chaifetz-arena",
+   "source": "https://www.songkick.com/concerts/43152831-sam-barber-at-chaifetz-arena",
    "genreGuess": "Country"
-  },
-  {
-   "id": "2026-12-04-avagarden-juos",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "Juos",
-   "support": "",
-   "venue": "avagarden",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43476272-juos-at-ava-garden-bar",
-   "source": "https://www.songkick.com/concerts/43476272-juos-at-ava-garden-bar",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-12-04-fox-mannheim-steamroller",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "Mannheim Steamroller",
-   "support": "",
-   "venue": "fox",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43334997-mannheim-steamroller-at-fabulous-fox-theatre",
-   "source": "https://www.songkick.com/concerts/43334997-mannheim-steamroller-at-fabulous-fox-theatre",
-   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-12-04-bob-drew-lance---friends",
@@ -2937,41 +2888,53 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-05-wildey-edwardsville-municipal-band-holiday-concert",
-   "date": "2026-12-05",
+   "id": "2026-12-04-delmar-anthony-gomes",
+   "date": "2026-12-04",
    "time": "",
-   "artist": "Edwardsville Municipal Band Holiday Concert",
+   "artist": "Anthony Gomes",
    "support": "",
-   "venue": "wildey",
-   "price": "Free",
-   "tickets": "https://www.riversandroutes.com/events/edwardsville-municipal-band-holiday-concert/",
-   "source": "https://www.riversandroutes.com/events/edwardsville-municipal-band-holiday-concert/",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43383322-anthony-gomes-at-delmar-hall",
+   "source": "https://www.songkick.com/concerts/43383322-anthony-gomes-at-delmar-hall",
+   "status": "soldout",
+   "genreGuess": "Blues"
+  },
+  {
+   "id": "2026-12-04-stifel-cole-swindell",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Cole Swindell",
+   "support": "",
+   "venue": "stifel",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43470861-cole-swindell-at-stifel-theatre",
+   "source": "https://www.songkick.com/concerts/43470861-cole-swindell-at-stifel-theatre",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-04-avagarden-juos",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Juos",
+   "support": "",
+   "venue": "avagarden",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43476272-juos-at-ava-garden-bar",
+   "source": "https://www.songkick.com/concerts/43476272-juos-at-ava-garden-bar",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-12-04-fox-mannheim-steamroller",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Mannheim Steamroller",
+   "support": "",
+   "venue": "fox",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43334997-mannheim-steamroller-at-fabulous-fox-theatre",
+   "source": "https://www.songkick.com/concerts/43334997-mannheim-steamroller-at-fabulous-fox-theatre",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-12-05-pops-the-subliminal-verses--a-tribute-to-slipknot",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "The Subliminal Verses: A Tribute to Slipknot",
-   "support": "",
-   "venue": "pops",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/subliminal-verses-a-tribute-to-pops-concert-venue-tickets/14225474?pl=pops",
-   "source": "https://www.popsrocks.com/"
-  },
-  {
-   "id": "2026-12-05-duck-love-in-the-club",
-   "date": "2026-12-05",
-   "time": "",
-   "artist": "Love In The Club",
-   "support": "",
-   "venue": "duck",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/86261659/",
-   "source": "https://www.thepageant.com/calendar",
-   "added": "2026-11-27",
-   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2026-12-05-bob-all-roostered-up",
@@ -3076,28 +3039,41 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-06-sinkhole-jeff-the-brotherhood",
-   "date": "2026-12-06",
+   "id": "2026-12-05-wildey-edwardsville-municipal-band-holiday-concert",
+   "date": "2026-12-05",
    "time": "",
-   "artist": "JEFF the Brotherhood",
+   "artist": "Edwardsville Municipal Band Holiday Concert",
    "support": "",
-   "venue": "sinkhole",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43437649-jeff-the-brotherhood-at-sinkhole",
-   "source": "https://www.songkick.com/concerts/43437649-jeff-the-brotherhood-at-sinkhole",
-   "genreGuess": "Indie/Alt"
+   "venue": "wildey",
+   "price": "Free",
+   "tickets": "https://www.riversandroutes.com/events/edwardsville-municipal-band-holiday-concert/",
+   "source": "https://www.riversandroutes.com/events/edwardsville-municipal-band-holiday-concert/",
+   "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2026-12-06-golden-rat-tally",
-   "date": "2026-12-06",
+   "id": "2026-12-05-pops-the-subliminal-verses--a-tribute-to-slipknot",
+   "date": "2026-12-05",
    "time": "",
-   "artist": "Rat Tally",
-   "support": "Bleach Balta, Front Flip",
-   "venue": "golden",
+   "artist": "The Subliminal Verses: A Tribute to Slipknot",
+   "support": "",
+   "venue": "pops",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43492295-rat-tally-at-golden-record",
-   "source": "https://www.songkick.com/concerts/43492295-rat-tally-at-golden-record",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketweb.com/event/subliminal-verses-a-tribute-to-pops-concert-venue-tickets/14225474?pl=pops",
+   "source": "https://www.popsrocks.com/"
+  },
+  {
+   "id": "2026-12-05-duck-love-in-the-club",
+   "date": "2026-12-05",
+   "time": "",
+   "artist": "Love In The Club",
+   "support": "",
+   "venue": "duck",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/86261659/",
+   "source": "https://www.thepageant.com/calendar",
+   "added": "2026-11-27",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2026-12-06-evangelines-miss-jubilee--hot-swing-jazz-brunch-",
@@ -3162,6 +3138,30 @@
    "tickets": "https://broadwayoysterbar.ticketspice.com/broken-jukebox-12-6-26",
    "source": "https://www.broadwayoysterbar.com/musicsched.html",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2026-12-06-sinkhole-jeff-the-brotherhood",
+   "date": "2026-12-06",
+   "time": "",
+   "artist": "JEFF the Brotherhood",
+   "support": "",
+   "venue": "sinkhole",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43437649-jeff-the-brotherhood-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43437649-jeff-the-brotherhood-at-sinkhole",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-12-06-golden-rat-tally",
+   "date": "2026-12-06",
+   "time": "",
+   "artist": "Rat Tally",
+   "support": "Bleach Balta, Front Flip",
+   "venue": "golden",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43492295-rat-tally-at-golden-record",
+   "source": "https://www.songkick.com/concerts/43492295-rat-tally-at-golden-record",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-12-07-bob-soulard-blues-band",
@@ -3275,44 +3275,6 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2026-12-10-atomic-dj-mahf",
-   "date": "2026-12-10",
-   "time": "",
-   "artist": "DJ Mahf",
-   "support": "",
-   "venue": "atomic-lounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43387481-dj-mahf-at-atomic-lounge-atomic-by-jamo",
-   "source": "https://www.songkick.com/concerts/43387481-dj-mahf-at-atomic-lounge-atomic-by-jamo",
-   "genreGuess": "Hip-Hop/Rap"
-  },
-  {
-   "id": "2026-12-10-sheldon-it-s-a-holly-jazzy-christmas",
-   "date": "2026-12-10",
-   "time": "",
-   "artist": "It's a Holly Jazzy Christmas",
-   "support": "",
-   "venue": "sheldon",
-   "price": "Ticketed",
-   "tickets": "https://www.metrotix.com/events/detail/the-mildred-thimes-foundation-its-a-holly-jazzy-christmas-2026",
-   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "added": "2026-11-11",
-   "genreGuess": "Jazz"
-  },
-  {
-   "id": "2026-12-10-sinkhole-unfleshing",
-   "date": "2026-12-10",
-   "time": "",
-   "artist": "Unfleshing",
-   "support": "Anagnorisis, Plaguewielder, Nolia",
-   "venue": "sinkhole",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43553499-unfleshing-at-sinkhole",
-   "source": "https://www.songkick.com/concerts/43553499-unfleshing-at-sinkhole",
-   "added": "2026-12-07",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
    "id": "2026-12-10-bob-phil---co",
    "date": "2026-12-10",
    "time": "15:00",
@@ -3389,40 +3351,42 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2026-12-11-atomic-ish-ensemble",
-   "date": "2026-12-11",
+   "id": "2026-12-10-atomic-dj-mahf",
+   "date": "2026-12-10",
    "time": "",
-   "artist": "Ish Ensemble",
+   "artist": "DJ Mahf",
    "support": "",
    "venue": "atomic-lounge",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43369181-ish-ensemble-at-atomic-lounge-atomic-by-jamo",
-   "source": "https://www.songkick.com/concerts/43369181-ish-ensemble-at-atomic-lounge-atomic-by-jamo",
+   "tickets": "https://www.songkick.com/concerts/43387481-dj-mahf-at-atomic-lounge-atomic-by-jamo",
+   "source": "https://www.songkick.com/concerts/43387481-dj-mahf-at-atomic-lounge-atomic-by-jamo",
+   "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2026-12-10-sheldon-it-s-a-holly-jazzy-christmas",
+   "date": "2026-12-10",
+   "time": "",
+   "artist": "It's a Holly Jazzy Christmas",
+   "support": "",
+   "venue": "sheldon",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/the-mildred-thimes-foundation-its-a-holly-jazzy-christmas-2026",
+   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
+   "added": "2026-11-11",
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-11-sinkhole-la-s-curit-",
-   "date": "2026-12-11",
+   "id": "2026-12-10-sinkhole-unfleshing",
+   "date": "2026-12-10",
    "time": "",
-   "artist": "La Sécurité",
-   "support": "",
+   "artist": "Unfleshing",
+   "support": "Anagnorisis, Plaguewielder, Nolia",
    "venue": "sinkhole",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43437652-la-securite-at-sinkhole",
-   "source": "https://www.songkick.com/concerts/43437652-la-securite-at-sinkhole",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-12-11-factory-mitchell-tenpenny",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Mitchell Tenpenny",
-   "support": "Carter Faith, Jacob Hackworth",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/mitchell-tenpenny-saint-louis-missouri-12-11-2026/event/21006545BE081B13",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Country"
+   "tickets": "https://www.songkick.com/concerts/43553499-unfleshing-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43553499-unfleshing-at-sinkhole",
+   "added": "2026-12-07",
+   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-12-11-sheldon-pianist-peter-t--noonan--2-big-nights",
@@ -3554,53 +3518,40 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-12-factory-corey-kent",
-   "date": "2026-12-12",
+   "id": "2026-12-11-atomic-ish-ensemble",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Corey Kent",
-   "support": "Myles Morgan, Zach John King",
-   "venue": "factory",
+   "artist": "Ish Ensemble",
+   "support": "",
+   "venue": "atomic-lounge",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/corey-kent-saint-louis-missouri-12-12-2026/event/210065081CB2B350",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Country"
+   "tickets": "https://www.songkick.com/concerts/43369181-ish-ensemble-at-atomic-lounge-atomic-by-jamo",
+   "source": "https://www.songkick.com/concerts/43369181-ish-ensemble-at-atomic-lounge-atomic-by-jamo",
+   "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-12-missunderground-deathpact",
-   "date": "2026-12-12",
+   "id": "2026-12-11-sinkhole-la-s-curit-",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Deathpact",
-   "support": "HYDRAULIX, Dr. Ushūu",
-   "venue": "missunderground",
+   "artist": "La Sécurité",
+   "support": "",
+   "venue": "sinkhole",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43341315-deathpact-at-mississippi-underground",
-   "source": "https://www.songkick.com/concerts/43341315-deathpact-at-mississippi-underground",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-12-12-atomic-holy-posers",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Holy Posers",
-   "support": "Choir Vandals, Cara Louise, Surtsey, Samuel P",
-   "venue": "atomic",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43479851-holy-posers-at-atomic-by-jamo",
-   "source": "https://www.songkick.com/concerts/43479851-holy-posers-at-atomic-by-jamo",
+   "tickets": "https://www.songkick.com/concerts/43437652-la-securite-at-sinkhole",
+   "source": "https://www.songkick.com/concerts/43437652-la-securite-at-sinkhole",
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-12-12-powell-disney-in-concert",
-   "date": "2026-12-12",
+   "id": "2026-12-11-factory-mitchell-tenpenny",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Disney in Concert",
-   "support": "",
-   "venue": "powell",
+   "artist": "Mitchell Tenpenny",
+   "support": "Carter Faith, Jacob Hackworth",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
-   "source": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
-   "added": "2026-12-07",
-   "genreGuess": "Classical/Orchestra"
+   "tickets": "https://www.ticketmaster.com/mitchell-tenpenny-saint-louis-missouri-12-11-2026/event/21006545BE081B13",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Country"
   },
   {
    "id": "2026-12-12-bob-all-roostered-up",
@@ -3757,8 +3708,44 @@
    "genreGuess": "Punk/Emo"
   },
   {
-   "id": "2026-12-13-powell-disney-in-concert",
-   "date": "2026-12-13",
+   "id": "2026-12-12-factory-corey-kent",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Corey Kent",
+   "support": "Myles Morgan, Zach John King",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/corey-kent-saint-louis-missouri-12-12-2026/event/210065081CB2B350",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-12-missunderground-deathpact",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Deathpact",
+   "support": "HYDRAULIX, Dr. Ushūu",
+   "venue": "missunderground",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43341315-deathpact-at-mississippi-underground",
+   "source": "https://www.songkick.com/concerts/43341315-deathpact-at-mississippi-underground",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-12-12-atomic-holy-posers",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Holy Posers",
+   "support": "Choir Vandals, Cara Louise, Surtsey, Samuel P",
+   "venue": "atomic",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43479851-holy-posers-at-atomic-by-jamo",
+   "source": "https://www.songkick.com/concerts/43479851-holy-posers-at-atomic-by-jamo",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-12-12-powell-disney-in-concert",
+   "date": "2026-12-12",
    "time": "",
    "artist": "Disney in Concert",
    "support": "",
@@ -3893,6 +3880,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2026-12-13-powell-disney-in-concert",
+   "date": "2026-12-13",
+   "time": "",
+   "artist": "Disney in Concert",
+   "support": "",
+   "venue": "powell",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
+   "source": "https://www.songkick.com/concerts/43495954-disney-at-powell-symphony-hall",
+   "added": "2026-12-07",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
    "id": "2026-12-14-duck-guilt-trip",
    "date": "2026-12-14",
    "time": "19:00",
@@ -3986,18 +3986,6 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-12-16-factory-rene-vaca---that-mexican-ot",
-   "date": "2026-12-16",
-   "time": "",
-   "artist": "Rene Vaca & That Mexican OT",
-   "support": "",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/rene-vaca-that-mexican-ot-saint-louis-missouri-12-16-2026/event/2100652D18A87965",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Hip-Hop/Rap"
-  },
-  {
    "id": "2026-12-16-bob-emily-wallace",
    "date": "2026-12-16",
    "time": "15:00",
@@ -4089,17 +4077,16 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-17-pageant-el-monstero",
-   "date": "2026-12-17",
+   "id": "2026-12-16-factory-rene-vaca---that-mexican-ot",
+   "date": "2026-12-16",
    "time": "",
-   "artist": "El Monstero",
+   "artist": "Rene Vaca & That Mexican OT",
    "support": "",
-   "venue": "pageant",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43444842-el-monstero-at-pageant",
-   "source": "https://www.thepageant.com/calendar/",
-   "status": "soldout",
-   "genreGuess": "Cover/Tribute"
+   "tickets": "https://www.ticketmaster.com/rene-vaca-that-mexican-ot-saint-louis-missouri-12-16-2026/event/2100652D18A87965",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2026-12-17-bob-drew-lance---friends",
@@ -4208,16 +4195,17 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-12-18-factory-stella-lefty",
-   "date": "2026-12-18",
+   "id": "2026-12-17-pageant-el-monstero",
+   "date": "2026-12-17",
    "time": "",
-   "artist": "Stella Lefty",
+   "artist": "El Monstero",
    "support": "",
-   "venue": "factory",
+   "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/stella-lefty-saint-louis-missouri-12-18-2026/event/21006522B5234211",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Rock"
+   "tickets": "https://www.songkick.com/concerts/43444842-el-monstero-at-pageant",
+   "source": "https://www.thepageant.com/calendar/",
+   "status": "soldout",
+   "genreGuess": "Cover/Tribute"
   },
   {
    "id": "2026-12-18-bob-taylor-steele",
@@ -4405,29 +4393,16 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2026-12-19-factory-jon-pardi",
-   "date": "2026-12-19",
+   "id": "2026-12-18-factory-stella-lefty",
+   "date": "2026-12-18",
    "time": "",
-   "artist": "Jon Pardi",
+   "artist": "Stella Lefty",
    "support": "",
    "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/an-intimate-evening-with-jon-pardi-saint-louis-missouri-12-19-2026/event/2100651630D17852",
+   "tickets": "https://www.ticketmaster.com/stella-lefty-saint-louis-missouri-12-18-2026/event/21006522B5234211",
    "source": "https://thefactorystl.com/",
-   "genreGuess": "Country"
-  },
-  {
-   "id": "2026-12-19-duck-the-hirelings",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "The Hirelings",
-   "support": "",
-   "venue": "duck",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/77995833/",
-   "source": "https://www.thepageant.com/calendar/",
-   "added": "2026-11-23",
-   "genreGuess": "Other"
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-19-bob-all-roostered-up",
@@ -4565,16 +4540,29 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-20-factory-grupo-duelo",
-   "date": "2026-12-20",
+   "id": "2026-12-19-factory-jon-pardi",
+   "date": "2026-12-19",
    "time": "",
-   "artist": "Grupo Duelo",
+   "artist": "Jon Pardi",
    "support": "",
    "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/grupo-duelo-saint-louis-missouri-12-20-2026/event/2100654D36B761E5",
+   "tickets": "https://www.ticketmaster.com/an-intimate-evening-with-jon-pardi-saint-louis-missouri-12-19-2026/event/2100651630D17852",
    "source": "https://thefactorystl.com/",
-   "genreGuess": "Latin"
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-19-duck-the-hirelings",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "The Hirelings",
+   "support": "",
+   "venue": "duck",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/77995833/",
+   "source": "https://www.thepageant.com/calendar/",
+   "added": "2026-11-23",
+   "genreGuess": "Other"
   },
   {
    "id": "2026-12-20-powell-slso-mercy-holiday-celebration-with-norm-lewis",
@@ -4659,6 +4647,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2026-12-20-factory-grupo-duelo",
+   "date": "2026-12-20",
+   "time": "",
+   "artist": "Grupo Duelo",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/grupo-duelo-saint-louis-missouri-12-20-2026/event/2100654D36B761E5",
+   "source": "https://thefactorystl.com/",
+   "genreGuess": "Latin"
+  },
+  {
    "id": "2026-12-21-wildey-opera-edwardsville-holiday-concert",
    "date": "2026-12-21",
    "time": "19:30",
@@ -4697,6 +4697,18 @@
    "genreGuess": "Blues"
   },
   {
+   "id": "2026-12-22-bob-ethan-jones",
+   "date": "2026-12-22",
+   "time": "21:00",
+   "artist": "Ethan Jones",
+   "support": "",
+   "venue": "bob",
+   "price": "Ticketed",
+   "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
+   "source": "https://www.broadwayoysterbar.com/musicsched.html",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
    "id": "2026-12-22-pageant-el-monstero",
    "date": "2026-12-22",
    "time": "",
@@ -4709,10 +4721,22 @@
    "genreGuess": "Cover/Tribute"
   },
   {
-   "id": "2026-12-22-bob-ethan-jones",
-   "date": "2026-12-22",
-   "time": "21:00",
-   "artist": "Ethan Jones",
+   "id": "2026-12-23-bob-emily-wallace",
+   "date": "2026-12-23",
+   "time": "15:00",
+   "artist": "Emily Wallace",
+   "support": "",
+   "venue": "bob",
+   "price": "Free",
+   "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
+   "source": "https://www.broadwayoysterbar.com/musicsched.html",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2026-12-23-bob-eric-lysaght",
+   "date": "2026-12-23",
+   "time": "20:00",
+   "artist": "Eric Lysaght",
    "support": "",
    "venue": "bob",
    "price": "Ticketed",
@@ -4745,55 +4769,6 @@
    "added": "2026-11-10",
    "genreGuess": "Funk/Jam",
    "status": "soldout"
-  },
-  {
-   "id": "2026-12-23-bob-emily-wallace",
-   "date": "2026-12-23",
-   "time": "15:00",
-   "artist": "Emily Wallace",
-   "support": "",
-   "venue": "bob",
-   "price": "Free",
-   "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
-   "source": "https://www.broadwayoysterbar.com/musicsched.html",
-   "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2026-12-23-bob-eric-lysaght",
-   "date": "2026-12-23",
-   "time": "20:00",
-   "artist": "Eric Lysaght",
-   "support": "",
-   "venue": "bob",
-   "price": "Ticketed",
-   "tickets": "https://www.broadwayoysterbar.com/musicsched.html",
-   "source": "https://www.broadwayoysterbar.com/musicsched.html",
-   "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2026-12-26-pageant-el-monstero",
-   "date": "2026-12-26",
-   "time": "",
-   "artist": "El Monstero",
-   "support": "",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006536AE49C404?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=5",
-   "genreGuess": "Cover/Tribute",
-   "status": "soldout"
-  },
-  {
-   "id": "2026-12-26-delmar-dr--zhivegas-x-prince---the-revolution-tribute",
-   "date": "2026-12-26",
-   "time": "",
-   "artist": "Dr. Zhivegas X Prince & The Revolution Tribute",
-   "support": "",
-   "venue": "delmar",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006553EA4ADCA4?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=5"
   },
   {
    "id": "2026-12-26-bluestrawberry-twangkeys-and-friend--almost-new-year-s-eve-classic-rock-show",
@@ -4848,6 +4823,45 @@
    "ages": "All ages"
   },
   {
+   "id": "2026-12-26-duck-mitchell-matthews---the-media",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "artist": "Mitchell Matthews & The Media",
+   "support": "",
+   "venue": "duck",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/56277584/mitchell-matthews-and-the-media-stlouis-blueberry-hill-duck-room",
+   "source": "https://www.thepageant.com/event/mitchell-matthews-the-media-122626/",
+   "added": "2026-12-16",
+   "ages": "All ages",
+   "priceRange": "$12 adv / $15 door"
+  },
+  {
+   "id": "2026-12-26-pageant-el-monstero",
+   "date": "2026-12-26",
+   "time": "",
+   "artist": "El Monstero",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006536AE49C404?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=5",
+   "genreGuess": "Cover/Tribute",
+   "status": "soldout"
+  },
+  {
+   "id": "2026-12-26-delmar-dr--zhivegas-x-prince---the-revolution-tribute",
+   "date": "2026-12-26",
+   "time": "",
+   "artist": "Dr. Zhivegas X Prince & The Revolution Tribute",
+   "support": "",
+   "venue": "delmar",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006553EA4ADCA4?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=5"
+  },
+  {
    "id": "2026-12-27-wildey-breakfast-in-america",
    "date": "2026-12-27",
    "time": "19:00",
@@ -4871,18 +4885,6 @@
    "source": "https://www.enterprisecenter.com/events",
    "added": "2026-12-07",
    "genreGuess": "Rock"
-  },
-  {
-   "id": "2026-12-31-factory-ninajirachi",
-   "date": "2026-12-31",
-   "time": "",
-   "artist": "Ninajirachi",
-   "support": "",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/ninajirachi-saint-louis-missouri-12-31-2026/event/210065544D81562C",
-   "source": "https://www.thefactorystl.com/events",
-   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-12-31-missunderground-miilk",
@@ -4952,6 +4954,18 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2026-12-31-factory-ninajirachi",
+   "date": "2026-12-31",
+   "time": "",
+   "artist": "Ninajirachi",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/ninajirachi-saint-louis-missouri-12-31-2026/event/210065544D81562C",
+   "source": "https://www.thefactorystl.com/events",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
    "id": "2027-01-06-jazzstl-yellowjackets",
    "date": "2027-01-06",
    "time": "19:30",
@@ -4986,30 +5000,6 @@
    "tickets": "https://www.metrotix.com/events/detail/jsl-yellowjackets",
    "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
    "genreGuess": "Jazz"
-  },
-  {
-   "id": "2027-01-08-pageant-voodoo-talking-heads",
-   "date": "2027-01-08",
-   "time": "",
-   "artist": "Voodoo Talking Heads",
-   "support": "",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006554CCC9C8C8",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=5",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2027-01-08-delmar-kawaii-rave",
-   "date": "2027-01-08",
-   "time": "",
-   "artist": "Kawaii Rave",
-   "support": "",
-   "venue": "delmar",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006563C5E9AFD4?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=5",
-   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2027-01-08-jazzstl-yellowjackets",
@@ -5049,29 +5039,28 @@
    "ages": "All ages"
   },
   {
-   "id": "2027-01-09-pageant-voodoo-talking-heads",
-   "date": "2027-01-09",
+   "id": "2027-01-08-pageant-voodoo-talking-heads",
+   "date": "2027-01-08",
    "time": "",
    "artist": "Voodoo Talking Heads",
    "support": "",
    "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006554CCD1C8D6",
+   "tickets": "https://www.ticketmaster.com/event/06006554CCC9C8C8",
    "source": "https://www.thepageant.com/calendar/?sf_paged=5",
    "genreGuess": "Cover/Tribute"
   },
   {
-   "id": "2027-01-09-fox-the-temptations-farewell-tour",
-   "date": "2027-01-09",
+   "id": "2027-01-08-delmar-kawaii-rave",
+   "date": "2027-01-08",
    "time": "",
-   "artist": "The Temptations Farewell Tour",
-   "support": "The Spinners",
-   "venue": "fox",
+   "artist": "Kawaii Rave",
+   "support": "",
+   "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://fabulousfox.evenue.net/events/FOX09JAN27",
-   "source": "https://www.fabulousfox.com/events",
-   "added": "2026-12-07",
-   "genreGuess": "R&B/Soul"
+   "tickets": "https://www.ticketmaster.com/event/06006563C5E9AFD4?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=5",
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2027-01-09-jazzstl-yellowjackets",
@@ -5096,6 +5085,45 @@
    "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=881",
    "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-01-09-delmar-the-trl-party--the-ultimate-2000s-throwback-party",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "artist": "THE TRL PARTY: The Ultimate 2000s Throwback Party",
+   "support": "",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600657ED842C6EB?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/event/the-trl-party-010927/",
+   "added": "2026-12-16",
+   "ages": "18+",
+   "priceRange": "$17–$23"
+  },
+  {
+   "id": "2027-01-09-pageant-voodoo-talking-heads",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "Voodoo Talking Heads",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006554CCD1C8D6",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=5",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-01-09-fox-the-temptations-farewell-tour",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "The Temptations Farewell Tour",
+   "support": "The Spinners",
+   "venue": "fox",
+   "price": "Ticketed",
+   "tickets": "https://fabulousfox.evenue.net/events/FOX09JAN27",
+   "source": "https://www.fabulousfox.com/events",
+   "added": "2026-12-07",
+   "genreGuess": "R&B/Soul"
   },
   {
    "id": "2027-01-10-orh-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase",
@@ -5164,28 +5192,32 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2027-01-16-pageant-the-phil-collins-experience",
-   "date": "2027-01-16",
-   "time": "",
-   "artist": "The Phil Collins Experience",
-   "support": "",
-   "venue": "pageant",
+   "id": "2027-01-15-delmar-kingofthehill",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "artist": "Kingofthehill",
+   "support": "Bazooka Joe",
+   "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060064F59FE5C12F?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
-   "genreGuess": "Cover/Tribute"
+   "tickets": "https://www.ticketmaster.com/event/0600657082623367?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/event/kingofthehill-011527/",
+   "added": "2026-12-16",
+   "ages": "All ages",
+   "priceRange": "$20 adv / $25 door"
   },
   {
-   "id": "2027-01-16-factory-hip-hop-orchestra",
-   "date": "2027-01-16",
-   "time": "",
-   "artist": "Hip Hop Orchestra",
+   "id": "2027-01-15-duck-house-of-heavy",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "artist": "House of Heavy",
    "support": "",
-   "venue": "factory",
+   "venue": "duck",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/hip-hop-orchestra-saint-louis-missouri-01-16-2027/event/2100646107F5469B",
-   "source": "https://www.thefactorystl.com/events",
-   "genreGuess": "Hip-Hop/Rap"
+   "tickets": "https://www.etix.com/ticket/p/52096832/house-of-heavy-stlouis-blueberry-hill-duck-room",
+   "source": "https://www.thepageant.com/event/house-of-heavy-011527/",
+   "added": "2026-12-16",
+   "ages": "18+",
+   "priceRange": "$23.95 adv / $27.55 door"
   },
   {
    "id": "2027-01-16-redflag-metalfest-10",
@@ -5227,6 +5259,20 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2027-01-16-duck-gimme-gimme-disco--the-ultimate-abba---disco-party",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "artist": "Gimme Gimme Disco: The Ultimate ABBA & Disco Party",
+   "support": "",
+   "venue": "duck",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/80130906/",
+   "source": "https://www.thepageant.com/event/gimme-gimme-disco-011627/",
+   "added": "2026-12-16",
+   "ages": "18+",
+   "priceRange": "$23.95 adv / $27.55 door"
+  },
+  {
    "id": "2027-01-16-offbroadway-1--productions-presents--emo-nite",
    "date": "2027-01-16",
    "time": "21:30",
@@ -5240,20 +5286,32 @@
    "genreGuess": "Punk/Emo"
   },
   {
-   "id": "2027-01-21-sheldon-tommy-emmanuel--cgp",
-   "date": "2027-01-21",
+   "id": "2027-01-16-pageant-the-phil-collins-experience",
+   "date": "2027-01-16",
    "time": "",
-   "artist": "Tommy Emmanuel, CGP",
+   "artist": "The Phil Collins Experience",
    "support": "",
-   "venue": "sheldon",
+   "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.metrotix.com/events/detail/tommy-emmanuel-cgp",
-   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "genreGuess": "Singer-Songwriter"
+   "tickets": "https://www.ticketmaster.com/event/060064F59FE5C12F?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
+   "genreGuess": "Cover/Tribute"
   },
   {
-   "id": "2027-01-22-sheldon-tommy-emmanuel--cgp",
-   "date": "2027-01-22",
+   "id": "2027-01-16-factory-hip-hop-orchestra",
+   "date": "2027-01-16",
+   "time": "",
+   "artist": "Hip Hop Orchestra",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/hip-hop-orchestra-saint-louis-missouri-01-16-2027/event/2100646107F5469B",
+   "source": "https://www.thefactorystl.com/events",
+   "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2027-01-21-sheldon-tommy-emmanuel--cgp",
+   "date": "2027-01-21",
    "time": "",
    "artist": "Tommy Emmanuel, CGP",
    "support": "",
@@ -5275,6 +5333,18 @@
    "source": "https://oldrockhouse.com/concert-calendar/",
    "ages": "All ages",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-01-22-sheldon-tommy-emmanuel--cgp",
+   "date": "2027-01-22",
+   "time": "",
+   "artist": "Tommy Emmanuel, CGP",
+   "support": "",
+   "venue": "sheldon",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/tommy-emmanuel-cgp",
+   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
+   "genreGuess": "Singer-Songwriter"
   },
   {
    "id": "2027-01-23-orh-ghost-kitchen",
@@ -5305,18 +5375,6 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2027-01-24-factory-kameron-marlowe",
-   "date": "2027-01-24",
-   "time": "",
-   "artist": "Kameron Marlowe",
-   "support": "",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/kameron-marlowe-saint-louis-missouri-01-24-2027/event/21006568171F1B61",
-   "source": "https://www.thefactorystl.com/events",
-   "genreGuess": "Country"
-  },
-  {
    "id": "2027-01-24-offbroadway-jon-spencer",
    "date": "2027-01-24",
    "time": "20:00",
@@ -5338,6 +5396,18 @@
    "price": "Ticketed",
    "tickets": "https://blueberryhill.com/event/s-g-goodman/",
    "source": "https://blueberryhill.com/shows/list/?tribe-bar-date=2026-12-26",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2027-01-24-factory-kameron-marlowe",
+   "date": "2027-01-24",
+   "time": "",
+   "artist": "Kameron Marlowe",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/kameron-marlowe-saint-louis-missouri-01-24-2027/event/21006568171F1B61",
+   "source": "https://www.thefactorystl.com/events",
    "genreGuess": "Country"
   },
   {
@@ -5392,42 +5462,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-01-30-pageant-dogs-of-society---the-ultimate-elton-rock-tribute",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Dogs of Society - The Ultimate Elton Rock Tribute",
-   "support": "Grand Allusion: A Tribute to Styx",
-   "venue": "pageant",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/0600655DCD43B5C2?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=6"
-  },
-  {
-   "id": "2027-01-30-factory-neil-forever",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Neil Forever",
+   "id": "2027-01-29-duck-emo-night-brooklyn--an-emo---pop-punk-party",
+   "date": "2027-01-29",
+   "time": "20:30",
+   "artist": "Emo Night Brooklyn: An Emo & Pop Punk Party",
    "support": "",
-   "venue": "factory",
+   "venue": "duck",
+   "genre": "Punk/Emo",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/neil-forever-saint-louis-missouri-01-30-2027/event/2100656F41281F11",
-   "source": "https://www.thefactorystl.com/events",
-   "added": "2026-12-07",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-01-30-offbroadway-kill-the-drummer---proof-of-concept--ep-release-show-",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Kill The Drummer (\"Proof Of Concept\" EP Release Show)",
-   "support": "",
-   "venue": "offbroadway",
-   "price": "Ticketed",
-   "tickets": "https://www.offbroadwaystl.com/shows/kill-the-drummer-proof-of-concept-ep-release-show-30-jan",
-   "source": "https://www.offbroadwaystl.com/",
-   "added": "2026-12-07",
-   "genreGuess": "Rock"
+   "tickets": "https://www.etix.com/ticket/p/86805367/",
+   "source": "https://www.thepageant.com/event/emo-night-brooklyn-012927/",
+   "added": "2026-12-16",
+   "ages": "18+",
+   "priceRange": "$23.95 adv / $27.55 door"
   },
   {
    "id": "2027-01-30-redflag-jurassic-party---raze-the-dead",
@@ -5468,6 +5515,44 @@
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-12-04",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2027-01-30-pageant-dogs-of-society---the-ultimate-elton-rock-tribute",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Dogs of Society - The Ultimate Elton Rock Tribute",
+   "support": "Grand Allusion: A Tribute to Styx",
+   "venue": "pageant",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600655DCD43B5C2?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=6"
+  },
+  {
+   "id": "2027-01-30-factory-neil-forever",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Neil Forever",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/neil-forever-saint-louis-missouri-01-30-2027/event/2100656F41281F11",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-01-30-offbroadway-kill-the-drummer---proof-of-concept--ep-release-show-",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Kill The Drummer (\"Proof Of Concept\" EP Release Show)",
+   "support": "",
+   "venue": "offbroadway",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/kill-the-drummer-proof-of-concept-ep-release-show-30-jan",
+   "source": "https://www.offbroadwaystl.com/",
+   "added": "2026-12-07",
+   "genreGuess": "Rock"
   },
   {
    "id": "2027-01-31-orh-the-seven-wonders--a-tribute-to-fleetwood-mac",
@@ -5578,6 +5663,30 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-02-06-soulardmkt-mardi-gras-bud-light-party-tent-featuring-chris-janson",
+   "date": "2027-02-06",
+   "time": "09:00",
+   "artist": "Mardi Gras Bud Light Party Tent featuring Chris Janson",
+   "support": "",
+   "venue": "soulardmkt",
+   "price": "Ticketed",
+   "tickets": "https://stlmardigras.org/events/bud-light-party-tent",
+   "source": "https://stlmardigras.org/events/bud-light-party-tent",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2027-02-06-wildey-the-mersey-beatles",
+   "date": "2027-02-06",
+   "time": "19:30",
+   "artist": "The Mersey Beatles",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=911",
+   "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
    "id": "2027-02-06-factory-taylorville---a-tribute-to-taylor-swift",
    "date": "2027-02-06",
    "time": "",
@@ -5616,30 +5725,6 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2027-02-06-soulardmkt-mardi-gras-bud-light-party-tent-featuring-chris-janson",
-   "date": "2027-02-06",
-   "time": "09:00",
-   "artist": "Mardi Gras Bud Light Party Tent featuring Chris Janson",
-   "support": "",
-   "venue": "soulardmkt",
-   "price": "Ticketed",
-   "tickets": "https://stlmardigras.org/events/bud-light-party-tent",
-   "source": "https://stlmardigras.org/events/bud-light-party-tent",
-   "genreGuess": "Country"
-  },
-  {
-   "id": "2027-02-06-wildey-the-mersey-beatles",
-   "date": "2027-02-06",
-   "time": "19:30",
-   "artist": "The Mersey Beatles",
-   "support": "",
-   "venue": "wildey",
-   "price": "Ticketed",
-   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=911",
-   "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
    "id": "2027-02-07-orh-tophouse",
    "date": "2027-02-07",
    "time": "20:00",
@@ -5651,18 +5736,6 @@
    "source": "https://oldrockhouse.com/concert-calendar/",
    "ages": "All ages",
    "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2027-02-11-factory-vincent-mason",
-   "date": "2027-02-11",
-   "time": "",
-   "artist": "Vincent Mason",
-   "support": "",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/vincent-mason-when-youre-not-around-saint-louis-missouri-02-11-2027/event/2100655D443324D7",
-   "source": "https://www.thefactorystl.com/events",
-   "genreGuess": "Country"
   },
   {
    "id": "2027-02-11-sheldon-julie-fowlis",
@@ -5692,6 +5765,18 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-11-factory-vincent-mason",
+   "date": "2027-02-11",
+   "time": "",
+   "artist": "Vincent Mason",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/vincent-mason-when-youre-not-around-saint-louis-missouri-02-11-2027/event/2100655D443324D7",
+   "source": "https://www.thefactorystl.com/events",
+   "genreGuess": "Country"
+  },
+  {
    "id": "2027-02-12-pageant-badfish---a-tribute-to-sublime",
    "date": "2027-02-12",
    "time": "",
@@ -5702,18 +5787,6 @@
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/event/06006553DEB3D03C?brand=thepageant&camefrom=cfc_pageant_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=6"
-  },
-  {
-   "id": "2027-02-13-pageant-daughtry",
-   "date": "2027-02-13",
-   "time": "",
-   "artist": "Daughtry",
-   "support": "",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060065329993AFA3?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
-   "genreGuess": "Rock"
   },
   {
    "id": "2027-02-13-stifel-the-19th-annual-gateway-blues-festival",
@@ -5751,6 +5824,18 @@
    "tickets": "https://www.offbroadwaystl.com/shows/camp-bloom-tour-13-feb",
    "source": "https://www.offbroadwaystl.com/shows",
    "genreGuess": "Other"
+  },
+  {
+   "id": "2027-02-13-pageant-daughtry",
+   "date": "2027-02-13",
+   "time": "",
+   "artist": "Daughtry",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/060065329993AFA3?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
+   "genreGuess": "Rock"
   },
   {
    "id": "2027-02-16-duck-riley-",
@@ -5793,18 +5878,6 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-02-18-pageant-trombone-shorty---orleans-avenue",
-   "date": "2027-02-18",
-   "time": "",
-   "artist": "Trombone Shorty & Orleans Avenue",
-   "support": "DJ Logic",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060065468FA264A0?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
-   "genreGuess": "Funk/Jam"
-  },
-  {
    "id": "2027-02-18-offbroadway-hans-williams",
    "date": "2027-02-18",
    "time": "20:00",
@@ -5815,6 +5888,18 @@
    "tickets": "https://www.offbroadwaystl.com/shows/hans-williams-18-feb",
    "source": "https://www.offbroadwaystl.com/shows",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-02-18-pageant-trombone-shorty---orleans-avenue",
+   "date": "2027-02-18",
+   "time": "",
+   "artist": "Trombone Shorty & Orleans Avenue",
+   "support": "DJ Logic",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/060065468FA264A0?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
+   "genreGuess": "Funk/Jam"
   },
   {
    "id": "2027-02-19-orh-saint-chuck--the-finale",
@@ -5921,18 +6006,6 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-02-23-factory-meshuggah",
-   "date": "2027-02-23",
-   "time": "",
-   "artist": "Meshuggah",
-   "support": "Testament, Blood Incantation",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-w-testament-saint-louis-missouri-02-23-2027/event/21006555FFC6447E",
-   "source": "https://www.thefactorystl.com/events",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
    "id": "2027-02-23-sheldon-new-arts-jazztet",
    "date": "2027-02-23",
    "time": "09:00",
@@ -5959,6 +6032,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-02-23-factory-meshuggah",
+   "date": "2027-02-23",
+   "time": "",
+   "artist": "Meshuggah",
+   "support": "Testament, Blood Incantation",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/meshuggah-the-fortyyear-anomaly-w-testament-saint-louis-missouri-02-23-2027/event/21006555FFC6447E",
+   "source": "https://www.thefactorystl.com/events",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
    "id": "2027-02-24-sheldon-new-arts-jazztet",
    "date": "2027-02-24",
    "time": "09:00",
@@ -5983,18 +6068,6 @@
    "source": "https://oldrockhouse.com/concert-calendar/",
    "ages": "All ages",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-02-25-factory-wheeler-walker-jr-",
-   "date": "2027-02-25",
-   "time": "",
-   "artist": "Wheeler Walker Jr.",
-   "support": "",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/wheeler-walker-jr-pullin-out-the-saint-louis-missouri-02-25-2027/event/210064C22D897B13",
-   "source": "https://www.thefactorystl.com/events",
-   "genreGuess": "Country"
   },
   {
    "id": "2027-02-25-sheldon-masters-of-hawaiian-music",
@@ -6035,16 +6108,16 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-02-26-factory-welcome-back-my-friends---an-evening-with-emerson--lake---palmer",
-   "date": "2027-02-26",
+   "id": "2027-02-25-factory-wheeler-walker-jr-",
+   "date": "2027-02-25",
    "time": "",
-   "artist": "Welcome Back My Friends - An Evening with Emerson, Lake & Palmer",
+   "artist": "Wheeler Walker Jr.",
    "support": "",
    "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/welcome-back-my-friends-an-evening-saint-louis-missouri-02-26-2027/event/210065362F62E174",
+   "tickets": "https://www.ticketmaster.com/wheeler-walker-jr-pullin-out-the-saint-louis-missouri-02-25-2027/event/210064C22D897B13",
    "source": "https://www.thefactorystl.com/events",
-   "genreGuess": "Cover/Tribute"
+   "genreGuess": "Country"
   },
   {
    "id": "2027-02-26-orh-kaitlin-butts",
@@ -6058,19 +6131,20 @@
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-11-20",
    "ages": "All ages",
-   "genreGuess": "Country"
+   "genreGuess": "Country",
+   "status": "soldout"
   },
   {
-   "id": "2027-02-27-redflag-trapt",
-   "date": "2027-02-27",
+   "id": "2027-02-26-factory-welcome-back-my-friends---an-evening-with-emerson--lake---palmer",
+   "date": "2027-02-26",
    "time": "",
-   "artist": "TRAPT",
+   "artist": "Welcome Back My Friends - An Evening with Emerson, Lake & Palmer",
    "support": "",
-   "venue": "redflag",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.redflagstl.com/shows/trapt-27-feb",
-   "source": "https://www.redflagstl.com/shows",
-   "genreGuess": "Rock"
+   "tickets": "https://www.ticketmaster.com/welcome-back-my-friends-an-evening-saint-louis-missouri-02-26-2027/event/210065362F62E174",
+   "source": "https://www.thefactorystl.com/events",
+   "genreGuess": "Cover/Tribute"
   },
   {
    "id": "2027-02-27-redflag-the-queers",
@@ -6111,6 +6185,18 @@
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-11-21",
    "ages": "All ages"
+  },
+  {
+   "id": "2027-02-27-redflag-trapt",
+   "date": "2027-02-27",
+   "time": "",
+   "artist": "TRAPT",
+   "support": "",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/trapt-27-feb",
+   "source": "https://www.redflagstl.com/shows",
+   "genreGuess": "Rock"
   },
   {
    "id": "2027-02-28-factory-lake-street-dive",
@@ -6204,6 +6290,19 @@
    "genreGuess": "Funk/Jam"
   },
   {
+   "id": "2027-03-06-sheldon-emmet-cohen-trio",
+   "date": "2027-03-06",
+   "time": "19:00",
+   "timeNote": "doors",
+   "artist": "Emmet Cohen Trio",
+   "support": "",
+   "venue": "sheldon",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/emmet-cohen-trio",
+   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
+   "genreGuess": "Jazz"
+  },
+  {
    "id": "2027-03-06-pageant-cory-wong",
    "date": "2027-03-06",
    "time": "",
@@ -6241,32 +6340,6 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2027-03-06-sheldon-emmet-cohen-trio",
-   "date": "2027-03-06",
-   "time": "19:00",
-   "timeNote": "doors",
-   "artist": "Emmet Cohen Trio",
-   "support": "",
-   "venue": "sheldon",
-   "price": "Ticketed",
-   "tickets": "https://www.metrotix.com/events/detail/emmet-cohen-trio",
-   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "genreGuess": "Jazz"
-  },
-  {
-   "id": "2027-03-07-factory-twilight-in-concert",
-   "date": "2027-03-07",
-   "time": "",
-   "artist": "Twilight In Concert",
-   "support": "",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/twilight-in-concert-saint-louis-missouri-03-07-2027/event/210065260B23620B",
-   "source": "https://www.thefactorystl.com/events",
-   "added": "2026-12-07",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
    "id": "2027-03-07-duck-deathbyromy",
    "date": "2027-03-07",
    "time": "20:00",
@@ -6290,6 +6363,19 @@
    "source": "https://www.offbroadwaystl.com/shows/be-your-own-pet-07-mar",
    "added": "2026-12-11",
    "genreGuess": "Punk/Emo"
+  },
+  {
+   "id": "2027-03-07-factory-twilight-in-concert",
+   "date": "2027-03-07",
+   "time": "",
+   "artist": "Twilight In Concert",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/twilight-in-concert-saint-louis-missouri-03-07-2027/event/210065260B23620B",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2027-03-08-hawthorn-mico",
@@ -6341,18 +6427,6 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
-   "id": "2027-03-10-delmar-pepper",
-   "date": "2027-03-10",
-   "time": "",
-   "artist": "Pepper",
-   "support": "SensaMotion",
-   "venue": "delmar",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/0600655CB5ED8AD8?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
-   "genreGuess": "Reggae/Ska"
-  },
-  {
    "id": "2027-03-10-powell-jazz-at-lincoln-center-orchestra-with-wynton-marsalis",
    "date": "2027-03-10",
    "time": "19:30",
@@ -6365,6 +6439,18 @@
    "source": "https://www.songkick.com/concerts/43400971-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
    "added": "2026-11-11",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-03-10-delmar-pepper",
+   "date": "2027-03-10",
+   "time": "",
+   "artist": "Pepper",
+   "support": "SensaMotion",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600655CB5ED8AD8?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
+   "genreGuess": "Reggae/Ska"
   },
   {
    "id": "2027-03-11-offbroadway-trever-m--keith---lilly-hiatt",
@@ -6390,6 +6476,18 @@
    "tickets": "https://www.etix.com/ticket/p/30726605/aaron-watson-stlouis-old-rock-house?partner_id=100",
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-12-11",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2027-03-12-offbroadway-james-mcmurtry",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "artist": "James McMurtry",
+   "support": "BettySoo",
+   "venue": "offbroadway",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/james-mcmurtry-12-mar",
+   "source": "https://www.offbroadwaystl.com/shows",
    "genreGuess": "Country"
   },
   {
@@ -6431,16 +6529,30 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
-   "id": "2027-03-12-offbroadway-james-mcmurtry",
-   "date": "2027-03-12",
+   "id": "2027-03-13-wildey-brooklyn-charmers--steely-dan-tribute-",
+   "date": "2027-03-13",
    "time": "20:00",
-   "artist": "James McMurtry",
-   "support": "BettySoo",
-   "venue": "offbroadway",
+   "artist": "Brooklyn Charmers (Steely Dan Tribute)",
+   "support": "",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://www.offbroadwaystl.com/shows/james-mcmurtry-12-mar",
-   "source": "https://www.offbroadwaystl.com/shows",
-   "genreGuess": "Country"
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=913",
+   "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre"
+  },
+  {
+   "id": "2027-03-13-elvolcan-zacar-as-ferreira",
+   "date": "2027-03-13",
+   "time": "21:00",
+   "timeNote": "doors",
+   "artist": "Zacarías Ferreira",
+   "support": "",
+   "venue": "elvolcan",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43239351-zacarias-ferreira-at-el-volcan-discoteque",
+   "source": "https://www.songkick.com/concerts/43239351-zacarias-ferreira-at-el-volcan-discoteque",
+   "added": "2026-11-12",
+   "genreGuess": "Latin"
   },
   {
    "id": "2027-03-13-factory-blue-october",
@@ -6468,45 +6580,6 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2027-03-13-wildey-brooklyn-charmers--steely-dan-tribute-",
-   "date": "2027-03-13",
-   "time": "20:00",
-   "artist": "Brooklyn Charmers (Steely Dan Tribute)",
-   "support": "",
-   "venue": "wildey",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=913",
-   "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre"
-  },
-  {
-   "id": "2027-03-13-elvolcan-zacar-as-ferreira",
-   "date": "2027-03-13",
-   "time": "21:00",
-   "timeNote": "doors",
-   "artist": "Zacarías Ferreira",
-   "support": "",
-   "venue": "elvolcan",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43239351-zacarias-ferreira-at-el-volcan-discoteque",
-   "source": "https://www.songkick.com/concerts/43239351-zacarias-ferreira-at-el-volcan-discoteque",
-   "added": "2026-11-12",
-   "genreGuess": "Latin"
-  },
-  {
-   "id": "2027-03-14-powell-wynton-marsalis",
-   "date": "2027-03-14",
-   "time": "",
-   "artist": "Wynton Marsalis",
-   "support": "",
-   "venue": "powell",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43499372-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
-   "source": "https://www.songkick.com/concerts/43499372-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
-   "added": "2026-11-11",
-   "genreGuess": "Jazz"
-  },
-  {
    "id": "2027-03-14-orh-pink-talking-fish--animals-50",
    "date": "2027-03-14",
    "time": "20:00",
@@ -6522,16 +6595,17 @@
    "genreGuess": "Cover/Tribute"
   },
   {
-   "id": "2027-03-16-factory-remi-wolf",
-   "date": "2027-03-16",
+   "id": "2027-03-14-powell-wynton-marsalis",
+   "date": "2027-03-14",
    "time": "",
-   "artist": "Remi Wolf",
+   "artist": "Wynton Marsalis",
    "support": "",
-   "venue": "factory",
+   "venue": "powell",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-saint-louis-missouri-03-16-2027/event/21006547370B9836",
-   "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.songkick.com/concerts/43499372-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
+   "source": "https://www.songkick.com/concerts/43499372-wynton-marsalis-at-powell-hall-at-the-jack-c-taylor-music-center",
+   "added": "2026-11-11",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2027-03-16-offbroadway-dogpark",
@@ -6558,28 +6632,16 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2027-03-18-pageant-greensky-bluegrass",
-   "date": "2027-03-18",
+   "id": "2027-03-16-factory-remi-wolf",
+   "date": "2027-03-16",
    "time": "",
-   "artist": "Greensky Bluegrass",
-   "support": "Miles Miller",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006557961478DA?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
-   "genreGuess": "Americana/Folk/Bluegrass"
-  },
-  {
-   "id": "2027-03-18-delmar-dylan-marlowe",
-   "date": "2027-03-18",
-   "time": "",
-   "artist": "Dylan Marlowe",
+   "artist": "Remi Wolf",
    "support": "",
-   "venue": "delmar",
+   "venue": "factory",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006565BE0AE8EE?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
-   "genreGuess": "Country"
+   "tickets": "https://www.ticketmaster.com/remi-wolf-the-mud-tour-saint-louis-missouri-03-16-2027/event/21006547370B9836",
+   "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2027-03-18-orh-death-from-above-1979",
@@ -6610,28 +6672,28 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-03-19-pageant-michelle-branch",
-   "date": "2027-03-19",
+   "id": "2027-03-18-pageant-greensky-bluegrass",
+   "date": "2027-03-18",
    "time": "",
-   "artist": "Michelle Branch",
-   "support": "",
+   "artist": "Greensky Bluegrass",
+   "support": "Miles Miller",
    "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/0600650AB2659010?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "tickets": "https://www.ticketmaster.com/event/06006557961478DA?brand=thepageant&camefrom=cfc_pageant_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=7",
-   "genreGuess": "Rock"
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2027-03-19-delmar-denny-love",
-   "date": "2027-03-19",
+   "id": "2027-03-18-delmar-dylan-marlowe",
+   "date": "2027-03-18",
    "time": "",
-   "artist": "Denny Love",
+   "artist": "Dylan Marlowe",
    "support": "",
    "venue": "delmar",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060064BDC687C82C?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "tickets": "https://www.ticketmaster.com/event/06006565BE0AE8EE?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=7",
-   "genreGuess": "R&B/Soul"
+   "genreGuess": "Country"
   },
   {
    "id": "2027-03-19-ethical-avi-avital",
@@ -6661,16 +6723,28 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-03-20-chaifetz-tobymac",
-   "date": "2027-03-20",
+   "id": "2027-03-19-pageant-michelle-branch",
+   "date": "2027-03-19",
    "time": "",
-   "artist": "TobyMac",
+   "artist": "Michelle Branch",
    "support": "",
-   "venue": "chaifetz",
+   "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "",
-   "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
-   "genreGuess": "Gospel/Christian"
+   "tickets": "https://www.ticketmaster.com/event/0600650AB2659010?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-03-19-delmar-denny-love",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Denny Love",
+   "support": "",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/060064BDC687C82C?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
+   "genreGuess": "R&B/Soul"
   },
   {
    "id": "2027-03-20-sovereign-red-not-chili-peppers",
@@ -6698,6 +6772,18 @@
    "source": "https://www.songkick.com/concerts/43464938-tesla-at-river-city-casino",
    "added": "2026-11-11",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-03-20-chaifetz-tobymac",
+   "date": "2027-03-20",
+   "time": "",
+   "artist": "TobyMac",
+   "support": "",
+   "venue": "chaifetz",
+   "price": "Ticketed",
+   "tickets": "",
+   "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
+   "genreGuess": "Gospel/Christian"
   },
   {
    "id": "2027-03-21-pageant-nails",
@@ -6779,18 +6865,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-03-25-sheldon-modi",
-   "date": "2027-03-25",
-   "time": "",
-   "artist": "MODI",
-   "support": "",
-   "venue": "sheldon",
-   "price": "Ticketed",
-   "tickets": "https://www.metrotix.com/events/detail/modi",
-   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "genreGuess": "Other"
-  },
-  {
    "id": "2027-03-25-orh-j--roddy-walston---the-automatic-band",
    "date": "2027-03-25",
    "time": "20:00",
@@ -6805,17 +6879,16 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2027-03-26-factory-sullivan-king---anthems-of-the-afterlife-tour",
-   "date": "2027-03-26",
+   "id": "2027-03-25-sheldon-modi",
+   "date": "2027-03-25",
    "time": "",
-   "artist": "Sullivan King – Anthems of the Afterlife Tour",
-   "support": "CELO",
-   "venue": "factory",
+   "artist": "MODI",
+   "support": "",
+   "venue": "sheldon",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-saint-louis-missouri-03-26-2027/event/2100656B07085C4F",
-   "source": "https://www.thefactorystl.com/events",
-   "added": "2026-12-07",
-   "genreGuess": "Electronic/DJ"
+   "tickets": "https://www.metrotix.com/events/detail/modi",
+   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
+   "genreGuess": "Other"
   },
   {
    "id": "2027-03-26-stifel-8ball---mjg",
@@ -6845,6 +6918,19 @@
    "genreGuess": "Reggae/Ska"
   },
   {
+   "id": "2027-03-26-factory-sullivan-king---anthems-of-the-afterlife-tour",
+   "date": "2027-03-26",
+   "time": "",
+   "artist": "Sullivan King – Anthems of the Afterlife Tour",
+   "support": "CELO",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/sullivan-king-anthems-of-the-afterlife-saint-louis-missouri-03-26-2027/event/2100656B07085C4F",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
    "id": "2027-03-27-enterprise-niall-horan",
    "date": "2027-03-27",
    "time": "19:00",
@@ -6856,6 +6942,19 @@
    "tickets": "https://www.songkick.com/concerts/43208190-niall-horan-at-enterprise-center",
    "source": "https://www.songkick.com/concerts/43208190-niall-horan-at-enterprise-center",
    "genreGuess": "Pop"
+  },
+  {
+   "id": "2027-03-30-orh-vincent-lima",
+   "date": "2027-03-30",
+   "time": "19:30",
+   "artist": "Vincent Lima",
+   "support": "",
+   "venue": "orh",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/58154297/vincent-lima-stlouis-old-rock-house?partner_id=100",
+   "source": "https://oldrockhouse.com/concert-calendar/",
+   "ages": "All ages",
+   "genreGuess": "Singer-Songwriter"
   },
   {
    "id": "2027-03-30-pageant-lucky-daye",
@@ -6894,17 +6993,17 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2027-03-30-orh-vincent-lima",
-   "date": "2027-03-30",
-   "time": "19:30",
-   "artist": "Vincent Lima",
+   "id": "2027-03-31-stifel-nathaniel-rateliff---the-night-sweats---endless-horizon-tour",
+   "date": "2027-03-31",
+   "time": "20:00",
+   "artist": "Nathaniel Rateliff & The Night Sweats – Endless Horizon Tour",
    "support": "",
-   "venue": "orh",
+   "venue": "stifel",
    "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/58154297/vincent-lima-stlouis-old-rock-house?partner_id=100",
-   "source": "https://oldrockhouse.com/concert-calendar/",
-   "ages": "All ages",
-   "genreGuess": "Singer-Songwriter"
+   "tickets": "https://www.ticketmaster.com/event/0600656CAC0891B2",
+   "source": "https://www.stifeltheatre.com/events",
+   "added": "2026-12-07",
+   "genreGuess": "Rock"
   },
   {
    "id": "2027-03-31-factory-dylan-gossett---the-ramblin--tour-2027",
@@ -6920,19 +7019,6 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2027-03-31-stifel-nathaniel-rateliff---the-night-sweats---endless-horizon-tour",
-   "date": "2027-03-31",
-   "time": "20:00",
-   "artist": "Nathaniel Rateliff & The Night Sweats – Endless Horizon Tour",
-   "support": "",
-   "venue": "stifel",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/0600656CAC0891B2",
-   "source": "https://www.stifeltheatre.com/events",
-   "added": "2026-12-07",
-   "genreGuess": "Rock"
-  },
-  {
    "id": "2027-04-01-factory-lsdream",
    "date": "2027-04-01",
    "time": "",
@@ -6944,32 +7030,6 @@
    "source": "https://www.thefactorystl.com/events",
    "added": "2026-12-07",
    "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2027-04-02-parkwayucc-billy-lockett",
-   "date": "2027-04-02",
-   "time": "",
-   "artist": "Billy Lockett",
-   "support": "",
-   "venue": "parkwayucc",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43501707-billy-lockett-at-parkway-ucc-auditorium",
-   "source": "https://www.songkick.com/concerts/43501707-billy-lockett-at-parkway-ucc-auditorium",
-   "added": "2026-11-12",
-   "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2027-04-02-factory-gavin-adcock--the-day-i-hang-it-up-tour-2027",
-   "date": "2027-04-02",
-   "time": "",
-   "artist": "Gavin Adcock: The Day I Hang It Up Tour 2027",
-   "support": "Blake Whiten",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
-   "source": "https://www.thefactorystl.com/events",
-   "added": "2026-12-07",
-   "genreGuess": "Country"
   },
   {
    "id": "2027-04-02-hawthorn-sevendust",
@@ -6997,6 +7057,32 @@
    "tickets": "https://www.metrotix.com/events/detail/livingston-taylor-chicago-farmer",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-04-02-parkwayucc-billy-lockett",
+   "date": "2027-04-02",
+   "time": "",
+   "artist": "Billy Lockett",
+   "support": "",
+   "venue": "parkwayucc",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43501707-billy-lockett-at-parkway-ucc-auditorium",
+   "source": "https://www.songkick.com/concerts/43501707-billy-lockett-at-parkway-ucc-auditorium",
+   "added": "2026-11-12",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-04-02-factory-gavin-adcock--the-day-i-hang-it-up-tour-2027",
+   "date": "2027-04-02",
+   "time": "",
+   "artist": "Gavin Adcock: The Day I Hang It Up Tour 2027",
+   "support": "Blake Whiten",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-02-2027/event/21006547D4CB69E8",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-07",
+   "genreGuess": "Country"
   },
   {
    "id": "2027-04-03-orh-jack---jack",
@@ -7037,18 +7123,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-04-06-delmar-marc-broussard",
-   "date": "2027-04-06",
-   "time": "",
-   "artist": "Marc Broussard",
-   "support": "",
-   "venue": "delmar",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/0600654CC1B1B2F4?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
-   "genreGuess": "R&B/Soul"
-  },
-  {
    "id": "2027-04-06-offbroadway-worldpeace-dmt",
    "date": "2027-04-06",
    "time": "20:00",
@@ -7061,6 +7135,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-04-06-delmar-marc-broussard",
+   "date": "2027-04-06",
+   "time": "",
+   "artist": "Marc Broussard",
+   "support": "",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600654CC1B1B2F4?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
+   "genreGuess": "R&B/Soul"
+  },
+  {
    "id": "2027-04-08-delmar-chasing-abbey",
    "date": "2027-04-08",
    "time": "",
@@ -7071,31 +7157,6 @@
    "tickets": "https://www.ticketmaster.com/event/06006528A7DDC13C?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=8",
    "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2027-04-09-chaifetz-josiah-queen",
-   "date": "2027-04-09",
-   "time": "",
-   "artist": "Josiah Queen",
-   "support": "",
-   "venue": "chaifetz",
-   "price": "Ticketed",
-   "tickets": "https://www.chaifetzarena.com/events/detail/josiah-queen-2",
-   "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
-   "genreGuess": "Gospel/Christian"
-  },
-  {
-   "id": "2027-04-09-enterprise-fantasia---anthony-hamilton--the-love-of-soul-tour",
-   "date": "2027-04-09",
-   "time": "",
-   "artist": "Fantasia & Anthony Hamilton: The Love of Soul Tour",
-   "support": "October London",
-   "venue": "enterprise",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/artist/K8vZ917Cgvf/fantasia-events",
-   "source": "https://www.livenation.com/artist/K8vZ917Cgvf/fantasia-events",
-   "added": "2026-11-11",
-   "genreGuess": "R&B/Soul"
   },
   {
    "id": "2027-04-09-golden-gyasi",
@@ -7138,6 +7199,31 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
+   "id": "2027-04-09-chaifetz-josiah-queen",
+   "date": "2027-04-09",
+   "time": "",
+   "artist": "Josiah Queen",
+   "support": "",
+   "venue": "chaifetz",
+   "price": "Ticketed",
+   "tickets": "https://www.chaifetzarena.com/events/detail/josiah-queen-2",
+   "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
+   "genreGuess": "Gospel/Christian"
+  },
+  {
+   "id": "2027-04-09-enterprise-fantasia---anthony-hamilton--the-love-of-soul-tour",
+   "date": "2027-04-09",
+   "time": "",
+   "artist": "Fantasia & Anthony Hamilton: The Love of Soul Tour",
+   "support": "October London",
+   "venue": "enterprise",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/artist/K8vZ917Cgvf/fantasia-events",
+   "source": "https://www.livenation.com/artist/K8vZ917Cgvf/fantasia-events",
+   "added": "2026-11-11",
+   "genreGuess": "R&B/Soul"
+  },
+  {
    "id": "2027-04-10-offbroadway-rasputina",
    "date": "2027-04-10",
    "time": "20:00",
@@ -7149,19 +7235,6 @@
    "source": "https://www.offbroadwaystl.com/shows/rasputina-10-apr",
    "added": "2026-12-11",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-04-11-offbroadway-melrose-avenue---the-50-shades-of-g-day-tour",
-   "date": "2027-04-11",
-   "time": "",
-   "artist": "Melrose Avenue – The 50 Shades of G'Day Tour",
-   "support": "",
-   "venue": "offbroadway",
-   "price": "Ticketed",
-   "tickets": "https://www.offbroadwaystl.com/shows/melrose-avenue-the-50-shades-of-g-day-tour-11-apr",
-   "source": "https://www.offbroadwaystl.com/",
-   "added": "2026-12-07",
-   "genreGuess": "Pop"
   },
   {
    "id": "2027-04-11-sinkhole-oscar-lindsey",
@@ -7179,6 +7252,19 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-04-11-offbroadway-melrose-avenue---the-50-shades-of-g-day-tour",
+   "date": "2027-04-11",
+   "time": "",
+   "artist": "Melrose Avenue – The 50 Shades of G'Day Tour",
+   "support": "",
+   "venue": "offbroadway",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/melrose-avenue-the-50-shades-of-g-day-tour-11-apr",
+   "source": "https://www.offbroadwaystl.com/",
+   "added": "2026-12-07",
+   "genreGuess": "Pop"
+  },
+  {
    "id": "2027-04-14-delmar-matt-nathanson",
    "date": "2027-04-14",
    "time": "",
@@ -7187,18 +7273,6 @@
    "venue": "delmar",
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/event/06006562994B5E0C?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
-   "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2027-04-15-delmar-matt-nathanson",
-   "date": "2027-04-15",
-   "time": "",
-   "artist": "Matt Nathanson",
-   "support": "",
-   "venue": "delmar",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/0600656299515E1E?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=8",
    "genreGuess": "Singer-Songwriter"
   },
@@ -7216,6 +7290,18 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-04-15-delmar-matt-nathanson",
+   "date": "2027-04-15",
+   "time": "",
+   "artist": "Matt Nathanson",
+   "support": "",
+   "venue": "delmar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656299515E1E?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
    "id": "2027-04-16-sheldon-julian-lage",
    "date": "2027-04-16",
    "time": "19:00",
@@ -7227,6 +7313,19 @@
    "tickets": "https://www.metrotix.com/events/detail/julian-lage",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2027-04-17-sovereign-ravenscoon--sanctuary-tour",
+   "date": "2027-04-17",
+   "time": "21:00",
+   "artist": "Ravenscoon: Sanctuary Tour",
+   "support": "",
+   "venue": "sovereign",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/98724778",
+   "source": "https://oldrockhouse.com/concert-calendar/",
+   "added": "2026-12-16",
+   "ages": "18+"
   },
   {
    "id": "2027-04-17-offbroadway-tim-barry",
@@ -7333,18 +7432,6 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2027-05-02-pageant-brian-culbertson",
-   "date": "2027-05-02",
-   "time": "",
-   "artist": "Brian Culbertson",
-   "support": "",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006549C278CDDF?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
-   "genreGuess": "Jazz"
-  },
-  {
    "id": "2027-05-02-orh-chris-knight",
    "date": "2027-05-02",
    "time": "20:00",
@@ -7356,6 +7443,18 @@
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-12-04",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2027-05-02-pageant-brian-culbertson",
+   "date": "2027-05-02",
+   "time": "",
+   "artist": "Brian Culbertson",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006549C278CDDF?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2027-05-04-sheldon-mark-stoffel-trio",
@@ -7408,18 +7507,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-05-06-pageant-emily-ann-roberts",
-   "date": "2027-05-06",
-   "time": "",
-   "artist": "Emily Ann Roberts",
-   "support": "Kenny Whitmire",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.thepageant.com/event/emily-ann-roberts-050627/",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
-   "genreGuess": "Country"
-  },
-  {
    "id": "2027-05-06-sovereign-the-ultimate-doors",
    "date": "2027-05-06",
    "time": "20:00",
@@ -7431,6 +7518,18 @@
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-12-11",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-05-06-pageant-emily-ann-roberts",
+   "date": "2027-05-06",
+   "time": "",
+   "artist": "Emily Ann Roberts",
+   "support": "Kenny Whitmire",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.thepageant.com/event/emily-ann-roberts-050627/",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
+   "genreGuess": "Country"
   },
   {
    "id": "2027-05-07-sheldon-lizz-wright",
@@ -7470,6 +7569,18 @@
    "source": "https://www.offbroadwaystl.com/shows/racing-mount-pleasant-18-may",
    "added": "2026-12-11",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-05-23-orh-pete-yorn---you-and-me-solo-acoustic",
+   "date": "2027-05-23",
+   "time": "20:00",
+   "artist": "Pete Yorn – You and Me Solo Acoustic",
+   "support": "",
+   "venue": "orh",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/47507933",
+   "source": "https://oldrockhouse.com/concert-calendar/",
+   "added": "2026-12-16"
   }
  ],
  "lastDeep": "2026-12-07"
