@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-15T11:52:52.732Z",
+ "updated": "2026-12-16T10:36:03.692Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -1713,17 +1713,6 @@
     "t": "Permanent Holiday"
    }
   },
-  "milk and bone": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ea/72/16/ea721686-84b4-48a3-9cb1-494e42ad7c9c/3663729368973_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/milk-bone/675265030",
-   "checked": "2026-11-18",
-   "last": "2026-12-15",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3c/83/50/3c83507f-9613-1644-f138-d07e062d2d51/mzaf_6079345186185959763.plus.aac.p.m4a",
-    "t": "Pressure"
-   }
-  },
   "mod sun": {
    "none": true,
    "checked": "2026-12-10"
@@ -1731,17 +1720,6 @@
   "moe": {
    "none": true,
    "checked": "2026-11-20"
-  },
-  "mother soki": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ec/5b/9d/ec5b9da9-4260-2e89-a063-c3d98a1e2060/810090098029_Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mother-soki/1660818590",
-   "checked": "2026-11-18",
-   "last": "2026-12-15",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e4/95/f3/e495f322-b3a6-ba15-7c4b-cd742f46a960/mzaf_12705613816453742877.plus.aac.p.m4a",
-    "t": "Rivet Gun"
-   }
   },
   "motifv": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/c4/a2/ea/c4a2ea90-738a-98f4-5c42-5aff2c061a64/artwork.jpg/400x400bb.jpg",
@@ -2451,10 +2429,6 @@
    "none": true,
    "checked": "2026-11-19"
   },
-  "sub mission electronic tuesdays": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "sublime": {
    "none": true,
    "checked": "2026-11-20"
@@ -2997,18 +2971,6 @@
   }
  },
  "shows": {
-  "2026-12-15-blackbox-sub-mission-electronic-tuesdays--sprouted": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-larimer-milk---bone": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-lostlake-mother-soki": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "2026-12-16-boettcher-john-denver---a-rocky-mountain-christmas-with-the-colorado-symphony": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/John-Denver-Holiday-720x400-1.jpg",
    "src": "venue"

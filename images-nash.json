@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-15T11:55:31.953Z",
+ "updated": "2026-12-16T10:38:07.728Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -18,17 +18,13 @@
     "t": "Fall In Love Again"
    }
   },
-  "amelia eisenhauer": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "amy grant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
    "src": "apple",
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-15",
+   "last": "2026-12-16",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -106,10 +102,6 @@
     "t": "Goodness of God (Live)"
    }
   },
-  "charles esten": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "charley crockett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/8f/51/a98f515f-91ce-77fb-6afb-f4f691501323/195081519548.jpg/400x400bb.jpg",
    "src": "apple",
@@ -149,10 +141,6 @@
   "clutch": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "cowpokes": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "daily bread": {
    "none": true,
@@ -332,10 +320,6 @@
     "t": "When Luck Goes South"
    }
   },
-  "john corabi and brother cane": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "john oliver live": {
    "none": true,
    "checked": "2026-12-09"
@@ -487,7 +471,7 @@
    "appleId": 254564159,
    "link": "https://music.apple.com/us/artist/nashville-symphony/254564159",
    "checked": "2026-12-08",
-   "last": "2026-12-15",
+   "last": "2026-12-18",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b4/98/4a/b4984a38-2172-98e8-b736-7eb16349b9c4/mzaf_9920571242737346243.plus.aac.p.m4a",
     "t": "Symphony No. 5"
@@ -600,10 +584,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6c/c2/db6cc284-0384-38a3-0a6c-88c6ab2d9814/mzaf_9105124563116581811.plus.aac.p.m4a",
     "t": "Denial"
    }
-  },
-  "shannon mcnally": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "signals": {
    "none": true,
@@ -808,42 +788,6 @@
   }
  },
  "shows": {
-  "2026-12-15-basementeast-john-corabi-and-brother-cane": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-basementnash-new-faces-night": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-eastsidebowl-cowpokes": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-eastsidebowl-shannon-mcnally": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-grandoleopry-for-king---country": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
-  "2026-12-15-schermerhorn-charles-esten": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-schermerhorn-nashville-symphony--bluebird-christmas": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-15-thirdlindsley-amelia-eisenhauer": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "2026-12-16-bluebirdcafe-joe-scutella": {
    "none": true,
    "checked": "2026-12-08"

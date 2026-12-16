@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-15T11:53:27.340Z",
+ "updated": "2026-12-16T10:36:03.700Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -297,10 +297,6 @@
     "t": "Miss You Now"
    }
   },
-  "bryan andrews": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "buena vista social club performed by cafe jaleo": {
    "none": true,
    "checked": "2026-12-13"
@@ -325,17 +321,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/f0/df/e8/f0dfe880-e254-d0c1-80f3-f54950e956ca/mzaf_11910456420787640879.plus.aac.p.m4a",
     "t": "Fishin' with You"
-   }
-  },
-  "cece winans": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d7/7d/63/d77d63d8-44f7-9f75-b4c7-19cc20239120/886449027057.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/cece-winans/655149",
-   "checked": "2026-11-17",
-   "last": "2026-12-15",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/6c/d8/3e/6cd83ed0-dbd4-886d-3625-885e03abe4d8/mzaf_16835442316880082739.plus.aac.p.m4a",
-    "t": "Goodness of God (Live)"
    }
   },
   "cel genesis": {
@@ -438,10 +423,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/2e/e8/d9/2ee8d911-accc-6f8c-97dd-2c9031c962c2/mzaf_2435580826703156920.plus.aac.p.m4a",
     "t": "Let the Good Times Roll"
    }
-  },
-  "cole phillips": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "cory branan": {
    "none": true,
@@ -1183,17 +1164,6 @@
   "joey harkum": {
    "none": true,
    "checked": "2026-11-18"
-  },
-  "john cameron mitchell": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b6/1f/33/b61f33dc-73bc-b903-f3f9-64870aff2411/791558458435.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/john-cameron-mitchell/2621998",
-   "checked": "2026-11-17",
-   "last": "2026-12-15",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bc/3d/33/bc3d33a9-9bf6-d669-cd4b-b696136507dd/mzaf_8218876158356563126.plus.aac.p.m4a",
-    "t": "Wick"
-   }
   },
   "john nemeth": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/23/85/0a/23850af7-fc2f-b862-0aa1-f85752885fa5/mzi.dcehescy.jpg/400x400bb.jpg",
@@ -2079,17 +2049,6 @@
     "t": "Now She's Gone"
    }
   },
-  "the grouch and eligh": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/c6/78/c3/c678c370-fa49-f451-3c86-4f95bb4bee14/T_C-1500x1500.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-grouch-eligh/74716191",
-   "checked": "2026-11-17",
-   "last": "2026-12-15",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/32/af/bf32afee-7dfc-261e-ed8e-aa9f5204e931/mzaf_3996691952988997267.plus.aac.p.m4a",
-    "t": "Say Eligh! Say Grouch! (Instrumental)"
-   }
-  },
   "the growlers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4d/a1/9d/4da19d4a-dcac-d864-f48a-f2045ffe8581/82492.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2389,17 +2348,6 @@
     "t": "Metamodernity"
    }
   },
-  "venna": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/60/ee/4b/60ee4be2-19c1-8f6d-1d4b-8e054d7221a5/cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/venna/1508130647",
-   "checked": "2026-11-17",
-   "last": "2026-12-15",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/35/ec/f5/35ecf5da-674d-139a-ebfa-b4ac0db22efa/mzaf_3808954157423387625.plus.aac.p.m4a",
-    "t": "Sicily' Box (feat. Marco Bernardis & Rocco Palladino)"
-   }
-  },
   "wheeler walker jr": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/87/1e/55/871e558b-7fd4-fe4d-fa01-9858bfea820b/712758988478_WWJRamFINALpx.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2518,30 +2466,6 @@
  },
  "shows": {
   "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-15-azfinancial-cece-winans": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-15-crescentballroom-venna": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-15-dirtydrummer-cole-phillips": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-15-marqueetempe-the-grouch---eligh": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-15-valleybar-bryan-andrews": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-15-vanburen-john-cameron-mitchell": {
    "none": true,
    "checked": "2026-12-07"
   },

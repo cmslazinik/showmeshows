@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-15T11:53:27.334Z",
+ "updated": "2026-12-16T10:36:03.696Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -34,10 +34,6 @@
    "last": "2027-02-19",
    "pvNone": "2026-11-23"
   },
-  "ashley davis": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
   "atmosphere": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/17/a9/66/17a966c4-467f-a0db-32e2-79082bdaa4a9/19871.jpg/400x400bb.jpg",
    "src": "apple",
@@ -48,10 +44,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/d1/fc/ebd1fc8c-63b6-b44d-4656-7af7308b6edb/mzaf_16436378261354727254.plus.aac.p.m4a",
     "t": "Nostalgia"
    }
-  },
-  "bach s musical offering": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "back alley": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/fa/db/22/fadb227e-207a-b824-fc15-1e861527d533/artwork.jpg/400x400bb.jpg",
@@ -1292,14 +1284,6 @@
   }
  },
  "shows": {
-  "2026-12-15-kcfolly-bach-s-musical-offering--chamber-music-society-of-lincoln-center-": {
-   "img": "https://chambermusic.org/wp-content/uploads/2026/03/2612_bachoffering.jpg",
-   "src": "venue"
-  },
-  "2026-12-15-kclied-ashley-davis--winter-solstice-concert--a-midwinter-gathering": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-16-kcmidland-the-hip-hop-nutcracker": {
    "none": true,
    "checked": "2026-12-07"

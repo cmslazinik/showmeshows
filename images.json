@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-15T11:52:52.720Z",
+ "updated": "2026-12-16T10:36:03.684Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -499,6 +499,11 @@
    "last": "2027-03-06",
    "pvNone": "2026-11-24"
   },
+  "emo night brooklyn": {
+   "none": true,
+   "checked": "2026-12-16",
+   "skip": "event"
+  },
   "emo orchestra": {
    "none": true,
    "checked": "2026-11-17"
@@ -508,7 +513,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/eric-lysaght/768290888",
    "checked": "2026-11-17",
-   "last": "2026-12-15",
+   "last": "2026-12-23",
    "pvNone": "2026-11-23"
   },
   "erin bode": {
@@ -587,6 +592,11 @@
    "none": true,
    "checked": "2026-11-17"
   },
+  "gimme gimme disco": {
+   "none": true,
+   "checked": "2026-12-16",
+   "skip": "event"
+  },
   "grace potter and the trespassers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/76/b0/9d76b00f-f30c-ac3f-e553-986a21f59df6/19CRGIM11892.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -664,6 +674,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/18/0e/77/180e7756-60d3-4209-6563-6805c89d8f3b/mzaf_10099015405051954643.plus.aac.p.m4a",
     "t": "Man on the Moon"
+   }
+  },
+  "house of heavy": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/db/eb/b7/dbebb71f-1dc8-ce69-c68d-3dddfb67ff62/mzi.nsquacbd.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 299471461,
+   "link": "https://music.apple.com/us/artist/house-of-heavy/299471461",
+   "checked": "2026-12-16",
+   "last": "2027-01-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview71/v4/f9/aa/f0/f9aaf078-cd18-c7f3-2c48-7b0454d01e88/mzaf_6557142958645027594.plus.aac.p.m4a",
+    "t": "Stay"
    }
   },
   "houseplant": {
@@ -837,6 +859,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2d/92/33/2d923305-f297-24d5-a98b-2eb9723d1b19/mzaf_15194780624445180827.plus.aac.p.m4a",
     "t": "Dirty Secrets"
+   }
+  },
+  "kingofthehill": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b6/f6/89/b6f689ce-9601-de11-aa01-c61cf461c107/301652040377.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1687183517,
+   "link": "https://music.apple.com/us/artist/kingofthehill/1687183517",
+   "checked": "2026-12-16",
+   "last": "2027-01-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/2b/5a/b2/2b5ab2df-fd96-f9cb-7a53-1c71fc729d9c/mzaf_9266980401436354897.plus.aac.p.m4a",
+    "t": "If I Say (Acoustic Version)"
    }
   },
   "kpop night": {
@@ -1050,6 +1084,18 @@
     "t": "Little Red Corvette"
    }
   },
+  "mitchell matthews and the media": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/bf/d2/4cbfd2a6-e827-d0e3-7805-7416541f02d1/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1824861405,
+   "link": "https://music.apple.com/us/artist/mitchell-matthews-the-media/1824861405",
+   "checked": "2026-12-16",
+   "last": "2026-12-26",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b5/32/9f/b5329ffd-a0cf-e7a2-5871-a70ab0aae91e/mzaf_3645414938974098284.plus.aac.p.m4a",
+    "t": "Memaria"
+   }
+  },
   "modi": {
    "none": true,
    "checked": "2026-11-19"
@@ -1227,6 +1273,10 @@
     "t": "Stone Love"
    }
   },
+  "pete yorn you and me solo acoustic": {
+   "none": true,
+   "checked": "2026-12-16"
+  },
   "pigeons playing ping pong": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/b6/3c/02b63ccf-f987-cc11-b970-1c61cb57dd60/888295102223.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1276,6 +1326,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ca/c4/45cac43a-42ea-6dd2-7815-a2794938f99d/mzaf_2007570927446242291.plus.aac.p.m4a",
     "t": "Transylvanian Concubine"
    }
+  },
+  "ravenscoon": {
+   "none": true,
+   "checked": "2026-12-16"
   },
   "red not chili peppers": {
    "none": true,
@@ -1711,6 +1765,11 @@
    "none": true,
    "checked": "2026-12-11"
   },
+  "the trl party": {
+   "none": true,
+   "checked": "2026-12-16",
+   "skip": "event"
+  },
   "the ultimate doors": {
    "none": true,
    "checked": "2026-12-11"
@@ -1986,14 +2045,6 @@
   }
  },
  "shows": {
-  "2026-12-15-bob-eric-lysaght": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-15-sheldon-lola-kristine--home-for-the-holidays--coffee-concert-": {
-   "img": "https://www.metrotix.com/assets/img/LolaKristine_spotlight-9d0ebbda1f.jpg",
-   "src": "venue"
-  },
   "2026-12-16-bob-emily-wallace": {
    "none": true,
    "checked": "2026-12-07"
@@ -2242,6 +2293,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2026-12-26-duck-mitchell-matthews---the-media": {
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/12/The-Pageant-Website.jpg",
+   "src": "venue"
+  },
   "2026-12-26-orh-jake-s-leg--twenty-north-reunion": {
    "none": true,
    "checked": "2026-12-07"
@@ -2322,6 +2377,10 @@
    "img": "https://www.cityofedwardsville.com/ImageRepository/Document?documentID=5903",
    "src": "venue"
   },
+  "2027-01-09-delmar-the-trl-party--the-ultimate-2000s-throwback-party": {
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/11/010927_TRLParty_Web.jpg",
+   "src": "venue"
+  },
   "2027-01-09-fox-the-temptations-farewell-tour": {
    "none": true,
    "checked": "2026-12-07"
@@ -2350,6 +2409,14 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "2027-01-15-delmar-kingofthehill": {
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/11/011527_KOTH_website.jpg",
+   "src": "venue"
+  },
+  "2027-01-15-duck-house-of-heavy": {
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/12/011527_HOH_Web.jpg",
+   "src": "venue"
+  },
   "2027-01-15-offbroadway-the-late-greats": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af3756b3696b4a732951332_27-01-15_TheLateGreats_FBEvent.jpeg",
    "src": "venue"
@@ -2357,6 +2424,10 @@
   "2027-01-15-orh-bootygroove-ft--hazard-to-ya-booty---the-grooveliner": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-01-16-duck-gimme-gimme-disco--the-ultimate-abba---disco-party": {
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/12/011627_GGD_Web.jpg",
+   "src": "venue"
   },
   "2027-01-16-factory-hip-hop-orchestra": {
    "none": true,
@@ -2421,6 +2492,10 @@
   "2027-01-28-sovereign-aj-mclean-presents-alexander-james--the-better-man-tour": {
    "none": true,
    "checked": "2026-12-07"
+  },
+  "2027-01-29-duck-emo-night-brooklyn--an-emo---pop-punk-party": {
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/12/012927_ENB_Web.jpg",
+   "src": "venue"
   },
   "2027-01-29-offbroadway-deaf-castle": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b186c5226ee76a32f5b2c51_27-01-29_DeafCastle_FBEvent.jpeg",
@@ -3006,6 +3081,10 @@
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b0db16f632f766a1600703f_27-04-17_TimBarry_FBEvent.jpeg",
    "src": "venue"
   },
+  "2027-04-17-sovereign-ravenscoon--sanctuary-tour": {
+   "none": true,
+   "checked": "2026-12-16"
+  },
   "2027-04-18-pageant-the-interrupters": {
    "none": true,
    "checked": "2026-12-08"
@@ -3077,6 +3156,10 @@
   "2027-05-18-offbroadway-racing-mount-pleasant": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af74597becb62320de6acb6_27-05-18_RacingMountPleasant_FBEvent.jpeg",
    "src": "venue"
+  },
+  "2027-05-23-orh-pete-yorn---you-and-me-solo-acoustic": {
+   "none": true,
+   "checked": "2026-12-16"
   }
  },
  "generic": [
