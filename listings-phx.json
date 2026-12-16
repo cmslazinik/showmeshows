@@ -1,22 +1,8 @@
 {
- "updated": "2026-12-13T12:18:55Z",
+ "updated": "2026-12-16T12:18:10Z",
  "note": "Phoenix listings. Refreshed by the Phoenix scheduled update (see updates/RULES.md).",
  "lastDeep": "2026-11-15",
  "shows": [
-  {
-   "id": "2026-11-15-mimtheater-the-tallest-man-on-earth",
-   "date": "2026-11-15",
-   "time": "19:00",
-   "artist": "The Tallest Man On Earth",
-   "support": "",
-   "venue": "mimtheater",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43480624-tallest-man-on-earth-at-musical-instrument-museum",
-   "source": "https://www.songkick.com/concerts/43480624-tallest-man-on-earth-at-musical-instrument-museum",
-   "timeNote": "doors",
-   "added": "2026-11-15",
-   "genreGuess": "Singer-Songwriter"
-  },
   {
    "id": "2026-11-15-vanburen-dragonforce",
    "date": "2026-11-15",
@@ -83,6 +69,46 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
+   "id": "2026-11-15-mimtheater-the-tallest-man-on-earth",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "artist": "The Tallest Man On Earth",
+   "support": "",
+   "venue": "mimtheater",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43480624-tallest-man-on-earth-at-musical-instrument-museum",
+   "source": "https://www.songkick.com/concerts/43480624-tallest-man-on-earth-at-musical-instrument-museum",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2026-11-16-valleybar-the-hails",
+   "date": "2026-11-16",
+   "time": "",
+   "artist": "The Hails",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43288521-hails-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43288521-hails-at-valley-bar",
+   "added": "2026-11-15",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-11-16-mimtheater-big-richard",
+   "date": "2026-11-16",
+   "time": "",
+   "artist": "Big Richard",
+   "support": "",
+   "venue": "mimtheater",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43480626-big-richard-at-musical-instrument-museum",
+   "source": "https://www.songkick.com/concerts/43480626-big-richard-at-musical-instrument-museum",
+   "added": "2026-11-15",
+   "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
    "id": "2026-11-16-footprint-teddy-swims",
    "date": "2026-11-16",
    "time": "19:00",
@@ -111,30 +137,56 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-11-16-valleybar-the-hails",
-   "date": "2026-11-16",
+   "id": "2026-11-17-valleybar-yana",
+   "date": "2026-11-17",
    "time": "",
-   "artist": "The Hails",
+   "artist": "Yana",
    "support": "",
    "venue": "valleybar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43288521-hails-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43288521-hails-at-valley-bar",
+   "tickets": "https://www.songkick.com/concerts/43333092-yana-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43333092-yana-at-valley-bar",
    "added": "2026-11-15",
-   "genreGuess": "Indie/Alt"
+   "genreGuess": "Other"
   },
   {
-   "id": "2026-11-16-mimtheater-big-richard",
-   "date": "2026-11-16",
+   "id": "2026-11-17-mimtheater-lucia-micarelli",
+   "date": "2026-11-17",
    "time": "",
-   "artist": "Big Richard",
+   "artist": "Lucia Micarelli",
    "support": "",
    "venue": "mimtheater",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43480626-big-richard-at-musical-instrument-museum",
-   "source": "https://www.songkick.com/concerts/43480626-big-richard-at-musical-instrument-museum",
+   "tickets": "https://www.songkick.com/concerts/43480628-lucia-micarelli-at-musical-instrument-museum",
+   "source": "https://www.songkick.com/concerts/43480628-lucia-micarelli-at-musical-instrument-museum",
    "added": "2026-11-15",
-   "genreGuess": "Americana/Folk/Bluegrass"
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-11-17-rebellounge-gavn-",
+   "date": "2026-11-17",
+   "time": "",
+   "artist": "gavn!",
+   "support": "",
+   "venue": "rebellounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43480629-gavn-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43480629-gavn-at-rebel-lounge",
+   "added": "2026-11-15",
+   "genreGuess": "Pop"
+  },
+  {
+   "id": "2026-11-17-rebellounge-glide",
+   "date": "2026-11-17",
+   "time": "",
+   "artist": "Glide",
+   "support": "",
+   "venue": "rebellounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43481780-glide-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43481780-glide-at-rebel-lounge",
+   "added": "2026-11-15",
+   "genreGuess": "Other"
   },
   {
    "id": "2026-11-17-marqueetempe-gwar",
@@ -193,58 +245,6 @@
    "genreGuess": "Pop"
   },
   {
-   "id": "2026-11-17-valleybar-yana",
-   "date": "2026-11-17",
-   "time": "",
-   "artist": "Yana",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43333092-yana-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43333092-yana-at-valley-bar",
-   "added": "2026-11-15",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2026-11-17-mimtheater-lucia-micarelli",
-   "date": "2026-11-17",
-   "time": "",
-   "artist": "Lucia Micarelli",
-   "support": "",
-   "venue": "mimtheater",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43480628-lucia-micarelli-at-musical-instrument-museum",
-   "source": "https://www.songkick.com/concerts/43480628-lucia-micarelli-at-musical-instrument-museum",
-   "added": "2026-11-15",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-11-17-rebellounge-gavn-",
-   "date": "2026-11-17",
-   "time": "",
-   "artist": "gavn!",
-   "support": "",
-   "venue": "rebellounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43480629-gavn-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43480629-gavn-at-rebel-lounge",
-   "added": "2026-11-15",
-   "genreGuess": "Pop"
-  },
-  {
-   "id": "2026-11-17-rebellounge-glide",
-   "date": "2026-11-17",
-   "time": "",
-   "artist": "Glide",
-   "support": "",
-   "venue": "rebellounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43481780-glide-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43481780-glide-at-rebel-lounge",
-   "added": "2026-11-15",
-   "genreGuess": "Other"
-  },
-  {
    "id": "2026-11-18-vanburen-clara-la-san",
    "date": "2026-11-18",
    "time": "",
@@ -297,35 +297,6 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2026-11-19-luckys-kaleo-wassman",
-   "date": "2026-11-19",
-   "time": "18:00",
-   "artist": "Kaleo Wassman",
-   "support": "Gabo Fayuca, Chris Bowen",
-   "venue": "luckys",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43410272-kaleo-wassman-at-luckys-indoor-outdoor",
-   "source": "https://www.songkick.com/concerts/43410272-kaleo-wassman-at-luckys-indoor-outdoor",
-   "timeNote": "doors",
-   "added": "2026-11-15",
-   "priceRange": "$20–$35",
-   "genreGuess": "Rock"
-  },
-  {
-   "id": "2026-11-19-celebrityphx-the-psychedelic-furs",
-   "date": "2026-11-19",
-   "time": "19:30",
-   "artist": "The Psychedelic Furs",
-   "support": "",
-   "venue": "celebrityphx",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43268058-psychedelic-furs-at-celebrity-theatre",
-   "source": "https://www.songkick.com/concerts/43268058-psychedelic-furs-at-celebrity-theatre",
-   "timeNote": "doors",
-   "added": "2026-11-15",
-   "genreGuess": "Rock"
-  },
-  {
    "id": "2026-11-19-walterstudios-hurricane-wisdom",
    "date": "2026-11-19",
    "time": "",
@@ -365,46 +336,33 @@
    "genreGuess": "Punk/Emo"
   },
   {
-   "id": "2026-11-20-dirtydrummer-jerusafunk",
-   "date": "2026-11-20",
-   "time": "19:00",
-   "artist": "Jerusafunk",
-   "support": "",
-   "venue": "dirtydrummer",
+   "id": "2026-11-19-luckys-kaleo-wassman",
+   "date": "2026-11-19",
+   "time": "18:00",
+   "artist": "Kaleo Wassman",
+   "support": "Gabo Fayuca, Chris Bowen",
+   "venue": "luckys",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43322750-jerusafunk-at-dirty-drummer",
-   "source": "https://www.songkick.com/concerts/43322750-jerusafunk-at-dirty-drummer",
+   "tickets": "https://www.songkick.com/concerts/43410272-kaleo-wassman-at-luckys-indoor-outdoor",
+   "source": "https://www.songkick.com/concerts/43410272-kaleo-wassman-at-luckys-indoor-outdoor",
    "timeNote": "doors",
    "added": "2026-11-15",
-   "genreGuess": "Funk/Jam"
+   "priceRange": "$20–$35",
+   "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-20-marqueetempe-isaiah-rashad",
-   "date": "2026-11-20",
-   "time": "20:00",
-   "artist": "Isaiah Rashad",
+   "id": "2026-11-19-celebrityphx-the-psychedelic-furs",
+   "date": "2026-11-19",
+   "time": "19:30",
+   "artist": "The Psychedelic Furs",
    "support": "",
-   "venue": "marqueetempe",
+   "venue": "celebrityphx",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43407717-isaiah-rashad-at-marquee-theatre",
-   "source": "https://www.songkick.com/concerts/43407717-isaiah-rashad-at-marquee-theatre",
+   "tickets": "https://www.songkick.com/concerts/43268058-psychedelic-furs-at-celebrity-theatre",
+   "source": "https://www.songkick.com/concerts/43268058-psychedelic-furs-at-celebrity-theatre",
    "timeNote": "doors",
    "added": "2026-11-15",
-   "genreGuess": "Hip-Hop/Rap"
-  },
-  {
-   "id": "2026-11-20-sunbartempe-the-reaper",
-   "date": "2026-11-20",
-   "time": "21:00",
-   "artist": "The Reaper",
-   "support": "",
-   "venue": "sunbartempe",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43475487-reaper-at-sunbar-tempe",
-   "source": "https://www.songkick.com/concerts/43475487-reaper-at-sunbar-tempe",
-   "timeNote": "doors",
-   "added": "2026-11-15",
-   "genreGuess": "Electronic/DJ"
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-11-20-crescentballroom-sueco",
@@ -498,18 +456,46 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-11-21-talkingstickamp-three-days-grace",
-   "date": "2026-11-21",
+   "id": "2026-11-20-dirtydrummer-jerusafunk",
+   "date": "2026-11-20",
    "time": "19:00",
-   "artist": "Three Days Grace",
-   "support": "I Prevail, The Funeral Portrait",
-   "venue": "talkingstickamp",
+   "artist": "Jerusafunk",
+   "support": "",
+   "venue": "dirtydrummer",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/42882747-three-days-grace-at-talking-stick-resort-amphitheatre",
-   "source": "https://www.songkick.com/concerts/42882747-three-days-grace-at-talking-stick-resort-amphitheatre",
+   "tickets": "https://www.songkick.com/concerts/43322750-jerusafunk-at-dirty-drummer",
+   "source": "https://www.songkick.com/concerts/43322750-jerusafunk-at-dirty-drummer",
    "timeNote": "doors",
    "added": "2026-11-15",
-   "genreGuess": "Rock"
+   "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2026-11-20-marqueetempe-isaiah-rashad",
+   "date": "2026-11-20",
+   "time": "20:00",
+   "artist": "Isaiah Rashad",
+   "support": "",
+   "venue": "marqueetempe",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43407717-isaiah-rashad-at-marquee-theatre",
+   "source": "https://www.songkick.com/concerts/43407717-isaiah-rashad-at-marquee-theatre",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2026-11-20-sunbartempe-the-reaper",
+   "date": "2026-11-20",
+   "time": "21:00",
+   "artist": "The Reaper",
+   "support": "",
+   "venue": "sunbartempe",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43475487-reaper-at-sunbar-tempe",
+   "source": "https://www.songkick.com/concerts/43475487-reaper-at-sunbar-tempe",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-11-21-marqueetempe-baby-smoove",
@@ -577,6 +563,33 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2026-11-21-talkingstickamp-three-days-grace",
+   "date": "2026-11-21",
+   "time": "19:00",
+   "artist": "Three Days Grace",
+   "support": "I Prevail, The Funeral Portrait",
+   "venue": "talkingstickamp",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/42882747-three-days-grace-at-talking-stick-resort-amphitheatre",
+   "source": "https://www.songkick.com/concerts/42882747-three-days-grace-at-talking-stick-resort-amphitheatre",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-11-22-rebellounge-adam-doleac",
+   "date": "2026-11-22",
+   "time": "",
+   "artist": "Adam Doleac",
+   "support": "Aj Odneal",
+   "venue": "rebellounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43353755-adam-doleac-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43353755-adam-doleac-at-rebel-lounge",
+   "added": "2026-11-15",
+   "genreGuess": "Country"
+  },
+  {
    "id": "2026-11-22-crescentballroom-as-i-lay-dying",
    "date": "2026-11-22",
    "time": "19:30",
@@ -603,19 +616,6 @@
    "added": "2026-11-15",
    "timeNote": "doors",
    "genreGuess": "Jazz"
-  },
-  {
-   "id": "2026-11-22-rebellounge-adam-doleac",
-   "date": "2026-11-22",
-   "time": "",
-   "artist": "Adam Doleac",
-   "support": "Aj Odneal",
-   "venue": "rebellounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43353755-adam-doleac-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43353755-adam-doleac-at-rebel-lounge",
-   "added": "2026-11-15",
-   "genreGuess": "Country"
   },
   {
    "id": "2026-11-23-rebellounge-ladrones--mx-",
@@ -722,49 +722,6 @@
    "genreGuess": "Latin"
   },
   {
-   "id": "2026-11-25-ranchoochoa-los-huracanes-del-norte",
-   "date": "2026-11-25",
-   "time": "18:00",
-   "artist": "Los Huracanes del Norte",
-   "support": "Los Dos de Tamaulipas",
-   "venue": "ranchoochoa",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43287975-los-huracanes-del-norte-at-rancho-ochoa",
-   "source": "https://www.songkick.com/concerts/43287975-los-huracanes-del-norte-at-rancho-ochoa",
-   "timeNote": "doors",
-   "added": "2026-11-15",
-   "priceRange": "$70–$100",
-   "genreGuess": "Latin"
-  },
-  {
-   "id": "2026-11-25-valleybar-veronica-everheart",
-   "date": "2026-11-25",
-   "time": "18:30",
-   "artist": "Veronica Everheart",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43500320-veronica-everheart-at-valley-bar",
-   "source": "https://www.valleybarphx.com/",
-   "added": "2026-11-15",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2026-11-25-walterwherehouse-seth-troxler",
-   "date": "2026-11-25",
-   "time": "21:00",
-   "artist": "Seth Troxler",
-   "support": "",
-   "venue": "walterwherehouse",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43467995-seth-troxler-at-walter-wherehouse",
-   "source": "https://www.songkick.com/concerts/43467995-seth-troxler-at-walter-wherehouse",
-   "timeNote": "doors",
-   "added": "2026-11-15",
-   "priceRange": "$22–$30",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
    "id": "2026-11-25-ranchoochoa-el-fantasma",
    "date": "2026-11-25",
    "time": "",
@@ -817,17 +774,47 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-27-valleybar-quinn-ayres-album-release-show",
-   "date": "2026-11-27",
+   "id": "2026-11-25-ranchoochoa-los-huracanes-del-norte",
+   "date": "2026-11-25",
+   "time": "18:00",
+   "artist": "Los Huracanes del Norte",
+   "support": "Los Dos de Tamaulipas",
+   "venue": "ranchoochoa",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43287975-los-huracanes-del-norte-at-rancho-ochoa",
+   "source": "https://www.songkick.com/concerts/43287975-los-huracanes-del-norte-at-rancho-ochoa",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "priceRange": "$70–$100",
+   "genreGuess": "Latin"
+  },
+  {
+   "id": "2026-11-25-valleybar-veronica-everheart",
+   "date": "2026-11-25",
    "time": "18:30",
-   "artist": "Quinn Ayres Album Release Show",
-   "support": "Mo Maduro, Mario Why, Ms. Moody",
+   "artist": "Veronica Everheart",
+   "support": "",
    "venue": "valleybar",
    "price": "Ticketed",
-   "tickets": "https://www.valleybarphx.com/",
+   "tickets": "https://www.songkick.com/concerts/43500320-veronica-everheart-at-valley-bar",
    "source": "https://www.valleybarphx.com/",
-   "added": "2026-11-25",
-   "genreGuess": "Hip-Hop/Rap"
+   "added": "2026-11-15",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-11-25-walterwherehouse-seth-troxler",
+   "date": "2026-11-25",
+   "time": "21:00",
+   "artist": "Seth Troxler",
+   "support": "",
+   "venue": "walterwherehouse",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43467995-seth-troxler-at-walter-wherehouse",
+   "source": "https://www.songkick.com/concerts/43467995-seth-troxler-at-walter-wherehouse",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "priceRange": "$22–$30",
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-11-27-vanburen-imminence",
@@ -934,31 +921,16 @@
    "genreGuess": "Pop"
   },
   {
-   "id": "2026-11-28-valleybar-gnarwhal-jrz",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "artist": "Gnarwhal JRZ",
-   "support": "",
+   "id": "2026-11-27-valleybar-quinn-ayres-album-release-show",
+   "date": "2026-11-27",
+   "time": "18:30",
+   "artist": "Quinn Ayres Album Release Show",
+   "support": "Mo Maduro, Mario Why, Ms. Moody",
    "venue": "valleybar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43465738-gnarwhal-jrz-at-valley-bar",
+   "tickets": "https://www.valleybarphx.com/",
    "source": "https://www.valleybarphx.com/",
-   "added": "2026-11-15",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2026-11-28-ninthjackson-key-glock",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "artist": "Key Glock",
-   "support": "",
-   "venue": "ninthjackson",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43487846-key-glock-at-9th-and-jackson",
-   "source": "https://www.songkick.com/concerts/43487846-key-glock-at-9th-and-jackson",
-   "timeNote": "doors",
-   "added": "2026-11-15",
-   "priceRange": "$30–$65",
+   "added": "2026-11-25",
    "genreGuess": "Hip-Hop/Rap"
   },
   {
@@ -1040,30 +1012,32 @@
    "genreGuess": "Latin"
   },
   {
-   "id": "2026-11-29-crescentballroom-emma-ruth-rundle",
-   "date": "2026-11-29",
+   "id": "2026-11-28-valleybar-gnarwhal-jrz",
+   "date": "2026-11-28",
    "time": "19:00",
-   "artist": "Emma Ruth Rundle",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/emma-ruth-rundle-these-crescent-ballroom-tickets/14275904",
-   "source": "https://www.ticketweb.com/event/emma-ruth-rundle-these-crescent-ballroom-tickets/14275904",
-   "added": "2026-11-29",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-11-29-valleybar-jacob-eary-quartet-plays-the-music-of-ornette-coleman",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "artist": "Jacob Eary Quartet Plays the Music of Ornette Coleman",
+   "artist": "Gnarwhal JRZ",
    "support": "",
    "venue": "valleybar",
-   "price": "Free",
-   "tickets": "https://www.ticketweb.com/event/jacob-eary-quartet-plays-the-valley-bar-tickets/14395914?pl=valleybar",
-   "source": "https://www.ticketweb.com/event/jacob-eary-quartet-plays-the-valley-bar-tickets/14395914?pl=valleybar",
-   "added": "2026-11-29",
-   "genreGuess": "Jazz"
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43465738-gnarwhal-jrz-at-valley-bar",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-11-15",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-11-28-ninthjackson-key-glock",
+   "date": "2026-11-28",
+   "time": "20:00",
+   "artist": "Key Glock",
+   "support": "",
+   "venue": "ninthjackson",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43487846-key-glock-at-9th-and-jackson",
+   "source": "https://www.songkick.com/concerts/43487846-key-glock-at-9th-and-jackson",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "priceRange": "$30–$65",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2026-11-29-rebellounge-n8noface-and-ho99o9",
@@ -1118,6 +1092,32 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
+   "id": "2026-11-29-crescentballroom-emma-ruth-rundle",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "artist": "Emma Ruth Rundle",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/emma-ruth-rundle-these-crescent-ballroom-tickets/14275904",
+   "source": "https://www.ticketweb.com/event/emma-ruth-rundle-these-crescent-ballroom-tickets/14275904",
+   "added": "2026-11-29",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-11-29-valleybar-jacob-eary-quartet-plays-the-music-of-ornette-coleman",
+   "date": "2026-11-29",
+   "time": "19:00",
+   "artist": "Jacob Eary Quartet Plays the Music of Ornette Coleman",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/jacob-eary-quartet-plays-the-valley-bar-tickets/14395914?pl=valleybar",
+   "source": "https://www.ticketweb.com/event/jacob-eary-quartet-plays-the-valley-bar-tickets/14395914?pl=valleybar",
+   "added": "2026-11-29",
+   "genreGuess": "Jazz"
+  },
+  {
    "id": "2026-11-30-footprint-the-neighbourhood",
    "date": "2026-11-30",
    "time": "",
@@ -1157,19 +1157,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-12-01-crescentballroom-ripe",
-   "date": "2026-12-01",
-   "time": "19:30",
-   "artist": "Ripe",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43389139-ripe-at-crescent-ballroom",
-   "source": "https://www.songkick.com/concerts/43389139-ripe-at-crescent-ballroom",
-   "added": "2026-11-15",
-   "genreGuess": "Funk/Jam"
-  },
-  {
    "id": "2026-12-01-desertdiamond-rush",
    "date": "2026-12-01",
    "time": "",
@@ -1183,17 +1170,17 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-12-02-valleybar-letdown-",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "artist": "Letdown.",
+   "id": "2026-12-01-crescentballroom-ripe",
+   "date": "2026-12-01",
+   "time": "19:30",
+   "artist": "Ripe",
    "support": "",
-   "venue": "valleybar",
+   "venue": "crescentballroom",
    "price": "Ticketed",
-   "tickets": "https://www.valleybarphx.com/",
-   "source": "https://www.valleybarphx.com/",
-   "added": "2026-11-25",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.songkick.com/concerts/43389139-ripe-at-crescent-ballroom",
+   "source": "https://www.songkick.com/concerts/43389139-ripe-at-crescent-ballroom",
+   "added": "2026-11-15",
+   "genreGuess": "Funk/Jam"
   },
   {
    "id": "2026-12-02-azfinancial-trivium",
@@ -1235,6 +1222,19 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2026-12-02-valleybar-letdown-",
+   "date": "2026-12-02",
+   "time": "19:00",
+   "artist": "Letdown.",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.valleybarphx.com/",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-11-25",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2026-12-03-marqueetempe-giovannie-and-the-hired-guns",
    "date": "2026-12-03",
    "time": "",
@@ -1272,32 +1272,6 @@
    "source": "https://ktar.com/arizona-news/phoenix-concerts-calendar-2026-27",
    "added": "2026-11-22",
    "genreGuess": "Rock"
-  },
-  {
-   "id": "2026-12-04-crescentballroom-law-rocks--phoenix",
-   "date": "2026-12-04",
-   "time": "18:30",
-   "artist": "Law Rocks: Phoenix",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/7th-annual-law-rocks-phoenix-crescent-ballroom-tickets/15071233",
-   "source": "https://www.ticketweb.com/event/7th-annual-law-rocks-phoenix-crescent-ballroom-tickets/15071233",
-   "added": "2026-11-29",
-   "genreGuess": "Rock"
-  },
-  {
-   "id": "2026-12-04-valleybar-diva-bleach",
-   "date": "2026-12-04",
-   "time": "19:00",
-   "artist": "Diva Bleach",
-   "support": "Faun Flora, All the Better",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43480109-diva-bleach-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43480109-diva-bleach-at-valley-bar",
-   "added": "2026-11-15",
-   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2026-12-04-azfinancial-pedro-fern-ndez",
@@ -1378,44 +1352,30 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-05-valleybar-the-kilans",
-   "date": "2026-12-05",
-   "time": "19:30",
-   "artist": "The Kilans",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43368492-kilans-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43368492-kilans-at-valley-bar",
-   "added": "2026-11-15",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-12-05-crescentballroom-the-pineapple-thief",
-   "date": "2026-12-05",
-   "time": "20:00",
-   "artist": "The Pineapple Thief",
+   "id": "2026-12-04-crescentballroom-law-rocks--phoenix",
+   "date": "2026-12-04",
+   "time": "18:30",
+   "artist": "Law Rocks: Phoenix",
    "support": "",
    "venue": "crescentballroom",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43159284-pineapple-thief-at-crescent-ballroom",
-   "source": "https://www.songkick.com/concerts/43159284-pineapple-thief-at-crescent-ballroom",
-   "added": "2026-11-15",
+   "tickets": "https://www.ticketweb.com/event/7th-annual-law-rocks-phoenix-crescent-ballroom-tickets/15071233",
+   "source": "https://www.ticketweb.com/event/7th-annual-law-rocks-phoenix-crescent-ballroom-tickets/15071233",
+   "added": "2026-11-29",
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-12-05-classico-voz-de-mando",
-   "date": "2026-12-05",
-   "time": "22:00",
-   "artist": "Voz de Mando",
-   "support": "",
-   "venue": "classico",
+   "id": "2026-12-04-valleybar-diva-bleach",
+   "date": "2026-12-04",
+   "time": "19:00",
+   "artist": "Diva Bleach",
+   "support": "Faun Flora, All the Better",
+   "venue": "valleybar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43478542-voz-de-mando-at-classico-phoenix",
-   "source": "https://www.songkick.com/concerts/43478542-voz-de-mando-at-classico-phoenix",
-   "timeNote": "doors",
+   "tickets": "https://www.songkick.com/concerts/43480109-diva-bleach-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43480109-diva-bleach-at-valley-bar",
    "added": "2026-11-15",
-   "genreGuess": "Latin"
+   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2026-12-05-azfinancial-victoria-mon-t",
@@ -1496,17 +1456,44 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2026-12-06-azfinancial-udit-narayan",
-   "date": "2026-12-06",
-   "time": "18:30",
-   "artist": "Udit Narayan",
+   "id": "2026-12-05-valleybar-the-kilans",
+   "date": "2026-12-05",
+   "time": "19:30",
+   "artist": "The Kilans",
    "support": "",
-   "venue": "azfinancial",
+   "venue": "valleybar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
-   "source": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
+   "tickets": "https://www.songkick.com/concerts/43368492-kilans-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43368492-kilans-at-valley-bar",
    "added": "2026-11-15",
-   "genreGuess": "Pop"
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-12-05-crescentballroom-the-pineapple-thief",
+   "date": "2026-12-05",
+   "time": "20:00",
+   "artist": "The Pineapple Thief",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43159284-pineapple-thief-at-crescent-ballroom",
+   "source": "https://www.songkick.com/concerts/43159284-pineapple-thief-at-crescent-ballroom",
+   "added": "2026-11-15",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-12-05-classico-voz-de-mando",
+   "date": "2026-12-05",
+   "time": "22:00",
+   "artist": "Voz de Mando",
+   "support": "",
+   "venue": "classico",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43478542-voz-de-mando-at-classico-phoenix",
+   "source": "https://www.songkick.com/concerts/43478542-voz-de-mando-at-classico-phoenix",
+   "timeNote": "doors",
+   "added": "2026-11-15",
+   "genreGuess": "Latin"
   },
   {
    "id": "2026-12-06-footprint-trans-siberian-orchestra",
@@ -1574,30 +1561,17 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-07-mimtheater-irish-christmas-in-america",
-   "date": "2026-12-07",
+   "id": "2026-12-06-azfinancial-udit-narayan",
+   "date": "2026-12-06",
    "time": "18:30",
-   "artist": "Irish Christmas In America",
+   "artist": "Udit Narayan",
    "support": "",
-   "venue": "mimtheater",
+   "venue": "azfinancial",
    "price": "Ticketed",
-   "tickets": "https://mim.org/events/",
-   "source": "https://americanarenas.com/city/phoenix-events/concerts/december/",
-   "added": "2026-12-06",
-   "genreGuess": "Americana/Folk/Bluegrass"
-  },
-  {
-   "id": "2026-12-07-valleybar-sosmula",
-   "date": "2026-12-07",
-   "time": "19:00",
-   "artist": "Sosmula",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43445541-sosmula-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43445541-sosmula-at-valley-bar",
+   "tickets": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
+   "source": "https://www.songkick.com/concerts/43446305-udit-narayan-at-arizona-financial-theatre",
    "added": "2026-11-15",
-   "genreGuess": "Other"
+   "genreGuess": "Pop"
   },
   {
    "id": "2026-12-07-celebrityphx-lauren-alaina",
@@ -1652,6 +1626,45 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
+   "id": "2026-12-07-mimtheater-irish-christmas-in-america",
+   "date": "2026-12-07",
+   "time": "18:30",
+   "artist": "Irish Christmas In America",
+   "support": "",
+   "venue": "mimtheater",
+   "price": "Ticketed",
+   "tickets": "https://mim.org/events/",
+   "source": "https://americanarenas.com/city/phoenix-events/concerts/december/",
+   "added": "2026-12-06",
+   "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2026-12-07-valleybar-sosmula",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "artist": "Sosmula",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43445541-sosmula-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43445541-sosmula-at-valley-bar",
+   "added": "2026-11-15",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-12-08-rebellounge-foreign-hands",
+   "date": "2026-12-08",
+   "time": "",
+   "artist": "Foreign Hands",
+   "support": "Tomorrow",
+   "venue": "rebellounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43469735-foreign-hands-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43469735-foreign-hands-at-rebel-lounge",
+   "added": "2026-11-15",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
    "id": "2026-12-08-mimtheater-storm-large",
    "date": "2026-12-08",
    "time": "19:00",
@@ -1689,45 +1702,6 @@
    "source": "https://www.songkick.com/concerts/43237075-matt-hansen-at-van-buren",
    "added": "2026-11-15",
    "genreGuess": "Pop"
-  },
-  {
-   "id": "2026-12-08-rebellounge-foreign-hands",
-   "date": "2026-12-08",
-   "time": "",
-   "artist": "Foreign Hands",
-   "support": "Tomorrow",
-   "venue": "rebellounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43469735-foreign-hands-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43469735-foreign-hands-at-rebel-lounge",
-   "added": "2026-11-15",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2026-12-09-vanburen-whitechapel",
-   "date": "2026-12-09",
-   "time": "19:00",
-   "artist": "Whitechapel",
-   "support": "Chelsea Grin, The Acacia Strain",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
-   "added": "2026-11-15",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2026-12-09-crescentballroom-the-barflies",
-   "date": "2026-12-09",
-   "time": "19:00",
-   "artist": "The BarFlies",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43517664-barflies-at-crescent-ballroom",
-   "source": "https://www.songkick.com/concerts/43517664-barflies-at-crescent-ballroom",
-   "added": "2026-11-15",
-   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-09-walterstudios-pierre-bourne",
@@ -1795,6 +1769,45 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2026-12-09-vanburen-whitechapel",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "artist": "Whitechapel",
+   "support": "Chelsea Grin, The Acacia Strain",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43272008-whitechapel-at-van-buren",
+   "added": "2026-11-15",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
+   "id": "2026-12-09-crescentballroom-the-barflies",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "artist": "The BarFlies",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43517664-barflies-at-crescent-ballroom",
+   "source": "https://www.songkick.com/concerts/43517664-barflies-at-crescent-ballroom",
+   "added": "2026-11-15",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-12-10-desertdiamond-gracie-abrams",
+   "date": "2026-12-10",
+   "time": "",
+   "artist": "Gracie Abrams",
+   "support": "",
+   "venue": "desertdiamond",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10",
+   "source": "https://ktar.com/arizona-news/phoenix-concerts-calendar-2026-27",
+   "added": "2026-11-22",
+   "genreGuess": "Pop"
+  },
+  {
    "id": "2026-12-10-mimtheater-canadian-brass-holiday-concert",
    "date": "2026-12-10",
    "time": "19:30",
@@ -1851,17 +1864,43 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-10-desertdiamond-gracie-abrams",
-   "date": "2026-12-10",
+   "id": "2026-12-11-sunbartempe-hamro",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Gracie Abrams",
+   "artist": "HAMRO",
+   "support": "",
+   "venue": "sunbartempe",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43505575-hamro-at-sunbar-tempe",
+   "source": "https://www.songkick.com/concerts/43505575-hamro-at-sunbar-tempe",
+   "added": "2026-11-15",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-12-11-ninthjackson-codd-dubz",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "Codd Dubz",
+   "support": "Otsukare",
+   "venue": "ninthjackson",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43505578-codd-dubz-at-9th-and-jackson-indoors",
+   "source": "https://www.songkick.com/concerts/43505578-codd-dubz-at-9th-and-jackson-indoors",
+   "added": "2026-11-15",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-12-11-desertdiamond-ugly-sweater-holiday-party--sublime--slightly-stoopid--codefendants",
+   "date": "2026-12-11",
+   "time": "",
+   "artist": "Ugly Sweater Holiday Party: Sublime, Slightly Stoopid, Codefendants",
    "support": "",
    "venue": "desertdiamond",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/desert-diamond-arena-tickets-glendale/venue/204917?startDate=2026-12-09&endDate=2026-12-10",
+   "tickets": "https://www.desertdiamondarena.com/event/alt-az-93-3-presents%3a-ugly-sweater-holiday-party-with-sublime-slightly-stoopid-and-codefendants/108/",
    "source": "https://ktar.com/arizona-news/phoenix-concerts-calendar-2026-27",
    "added": "2026-11-22",
-   "genreGuess": "Pop"
+   "genreGuess": "Reggae/Ska"
   },
   {
    "id": "2026-12-11-marqueetempe-earlybirds-club",
@@ -1974,43 +2013,56 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-11-sunbartempe-hamro",
-   "date": "2026-12-11",
+   "id": "2026-12-12-vanburen-massane",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "HAMRO",
+   "artist": "Massane",
+   "support": "",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43507892-massane-at-van-buren",
+   "source": "https://www.songkick.com/concerts/43507892-massane-at-van-buren",
+   "added": "2026-11-15",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-12-12-sunbartempe-barely-alive",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "BARELY ALIVE",
    "support": "",
    "venue": "sunbartempe",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43505575-hamro-at-sunbar-tempe",
-   "source": "https://www.songkick.com/concerts/43505575-hamro-at-sunbar-tempe",
+   "tickets": "https://www.songkick.com/concerts/43506257-barely-alive-at-sunbar-tempe",
+   "source": "https://www.songkick.com/concerts/43506257-barely-alive-at-sunbar-tempe",
    "added": "2026-11-15",
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-11-ninthjackson-codd-dubz",
-   "date": "2026-12-11",
+   "id": "2026-12-12-rebellounge-the-rock-and-roll-playhouse",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Codd Dubz",
-   "support": "Otsukare",
-   "venue": "ninthjackson",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43505578-codd-dubz-at-9th-and-jackson-indoors",
-   "source": "https://www.songkick.com/concerts/43505578-codd-dubz-at-9th-and-jackson-indoors",
-   "added": "2026-11-15",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-12-11-desertdiamond-ugly-sweater-holiday-party--sublime--slightly-stoopid--codefendants",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Ugly Sweater Holiday Party: Sublime, Slightly Stoopid, Codefendants",
+   "artist": "The Rock and Roll Playhouse",
    "support": "",
-   "venue": "desertdiamond",
+   "venue": "rebellounge",
    "price": "Ticketed",
-   "tickets": "https://www.desertdiamondarena.com/event/alt-az-93-3-presents%3a-ugly-sweater-holiday-party-with-sublime-slightly-stoopid-and-codefendants/108/",
-   "source": "https://ktar.com/arizona-news/phoenix-concerts-calendar-2026-27",
-   "added": "2026-11-22",
-   "genreGuess": "Reggae/Ska"
+   "tickets": "https://www.songkick.com/concerts/43515386-rock-and-roll-playhouse-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43515386-rock-and-roll-playhouse-at-rebel-lounge",
+   "added": "2026-11-15",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-12-12-rebellounge-gimme-gimme-disco",
+   "date": "2026-12-12",
+   "time": "",
+   "artist": "Gimme Gimme Disco",
+   "support": "",
+   "venue": "rebellounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43441777-gimme-gimme-disco-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43441777-gimme-gimme-disco-at-rebel-lounge",
+   "added": "2026-12-02",
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-12-12-ninthjackson-arizona-hip-hop-festival",
@@ -2101,56 +2153,31 @@
    "genreGuess": "Latin"
   },
   {
-   "id": "2026-12-12-vanburen-massane",
-   "date": "2026-12-12",
+   "id": "2026-12-13-rebellounge-chrissy-chlapecka",
+   "date": "2026-12-13",
    "time": "",
-   "artist": "Massane",
-   "support": "",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43507892-massane-at-van-buren",
-   "source": "https://www.songkick.com/concerts/43507892-massane-at-van-buren",
-   "added": "2026-11-15",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-12-12-sunbartempe-barely-alive",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "BARELY ALIVE",
-   "support": "",
-   "venue": "sunbartempe",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43506257-barely-alive-at-sunbar-tempe",
-   "source": "https://www.songkick.com/concerts/43506257-barely-alive-at-sunbar-tempe",
-   "added": "2026-11-15",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-12-12-rebellounge-the-rock-and-roll-playhouse",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "The Rock and Roll Playhouse",
+   "artist": "Chrissy Chlapecka",
    "support": "",
    "venue": "rebellounge",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43515386-rock-and-roll-playhouse-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43515386-rock-and-roll-playhouse-at-rebel-lounge",
+   "tickets": "https://www.songkick.com/concerts/43312493-chrissy-chlapecka-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43312493-chrissy-chlapecka-at-rebel-lounge",
    "added": "2026-11-15",
+   "genreGuess": "Pop"
+  },
+  {
+   "id": "2026-12-13-mimtheater-jake-shimabukuro",
+   "date": "2026-12-13",
+   "time": "",
+   "artist": "Jake Shimabukuro",
+   "support": "",
+   "venue": "mimtheater",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
+   "source": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
+   "added": "2026-11-15",
+   "priceRange": "$80.50–$95.50",
    "genreGuess": "Other"
-  },
-  {
-   "id": "2026-12-12-rebellounge-gimme-gimme-disco",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Gimme Gimme Disco",
-   "support": "",
-   "venue": "rebellounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43441777-gimme-gimme-disco-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43441777-gimme-gimme-disco-at-rebel-lounge",
-   "added": "2026-12-02",
-   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-12-13-rhythmroom-marmalade-skies",
@@ -2223,33 +2250,6 @@
    "added": "2026-11-15",
    "priceRange": "$25–$30",
    "ages": "16+",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2026-12-13-rebellounge-chrissy-chlapecka",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "Chrissy Chlapecka",
-   "support": "",
-   "venue": "rebellounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43312493-chrissy-chlapecka-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43312493-chrissy-chlapecka-at-rebel-lounge",
-   "added": "2026-11-15",
-   "genreGuess": "Pop"
-  },
-  {
-   "id": "2026-12-13-mimtheater-jake-shimabukuro",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "Jake Shimabukuro",
-   "support": "",
-   "venue": "mimtheater",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
-   "source": "https://www.songkick.com/concerts/43487603-jake-shimabukuro-at-musical-instrument-museum",
-   "added": "2026-11-15",
-   "priceRange": "$80.50–$95.50",
    "genreGuess": "Other"
   },
   {
@@ -2351,6 +2351,32 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2026-12-16-azfinancial-beartooth",
+   "date": "2026-12-16",
+   "time": "",
+   "artist": "Beartooth",
+   "support": "Don Broco, Windwaker, Magnolia Park",
+   "venue": "azfinancial",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43224609-windwaker-at-arizona-financial-theatre",
+   "source": "https://www.songkick.com/concerts/43224609-windwaker-at-arizona-financial-theatre",
+   "added": "2026-11-15",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
+   "id": "2026-12-16-rebellounge-mini-trees",
+   "date": "2026-12-16",
+   "time": "",
+   "artist": "Mini Trees",
+   "support": "John Chanteuse",
+   "venue": "rebellounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43394469-mini-trees-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43394469-mini-trees-at-rebel-lounge",
+   "added": "2026-11-15",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2026-12-16-vanburen-beartooth",
    "date": "2026-12-16",
    "time": "17:30",
@@ -2381,30 +2407,31 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2026-12-16-azfinancial-beartooth",
-   "date": "2026-12-16",
+   "id": "2026-12-17-luckys-fayuca",
+   "date": "2026-12-17",
    "time": "",
-   "artist": "Beartooth",
-   "support": "Don Broco, Windwaker, Magnolia Park",
-   "venue": "azfinancial",
+   "artist": "Fayuca",
+   "support": "Clyde, Eighth Ball, Dan E.T., Strange Case",
+   "venue": "luckys",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43224609-windwaker-at-arizona-financial-theatre",
-   "source": "https://www.songkick.com/concerts/43224609-windwaker-at-arizona-financial-theatre",
+   "tickets": "https://www.songkick.com/concerts/43375848-fayuca-at-luckys-indoor-outdoor",
+   "source": "https://www.songkick.com/concerts/43375848-fayuca-at-luckys-indoor-outdoor",
    "added": "2026-11-15",
-   "genreGuess": "Metal/Hardcore"
+   "genreGuess": "Reggae/Ska"
   },
   {
-   "id": "2026-12-16-rebellounge-mini-trees",
-   "date": "2026-12-16",
+   "id": "2026-12-17-mimtheater-mike-stern",
+   "date": "2026-12-17",
    "time": "",
-   "artist": "Mini Trees",
-   "support": "John Chanteuse",
-   "venue": "rebellounge",
+   "artist": "Mike Stern",
+   "support": "",
+   "venue": "mimtheater",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43394469-mini-trees-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43394469-mini-trees-at-rebel-lounge",
+   "tickets": "https://www.songkick.com/concerts/43487611-mike-stern-at-musical-instrument-museum",
+   "source": "https://www.songkick.com/concerts/43487611-mike-stern-at-musical-instrument-museum",
    "added": "2026-11-15",
-   "genreGuess": "Indie/Alt"
+   "priceRange": "$38.50–$49.50",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2026-12-17-rebellounge-lazy-summer",
@@ -2489,31 +2516,17 @@
    "added": "2026-12-13"
   },
   {
-   "id": "2026-12-17-luckys-fayuca",
-   "date": "2026-12-17",
+   "id": "2026-12-18-thunderbird-phyphr",
+   "date": "2026-12-18",
    "time": "",
-   "artist": "Fayuca",
-   "support": "Clyde, Eighth Ball, Dan E.T., Strange Case",
-   "venue": "luckys",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43375848-fayuca-at-luckys-indoor-outdoor",
-   "source": "https://www.songkick.com/concerts/43375848-fayuca-at-luckys-indoor-outdoor",
-   "added": "2026-11-15",
-   "genreGuess": "Reggae/Ska"
-  },
-  {
-   "id": "2026-12-17-mimtheater-mike-stern",
-   "date": "2026-12-17",
-   "time": "",
-   "artist": "Mike Stern",
+   "artist": "Phyphr",
    "support": "",
-   "venue": "mimtheater",
+   "venue": "thunderbird",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43487611-mike-stern-at-musical-instrument-museum",
-   "source": "https://www.songkick.com/concerts/43487611-mike-stern-at-musical-instrument-museum",
+   "tickets": "https://www.songkick.com/concerts/43428026-phyphr-at-thunderbird-lounge",
+   "source": "https://www.songkick.com/concerts/43428026-phyphr-at-thunderbird-lounge",
    "added": "2026-11-15",
-   "priceRange": "$38.50–$49.50",
-   "genreGuess": "Jazz"
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-12-18-valleybar-dj-boomer----soul---funk---world---hip-hop",
@@ -2598,86 +2611,6 @@
    "added": "2026-12-13"
   },
   {
-   "id": "2026-12-18-thunderbird-phyphr",
-   "date": "2026-12-18",
-   "time": "",
-   "artist": "Phyphr",
-   "support": "",
-   "venue": "thunderbird",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43428026-phyphr-at-thunderbird-lounge",
-   "source": "https://www.songkick.com/concerts/43428026-phyphr-at-thunderbird-lounge",
-   "added": "2026-11-15",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-12-19-vanburen-miniature-tigers",
-   "date": "2026-12-19",
-   "time": "18:00",
-   "artist": "Miniature Tigers",
-   "support": "Breakup Shoes, Pollen, Gospel Claws",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/17k8v0G62VZTjEL/president-gator-25th-anniversary-show-miniature-tigers",
-   "source": "https://www.livenation.com/event/17k8v0G62VZTjEL/president-gator-25th-anniversary-show-miniature-tigers",
-   "added": "2026-11-15",
-   "genreGuess": "Indie/Alt",
-   "img": "https://s1.ticketm.net/dam/a/2e5/6496c0d5-f2be-4f2f-899e-6cddc196f2e5_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2026-12-19-crescentballroom-eyes-set-to-kill",
-   "date": "2026-12-19",
-   "time": "18:30",
-   "artist": "Eyes Set to Kill",
-   "support": "Sicksense, Twist It, Sorry X",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/eyes-set-to-kill-crescent-ballroom-tickets/14994113",
-   "source": "https://www.crescentphx.com/tm-event/eyes-set-to-kill/",
-   "added": "2026-11-15",
-   "priceRange": "$22–$25",
-   "ages": "16+",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2026-12-19-valleybar-mitch-freedom----lo-fi---beats---instrumental-hip-hop",
-   "date": "2026-12-19",
-   "time": "18:30",
-   "artist": "Mitch Freedom // Lo Fi / Beats / Instrumental Hip Hop",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/mitch-freedom-lo-fi-valley-bar-tickets/15071143",
-   "source": "https://www.valleybarphx.com/tm-event/mitch-freedom-lo-fi-beats-instrumental-hip-hop-5/",
-   "added": "2026-12-13"
-  },
-  {
-   "id": "2026-12-19-rhythmroom-the-sugar-thieves",
-   "date": "2026-12-19",
-   "time": "20:00",
-   "artist": "The Sugar Thieves",
-   "support": "",
-   "venue": "rhythmroom",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43369699-sugar-thieves-at-rhythm-room",
-   "source": "https://www.songkick.com/concerts/43369699-sugar-thieves-at-rhythm-room",
-   "added": "2026-11-15",
-   "priceRange": "$20",
-   "genreGuess": "Blues"
-  },
-  {
-   "id": "2026-12-19-valleybar-130-club--hip-hop---r-b-w--dj-acronym",
-   "date": "2026-12-19",
-   "time": "22:00",
-   "artist": "130 CLUB: HIP HOP + R&B w/ DJ ACRONYM",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15071153",
-   "source": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-acronym-5/",
-   "added": "2026-12-13"
-  },
-  {
    "id": "2026-12-19-mimtheater-the-milk-carton-kids",
    "date": "2026-12-19",
    "time": "",
@@ -2731,6 +2664,47 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2026-12-19-vanburen-miniature-tigers",
+   "date": "2026-12-19",
+   "time": "18:00",
+   "artist": "Miniature Tigers",
+   "support": "Breakup Shoes, Pollen, Gospel Claws",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/17k8v0G62VZTjEL/president-gator-25th-anniversary-show-miniature-tigers",
+   "source": "https://www.livenation.com/event/17k8v0G62VZTjEL/president-gator-25th-anniversary-show-miniature-tigers",
+   "added": "2026-11-15",
+   "genreGuess": "Indie/Alt",
+   "img": "https://s1.ticketm.net/dam/a/2e5/6496c0d5-f2be-4f2f-899e-6cddc196f2e5_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
+   "id": "2026-12-19-crescentballroom-eyes-set-to-kill",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "artist": "Eyes Set to Kill",
+   "support": "Sicksense, Twist It, Sorry X",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/eyes-set-to-kill-crescent-ballroom-tickets/14994113",
+   "source": "https://www.crescentphx.com/tm-event/eyes-set-to-kill/",
+   "added": "2026-11-15",
+   "priceRange": "$22–$25",
+   "ages": "16+",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
+   "id": "2026-12-19-valleybar-mitch-freedom----lo-fi---beats---instrumental-hip-hop",
+   "date": "2026-12-19",
+   "time": "18:30",
+   "artist": "Mitch Freedom // Lo Fi / Beats / Instrumental Hip Hop",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/mitch-freedom-lo-fi-valley-bar-tickets/15071143",
+   "source": "https://www.valleybarphx.com/tm-event/mitch-freedom-lo-fi-beats-instrumental-hip-hop-5/",
+   "added": "2026-12-13"
+  },
+  {
    "id": "2026-12-19-desertdiamond-pentatonix",
    "date": "2026-12-19",
    "time": "19:00",
@@ -2742,6 +2716,32 @@
    "source": "https://www.livenation.com/event/16_ZkfdaUZAuuAFa/pentatonix-christmas-in-the-city-tour",
    "added": "2026-11-22",
    "genreGuess": "Pop"
+  },
+  {
+   "id": "2026-12-19-rhythmroom-the-sugar-thieves",
+   "date": "2026-12-19",
+   "time": "20:00",
+   "artist": "The Sugar Thieves",
+   "support": "",
+   "venue": "rhythmroom",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43369699-sugar-thieves-at-rhythm-room",
+   "source": "https://www.songkick.com/concerts/43369699-sugar-thieves-at-rhythm-room",
+   "added": "2026-11-15",
+   "priceRange": "$20",
+   "genreGuess": "Blues"
+  },
+  {
+   "id": "2026-12-19-valleybar-130-club--hip-hop---r-b-w--dj-acronym",
+   "date": "2026-12-19",
+   "time": "22:00",
+   "artist": "130 CLUB: HIP HOP + R&B w/ DJ ACRONYM",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15071153",
+   "source": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-acronym-5/",
+   "added": "2026-12-13"
   },
   {
    "id": "2026-12-20-rebellounge-indian-school",
@@ -2830,6 +2830,19 @@
    "genreGuess": "Blues"
   },
   {
+   "id": "2026-12-26-walterwherehouse-chmura",
+   "date": "2026-12-26",
+   "time": "",
+   "artist": "Chmura",
+   "support": "DUFFREY",
+   "venue": "walterwherehouse",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43464132-chmura-at-walter-wherehouse",
+   "source": "https://www.songkick.com/concerts/43464132-chmura-at-walter-wherehouse",
+   "added": "2026-11-15",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
    "id": "2026-12-26-valleybar-dj-matty-rob----funk---disco---hip-hop---r-b---electronic---house",
    "date": "2026-12-26",
    "time": "18:30",
@@ -2852,19 +2865,6 @@
    "tickets": "https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15071193",
    "source": "https://www.valleybarphx.com/tm-event/130-club-hip-hop-rb-w-dj-javin-2/",
    "added": "2026-12-13"
-  },
-  {
-   "id": "2026-12-26-walterwherehouse-chmura",
-   "date": "2026-12-26",
-   "time": "",
-   "artist": "Chmura",
-   "support": "DUFFREY",
-   "venue": "walterwherehouse",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43464132-chmura-at-walter-wherehouse",
-   "source": "https://www.songkick.com/concerts/43464132-chmura-at-walter-wherehouse",
-   "added": "2026-11-15",
-   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2026-12-05-rebellounge-znora",
@@ -2907,32 +2907,6 @@
    "added": "2026-11-15",
    "genreGuess": "Hip-Hop/Rap",
    "img": "https://s1.ticketm.net/dam/a/c4d/5bb3a3a2-34d9-4751-9923-60a605f7dc4d_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends",
-   "date": "2026-12-31",
-   "time": "19:30",
-   "artist": "New Year's Eve 2027 with Playboy Manbaby and Friends",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/new-years-eve-2027-with-crescent-ballroom-tickets/15067653",
-   "source": "https://www.crescentphx.com/tm-event/new-years-eve-2027-with-playboy-manbaby-and-friends/",
-   "added": "2026-11-29",
-   "genreGuess": "Punk/Emo"
-  },
-  {
-   "id": "2026-12-31-vanburen-emo-nite",
-   "date": "2026-12-31",
-   "time": "22:00",
-   "artist": "Emo Nite",
-   "support": "",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_Zk4JGkdhnbpp/emo-nite-at-phoenix-arizona",
-   "source": "https://www.livenation.com/event/1A_Zk4JGkdhnbpp/emo-nite-at-phoenix-arizona",
-   "genreGuess": "Punk/Emo",
-   "img": "https://s1.ticketm.net/dam/a/bd6/32e3c503-5c23-4d1b-96fe-887a218c0bd6_1035051_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2026-12-31-walterwherehouse-mindchatter",
@@ -2994,6 +2968,32 @@
    "source": "https://www.songkick.com/concerts/43541993-spin-lizzy-at-rebel-lounge",
    "added": "2026-12-02",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends",
+   "date": "2026-12-31",
+   "time": "19:30",
+   "artist": "New Year's Eve 2027 with Playboy Manbaby and Friends",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/new-years-eve-2027-with-crescent-ballroom-tickets/15067653",
+   "source": "https://www.crescentphx.com/tm-event/new-years-eve-2027-with-playboy-manbaby-and-friends/",
+   "added": "2026-11-29",
+   "genreGuess": "Punk/Emo"
+  },
+  {
+   "id": "2026-12-31-vanburen-emo-nite",
+   "date": "2026-12-31",
+   "time": "22:00",
+   "artist": "Emo Nite",
+   "support": "",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1A_Zk4JGkdhnbpp/emo-nite-at-phoenix-arizona",
+   "source": "https://www.livenation.com/event/1A_Zk4JGkdhnbpp/emo-nite-at-phoenix-arizona",
+   "genreGuess": "Punk/Emo",
+   "img": "https://s1.ticketm.net/dam/a/bd6/32e3c503-5c23-4d1b-96fe-887a218c0bd6_1035051_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-01-01-rhythmroom-diabolyk",
@@ -3129,6 +3129,30 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
+   "id": "2027-01-09-rebellounge-chris-simpson",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "Chris Simpson",
+   "support": "",
+   "venue": "rebellounge",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43444104-chris-simpson-at-rebel-lounge",
+   "source": "https://www.songkick.com/concerts/43444104-chris-simpson-at-rebel-lounge",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-01-09-lastexit-echoes-in-ashes",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "Echoes In Ashes",
+   "support": "At My Mercy, Fadeaway",
+   "venue": "lastexit",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43513538-echoes-in-ashes-at-last-exit-live",
+   "source": "https://www.songkick.com/concerts/43513538-echoes-in-ashes-at-last-exit-live",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
    "id": "2027-01-09-vanburen-steely-dead",
    "date": "2027-01-09",
    "time": "20:00",
@@ -3152,30 +3176,6 @@
    "tickets": "https://www.ticketweb.com/event/buena-vista-social-club-performed-crescent-ballroom-tickets/15105493",
    "source": "https://www.crescentphx.com/tm-event/buena-vista-social-club-performed-by-cafe-jaleo/",
    "added": "2026-12-13"
-  },
-  {
-   "id": "2027-01-09-rebellounge-chris-simpson",
-   "date": "2027-01-09",
-   "time": "",
-   "artist": "Chris Simpson",
-   "support": "",
-   "venue": "rebellounge",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43444104-chris-simpson-at-rebel-lounge",
-   "source": "https://www.songkick.com/concerts/43444104-chris-simpson-at-rebel-lounge",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-01-09-lastexit-echoes-in-ashes",
-   "date": "2027-01-09",
-   "time": "",
-   "artist": "Echoes In Ashes",
-   "support": "At My Mercy, Fadeaway",
-   "venue": "lastexit",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43513538-echoes-in-ashes-at-last-exit-live",
-   "source": "https://www.songkick.com/concerts/43513538-echoes-in-ashes-at-last-exit-live",
-   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2027-01-12-mimtheater-diego-figueiredo",
@@ -3276,29 +3276,16 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-01-16-crescentballroom-after-the-calm",
-   "date": "2027-01-16",
-   "time": "19:00",
-   "artist": "After the Calm",
+   "id": "2027-01-15-crescentballroom-grateful-dead-night-featuring-the-noodles",
+   "date": "2027-01-15",
+   "time": "19:30",
+   "artist": "Grateful Dead Night featuring The Noodles",
    "support": "",
    "venue": "crescentballroom",
    "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/after-the-calm-10-year-crescent-ballroom-tickets/14410074",
-   "source": "https://www.crescentphx.com/tm-event/after-the-calm-10-year-anniversary-show/",
-   "genreGuess": "Rock"
-  },
-  {
-   "id": "2027-01-16-vanburen-zeppelin-usa",
-   "date": "2027-01-16",
-   "time": "20:00",
-   "artist": "Zeppelin USA",
-   "support": "",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_ZkfzGkeIo9hH/zeppelin-usa",
-   "source": "https://www.livenation.com/event/1A_ZkfzGkeIo9hH/zeppelin-usa",
-   "genreGuess": "Cover/Tribute",
-   "img": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.crescentphx.com/tm-event/grateful-dead-night-featuring-the-noodles/",
+   "source": "https://www.crescentphx.com/tm-event/grateful-dead-night-featuring-the-noodles/",
+   "added": "2026-12-16"
   },
   {
    "id": "2027-01-16-marqueetempe-leftover-salmon",
@@ -3375,16 +3362,29 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-01-17-crescentballroom-the-mountain-goats",
-   "date": "2027-01-17",
+   "id": "2027-01-16-crescentballroom-after-the-calm",
+   "date": "2027-01-16",
    "time": "19:00",
-   "artist": "The Mountain Goats",
+   "artist": "After the Calm",
    "support": "",
    "venue": "crescentballroom",
    "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/the-mountain-goats-solo-crescent-ballroom-tickets/14436464",
-   "source": "https://www.crescentphx.com/tm-event/the-mountain-goats-solo/",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketweb.com/event/after-the-calm-10-year-crescent-ballroom-tickets/14410074",
+   "source": "https://www.crescentphx.com/tm-event/after-the-calm-10-year-anniversary-show/",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-01-16-vanburen-zeppelin-usa",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "artist": "Zeppelin USA",
+   "support": "",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1A_ZkfzGkeIo9hH/zeppelin-usa",
+   "source": "https://www.livenation.com/event/1A_ZkfzGkeIo9hH/zeppelin-usa",
+   "genreGuess": "Cover/Tribute",
+   "img": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-01-17-mimtheater-ana-popovic",
@@ -3397,6 +3397,18 @@
    "tickets": "https://www.songkick.com/concerts/43487609-ana-popovic-at-musical-instrument-museum",
    "source": "https://www.songkick.com/concerts/43487609-ana-popovic-at-musical-instrument-museum",
    "genreGuess": "Blues"
+  },
+  {
+   "id": "2027-01-17-crescentballroom-the-mountain-goats",
+   "date": "2027-01-17",
+   "time": "19:00",
+   "artist": "The Mountain Goats",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-mountain-goats-solo-crescent-ballroom-tickets/14436464",
+   "source": "https://www.crescentphx.com/tm-event/the-mountain-goats-solo/",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2027-01-19-rebellounge-fruition",
@@ -3447,30 +3459,17 @@
    "genreGuess": "Punk/Emo"
   },
   {
-   "id": "2027-01-22-vanburen-effin",
-   "date": "2027-01-22",
-   "time": "20:00",
-   "artist": "Effin",
-   "support": "Nikita, the Wicked, AYCH",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_fGkXMzkEV/effin-heartbeats-tour",
-   "source": "https://www.livenation.com/event/1Av0Z_fGkXMzkEV/effin-heartbeats-tour",
-   "genreGuess": "Electronic/DJ",
-   "img": "https://s1.ticketm.net/dam/a/4fb/b30b939e-f8ae-4bc6-bb5c-b90876aaa4fb_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2027-01-22-thunderbird-neon-indian",
-   "date": "2027-01-22",
-   "time": "21:00",
-   "artist": "Neon Indian",
+   "id": "2027-01-20-crescentballroom-always-music-in-the-air--a-tribute-to-david-lynch",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "artist": "Always Music in the Air: A Tribute to David Lynch",
    "support": "",
-   "venue": "thunderbird",
+   "venue": "crescentballroom",
+   "genre": "Cover/Tribute",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43378949-neon-indian-at-thunderbird-lounge",
-   "source": "https://www.songkick.com/concerts/43378949-neon-indian-at-thunderbird-lounge",
-   "timeNote": "doors",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.crescentphx.com/tm-event/always-music-in-the-air-a-tribute-to-david-lynch/",
+   "source": "https://www.crescentphx.com/tm-event/always-music-in-the-air-a-tribute-to-david-lynch/",
+   "added": "2026-12-16"
   },
   {
    "id": "2027-01-22-rebellounge-the-flatliners",
@@ -3497,30 +3496,30 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2027-01-23-crescentballroom-the-man-in-black--a-tribute-to-johnny-cash",
-   "date": "2027-01-23",
+   "id": "2027-01-22-vanburen-effin",
+   "date": "2027-01-22",
    "time": "20:00",
-   "artist": "The Man In Black: A Tribute To Johnny Cash",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/the-man-in-black-a-crescent-ballroom-tickets/14316834",
-   "source": "https://www.crescentphx.com/tm-event/the-man-in-black-a-tribute-to-johnny-cash/",
-   "added": "2026-12-13",
-   "genre": "Cover/Tribute"
-  },
-  {
-   "id": "2027-01-23-vanburen-ydg",
-   "date": "2027-01-23",
-   "time": "20:00",
-   "artist": "YDG",
-   "support": "",
+   "artist": "Effin",
+   "support": "Nikita, the Wicked, AYCH",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_Zk4JGkewKUAn/ydg",
-   "source": "https://www.livenation.com/event/1A_Zk4JGkewKUAn/ydg",
-   "added": "2026-12-13",
-   "img": "https://s1.ticketm.net/dam/a/22f/b93f3e1b-a05a-4f2b-a6c9-c74d036a922f_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/1Av0Z_fGkXMzkEV/effin-heartbeats-tour",
+   "source": "https://www.livenation.com/event/1Av0Z_fGkXMzkEV/effin-heartbeats-tour",
+   "genreGuess": "Electronic/DJ",
+   "img": "https://s1.ticketm.net/dam/a/4fb/b30b939e-f8ae-4bc6-bb5c-b90876aaa4fb_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
+   "id": "2027-01-22-thunderbird-neon-indian",
+   "date": "2027-01-22",
+   "time": "21:00",
+   "artist": "Neon Indian",
+   "support": "",
+   "venue": "thunderbird",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43378949-neon-indian-at-thunderbird-lounge",
+   "source": "https://www.songkick.com/concerts/43378949-neon-indian-at-thunderbird-lounge",
+   "timeNote": "doors",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2027-01-23-hancepark-diplo",
@@ -3571,6 +3570,32 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-01-23-crescentballroom-the-man-in-black--a-tribute-to-johnny-cash",
+   "date": "2027-01-23",
+   "time": "20:00",
+   "artist": "The Man In Black: A Tribute To Johnny Cash",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-man-in-black-a-crescent-ballroom-tickets/14316834",
+   "source": "https://www.crescentphx.com/tm-event/the-man-in-black-a-tribute-to-johnny-cash/",
+   "added": "2026-12-13",
+   "genre": "Cover/Tribute"
+  },
+  {
+   "id": "2027-01-23-vanburen-ydg",
+   "date": "2027-01-23",
+   "time": "20:00",
+   "artist": "YDG",
+   "support": "",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1A_Zk4JGkewKUAn/ydg",
+   "source": "https://www.livenation.com/event/1A_Zk4JGkewKUAn/ydg",
+   "added": "2026-12-13",
+   "img": "https://s1.ticketm.net/dam/a/22f/b93f3e1b-a05a-4f2b-a6c9-c74d036a922f_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
    "id": "2027-01-24-rebellounge-morgan-garrett",
    "date": "2027-01-24",
    "time": "",
@@ -3581,18 +3606,6 @@
    "tickets": "https://www.songkick.com/concerts/43500417-morgan-garrett-at-rebel-lounge",
    "source": "https://www.songkick.com/concerts/43500417-morgan-garrett-at-rebel-lounge",
    "genreGuess": "Other"
-  },
-  {
-   "id": "2027-01-26-crescentballroom-winona-fighter",
-   "date": "2027-01-26",
-   "time": "20:00",
-   "artist": "Winona Fighter",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/winona-fighter-is-brutal-crescent-ballroom-tickets/14373584",
-   "source": "https://www.crescentphx.com/tm-event/winona-fighter-is-brutal-extremely-underratedthe-tour/",
-   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2027-01-26-valleybar-brainstory",
@@ -3619,16 +3632,16 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2027-01-27-crescentballroom-vansire",
-   "date": "2027-01-27",
+   "id": "2027-01-26-crescentballroom-winona-fighter",
+   "date": "2027-01-26",
    "time": "20:00",
-   "artist": "Vansire",
-   "support": "eliza mclamb",
+   "artist": "Winona Fighter",
+   "support": "",
    "venue": "crescentballroom",
    "price": "Ticketed",
-   "tickets": "https://www.ticketweb.com/event/vansire-crescent-ballroom-tickets/14276094",
-   "source": "https://www.crescentphx.com/tm-event/vansire/",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketweb.com/event/winona-fighter-is-brutal-crescent-ballroom-tickets/14373584",
+   "source": "https://www.crescentphx.com/tm-event/winona-fighter-is-brutal-extremely-underratedthe-tour/",
+   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2027-01-27-marqueetempe-smith---myers",
@@ -3643,6 +3656,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-01-27-crescentballroom-vansire",
+   "date": "2027-01-27",
+   "time": "20:00",
+   "artist": "Vansire",
+   "support": "eliza mclamb",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/vansire-crescent-ballroom-tickets/14276094",
+   "source": "https://www.crescentphx.com/tm-event/vansire/",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2027-01-28-crescentballroom-ballyhoo-",
    "date": "2027-01-28",
    "time": "19:30",
@@ -3653,6 +3678,30 @@
    "tickets": "https://www.ticketweb.com/event/ballyhoo-we-ride-crescent-ballroom-tickets/14347194",
    "source": "https://www.crescentphx.com/tm-event/ballyhoo-we-ride-at-dawn-tour/",
    "genreGuess": "Reggae/Ska"
+  },
+  {
+   "id": "2027-01-29-valleybar-the-sways",
+   "date": "2027-01-29",
+   "time": "",
+   "artist": "The Sways",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43477700-sways-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43477700-sways-at-valley-bar",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2027-01-29-orpheumphx-morgan-james",
+   "date": "2027-01-29",
+   "time": "",
+   "artist": "Morgan James",
+   "support": "",
+   "venue": "orpheumphx",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43355077-morgan-james-at-orpheum-theatre",
+   "source": "https://www.songkick.com/concerts/43355077-morgan-james-at-orpheum-theatre",
+   "genreGuess": "R&B/Soul"
   },
   {
    "id": "2027-01-29-vanburen-alleycvt",
@@ -3680,28 +3729,28 @@
    "added": "2026-12-13"
   },
   {
-   "id": "2027-01-29-valleybar-the-sways",
-   "date": "2027-01-29",
-   "time": "",
-   "artist": "The Sways",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43477700-sways-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43477700-sways-at-valley-bar",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2027-01-29-orpheumphx-morgan-james",
-   "date": "2027-01-29",
+   "id": "2027-01-30-orpheumphx-morgan-james",
+   "date": "2027-01-30",
    "time": "",
    "artist": "Morgan James",
    "support": "",
    "venue": "orpheumphx",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43355077-morgan-james-at-orpheum-theatre",
-   "source": "https://www.songkick.com/concerts/43355077-morgan-james-at-orpheum-theatre",
+   "tickets": "https://www.songkick.com/concerts/43355078-morgan-james-at-orpheum-theatre",
+   "source": "https://www.songkick.com/concerts/43355078-morgan-james-at-orpheum-theatre",
    "genreGuess": "R&B/Soul"
+  },
+  {
+   "id": "2027-01-30-valleybar-merkules",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Merkules",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43440591-merkules-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43440591-merkules-at-valley-bar",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2027-01-30-vanburen-flo",
@@ -3727,30 +3776,6 @@
    "tickets": "https://www.ticketweb.com/event/phoenix-rock-lottery-crescent-ballroom-tickets/15088503",
    "source": "https://www.crescentphx.com/tm-event/phoenix-rock-lottery/",
    "added": "2026-12-13"
-  },
-  {
-   "id": "2027-01-30-orpheumphx-morgan-james",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Morgan James",
-   "support": "",
-   "venue": "orpheumphx",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43355078-morgan-james-at-orpheum-theatre",
-   "source": "https://www.songkick.com/concerts/43355078-morgan-james-at-orpheum-theatre",
-   "genreGuess": "R&B/Soul"
-  },
-  {
-   "id": "2027-01-30-valleybar-merkules",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Merkules",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43440591-merkules-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43440591-merkules-at-valley-bar",
-   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2027-01-31-orpheumphx-morgan-james",
@@ -3874,19 +3899,6 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2027-02-05-vanburen-blue-october",
-   "date": "2027-02-05",
-   "time": "20:00",
-   "artist": "Blue October",
-   "support": "",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/17k8v0G61Lto1CB/blue-october",
-   "source": "https://www.livenation.com/event/17k8v0G61Lto1CB/blue-october",
-   "genreGuess": "Rock",
-   "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
    "id": "2027-02-05-azfinancial-polyphia",
    "date": "2027-02-05",
    "time": "",
@@ -3911,15 +3923,15 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2027-02-06-vanburen-blue-october",
-   "date": "2027-02-06",
+   "id": "2027-02-05-vanburen-blue-october",
+   "date": "2027-02-05",
    "time": "20:00",
    "artist": "Blue October",
    "support": "",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/17k8v0G61LtK12k/blue-october",
-   "source": "https://www.livenation.com/event/17k8v0G61LtK12k/blue-october",
+   "tickets": "https://www.livenation.com/event/17k8v0G61Lto1CB/blue-october",
+   "source": "https://www.livenation.com/event/17k8v0G61Lto1CB/blue-october",
    "genreGuess": "Rock",
    "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
@@ -3972,6 +3984,19 @@
    "genreGuess": "R&B/Soul"
   },
   {
+   "id": "2027-02-06-vanburen-blue-october",
+   "date": "2027-02-06",
+   "time": "20:00",
+   "artist": "Blue October",
+   "support": "",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/17k8v0G61LtK12k/blue-october",
+   "source": "https://www.livenation.com/event/17k8v0G61LtK12k/blue-october",
+   "genreGuess": "Rock",
+   "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
    "id": "2027-02-07-rhythmroom-marmalade-skies",
    "date": "2027-02-07",
    "time": "",
@@ -3995,20 +4020,6 @@
    "source": "https://www.livenation.com/event/1Av0Z_fGkmEYfN-/the-hip-abduction",
    "genreGuess": "Reggae/Ska",
    "img": "https://s1.ticketm.net/dam/a/505/003e35df-f4b3-4cb1-ac85-f0a89aec5505_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2027-02-09-vanburen-mania--the-abba-tribute",
-   "date": "2027-02-09",
-   "time": "19:30",
-   "artist": "MANIA: The ABBA Tribute",
-   "support": "",
-   "venue": "vanburen",
-   "genre": "Cover/Tribute",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/mania-the-abba-tribute-phoenix-arizona-02-09-2027/event/190064E2C11B734E",
-   "source": "https://www.livenation.com/event/17k8v0G6C5vkMuC/mania-the-abba-tribute",
-   "added": "2026-12-09",
-   "img": "https://s1.ticketm.net/dam/a/171/b9169b7f-161a-4414-baf0-0b19f5ff9171_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-02-09-crescentballroom-galdive",
@@ -4035,6 +4046,20 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-02-09-vanburen-mania--the-abba-tribute",
+   "date": "2027-02-09",
+   "time": "19:30",
+   "artist": "MANIA: The ABBA Tribute",
+   "support": "",
+   "venue": "vanburen",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/mania-the-abba-tribute-phoenix-arizona-02-09-2027/event/190064E2C11B734E",
+   "source": "https://www.livenation.com/event/17k8v0G6C5vkMuC/mania-the-abba-tribute",
+   "added": "2026-12-09",
+   "img": "https://s1.ticketm.net/dam/a/171/b9169b7f-161a-4414-baf0-0b19f5ff9171_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
    "id": "2027-02-10-valleybar-never-easy",
    "date": "2027-02-10",
    "time": "",
@@ -4045,6 +4070,18 @@
    "tickets": "https://www.songkick.com/concerts/43416797-never-easy-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43416797-never-easy-at-valley-bar",
    "genreGuess": "Other"
+  },
+  {
+   "id": "2027-02-11-marqueetempe-railroad-earth",
+   "date": "2027-02-11",
+   "time": "",
+   "artist": "Railroad Earth",
+   "support": "",
+   "venue": "marqueetempe",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43511246-railroad-earth-at-marquee-theatre",
+   "source": "https://www.songkick.com/concerts/43511246-railroad-earth-at-marquee-theatre",
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-02-11-vanburen-the-bouncing-souls",
@@ -4058,18 +4095,6 @@
    "source": "https://www.livenation.com/event/17k8v0G62KPREjB/the-bouncing-souls-born-to-be-tour",
    "genreGuess": "Punk/Emo",
    "img": "https://s1.ticketm.net/dam/a/5ce/04d1ae90-9417-4c34-9430-4e67d7ca45ce_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2027-02-11-marqueetempe-railroad-earth",
-   "date": "2027-02-11",
-   "time": "",
-   "artist": "Railroad Earth",
-   "support": "",
-   "venue": "marqueetempe",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43511246-railroad-earth-at-marquee-theatre",
-   "source": "https://www.songkick.com/concerts/43511246-railroad-earth-at-marquee-theatre",
-   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-02-12-crescentballroom-ajj",
@@ -4230,6 +4255,18 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-02-23-crescentballroom-jack-kays",
+   "date": "2027-02-23",
+   "time": "",
+   "artist": "Jack Kays",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43438042-jack-kays-at-crescent-ballroom",
+   "source": "https://www.songkick.com/concerts/43438042-jack-kays-at-crescent-ballroom",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2027-02-23-vanburen-ashe",
    "date": "2027-02-23",
    "time": "20:00",
@@ -4243,16 +4280,16 @@
    "img": "https://s1.ticketm.net/dam/a/a3b/feb22590-d013-4f99-a8c1-aad0fb3d0a3b_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
-   "id": "2027-02-23-crescentballroom-jack-kays",
-   "date": "2027-02-23",
+   "id": "2027-02-24-valleybar-where-s-west-",
+   "date": "2027-02-24",
    "time": "",
-   "artist": "Jack Kays",
+   "artist": "Where's West?",
    "support": "",
-   "venue": "crescentballroom",
+   "venue": "valleybar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43438042-jack-kays-at-crescent-ballroom",
-   "source": "https://www.songkick.com/concerts/43438042-jack-kays-at-crescent-ballroom",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.songkick.com/concerts/43500157-wheres-west-at-valley-bar",
+   "source": "https://www.songkick.com/concerts/43500157-wheres-west-at-valley-bar",
+   "genreGuess": "Other"
   },
   {
    "id": "2027-02-19-vanburen-bad-suns",
@@ -4266,18 +4303,6 @@
    "source": "https://www.livenation.com/event/1A_Zkf0Gkd5ibrI/bad-suns-disappear-here-a-ten-year-celebration",
    "genreGuess": "Indie/Alt",
    "img": "https://s1.ticketm.net/dam/a/065/aaa66dd1-c7ad-4e3f-8c83-7f7004aae065_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2027-02-24-valleybar-where-s-west-",
-   "date": "2027-02-24",
-   "time": "",
-   "artist": "Where's West?",
-   "support": "",
-   "venue": "valleybar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43500157-wheres-west-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43500157-wheres-west-at-valley-bar",
-   "genreGuess": "Other"
   },
   {
    "id": "2027-02-25-walterstudios-tophouse",
@@ -4326,19 +4351,6 @@
    "tickets": "https://www.songkick.com/festivals/2076194-innings/id/43486782-innings-festival-2027",
    "source": "https://www.songkick.com/festivals/2076194-innings/id/43486782-innings-festival-2027",
    "genreGuess": "Rock"
-  },
-  {
-   "id": "2027-02-27-vanburen-emily-ann-roberts",
-   "date": "2027-02-27",
-   "time": "20:00",
-   "artist": "Emily Ann Roberts",
-   "support": "Cole Goodwin",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_fGkDen6ZO/emily-ann-roberts-the-thread-tour",
-   "source": "https://www.livenation.com/event/1Av0Z_fGkDen6ZO/emily-ann-roberts-the-thread-tour",
-   "genreGuess": "Country",
-   "img": "https://s1.ticketm.net/dam/a/d39/ae309263-1c4a-4bf1-a44e-c1dc45dc8d39_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-02-27-crescentballroom-the-lemonheads",
@@ -4414,6 +4426,19 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-02-27-vanburen-emily-ann-roberts",
+   "date": "2027-02-27",
+   "time": "20:00",
+   "artist": "Emily Ann Roberts",
+   "support": "Cole Goodwin",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1Av0Z_fGkDen6ZO/emily-ann-roberts-the-thread-tour",
+   "source": "https://www.livenation.com/event/1Av0Z_fGkDen6ZO/emily-ann-roberts-the-thread-tour",
+   "genreGuess": "Country",
+   "img": "https://s1.ticketm.net/dam/a/d39/ae309263-1c4a-4bf1-a44e-c1dc45dc8d39_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
    "id": "2027-02-28-rebellounge-doublecamp",
    "date": "2027-02-28",
    "time": "",
@@ -4476,19 +4501,6 @@
    "img": "https://s1.ticketm.net/dam/a/676/983a21d6-933e-4fb7-9f83-7d73c6e16676_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
-   "id": "2027-03-03-vanburen-chelsea-cutler",
-   "date": "2027-03-03",
-   "time": "20:00",
-   "artist": "Chelsea Cutler",
-   "support": "googly eyes",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/16v0Z_KOAG7UX58/chelsea-cutler-is-this-the-end-tour",
-   "source": "https://www.livenation.com/event/16v0Z_KOAG7UX58/chelsea-cutler-is-this-the-end-tour",
-   "genreGuess": "Pop",
-   "img": "https://s1.ticketm.net/dam/a/7d1/32b54357-e7e8-4c9a-938d-5d780e6ba7d1_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
    "id": "2027-03-03-crescentballroom-valley",
    "date": "2027-03-03",
    "time": "",
@@ -4537,17 +4549,17 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-03-04-vanburen-49-winchester",
-   "date": "2027-03-04",
+   "id": "2027-03-03-vanburen-chelsea-cutler",
+   "date": "2027-03-03",
    "time": "20:00",
-   "artist": "49 Winchester",
-   "support": "",
+   "artist": "Chelsea Cutler",
+   "support": "googly eyes",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_fGkzaqD4m/49-winchester-change-of-plans-tour",
-   "source": "https://www.livenation.com/event/1Av0Z_fGkzaqD4m/49-winchester-change-of-plans-tour",
-   "genreGuess": "Country",
-   "img": "https://s1.ticketm.net/dam/a/ec8/ab9217fe-241e-48e1-99ec-ea02f8969ec8_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/16v0Z_KOAG7UX58/chelsea-cutler-is-this-the-end-tour",
+   "source": "https://www.livenation.com/event/16v0Z_KOAG7UX58/chelsea-cutler-is-this-the-end-tour",
+   "genreGuess": "Pop",
+   "img": "https://s1.ticketm.net/dam/a/7d1/32b54357-e7e8-4c9a-938d-5d780e6ba7d1_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-04-valleybar-cloud-nothings",
@@ -4586,17 +4598,17 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-03-05-vanburen-brakence",
-   "date": "2027-03-05",
+   "id": "2027-03-04-vanburen-49-winchester",
+   "date": "2027-03-04",
    "time": "20:00",
-   "artist": "brakence",
+   "artist": "49 Winchester",
    "support": "",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_Zk4KGkdqsatu/brakence",
-   "source": "https://www.livenation.com/event/1A_Zk4KGkdqsatu/brakence",
-   "genreGuess": "Pop",
-   "img": "https://s1.ticketm.net/dam/a/dd7/31f71205-1358-4e94-965b-620204784dd7_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/1Av0Z_fGkzaqD4m/49-winchester-change-of-plans-tour",
+   "source": "https://www.livenation.com/event/1Av0Z_fGkzaqD4m/49-winchester-change-of-plans-tour",
+   "genreGuess": "Country",
+   "img": "https://s1.ticketm.net/dam/a/ec8/ab9217fe-241e-48e1-99ec-ea02f8969ec8_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-05-marqueetempe-anthony-gomes",
@@ -4647,17 +4659,17 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2027-03-06-vanburen-boogie-t",
-   "date": "2027-03-06",
+   "id": "2027-03-05-vanburen-brakence",
+   "date": "2027-03-05",
    "time": "20:00",
-   "artist": "Boogie T",
-   "support": "shosh",
+   "artist": "brakence",
+   "support": "",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_Zk4JGkdjizQj/boogie-t",
-   "source": "https://www.livenation.com/event/1A_Zk4JGkdjizQj/boogie-t",
-   "genreGuess": "Electronic/DJ",
-   "img": "https://s1.ticketm.net/dam/a/811/b4c546f9-1cae-4421-8942-bee0d3a5e811_1854821_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/1A_Zk4KGkdqsatu/brakence",
+   "source": "https://www.livenation.com/event/1A_Zk4KGkdqsatu/brakence",
+   "genreGuess": "Pop",
+   "img": "https://s1.ticketm.net/dam/a/dd7/31f71205-1358-4e94-965b-620204784dd7_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-06-footprint-elevation-worship",
@@ -4684,17 +4696,17 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-03-07-vanburen-grace-potter",
-   "date": "2027-03-07",
-   "time": "19:30",
-   "artist": "Grace Potter",
-   "support": "Langhorne Slim",
+   "id": "2027-03-06-vanburen-boogie-t",
+   "date": "2027-03-06",
+   "time": "20:00",
+   "artist": "Boogie T",
+   "support": "shosh",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_Zk4JGkdKzMDr/grace-potter-the-trespassers",
-   "source": "https://www.livenation.com/event/1A_Zk4JGkdKzMDr/grace-potter-the-trespassers",
-   "genreGuess": "Rock",
-   "img": "https://s1.ticketm.net/dam/a/fd0/f3e16521-21f6-44a8-8d48-e6c591995fd0_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/1A_Zk4JGkdjizQj/boogie-t",
+   "source": "https://www.livenation.com/event/1A_Zk4JGkdjizQj/boogie-t",
+   "genreGuess": "Electronic/DJ",
+   "img": "https://s1.ticketm.net/dam/a/811/b4c546f9-1cae-4421-8942-bee0d3a5e811_1854821_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-07-crescentballroom-alex-sampson",
@@ -4722,6 +4734,19 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
+   "id": "2027-03-07-vanburen-grace-potter",
+   "date": "2027-03-07",
+   "time": "19:30",
+   "artist": "Grace Potter",
+   "support": "Langhorne Slim",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1A_Zk4JGkdKzMDr/grace-potter-the-trespassers",
+   "source": "https://www.livenation.com/event/1A_Zk4JGkdKzMDr/grace-potter-the-trespassers",
+   "genreGuess": "Rock",
+   "img": "https://s1.ticketm.net/dam/a/fd0/f3e16521-21f6-44a8-8d48-e6c591995fd0_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
    "id": "2027-03-08-rebellounge-crooked-fingers",
    "date": "2027-03-08",
    "time": "",
@@ -4732,6 +4757,18 @@
    "tickets": "https://www.songkick.com/concerts/43490262-crooked-fingers-at-rebel-lounge",
    "source": "https://www.songkick.com/concerts/43490262-crooked-fingers-at-rebel-lounge",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-03-09-marqueetempe-currents",
+   "date": "2027-03-09",
+   "time": "",
+   "artist": "Currents",
+   "support": "Vana, NOVELISTS, Dreamwake, Stick To Your Guns",
+   "venue": "marqueetempe",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43498297-currents-at-marquee-theatre",
+   "source": "https://www.songkick.com/concerts/43498297-currents-at-marquee-theatre",
+   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2027-03-09-vanburen-beach-bunny",
@@ -4747,18 +4784,6 @@
    "img": "https://s1.ticketm.net/dam/a/705/14260bad-d300-4905-bd8f-a68f07fc3705_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
-   "id": "2027-03-09-marqueetempe-currents",
-   "date": "2027-03-09",
-   "time": "",
-   "artist": "Currents",
-   "support": "Vana, NOVELISTS, Dreamwake, Stick To Your Guns",
-   "venue": "marqueetempe",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43498297-currents-at-marquee-theatre",
-   "source": "https://www.songkick.com/concerts/43498297-currents-at-marquee-theatre",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
    "id": "2027-03-10-vanburen-noga-erez",
    "date": "2027-03-10",
    "time": "20:00",
@@ -4770,19 +4795,6 @@
    "source": "https://www.livenation.com/event/1Av0Z_pGklEattc/noga-erez-duck-season-tour-2027",
    "genreGuess": "Pop",
    "img": "https://s1.ticketm.net/dam/a/6f3/cd64cdc5-09fa-4c1f-9e46-b8afdbb646f3_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2027-03-11-vanburen-liquid-stranger",
-   "date": "2027-03-11",
-   "time": "21:00",
-   "artist": "Liquid Stranger",
-   "support": "Chozen",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_4GkwWnAIO/liquid-stranger-presents-electric-helix",
-   "source": "https://www.livenation.com/event/1Av0Z_4GkwWnAIO/liquid-stranger-presents-electric-helix",
-   "genreGuess": "Electronic/DJ",
-   "img": "https://s1.ticketm.net/dam/a/dc4/fb219604-2b7a-4aa6-b22e-2f8439017dc4_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-11-marqueetempe-michelle-branch",
@@ -4807,6 +4819,19 @@
    "tickets": "https://www.songkick.com/concerts/43472610-ruby-waters-at-crescent-ballroom",
    "source": "https://www.songkick.com/concerts/43472610-ruby-waters-at-crescent-ballroom",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-03-11-vanburen-liquid-stranger",
+   "date": "2027-03-11",
+   "time": "21:00",
+   "artist": "Liquid Stranger",
+   "support": "Chozen",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1Av0Z_4GkwWnAIO/liquid-stranger-presents-electric-helix",
+   "source": "https://www.livenation.com/event/1Av0Z_4GkwWnAIO/liquid-stranger-presents-electric-helix",
+   "genreGuess": "Electronic/DJ",
+   "img": "https://s1.ticketm.net/dam/a/dc4/fb219604-2b7a-4aa6-b22e-2f8439017dc4_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-12-marqueetempe-wheeler-walker--jr-",
@@ -4845,6 +4870,18 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
+   "id": "2027-03-13-rhythmroom-joecephus-and-the-george-jonestown-massacre",
+   "date": "2027-03-13",
+   "time": "",
+   "artist": "Joecephus and The George Jonestown Massacre",
+   "support": "",
+   "venue": "rhythmroom",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43506022-joecephus-and-the-george-jonestown-massacre-at-rhythm-room",
+   "source": "https://www.songkick.com/concerts/43506022-joecephus-and-the-george-jonestown-massacre-at-rhythm-room",
+   "genreGuess": "Rock"
+  },
+  {
    "id": "2027-03-13-vanburen-chvrches",
    "date": "2027-03-13",
    "time": "20:00",
@@ -4856,18 +4893,6 @@
    "source": "https://www.livenation.com/event/1Av0Z_fGkTSR1qb/chvrches-live-2027",
    "genreGuess": "Indie/Alt",
    "img": "https://s1.ticketm.net/dam/a/c8e/0b4a619b-3da4-4618-8a83-b1c33139ec8e_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2027-03-13-rhythmroom-joecephus-and-the-george-jonestown-massacre",
-   "date": "2027-03-13",
-   "time": "",
-   "artist": "Joecephus and The George Jonestown Massacre",
-   "support": "",
-   "venue": "rhythmroom",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43506022-joecephus-and-the-george-jonestown-massacre-at-rhythm-room",
-   "source": "https://www.songkick.com/concerts/43506022-joecephus-and-the-george-jonestown-massacre-at-rhythm-room",
-   "genreGuess": "Rock"
   },
   {
    "id": "2027-03-14-walterstudios-destroy-boys",
@@ -4894,6 +4919,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-03-15-walterstudios-saxsquatch",
+   "date": "2027-03-15",
+   "time": "",
+   "artist": "Saxsquatch",
+   "support": "",
+   "venue": "walterstudios",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43464124-saxsquatch-at-walter-studios",
+   "source": "https://www.songkick.com/concerts/43464124-saxsquatch-at-walter-studios",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
    "id": "2027-03-15-vanburen-starset",
    "date": "2027-03-15",
    "time": "18:15",
@@ -4908,16 +4945,16 @@
    "img": "https://s1.ticketm.net/dam/a/5c1/5411015c-8b13-4be7-9510-5104c14615c1_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
-   "id": "2027-03-15-walterstudios-saxsquatch",
-   "date": "2027-03-15",
+   "id": "2027-03-16-mimtheater-the-hot-sardines",
+   "date": "2027-03-16",
    "time": "",
-   "artist": "Saxsquatch",
+   "artist": "The Hot Sardines",
    "support": "",
-   "venue": "walterstudios",
+   "venue": "mimtheater",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43464124-saxsquatch-at-walter-studios",
-   "source": "https://www.songkick.com/concerts/43464124-saxsquatch-at-walter-studios",
-   "genreGuess": "Electronic/DJ"
+   "tickets": "https://www.songkick.com/concerts/43465350-hot-sardines-at-musical-instrument-museum",
+   "source": "https://www.songkick.com/concerts/43465350-hot-sardines-at-musical-instrument-museum",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2027-03-16-vanburen-david-kushner",
@@ -4932,18 +4969,6 @@
    "added": "2026-12-09",
    "genreGuess": "Singer-Songwriter",
    "img": "https://s1.ticketm.net/dam/a/6a5/bb9d6d6d-ab89-45ec-9dcf-945d68ea96a5_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
-   "id": "2027-03-16-mimtheater-the-hot-sardines",
-   "date": "2027-03-16",
-   "time": "",
-   "artist": "The Hot Sardines",
-   "support": "",
-   "venue": "mimtheater",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43465350-hot-sardines-at-musical-instrument-museum",
-   "source": "https://www.songkick.com/concerts/43465350-hot-sardines-at-musical-instrument-museum",
-   "genreGuess": "Jazz"
   },
   {
    "id": "2027-03-17-mimtheater-the-hot-sardines",
@@ -4983,20 +5008,6 @@
    "genreGuess": "Reggae/Ska"
   },
   {
-   "id": "2027-03-20-vanburen-tori-kelly",
-   "date": "2027-03-20",
-   "time": "20:00",
-   "artist": "Tori Kelly",
-   "support": "",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/tori-kelly-god-must-realy-love-phoenix-arizona-03-20-2027/event/1900656D7F3B24A5",
-   "source": "https://www.livenation.com/event/1Av0Z_pGkgTCw3P/tori-kelly-god-must-realy-love-me-world-tour",
-   "added": "2026-12-09",
-   "genreGuess": "Gospel/Christian",
-   "img": "https://s1.ticketm.net/dam/a/fe6/c8162101-855b-4e55-98e5-549f77bb1fe6_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
    "id": "2027-03-20-footprint-greta-van-fleet",
    "date": "2027-03-20",
    "time": "",
@@ -5021,17 +5032,18 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2027-03-21-vanburen-clutch",
-   "date": "2027-03-21",
-   "time": "19:00",
-   "artist": "Clutch",
-   "support": "Corrosion of Conformity, Agnostic Front, Chuck Ragan",
+   "id": "2027-03-20-vanburen-tori-kelly",
+   "date": "2027-03-20",
+   "time": "20:00",
+   "artist": "Tori Kelly",
+   "support": "",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_Zk4NGkeTXAQP/clutch-give-the-people-what-they-want",
-   "source": "https://www.livenation.com/event/1A_Zk4NGkeTXAQP/clutch-give-the-people-what-they-want",
-   "genreGuess": "Rock",
-   "img": "https://s1.ticketm.net/dam/a/f19/a6f96fa9-e6a4-4fb0-8ce2-f0cb2697cf19_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.ticketmaster.com/tori-kelly-god-must-realy-love-phoenix-arizona-03-20-2027/event/1900656D7F3B24A5",
+   "source": "https://www.livenation.com/event/1Av0Z_pGkgTCw3P/tori-kelly-god-must-realy-love-me-world-tour",
+   "added": "2026-12-09",
+   "genreGuess": "Gospel/Christian",
+   "img": "https://s1.ticketm.net/dam/a/fe6/c8162101-855b-4e55-98e5-549f77bb1fe6_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-21-crescentballroom-cursive",
@@ -5058,17 +5070,17 @@
    "genreGuess": "Cover/Tribute"
   },
   {
-   "id": "2027-03-22-vanburen-durand-jones---the-indications",
-   "date": "2027-03-22",
-   "time": "20:00",
-   "artist": "Durand Jones & The Indications",
-   "support": "Sparklmami",
+   "id": "2027-03-21-vanburen-clutch",
+   "date": "2027-03-21",
+   "time": "19:00",
+   "artist": "Clutch",
+   "support": "Corrosion of Conformity, Agnostic Front, Chuck Ragan",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_fGkHk3hso/durand-jones-the-indications-cruisin-to-the-park-2027-tour",
-   "source": "https://www.livenation.com/event/1Av0Z_fGkHk3hso/durand-jones-the-indications-cruisin-to-the-park-2027-tour",
-   "genreGuess": "R&B/Soul",
-   "img": "https://s1.ticketm.net/dam/a/caa/b068e3c4-b9fa-4a6d-9937-7754b8e7ccaa_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/1A_Zk4NGkeTXAQP/clutch-give-the-people-what-they-want",
+   "source": "https://www.livenation.com/event/1A_Zk4NGkeTXAQP/clutch-give-the-people-what-they-want",
+   "genreGuess": "Rock",
+   "img": "https://s1.ticketm.net/dam/a/f19/a6f96fa9-e6a4-4fb0-8ce2-f0cb2697cf19_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-22-crescentballroom-noah-rinker",
@@ -5108,18 +5120,17 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-03-23-vanburen-bigxthaplug",
-   "date": "2027-03-23",
+   "id": "2027-03-22-vanburen-durand-jones---the-indications",
+   "date": "2027-03-22",
    "time": "20:00",
-   "artist": "BigXthaPlug",
-   "support": "Ro$ama, Yung Hood",
+   "artist": "Durand Jones & The Indications",
+   "support": "Sparklmami",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/bigxthaplug-better-over-time-tour-phoenix-arizona-03-23-2027/event/190065631A55C978",
-   "source": "https://www.livenation.com/event/1kk8vPbsGA14jPz/bigxthaplug-better-over-time-tour",
-   "added": "2026-12-09",
-   "genreGuess": "Hip-Hop/Rap",
-   "img": "https://s1.ticketm.net/dam/a/89e/a9785766-5c1a-434c-b09b-ce92c20b089e_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/1Av0Z_fGkHk3hso/durand-jones-the-indications-cruisin-to-the-park-2027-tour",
+   "source": "https://www.livenation.com/event/1Av0Z_fGkHk3hso/durand-jones-the-indications-cruisin-to-the-park-2027-tour",
+   "genreGuess": "R&B/Soul",
+   "img": "https://s1.ticketm.net/dam/a/caa/b068e3c4-b9fa-4a6d-9937-7754b8e7ccaa_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-23-azfinancial-the-plot-in-you",
@@ -5194,17 +5205,18 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
-   "id": "2027-03-24-vanburen-frank-turner---the-sleeping-souls",
-   "date": "2027-03-24",
-   "time": "19:30",
-   "artist": "Frank Turner & The Sleeping Souls",
-   "support": "Skinny Lister, Beans on Toast",
+   "id": "2027-03-23-vanburen-bigxthaplug",
+   "date": "2027-03-23",
+   "time": "20:00",
+   "artist": "BigXthaPlug",
+   "support": "Ro$ama, Yung Hood",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1A_Zk4pGkewI4TQ/frank-turner-the-sleeping-souls-last-evenings-world-tour",
-   "source": "https://www.livenation.com/event/1A_Zk4pGkewI4TQ/frank-turner-the-sleeping-souls-last-evenings-world-tour",
-   "genreGuess": "Punk/Emo",
-   "img": "https://s1.ticketm.net/dam/a/a89/bf9d2ec6-252e-48ef-b157-1d9195f51a89_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.ticketmaster.com/bigxthaplug-better-over-time-tour-phoenix-arizona-03-23-2027/event/190065631A55C978",
+   "source": "https://www.livenation.com/event/1kk8vPbsGA14jPz/bigxthaplug-better-over-time-tour",
+   "added": "2026-12-09",
+   "genreGuess": "Hip-Hop/Rap",
+   "img": "https://s1.ticketm.net/dam/a/89e/a9785766-5c1a-434c-b09b-ce92c20b089e_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-24-rhythmroom-the-jive-aces",
@@ -5229,6 +5241,19 @@
    "tickets": "https://www.songkick.com/concerts/43513200-hotel-fiction-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43513200-hotel-fiction-at-valley-bar",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-03-24-vanburen-frank-turner---the-sleeping-souls",
+   "date": "2027-03-24",
+   "time": "19:30",
+   "artist": "Frank Turner & The Sleeping Souls",
+   "support": "Skinny Lister, Beans on Toast",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1A_Zk4pGkewI4TQ/frank-turner-the-sleeping-souls-last-evenings-world-tour",
+   "source": "https://www.livenation.com/event/1A_Zk4pGkewI4TQ/frank-turner-the-sleeping-souls-last-evenings-world-tour",
+   "genreGuess": "Punk/Emo",
+   "img": "https://s1.ticketm.net/dam/a/a89/bf9d2ec6-252e-48ef-b157-1d9195f51a89_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-25-valleybar-letters-to-lions",
@@ -5279,6 +5304,18 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-03-26-crescentballroom-deathbyromy",
+   "date": "2027-03-26",
+   "time": "",
+   "artist": "deathbyromy",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43452144-deathbyromy-at-crescent-ballroom",
+   "source": "https://www.songkick.com/concerts/43452144-deathbyromy-at-crescent-ballroom",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2027-03-26-vanburen-grateful-shred",
    "date": "2027-03-26",
    "time": "20:00",
@@ -5293,18 +5330,6 @@
    "img": "https://s1.ticketm.net/dam/a/0f3/b59a211c-3d5e-4817-9313-c32bedb790f3_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
-   "id": "2027-03-26-crescentballroom-deathbyromy",
-   "date": "2027-03-26",
-   "time": "",
-   "artist": "deathbyromy",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43452144-deathbyromy-at-crescent-ballroom",
-   "source": "https://www.songkick.com/concerts/43452144-deathbyromy-at-crescent-ballroom",
-   "genreGuess": "Indie/Alt"
-  },
-  {
    "id": "2027-03-27-footprint-los-parras",
    "date": "2027-03-27",
    "time": "",
@@ -5315,6 +5340,18 @@
    "tickets": "https://www.songkick.com/concerts/43027194-los-parras-at-mortgage-matchup-center",
    "source": "https://www.songkick.com/concerts/43027194-los-parras-at-mortgage-matchup-center",
    "genreGuess": "Latin"
+  },
+  {
+   "id": "2027-03-28-crescentballroom-chasing-abbey",
+   "date": "2027-03-28",
+   "time": "",
+   "artist": "Chasing Abbey",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43417460-chasing-abbey-at-crescent-ballroom",
+   "source": "https://www.songkick.com/concerts/43417460-chasing-abbey-at-crescent-ballroom",
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2027-03-28-vanburen-the-growlers",
@@ -5330,18 +5367,6 @@
    "img": "https://s1.ticketm.net/dam/a/39d/4020ba9d-3be3-4f24-a501-e634d393c39d_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
-   "id": "2027-03-28-crescentballroom-chasing-abbey",
-   "date": "2027-03-28",
-   "time": "",
-   "artist": "Chasing Abbey",
-   "support": "",
-   "venue": "crescentballroom",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43417460-chasing-abbey-at-crescent-ballroom",
-   "source": "https://www.songkick.com/concerts/43417460-chasing-abbey-at-crescent-ballroom",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
    "id": "2027-03-29-valleybar-sadurn",
    "date": "2027-03-29",
    "time": "",
@@ -5352,19 +5377,6 @@
    "tickets": "https://www.songkick.com/concerts/43475660-sadurn-at-valley-bar",
    "source": "https://www.songkick.com/concerts/43475660-sadurn-at-valley-bar",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-03-30-vanburen-poison-the-well-and-alexisonfire",
-   "date": "2027-03-30",
-   "time": "19:00",
-   "artist": "Poison the Well and Alexisonfire",
-   "support": "Touché Amoré",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_4GkRrUE0Y/poison-the-well-alexisonfire",
-   "source": "https://www.livenation.com/event/1Av0Z_4GkRrUE0Y/poison-the-well-alexisonfire",
-   "genreGuess": "Metal/Hardcore",
-   "img": "https://s1.ticketm.net/dam/a/315/ed168d3b-d620-4ef8-b3d3-168afd4fa315_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-30-footprint-hans-zimmer",
@@ -5415,17 +5427,17 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-03-31-vanburen-boy-throb",
-   "date": "2027-03-31",
-   "time": "20:00",
-   "artist": "Boy Throb",
-   "support": "",
+   "id": "2027-03-30-vanburen-poison-the-well-and-alexisonfire",
+   "date": "2027-03-30",
+   "time": "19:00",
+   "artist": "Poison the Well and Alexisonfire",
+   "support": "Touché Amoré",
    "venue": "vanburen",
    "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_4GkS6fpCe/boy-throb-s-real-tour",
-   "source": "https://www.livenation.com/event/1Av0Z_4GkS6fpCe/boy-throb-s-real-tour",
-   "genreGuess": "Cover/Tribute",
-   "img": "https://s1.ticketm.net/dam/a/427/f839e50e-d0ce-43c0-b0e5-dbbc6d3dc427_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+   "tickets": "https://www.livenation.com/event/1Av0Z_4GkRrUE0Y/poison-the-well-alexisonfire",
+   "source": "https://www.livenation.com/event/1Av0Z_4GkRrUE0Y/poison-the-well-alexisonfire",
+   "genreGuess": "Metal/Hardcore",
+   "img": "https://s1.ticketm.net/dam/a/315/ed168d3b-d620-4ef8-b3d3-168afd4fa315_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-03-31-celebrityphx-dashboard-confessional",
@@ -5452,6 +5464,19 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-03-31-vanburen-boy-throb",
+   "date": "2027-03-31",
+   "time": "20:00",
+   "artist": "Boy Throb",
+   "support": "",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1Av0Z_4GkS6fpCe/boy-throb-s-real-tour",
+   "source": "https://www.livenation.com/event/1Av0Z_4GkS6fpCe/boy-throb-s-real-tour",
+   "genreGuess": "Cover/Tribute",
+   "img": "https://s1.ticketm.net/dam/a/427/f839e50e-d0ce-43c0-b0e5-dbbc6d3dc427_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
    "id": "2027-04-01-rebellounge-valencia-grace",
    "date": "2027-04-01",
    "time": "",
@@ -5476,19 +5501,6 @@
    "genreGuess": "Reggae/Ska"
   },
   {
-   "id": "2027-04-03-vanburen-ricky-montgomery",
-   "date": "2027-04-03",
-   "time": "20:00",
-   "artist": "Ricky Montgomery",
-   "support": "",
-   "venue": "vanburen",
-   "price": "Ticketed",
-   "tickets": "https://www.livenation.com/event/1Av0Z_4GkDrm9Ft/ricky-montgomery-the-monty-tour",
-   "source": "https://www.livenation.com/event/1Av0Z_4GkDrm9Ft/ricky-montgomery-the-monty-tour",
-   "genreGuess": "Indie/Alt",
-   "img": "https://s1.ticketm.net/dam/a/a5a/74e89ef1-4a92-4fe1-b73a-880d0cfb6a5a_TABLET_LANDSCAPE_LARGE_16_9.jpg"
-  },
-  {
    "id": "2027-04-03-tempebeachpark-reggae-rise-up-arizona",
    "date": "2027-04-03",
    "time": "",
@@ -5511,6 +5523,19 @@
    "tickets": "https://www.songkick.com/concerts/43475615-cory-branan-at-dirty-drummer",
    "source": "https://www.songkick.com/concerts/43475615-cory-branan-at-dirty-drummer",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2027-04-03-vanburen-ricky-montgomery",
+   "date": "2027-04-03",
+   "time": "20:00",
+   "artist": "Ricky Montgomery",
+   "support": "",
+   "venue": "vanburen",
+   "price": "Ticketed",
+   "tickets": "https://www.livenation.com/event/1Av0Z_4GkDrm9Ft/ricky-montgomery-the-monty-tour",
+   "source": "https://www.livenation.com/event/1Av0Z_4GkDrm9Ft/ricky-montgomery-the-monty-tour",
+   "genreGuess": "Indie/Alt",
+   "img": "https://s1.ticketm.net/dam/a/a5a/74e89ef1-4a92-4fe1-b73a-880d0cfb6a5a_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
    "id": "2027-04-04-tempebeachpark-reggae-rise-up-arizona",
