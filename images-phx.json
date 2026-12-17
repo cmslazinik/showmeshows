@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-16T12:18:43.454Z",
+ "updated": "2026-12-17T01:51:10.789Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -27,8 +27,16 @@
    "skip": "event"
   },
   "93feetofsmoke": {
-   "none": true,
-   "checked": "2026-11-17"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/67/33/27/67332720-4184-5337-7adf-db562eb99d7c/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1193818307,
+   "link": "https://music.apple.com/us/artist/93feetofsmoke/1193818307",
+   "checked": "2026-12-17",
+   "last": "2027-01-07",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/50/1a/10/501a1036-035d-3960-2a2e-e09cdbfffd0d/mzaf_11305139863536602230.plus.aac.p.m4a",
+    "t": "makeup makes me pretty (feat. Shinigami)"
+   }
   },
   "after the calm": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/c1/2e/64/c12e64ba-c870-9c3c-bdef-d307d0d850da/742574064803.jpg/400x400bb.jpg",
@@ -132,7 +140,7 @@
   },
   "atomic punks": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "aubory bugg": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c2/78/7f/c2787f17-b2a9-7a75-ac47-cb87c96571d0/32773.jpg/400x400bb.jpg",
@@ -187,17 +195,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d1/15/29/d1152984-b227-577c-6bcf-d9a9b5f1b35e/mzaf_5437738497984327346.plus.aac.p.m4a",
     "t": "Prom Queen"
-   }
-  },
-  "beartooth": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/99/fb/3c/99fb3c85-b594-7997-7620-6dfb83c35b5c/886444592703.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/beartooth/590762561",
-   "checked": "2026-11-17",
-   "last": "2026-12-16",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/19/cf/b0/19cfb028-e0ad-b90a-0e35-701b370bf44b/mzaf_5537462340695906197.plus.aac.p.m4a",
-    "t": "In Between"
    }
   },
   "bigxthaplug": {
@@ -355,11 +352,11 @@
   },
   "chmura": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "chris simpson": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "chvrches": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/22/27/55/222755ea-c652-807f-e95f-7a0812265dc9/5056167164074.jpg/400x400bb.jpg",
@@ -614,7 +611,7 @@
   },
   "doknow": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "doublecamp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/69/7c/5a/697c5a49-8641-0a00-c5ea-91244d39d685/artwork.jpg/400x400bb.jpg",
@@ -789,7 +786,7 @@
   },
   "eternal": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "eyes set to kill": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/16/37/2f/16372f6d-c566-c5e5-9dd2-413ae16bdf66/886446627236.jpg/400x400bb.jpg",
@@ -845,7 +842,7 @@
   },
   "fruition": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "galdive": {
    "none": true,
@@ -874,8 +871,16 @@
    }
   },
   "gary hoey": {
-   "none": true,
-   "checked": "2026-11-17"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/bd/ae/00/bdae0056-99ee-4293-1bea-341d65c70eba/884501830379_cover.tif/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 3541448,
+   "link": "https://music.apple.com/us/artist/gary-hoey/3541448",
+   "checked": "2026-12-17",
+   "last": "2026-12-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/44/9d/d3449d5a-4244-bbe2-2452-53e0fad50b4c/mzaf_3666489688447831353.plus.aac.p.m4a",
+    "t": "Linus and Lucy"
+   }
   },
   "gateway": {
    "none": true,
@@ -947,7 +952,7 @@
   },
   "growl": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "gus dapperton": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/0e/5b/140e5bb6-56ff-d6d6-5f24-b5da7fc6a323/5056167124375_1.jpg/400x400bb.jpg",
@@ -1066,7 +1071,7 @@
   },
   "innings festival": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "iron maiden": {
@@ -1205,7 +1210,7 @@
   },
   "lazy summer": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "lead into gold": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3e/a1/1f/3ea11f1f-65a2-77fe-f7e0-d190de1cdb48/854339002668_cover.jpg/400x400bb.jpg",
@@ -1220,7 +1225,7 @@
   },
   "leather strip": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "leftover salmon": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m04/d19/h11/s05.ugqmejed.jpg/400x400bb.jpg",
@@ -1257,7 +1262,7 @@
   },
   "llama": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "loomer": {
    "none": true,
@@ -1317,7 +1322,7 @@
   },
   "m3f festival": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "madds buckley": {
@@ -1453,18 +1458,7 @@
   },
   "mingle": {
    "none": true,
-   "checked": "2026-11-17"
-  },
-  "mini trees": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/20/23/de/2023ded8-9c9f-2df2-a8e2-fe433dd41418/43320.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mini-trees/1406964789",
-   "checked": "2026-11-17",
-   "last": "2026-12-16",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6c/b6/86/6cb68624-ab78-378f-d4ed-ba35f7487ab9/mzaf_4595962477771764052.plus.aac.p.m4a",
-    "t": "Push and Pull"
-   }
+   "checked": "2026-12-17"
   },
   "miniature tigers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/ac/31/0cac3103-7526-2e98-dd3d-f89b2eb5aeb5/856375005702.jpg/400x400bb.jpg",
@@ -1675,7 +1669,7 @@
   },
   "pigeon john": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "poison the well and alexisonfire": {
    "none": true,
@@ -1872,7 +1866,7 @@
   },
   "steely dead": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "sueno": {
    "none": true,
@@ -2422,17 +2416,6 @@
     "t": "Ivy"
    }
   },
-  "yaelokre": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2a/e0/e9/2ae0e94a-a62f-03d7-157c-a69437c1b60d/198083005705.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/yaelokre/1722325489",
-   "checked": "2026-11-17",
-   "last": "2026-12-16",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4d/b4/98/4db49838-eb25-0105-6bc9-7542e761a35e/mzaf_14422833957201999091.plus.aac.p.m4a",
-    "t": "Harpy Hare"
-   }
-  },
   "ydg": {
    "none": true,
    "checked": "2026-12-13"
@@ -2454,11 +2437,11 @@
   },
   "zeppapotapuss": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "zeppelin usa": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "znora": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/fa/8b/fdfa8bef-8ae2-3d53-cbaa-1e4427d94d55/198999745566.jpg/400x400bb.jpg",
@@ -2475,47 +2458,31 @@
  "shows": {
   "2026-12-05-rebellounge-znora": {
    "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-azfinancial-beartooth": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-crescentballroom-yaelokre": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-rebellounge-mini-trees": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-vanburen-beartooth": {
-   "none": true,
-   "checked": "2026-12-09"
+   "checked": "2026-12-17"
   },
   "2026-12-17-lastexit-rose-colored-eyes": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-luckys-fayuca": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-mimtheater-mike-stern": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-ninthjackson-trippie-redd": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-rebellounge-lazy-summer": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-rhythmroom-gary-hoey": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-valleybar-jason-zerafa---friends-holiday-special": {
    "img": "https://i.ticketweb.com/i/00/13/69/33/53_Original.jpg?v=4",
@@ -2527,15 +2494,15 @@
   },
   "2026-12-18-lastexit-llama": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-rhythmroom-cold-shott-and-the-hurricane-horns": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-thunderbird-phyphr": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-valleybar-130-club--hip-hop---r-b-w--dj-pootiecat": {
    "img": "https://i.ticketweb.com/i/00/13/66/74/53_Original.jpg?v=3",
@@ -2546,16 +2513,16 @@
    "src": "venue"
   },
   "2026-12-18-valleybar-el-vez": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/13/10/07/84_Original.jpg?v=9",
+   "src": "venue"
   },
   "2026-12-18-walterwherehouse-eli---fur": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-crescentballroom-eyes-set-to-kill": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/13/59/72/43_Original.jpg?v=8",
+   "src": "venue"
   },
   "2026-12-19-desertdiamond-pentatonix": {
    "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/Static_Outdoor-ConcertVision_1920x1080_Pentatonix_2026_Regional_DesertDiamondArena_1219_49C32EE9-D5F6-92C7-6DFD349426A05573_49e029ae-95f1-aacf-7a3298443428f075.jpg",
@@ -2563,19 +2530,19 @@
   },
   "2026-12-19-mimtheater-the-milk-carton-kids": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-rebellounge-sad---boujee": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-rhythmroom-the-sugar-thieves": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-thunderbird-thunderpuss": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-valleybar-130-club--hip-hop---r-b-w--dj-acronym": {
    "img": "https://i.ticketweb.com/i/00/13/66/74/73_Original.jpg?v=3",
@@ -2591,15 +2558,15 @@
   },
   "2026-12-19-walterstudios-sully-and-gunpoint": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-20-rebellounge-indian-school": {
    "img": "https://images.sk-static.com/images/media/img/col6/20120815-233237-229578.jpg",
    "src": "venue"
   },
   "2026-12-20-valleybar-willi-carlisle": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/12/96/45/34_Original.jpg?v=11",
+   "src": "venue"
   },
   "2026-12-21-rebellounge-gateway": {
    "none": true,
@@ -2615,7 +2582,7 @@
   },
   "2026-12-24-rhythmroom-bill-tarsha-and-the-rocket-88s": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-valleybar-130-club--hip-hop---r-b-w--dj-javin": {
    "img": "https://i.ticketweb.com/i/00/13/66/75/13_Original.jpg?v=3",
@@ -2627,19 +2594,19 @@
   },
   "2026-12-26-walterwherehouse-chmura": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-29-valleybar-mingle": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/13/64/46/83_Original.jpg?v=3",
+   "src": "venue"
   },
   "2026-12-30-vanburen-doknow": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/c4d/5bb3a3a2-34d9-4751-9923-60a605f7dc4d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2026-12-31-classico-los-caimanes-de-sinaloa": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends": {
    "none": true,
@@ -2651,31 +2618,31 @@
   },
   "2026-12-31-rhythmroom-jimi-primetime-smith": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-vanburen-emo-nite": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/bd6/32e3c503-5c23-4d1b-96fe-887a218c0bd6_1035051_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2026-12-31-walterwherehouse-mindchatter": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-yucca-fayuca": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-01-rebellounge-eternal": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-01-rhythmroom-diabolyk": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-02-marqueetempe-atomic-punks": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-02-rebellounge-sad---boujee": {
    "none": true,
@@ -2683,15 +2650,15 @@
   },
   "2027-01-02-walterstudios-selective-response": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-07-rebellounge-93feetofsmoke": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-marqueetempe-mickey-avalon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-mullettarena-the-former-ladies-of-the-supremes": {
    "img": "https://images.sk-static.com/images/media/img/col6/20111010-222229-023131.jpg",
@@ -2699,15 +2666,15 @@
   },
   "2027-01-08-rebellounge-lead-into-gold": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-walterstudios-gentlemens-club": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-walterstudios-neumonic": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-09-crescentballroom-buena-vista-social-club-performed-by-caf--jaleo": {
    "img": "https://i.ticketweb.com/i/00/13/69/84/33_Original.jpg?v=5",
@@ -2715,15 +2682,15 @@
   },
   "2027-01-09-lastexit-echoes-in-ashes": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-09-rebellounge-chris-simpson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-09-vanburen-steely-dead": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-01-12-mimtheater-diego-figueiredo": {
    "img": "https://images.sk-static.com/images/media/img/col6/20140826-034830-281594.jpg",
@@ -2731,11 +2698,11 @@
   },
   "2027-01-14-valleybar-tara-clerkin-trio": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-15-azfinancial-jodeci": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-15-crescentballroom-grateful-dead-night-featuring-the-noodles": {
    "img": "https://i.ticketweb.com/i/00/13/70/44/73_Original.jpg?v=4",
@@ -2751,23 +2718,23 @@
   },
   "2027-01-15-rhythmroom-hillbilly-devilspeak": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-15-walterstudios-seth-david-and-jason-leech": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-15-yucca-pigeon-john": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-crescentballroom-after-the-calm": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/13/12/30/04_Original.jpg?v=5",
+   "src": "venue"
   },
   "2027-01-16-marqueetempe-leftover-salmon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-mesaamp-8123-fest": {
    "img": "https://cdn.prod.website-files.com/6185bd2e92e40fe11e0d68a2/6a550d6b9bf552734c56c13e_8123fest2027_webclipping.jpg",
@@ -2779,39 +2746,39 @@
   },
   "2027-01-16-rhythmroom-the-sugar-thieves": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-rhythmroom-zeppapotapuss": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-valleybar-paradise-blossom": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-vanburen-zeppelin-usa": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-01-17-crescentballroom-the-mountain-goats": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/13/14/29/54_Original.jpg?v=5",
+   "src": "venue"
   },
   "2027-01-17-mimtheater-ana-popovic": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-19-rebellounge-fruition": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-19-rhythmroom-eric-johanson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-20-azfinancial-the-piano-guys": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-20-crescentballroom-always-music-in-the-air--a-tribute-to-david-lynch": {
    "img": "https://i.ticketweb.com/i/00/13/70/43/03_Original.jpg?v=3",
@@ -2819,23 +2786,23 @@
   },
   "2027-01-20-rebellounge-the-drowns": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-22-lastexit-leather-strip": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-22-rebellounge-the-flatliners": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-22-thunderbird-neon-indian": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-22-vanburen-effin": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/4fb/b30b939e-f8ae-4bc6-bb5c-b90876aaa4fb_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-01-23-crescentballroom-the-man-in-black--a-tribute-to-johnny-cash": {
    "img": "https://i.ticketweb.com/i/00/13/03/28/04_Original.jpg?v=4",
@@ -2843,15 +2810,15 @@
   },
   "2027-01-23-hancepark-diplo": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-23-marqueetempe-dogs-in-a-pile": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-23-rhythmroom-jimi-primetime-smith": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-23-vanburen-ydg": {
    "img": "https://s1.ticketm.net/dam/a/22f/b93f3e1b-a05a-4f2b-a6c9-c74d036a922f_TABLET_LANDSCAPE_LARGE_16_9.jpg",
@@ -2863,31 +2830,31 @@
   },
   "2027-01-24-rebellounge-morgan-garrett": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-26-crescentballroom-winona-fighter": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/13/08/72/94_Original.jpg?v=9",
+   "src": "venue"
   },
   "2027-01-26-rebellounge-the-arcadian-wild": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-26-valleybar-brainstory": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-27-crescentballroom-vansire": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/12/99/12/44_Original.jpg?v=7",
+   "src": "venue"
   },
   "2027-01-27-marqueetempe-smith---myers": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-28-crescentballroom-ballyhoo-": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://i.ticketweb.com/i/00/13/06/29/34_Original.jpg?v=12",
+   "src": "venue"
   },
   "2027-01-29-crescentballroom-the-trl-party---the-ultimate-2000s-throwback-party": {
    "img": "https://i.ticketweb.com/i/00/13/67/76/43_Original.jpg?v=6",
@@ -2895,15 +2862,15 @@
   },
   "2027-01-29-orpheumphx-morgan-james": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-29-valleybar-the-sways": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-29-vanburen-alleycvt": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/a57/da799429-64c6-4e21-8747-6eb326bc4a57_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-01-30-crescentballroom-phoenix-rock-lottery": {
    "img": "https://i.ticketweb.com/i/00/13/68/31/03_Original.jpg?v=6",
@@ -2911,23 +2878,23 @@
   },
   "2027-01-30-orpheumphx-morgan-james": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-valleybar-merkules": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-vanburen-flo": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/61d/1c438527-4f5d-42e0-8b36-b5372db7361d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-01-31-lingerlonger-trestles": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-31-orpheumphx-morgan-james": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-31-rebellounge-elias": {
    "none": true,
@@ -2935,11 +2902,11 @@
   },
   "2027-02-02-marqueetempe-death-from-above-1979": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-02-rebellounge-heal-the-hurt": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-03-marqueetempe-dark-star-orchestra": {
    "img": "https://images.sk-static.com/images/media/img/col6/20090611-064141-204443.jpg",
@@ -2947,67 +2914,67 @@
   },
   "2027-02-03-rebellounge-madds-buckley": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-03-rebellounge-sparkbird": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-03-valleybar-zach-seabaugh": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-04-valleybar-city-of-the-sun": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-azfinancial-polyphia": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-rhythmroom-eddie-9v": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-vanburen-blue-october": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-06-footprint-valentine-s-super-love-jam": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-lastexit-surfer-girl": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-marqueetempe-dropkick-murphys": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-vanburen-blue-october": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-06-walterwherehouse-tinzo---jojo": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-07-rhythmroom-marmalade-skies": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-08-vanburen-the-hip-abduction": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/505/003e35df-f4b3-4cb1-ac85-f0a89aec5505_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-09-crescentballroom-galdive": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-09-valleybar-aubory-bugg": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-09-vanburen-mania--the-abba-tribute": {
    "none": true,
@@ -3015,19 +2982,19 @@
   },
   "2027-02-10-valleybar-never-easy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-11-marqueetempe-railroad-earth": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-11-vanburen-the-bouncing-souls": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/5ce/04d1ae90-9417-4c34-9430-4e67d7ca45ce_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-12-crescentballroom-ajj": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-12-desertdiamond-los-tucanes-de-tijuana": {
    "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/2-12-27-Los-Tucanes-de-Tijuana-1920X1080-V1_4EEDE1DF-A0B2-0C9B-FB265D286037E69E_4ef8ae53-e46a-204e-047cf0c8f4d9548f.jpg",
@@ -3035,23 +3002,23 @@
   },
   "2027-02-12-rhythmroom-jimi-primetime-smith": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-13-azfinancial-yuridia": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-13-celebrityphx-roberto-tapia": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-13-rhythmroom-sugaray-rayford": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-13-valleybar-luh-kel": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-17-rebellounge-dustbowlchampion": {
    "none": true,
@@ -3059,63 +3026,63 @@
   },
   "2027-02-19-phxsymphonyhall-pablo-s-inz-villegas": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-19-vanburen-bad-suns": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/065/aaa66dd1-c7ad-4e3f-8c83-7f7004aae065_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-21-phxsymphonyhall-pablo-s-inz-villegas": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-21-rebellounge-hot-freaks": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-22-rebellounge-ciaran": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-22-valleybar-girl-ultra": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-23-crescentballroom-jack-kays": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-23-vanburen-ashe": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/a3b/feb22590-d013-4f99-a8c1-aad0fb3d0a3b_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-24-valleybar-where-s-west-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-25-crescentballroom-mc4d": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-25-luckys-joey-harkum": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-25-walterstudios-tophouse": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-26-tempebeachpark-innings-festival": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-27-celebrityphx-blue--yster-cult": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-27-crescentballroom-the-lemonheads": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-27-rebellounge-destroy-all-humans": {
    "none": true,
@@ -3123,119 +3090,119 @@
   },
   "2027-02-27-rhythmroom-the-forty-fours": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-27-valleybar-anna-shoemaker": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-27-vanburen-emily-ann-roberts": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/d39/ae309263-1c4a-4bf1-a44e-c1dc45dc8d39_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-27-walterstudios-tophouse": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-28-rebellounge-doublecamp": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-01-azfinancial-2hollis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-01-crescentballroom-rayland-baxter": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-01-rebellounge-andrea-bejar": {
    "none": true,
    "checked": "2026-12-12"
   },
   "2027-03-02-vanburen-sylvan-esso": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/676/983a21d6-933e-4fb7-9f83-7d73c6e16676_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-03-crescentballroom-valley": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-03-lingerlonger-ulrika-spacek": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-03-rebellounge-games-we-play": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-03-valleybar-danielle-ponder": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-03-vanburen-chelsea-cutler": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/7d1/32b54357-e7e8-4c9a-938d-5d780e6ba7d1_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-04-crescentballroom-james-marriott": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-04-lastexit-sungazer": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-04-valleybar-cloud-nothings": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-04-vanburen-49-winchester": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/ec8/ab9217fe-241e-48e1-99ec-ea02f8969ec8_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-05-marqueetempe-anthony-gomes": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-05-rebellounge-jack-and-jack": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-05-rhythmroom-bobby-rush": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-05-steelepark-m3f-festival": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-05-vanburen-brakence": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/dd7/31f71205-1358-4e94-965b-620204784dd7_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-06-footprint-elevation-worship": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-valleybar-cel-genesis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-vanburen-boogie-t": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/811/b4c546f9-1cae-4421-8942-bee0d3a5e811_1854821_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-07-crescentballroom-alex-sampson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-07-rebellounge-dying-fetus": {
    "img": "https://images.sk-static.com/images/media/img/col6/20121204-051057-809377.png",
    "src": "venue"
   },
   "2027-03-07-vanburen-grace-potter": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/fd0/f3e16521-21f6-44a8-8d48-e6c591995fd0_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-08-rebellounge-crooked-fingers": {
    "img": "https://images.sk-static.com/images/media/img/col6/20090609-132208-359391.jpg",
@@ -3243,55 +3210,55 @@
   },
   "2027-03-09-marqueetempe-currents": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-09-vanburen-beach-bunny": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/705/14260bad-d300-4905-bd8f-a68f07fc3705_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-10-vanburen-noga-erez": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/6f3/cd64cdc5-09fa-4c1f-9e46-b8afdbb646f3_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-11-crescentballroom-ruby-waters": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-11-marqueetempe-michelle-branch": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-11-vanburen-liquid-stranger": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/dc4/fb219604-2b7a-4aa6-b22e-2f8439017dc4_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-12-marqueetempe-wheeler-walker--jr-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-12-rebellounge-grieves": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-12-rhythmroom-soul-junkies": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-13-rhythmroom-joecephus-and-the-george-jonestown-massacre": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-13-vanburen-chvrches": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/c8e/0b4a619b-3da4-4618-8a83-b1c33139ec8e_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-14-crescentballroom-penelope-road": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-14-walterstudios-destroy-boys": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-15-vanburen-starset": {
    "none": true,
@@ -3299,11 +3266,11 @@
   },
   "2027-03-15-walterstudios-saxsquatch": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-16-mimtheater-the-hot-sardines": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-16-vanburen-david-kushner": {
    "none": true,
@@ -3311,23 +3278,23 @@
   },
   "2027-03-17-mimtheater-the-hot-sardines": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-18-vanburen-vacations": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/f9f/c80fae44-587a-4b21-b71f-7d7d054eff9f_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-19-marqueetempe-the-interrupters": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-20-crescentballroom-noah-gundersen": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-20-footprint-greta-van-fleet": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-20-vanburen-tori-kelly": {
    "none": true,
@@ -3335,19 +3302,19 @@
   },
   "2027-03-21-crescentballroom-cursive": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-21-rhythmroom-marmalade-skies": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-21-vanburen-clutch": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/f19/a6f96fa9-e6a4-4fb0-8ce2-f0cb2697cf19_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-22-crescentballroom-noah-rinker": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-22-rebellounge-the-backfires": {
    "none": true,
@@ -3355,35 +3322,35 @@
   },
   "2027-03-22-valleybar-oscar-lindsey": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-22-vanburen-durand-jones---the-indications": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/caa/b068e3c4-b9fa-4a6d-9937-7754b8e7ccaa_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-23-azfinancial-the-plot-in-you": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-crescentballroom-bo-staloch": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-dirtydrummer-thomas-dollbaum": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-lingerlonger-truck-violence": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-rebellounge-susannah-joffe": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-valleybar-wild-pink": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-vanburen-bigxthaplug": {
    "none": true,
@@ -3391,35 +3358,35 @@
   },
   "2027-03-24-rhythmroom-the-jive-aces": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-24-valleybar-hotel-fiction": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-24-vanburen-frank-turner---the-sleeping-souls": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/a89/bf9d2ec6-252e-48ef-b157-1d9195f51a89_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-25-lastexit-kaylee-rose": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-25-rebellounge-worldpeace-dmt": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-25-rhythmroom-brian-chartrand": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-25-valleybar-letters-to-lions": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-26-crescentballroom-deathbyromy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-26-vanburen-grateful-shred": {
    "none": true,
@@ -3427,255 +3394,255 @@
   },
   "2027-03-27-footprint-los-parras": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-28-crescentballroom-chasing-abbey": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-28-vanburen-the-growlers": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/39d/4020ba9d-3be3-4f24-a501-e634d393c39d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-29-valleybar-sadurn": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-crescentballroom-hans-williams": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-footprint-hans-zimmer": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-valleybar-earth-to-eve": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-vanburen-poison-the-well-and-alexisonfire": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/315/ed168d3b-d620-4ef8-b3d3-168afd4fa315_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-30-walterstudios-gus-dapperton": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-31-celebrityphx-dashboard-confessional": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-31-rebellounge-rec-hall": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-31-vanburen-boy-throb": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/427/f839e50e-d0ce-43c0-b0e5-dbbc6d3dc427_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-04-01-rebellounge-valencia-grace": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-02-tempebeachpark-reggae-rise-up-arizona": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-03-dirtydrummer-cory-branan": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-03-tempebeachpark-reggae-rise-up-arizona": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-03-vanburen-ricky-montgomery": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://s1.ticketm.net/dam/a/a5a/74e89ef1-4a92-4fe1-b73a-880d0cfb6a5a_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-04-04-crescentballroom-dogpark": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-04-tempebeachpark-reggae-rise-up-arizona": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-06-rebellounge-haiden-henderson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-06-vanburen-lucky-daye": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-07-rebellounge-the-palms": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-07-vanburen-nothing-but-thieves": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-08-rhythmroom-john-n-meth": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-09-walterstudios-moontricks": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-10-rebellounge-babes-in-canyon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-10-valleybar-hudson-freeman-and-sean-solomon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-11-crescentballroom-thao---the-get-down-stay-down": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-12-rebellounge-clap-your-hands-say-yeah": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-13-crescentballroom-gang-of-youths": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-13-valleybar-almost-a-m-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-13-vanburen-the-damned": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-14-crescentballroom-the-castellows": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-15-footprint-feid": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-15-vanburen-lsdream": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-16-crescentballroom-twrp": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-18-vanburen-the-warning": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-20-footprint-nickelback": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-22-crescentballroom-snotty-nose-rez-kids": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-23-azfinancial-jesse---joy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-23-footprint-fantasia": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-23-thunderbird-tim-cappello": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-24-vanburen-haute---freddy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-24-walterwherehouse-sue-o": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-26-talkingstickamp-iron-maiden": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-27-azfinancial-meshuggah": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-29-valleybar-terrian": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-30-vanburen-mass-of-the-fermenting-dregs": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-01-azfinancial-carly-rae-jepsen": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-01-mullettarena-sam-fender": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-01-vanburen-our-last-night": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-02-yucca-mark-winters": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-04-rebellounge-hotel-mira": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-06-crescentballroom-cleopatrick": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-07-orpheumphx-mandy-gonzalez": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-08-azfinancial-ha-ash": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-08-orpheumphx-mandy-gonzalez": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-09-orpheumphx-mandy-gonzalez": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-12-talkingstickamp-deftones": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-13-marqueetempe-the-dead-daisies": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-14-rebellounge-carsie-blanton": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-15-crescentballroom-john-splithoff": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-15-vanburen-the-chats": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   }
  },
  "generic": []

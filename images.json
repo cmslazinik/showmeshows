@@ -1,10 +1,10 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-16T10:36:03.684Z",
+ "updated": "2026-12-17T01:42:46.275Z",
  "artists": {
   "1 productions presents": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "20 years gone": {
@@ -59,12 +59,12 @@
   },
   "aj mclean presents alexander james": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "alan walker": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "alex sampson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/b6/ec/84b6ecd6-262e-3771-ebfe-edd770c18df8/054391271075.jpg/400x400bb.jpg",
@@ -110,7 +110,7 @@
   },
   "anita jackson": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "avi avital": {
@@ -134,7 +134,7 @@
   },
   "ballyhoo": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "be your own pet": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/ee/26/2f/ee262fa2-192d-0a11-8f33-7f9cc1572d2c/634904837167.png/400x400bb.jpg",
@@ -474,7 +474,7 @@
   },
   "el monstero": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "emily ann roberts": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/36/b9/3e36b9cc-9f4f-629f-eca4-569d26012cef/196873523552.jpg/400x400bb.jpg",
@@ -489,7 +489,7 @@
   },
   "emily wallace": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "emmet cohen trio": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bf/1c/b1/bf1cb10e-3264-8426-3109-8da95922e09d/198999196085.jpg/400x400bb.jpg",
@@ -503,10 +503,6 @@
    "none": true,
    "checked": "2026-12-16",
    "skip": "event"
-  },
-  "emo orchestra": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "eric lysaght": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/0d/61/8a/0d618a95-f0fa-485f-1f6a-84c989e7e427/888003146969.jpg/400x400bb.jpg",
@@ -529,7 +525,7 @@
   },
   "ethan jones": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "fantasia and anthony hamilton": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/a2/c8/2ba2c805-4145-7dd6-0213-d09f93141bbc/886443865136.jpg/400x400bb.jpg",
@@ -589,8 +585,16 @@
    }
   },
   "ghost kitchen": {
-   "none": true,
-   "checked": "2026-11-17"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/95/b2/2295b2d9-c776-6ae4-e091-1a0d2e8407fb/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1670493714,
+   "link": "https://music.apple.com/us/artist/ghost-kitchen/1670493714",
+   "checked": "2026-12-17",
+   "last": "2027-01-23",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/67/38/5867389e-03d3-b83e-ff8a-b0f6ce536055/mzaf_5158060761568603564.plus.aac.p.m4a",
+    "t": "Russian Coney Island"
+   }
   },
   "gimme gimme disco": {
    "none": true,
@@ -620,8 +624,13 @@
    }
   },
   "grupo duelo": {
-   "none": true,
-   "checked": "2026-11-17"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/50/70/62/50706254-5eb1-bd9d-6b06-cd151bef168d/8445162661959_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1569282222,
+   "link": "https://music.apple.com/us/artist/grupo-duelo/1569282222",
+   "checked": "2026-12-17",
+   "last": "2026-12-20",
+   "pvNone": "2026-12-17"
   },
   "gyasi": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1e/38/34/1e3834a1-d57b-b4a5-2417-5f2587eeba95/634457105263.png/400x400bb.jpg",
@@ -690,7 +699,7 @@
   },
   "houseplant": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "j roddy walston and the automatic band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/be/27/f2/be27f2e0-2278-cb95-5d4e-383df2179548/859780611131_cover.jpg/400x400bb.jpg",
@@ -816,11 +825,11 @@
   },
   "jump": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "jurassic party raze the dead": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "kaitlin butts": {
@@ -847,7 +856,7 @@
   },
   "kawaii rave": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "kill the drummer": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/42/79/49/42794977-1052-c8fd-08e1-a6d3d474cf50/artwork.jpg/400x400bb.jpg",
@@ -875,7 +884,7 @@
   },
   "kpop night": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "kris kringle and the jolly jingles": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/6f/f2/4d6ff2f0-8a9b-a3b0-a19e-322915cc129e/859751692244_cover.jpg/400x400bb.jpg",
@@ -917,10 +926,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/77/20/19/7720191d-ffdc-89ad-5267-077f7b89adb1/mzaf_4133429660798170351.plus.aac.p.m4a",
     "t": "Soon I Will Be Done"
    }
-  },
-  "lola kristine": {
-   "none": true,
-   "checked": "2026-11-17"
   },
   "lombardy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/ef/e2/84efe28b-151b-f2f3-87f8-226a6bd48156/823375080770_Cover.jpg/400x400bb.jpg",
@@ -982,7 +987,7 @@
   },
   "mardi gras bud light party tent featuring chris janson": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "mark stoffel trio": {
@@ -1044,7 +1049,7 @@
   },
   "metalfest 10": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "michael cavanaugh trio": {
    "none": true,
@@ -1346,10 +1351,6 @@
     "t": "I Won’t Cry"
    }
   },
-  "rene vaca and that mexican ot": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
   "ricky skaggs and kentucky thunder": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/ba/6f/e2ba6fe1-0166-9e76-37a3-5d1ee902494e/mzi.rfeophlp.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1422,7 +1423,7 @@
   },
   "shinsings orchestra": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "sir eddie c and friends v": {
@@ -1446,12 +1447,12 @@
   },
   "slso mercy holiday celebration with norm lewis": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "slso new year s eve celebration with aubrey logan": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "sons of seattle": {
@@ -1479,16 +1480,16 @@
    "checked": "2026-11-18"
   },
   "stella lefty": {
-   "none": true,
-   "checked": "2026-11-17"
-  },
-  "steve bauer and matt rudolf": {
-   "none": true,
-   "checked": "2026-11-18"
-  },
-  "straight no chaser": {
-   "none": true,
-   "checked": "2026-11-18"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7c/de/5e/7cde5e7a-612d-9714-d34c-1eb234c85ebb/810129961546.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1641742186,
+   "link": "https://music.apple.com/us/artist/stella-lefty/1641742186",
+   "checked": "2026-12-17",
+   "last": "2026-12-18",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/0f/c5/440fc55c-cd76-7620-e6f8-b261df255ac0/mzaf_16427196732428704455.plus.aac.p.m4a",
+    "t": "Boston"
+   }
   },
   "strongboi": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c1/33/97/c133976b-d4c6-8eff-695a-635f1d016d9f/5059449108285.png/400x400bb.jpg",
@@ -1518,7 +1519,7 @@
   },
   "taylor steele": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "taylor steele and the love preachers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/d8/ed/75d8ed56-91c6-2799-e7cc-8f319fc4723b/888295905053.jpg/400x400bb.jpg",
@@ -1559,7 +1560,7 @@
   },
   "the 19th annual gateway blues festival": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "the back alley": {
@@ -1740,21 +1741,9 @@
     "t": "Landslide (feat. Teagan L. Ward)"
    }
   },
-  "the spill canvas": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/48/0b/b8/480bb861-de40-9f3f-2b5a-1f8ab201eeaa/mzi.xoegiqrz.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 51963619,
-   "link": "https://music.apple.com/us/artist/the-spill-canvas/51963619",
-   "checked": "2026-12-07",
-   "last": "2026-12-16",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/aa/b4/9daab4aa-5d17-249c-7ca3-b5f689c3fd29/mzaf_10274024337902029675.plus.aac.p.m4a",
-    "t": "All Over You"
-   }
-  },
   "the taylor party": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "the temptations farewell tour": {
@@ -1991,7 +1980,7 @@
   },
   "ww3": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "wynton marsalis": {
@@ -2045,41 +2034,9 @@
   }
  },
  "shows": {
-  "2026-12-16-bob-emily-wallace": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-bob-steve-bauer---matt-rudolf": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-factory-rene-vaca---that-mexican-ot": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-fox-straight-no-chaser": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-jazzstl-anita-jackson--holiday-house-party": {
-   "img": "https://www.metrotix.com/assets/img/JSL_AnitaJackson_spotlight-1cd9036eb9.jpg",
-   "src": "venue"
-  },
-  "2026-12-16-pops-emo-orchestra": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-pops-the-spill-canvas": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-sheldon-lola-kristine--home-for-the-holidays": {
-   "img": "https://www.metrotix.com/assets/img/LolaKristine_spotlight-9d0ebbda1f.jpg",
-   "src": "venue"
-  },
   "2026-12-17-bob-drew-lance---friends": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-citywinery-october-london": {
    "none": true,
@@ -2087,7 +2044,7 @@
   },
   "2026-12-17-familyarena-the-gatlin-brothers": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-jazzstl-anita-jackson--holiday-house-party": {
    "img": "https://www.metrotix.com/assets/img/JSL_AnitaJackson_spotlight-1cd9036eb9.jpg",
@@ -2095,7 +2052,7 @@
   },
   "2026-12-17-lindenwood-slso-mercy-holiday-celebration-with-norm-lewis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-offbroadway-friendship---charlotte-cornfield": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6a5550a8cb700c25aa23149e_26-12-17_Friendship_FBEvent.jpeg",
@@ -2103,11 +2060,11 @@
   },
   "2026-12-17-pageant-el-monstero": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-pops-creed-fisher": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-sheldon-jason-robert-brown": {
    "img": "https://www.metrotix.com/assets/img/JasonRobertBrown_spotlight-81dc81d02d.jpg",
@@ -2115,19 +2072,19 @@
   },
   "2026-12-18-atomic-six-foot-blonde": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-bob-taylor-steele": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-bob-tish-period-special-friday-show": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-delmar-funky-butt-brass-band": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-duck-blackwater--64": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/10/121826_BW64_Website.jpg",
@@ -2135,7 +2092,7 @@
   },
   "2026-12-18-factory-stella-lefty": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-familyarena-4-20--a-tribute-to-crosby-stills-nash-young": {
    "img": "https://familyarena.com/wp-content/uploads/4and20-1920x1080-3.jpg",
@@ -2147,7 +2104,7 @@
   },
   "2026-12-18-orh-the-taylor-party--taylor-swift-night": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-pageant-el-monstero": {
    "img": "https://www.thepageant.com/wp-content/uploads/2022/10/El-Monstero22_Website.jpg",
@@ -2155,35 +2112,35 @@
   },
   "2026-12-18-pops-jump--america-s-van-halen-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-powell-slso-mercy-holiday-celebration-with-norm-lewis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-powercreative-erin-bode": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-sheldon-ricky-skaggs---kentucky-thunder": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-sovereign-voodoo-tom-petty": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-bob-all-roostered-up": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-bob-alligator-wine": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-delmar-funky-butt-brass-band": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/10/121826_FBBB_website.jpg",
+   "src": "venue"
   },
   "2026-12-19-delmar-funky-butt-brass-band-matinee": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/10/121826_FBBB_website.jpg",
@@ -2195,7 +2152,7 @@
   },
   "2026-12-19-factory-jon-pardi": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-miners-shinsings-orchestra--sinatra-big-band-christmas-celebration": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1188755548%252F191575892281%252F1%252Foriginal.20260713-150949%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D920e88418cbaa90db9ff58d87b9b8068&w=940&q=75",
@@ -2206,44 +2163,44 @@
    "src": "venue"
   },
   "2026-12-19-pageant-el-monstero": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://www.thepageant.com/wp-content/uploads/2022/10/El-Monstero22_Website.jpg",
+   "src": "venue"
   },
   "2026-12-19-pops-tantric": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-powell-slso-mercy-holiday-celebration-with-norm-lewis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-sovereign-sir-eddie-c---friends-v": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-20-bob-broken-jukebox": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-20-citywinery-the-bad-plus": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-20-delmar-funky-butt-brass-band": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://www.thepageant.com/wp-content/uploads/2026/10/121826_FBBB_website.jpg",
+   "src": "venue"
   },
   "2026-12-20-factory-grupo-duelo": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-20-golden-mu330": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-20-powell-slso-mercy-holiday-celebration-with-norm-lewis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-20-sheldon-a-holiday-tribute-to-michael-bubl-": {
    "img": "https://www.metrotix.com/assets/img/MichaelRossNugent_spotlight-fccb9731e4.jpg",
@@ -2251,11 +2208,11 @@
   },
   "2026-12-21-bob-soulard-blues-band": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-21-pageant-el-monstero": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://www.thepageant.com/wp-content/uploads/2022/10/El-Monstero22_Website.jpg",
+   "src": "venue"
   },
   "2026-12-21-wildey-opera-edwardsville-holiday-concert": {
    "img": "https://www.riversandroutes.com/imager/files_idss_com/C391/1c8dae74-578a-499f-b679-c15f7d9da12b_91852798b59be8b28fc00edfe4aec23a.jpg",
@@ -2263,35 +2220,35 @@
   },
   "2026-12-22-bob-ethan-jones": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-22-pageant-el-monstero": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-23-bob-emily-wallace": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-23-bob-eric-lysaght": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-23-delmar-funky-butt-brass-band": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-23-pageant-el-monstero": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-bluestrawberry-twangkeys-and-friend--almost-new-year-s-eve-classic-rock-show": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-delmar-dr--zhivegas-x-prince---the-revolution-tribute": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-duck-mitchell-matthews---the-media": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/12/The-Pageant-Website.jpg",
@@ -2299,15 +2256,15 @@
   },
   "2026-12-26-orh-jake-s-leg--twenty-north-reunion": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-pageant-el-monstero": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-sovereign-the-retronerds-present--kick-x--a-tribute-to-inxs--and-one--a-tribute-to-u2-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-wildey-breakfast-in-america": {
    "img": "https://www.cityofedwardsville.com/ImageRepository/Document?documentID=7866",
@@ -2323,27 +2280,27 @@
   },
   "2026-12-31-citywinery-fred-hammond": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-factory-ninajirachi": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-missunderground-miilk": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-orh-mike-zito": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-powell-slso-new-year-s-eve-celebration-with-aubrey-logan": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-ryse-noizu": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-06-duck-g--love---special-sauce": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/09/010627_G.Love_Square.jpg",
@@ -2359,7 +2316,7 @@
   },
   "2027-01-08-delmar-kawaii-rave": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-jazzstl-yellowjackets": {
    "img": "https://www.metrotix.com/assets/img/Yellowjackets_spotlight-37a1c8e98d.jpg",
@@ -2367,11 +2324,11 @@
   },
   "2027-01-08-orh-the-last-stop--a-dave-matthews-tribute-band": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-pageant-voodoo-talking-heads": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-wildey-mr--blue-sky": {
    "img": "https://www.cityofedwardsville.com/ImageRepository/Document?documentID=5903",
@@ -2382,8 +2339,8 @@
    "src": "venue"
   },
   "2027-01-09-fox-the-temptations-farewell-tour": {
-   "none": true,
-   "checked": "2026-12-07"
+   "img": "https://www.fabulousfox.com/assets/img/default_thumb.jpg",
+   "src": "venue"
   },
   "2027-01-09-jazzstl-yellowjackets": {
    "img": "https://www.metrotix.com/assets/img/Yellowjackets_spotlight-37a1c8e98d.jpg",
@@ -2391,7 +2348,7 @@
   },
   "2027-01-09-pageant-voodoo-talking-heads": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-09-wildey-mr--blue-sky": {
    "img": "https://www.cityofedwardsville.com/ImageRepository/Document?documentID=5903",
@@ -2407,7 +2364,7 @@
   },
   "2027-01-15-ballpark-the-band-perry": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-15-delmar-kingofthehill": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/11/011527_KOTH_website.jpg",
@@ -2423,7 +2380,7 @@
   },
   "2027-01-15-orh-bootygroove-ft--hazard-to-ya-booty---the-grooveliner": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-duck-gimme-gimme-disco--the-ultimate-abba---disco-party": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/12/011627_GGD_Web.jpg",
@@ -2431,7 +2388,7 @@
   },
   "2027-01-16-factory-hip-hop-orchestra": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-offbroadway-1--productions-presents--emo-nite": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af215dc4a20fdeb7e849d64_27-01-16_EmoNite_FBEvent.jpeg",
@@ -2443,11 +2400,11 @@
   },
   "2027-01-16-pageant-the-phil-collins-experience": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-redflag-metalfest-10": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-sovereign-80s-skate-night-with-the-retronerds---skate-culture": {
    "none": true,
@@ -2459,7 +2416,7 @@
   },
   "2027-01-22-orh-ballyhoo-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-22-sheldon-tommy-emmanuel--cgp": {
    "img": "https://www.metrotix.com/assets/img/TommyEmmanuel_spotlight-e6f424e276.jpg",
@@ -2471,7 +2428,7 @@
   },
   "2027-01-23-orh-ghost-kitchen": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-24-duck-s-g--goodman": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/10/012427_S.G.Goodman_Web.jpg",
@@ -2479,7 +2436,7 @@
   },
   "2027-01-24-factory-kameron-marlowe": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-24-offbroadway-jon-spencer": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6abbd28ca366adf5f52e6896_27-01-24_JonSpencer_FBEvent.jpeg",
@@ -2487,11 +2444,11 @@
   },
   "2027-01-26-factory-alan-walker": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-28-sovereign-aj-mclean-presents-alexander-james--the-better-man-tour": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-29-duck-emo-night-brooklyn--an-emo---pop-punk-party": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/12/012927_ENB_Web.jpg",
@@ -2503,7 +2460,7 @@
   },
   "2027-01-29-orh-kpop-night--k-winterland": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-delmar-20-years-gone--mississippi-nights-feat--sean-canan-s-voodoo-players": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/11/013026_Mississippi-Nights_RevisedWebsite.jpg",
@@ -2511,7 +2468,7 @@
   },
   "2027-01-30-factory-neil-forever": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-offbroadway-kill-the-drummer---proof-of-concept--ep-release-show-": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b107b1f7afc3d84e23978bb_27-01-30_KillTheDrummer_FBEvent.jpeg",
@@ -2523,19 +2480,19 @@
   },
   "2027-01-30-pageant-dogs-of-society---the-ultimate-elton-rock-tribute": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-redflag-jurassic-party---raze-the-dead": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-31-orh-the-seven-wonders--a-tribute-to-fleetwood-mac": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-31-stifel-william-shakespeare-s-romeo---juliet-film-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-04-pageant-grace-potter---the-trespassers": {
    "img": "https://www.thepageant.com/wp-content/uploads/2026/11/020427_GracePotter_website.jpg",
@@ -2547,11 +2504,11 @@
   },
   "2027-02-05-atomic-houseplant": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-ballpark-niko-moon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-offbroadway-youth-fountain": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6abbcef28b3d6e7a05687354_27-02-05_YouthFountain_FBEvent.jpeg",
@@ -2559,11 +2516,11 @@
   },
   "2027-02-05-sinkhole-morgan-garrett": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-factory-taylorville---a-tribute-to-taylor-swift": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-offbroadway-lil-man-j---the-underdawg-tour-2027": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b1059211c8102c2fd72d61b_27-02-06_LilManJ_FBEvent.jpeg",
@@ -2571,11 +2528,11 @@
   },
   "2027-02-06-soulardmkt-mardi-gras-bud-light-party-tent-featuring-chris-janson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-soulardmkt-marshmello": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-wildey-the-mersey-beatles": {
    "img": "https://www.cityofedwardsville.com/ImageRepository/Document?documentID=7895",
@@ -2583,11 +2540,11 @@
   },
   "2027-02-07-orh-tophouse": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-11-factory-vincent-mason": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-11-orh-ward-davis": {
    "none": true,
@@ -2599,7 +2556,7 @@
   },
   "2027-02-12-pageant-badfish---a-tribute-to-sublime": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-13-offbroadway-camp-bloom-tour": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6ad7d9dbebad7b5d7a514589_27-02-13_CampBloom_FBEvent.jpeg",
@@ -2607,23 +2564,23 @@
   },
   "2027-02-13-orh-winona-fighter": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-13-pageant-daughtry": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-13-stifel-the-19th-annual-gateway-blues-festival": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-16-duck-riley-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-17-duck-the-back-alley": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-17-offbroadway-nini-music": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6afb43772d632b90a9a4af42_27-02-17_Nini_FBEvent.jpeg",
@@ -2635,7 +2592,7 @@
   },
   "2027-02-18-pageant-trombone-shorty---orleans-avenue": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-19-orh-saint-chuck--the-finale": {
    "none": true,
@@ -2643,7 +2600,7 @@
   },
   "2027-02-19-ryse-bryce-alakai": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-20-enterprise-nickelback": {
    "img": "https://www.enterprisecenter.com/assets/img/Static_VENUE-Digital_1440x480_Nickleback_2027_Regional_EnterpriseCenter_0220-6feb96b370.jpg",
@@ -2651,7 +2608,7 @@
   },
   "2027-02-20-hawthorn-the-fab-four--the-ultimate-tribute": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-20-orh-bury-the-hatchet--a-tribute-to-the-cranberries": {
    "none": true,
@@ -2659,7 +2616,7 @@
   },
   "2027-02-20-powell-andrew-mcmahon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-20-sheldon-paul-brown---the-killing-devils": {
    "img": "https://www.metrotix.com/assets/img/PaulBrownKillingDevils_spotlight-8f741fdecc.jpg",
@@ -2667,11 +2624,11 @@
   },
   "2027-02-21-orh-that-1-guy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-23-factory-meshuggah": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-23-orh-diamante---supernova-tour": {
    "none": true,
@@ -2683,7 +2640,7 @@
   },
   "2027-02-24-orh-penelope-road": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-24-sheldon-new-arts-jazztet": {
    "img": "https://www.metrotix.com/assets/img/NewArtsJazztet_spotlight-b28d32143f.jpg",
@@ -2691,7 +2648,7 @@
   },
   "2027-02-25-factory-wheeler-walker-jr-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-25-offbroadway-strongboi": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6aa97abf983c706cfb92262b_27-02-25_Strongboi_FBEvent.jpeg",
@@ -2703,11 +2660,11 @@
   },
   "2027-02-25-sovereign-49-winchester": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-26-factory-welcome-back-my-friends---an-evening-with-emerson--lake---palmer": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-26-orh-kaitlin-butts": {
    "none": true,
@@ -2719,7 +2676,7 @@
   },
   "2027-02-27-pops-corey-smith": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-27-redflag-the-queers": {
    "img": "https://cdn.prod.website-files.com/693700aa5de9acc414bf624a/6a6169ebd814b219142fd935_Screenshot_2026-07-22_at_8.08.41%25E2%2580%25AFPM.jpeg",
@@ -2727,15 +2684,15 @@
   },
   "2027-02-27-redflag-trapt": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-28-factory-lake-street-dive": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-01-factory-bethel-music": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-02-offbroadway-carissa-s-wierd": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af253f679fadb79c672a422_27-03-02_CarissasWierd_FBEvent.jpeg",
@@ -2743,11 +2700,11 @@
   },
   "2027-03-02-stifel-yo-yo-ma--dear-fellow-humans": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-04-offbroadway-amira-elfeky": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-04-sheldon-st--louis-symphony-live-at-the-sheldon--string-quartet": {
    "img": "https://www.metrotix.com/assets/img/SLSO_LiveAtTheSheldon_spotlight-0de7d61c57.jpg",
@@ -2755,19 +2712,19 @@
   },
   "2027-03-05-sovereign-pigeons-playing-ping-pong": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-citywinery-nick-heyward": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-familyarena-blue--yster-cult": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-pageant-cory-wong": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-sheldon-emmet-cohen-trio": {
    "img": "https://www.metrotix.com/assets/img/EmmetCohen_spotlight-70a293ec0e.jpg",
@@ -2779,7 +2736,7 @@
   },
   "2027-03-07-factory-twilight-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-07-offbroadway-be-your-own-pet": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6b18641a7c4c94a3d096e2fb_27-03-07_BYOP_FBEvent.jpeg",
@@ -2791,23 +2748,23 @@
   },
   "2027-03-08-hawthorn-mico": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-09-delmar-valley": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-09-fubar-ventana": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-10-delmar-pepper": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-10-powell-jazz-at-lincoln-center-orchestra-with-wynton-marsalis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-11-offbroadway-trever-m--keith---lilly-hiatt": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af7491ddaaa082599178466_27-03-11_LillyHiattTreverMKeith_FBEvent.jpeg",
@@ -2819,11 +2776,11 @@
   },
   "2027-03-12-delmar-beast-in-black": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-12-factory-the-plot-in-you--world-tour-part-1": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-12-offbroadway-james-mcmurtry": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6aea39c3d0aaed33f88d30fe_27-03-12_JamesMcMurtry_FBEVent.jpeg",
@@ -2831,19 +2788,19 @@
   },
   "2027-03-12-powell-wynton-marsalis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-13-elvolcan-zacar-as-ferreira": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-13-factory-blue-october": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-13-powell-wynton-marsalis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-13-wildey-brooklyn-charmers--steely-dan-tribute-": {
    "img": "https://www.cityofedwardsville.com/ImageRepository/Document?documentID=5929",
@@ -2851,19 +2808,19 @@
   },
   "2027-03-14-orh-pink-talking-fish--animals-50": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-14-powell-wynton-marsalis": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-16-factory-remi-wolf": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-16-hawthorn-babyfxce-e": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-16-offbroadway-dogpark": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6adbb10b6c246997f95ecefa_27-03-16_Dogpark_FBEvent.jpeg",
@@ -2871,59 +2828,59 @@
   },
   "2027-03-18-delmar-dylan-marlowe": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-18-orh-death-from-above-1979": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-18-pageant-greensky-bluegrass": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-18-sinkhole-truck-violence": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-19-delmar-denny-love": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-19-ethical-avi-avital": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-19-pageant-michelle-branch": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-19-sovereign-public-image-ltd": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-20-chaifetz-tobymac": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-20-rivercity-tesla": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-20-sovereign-red-not-chili-peppers": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-21-pageant-nails": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-orh-ruby-waters": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-sheldon-denise-thimes": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-24-offbroadway-the-dollyrots": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6ad665388070407c83a8bb84_27-03-24_TheDollyrots_FBEvent.jpeg",
@@ -2935,7 +2892,7 @@
   },
   "2027-03-24-sheldon-denise-thimes": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-25-orh-j--roddy-walston---the-automatic-band": {
    "none": true,
@@ -2947,7 +2904,7 @@
   },
   "2027-03-26-factory-sullivan-king---anthems-of-the-afterlife-tour": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-26-offbroadway-the-toasters---46-years-in-ska": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6af4e30c841aad79445251ef_27-03-26_TheToasters_FBEvent.jpeg",
@@ -2955,51 +2912,51 @@
   },
   "2027-03-26-stifel-8ball---mjg": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-27-enterprise-niall-horan": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-factory-dylan-gossett": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-factory-the-psychedelic-furs": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-orh-vincent-lima": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-pageant-lucky-daye": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-31-factory-dylan-gossett---the-ramblin--tour-2027": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-31-stifel-nathaniel-rateliff---the-night-sweats---endless-horizon-tour": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-01-factory-lsdream": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-02-factory-gavin-adcock--the-day-i-hang-it-up-tour-2027": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-02-hawthorn-sevendust": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-02-parkwayucc-billy-lockett": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-02-sheldon-livingston-taylor": {
    "img": "https://www.metrotix.com/assets/img/LivingstonTaylor_ChicagoFarmer_spotlight-9d24cbfce2.jpg",
@@ -3015,7 +2972,7 @@
   },
   "2027-04-03-orh-jack---jack": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-06-delmar-marc-broussard": {
    "none": true,
@@ -3169,6 +3126,8 @@
   "https://www.thepageant.com/wp-content/uploads/2016/06/Exterior_Pageant.jpg",
   "https://cdn.stlmag.com/uploads/2025/05/Concerts_2026.webp",
   "https://www.metrotix.com/assets/img/default_thumb.jpg",
-  "https://www.stifeltheatre.com/assets/img/default_event_thumbnail-e6fd2ec93e.jpg"
+  "https://www.stifeltheatre.com/assets/img/default_event_thumbnail-e6fd2ec93e.jpg",
+  "https://www.thehawthornstl.com/assets/img/default-ceabdf9222.png",
+  "https://cdn.stlmag.com/uploads/2026/12/2027Concerts-e1797456429114.webp"
  ]
 }

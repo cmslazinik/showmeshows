@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-16T10:38:07.728Z",
+ "updated": "2026-12-17T01:51:10.802Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -24,7 +24,7 @@
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -308,18 +308,6 @@
     "t": "Drive"
    }
   },
-  "joe scutella": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/82/ce/8e/mzi.biifgvjx.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 385329456,
-   "link": "https://music.apple.com/us/artist/joe-scutella/385329456",
-   "checked": "2026-12-08",
-   "last": "2026-12-16",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/8c/6c/9e/8c6c9ed2-e9cd-b701-b8ea-c50adea868d7/mzaf_684735731015505414.plus.aac.p.m4a",
-    "t": "When Luck Goes South"
-   }
-  },
   "john oliver live": {
    "none": true,
    "checked": "2026-12-09"
@@ -553,10 +541,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "samantha fish and cedric burnside": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "sammy rae and the friends": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/36/8f/a2/368fa270-03ac-4115-62e5-fdf023fc69c1/067003054263.png/400x400bb.jpg",
    "src": "apple",
@@ -584,10 +568,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6c/c2/db6cc284-0384-38a3-0a6c-88c6ab2d9814/mzaf_9105124563116581811.plus.aac.p.m4a",
     "t": "Denial"
    }
-  },
-  "signals": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "slurry": {
    "none": true,
@@ -788,26 +768,6 @@
   }
  },
  "shows": {
-  "2026-12-16-bluebirdcafe-joe-scutella": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-16-canneryhall-samantha-fish-and-cedric-burnside": {
-   "img": "https://canneryhall.com/wp-content/uploads/2023/11/Cannery-Hall_Search-Image.png",
-   "src": "venue"
-  },
-  "2026-12-16-eastsidebowl-signals-": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-16-grandoleopry-for-king---country": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-16-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
   "2026-12-17-basementeast-alanna-royale": {
    "none": true,
    "checked": "2026-12-08"

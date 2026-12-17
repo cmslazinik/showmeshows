@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-16T10:36:03.696Z",
+ "updated": "2026-12-17T01:45:35.726Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -19,7 +19,7 @@
   },
   "amerifloyd": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "an irish celebration": {
    "none": true,
@@ -56,7 +56,7 @@
   },
   "basso vox": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "bayati": {
    "none": true,
@@ -75,7 +75,7 @@
   },
   "bethel music": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "black panther in concert": {
    "none": true,
@@ -87,7 +87,7 @@
   },
   "boundaries": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "brakence": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/aa/db/1d/aadb1d21-85f1-057a-f308-6f0ac84809dc/196589611031.jpg/400x400bb.jpg",
@@ -113,7 +113,7 @@
   },
   "cantus": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "carpenter brut": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/67/b9/f367b929-406d-ef08-6b62-a4322c62c8da/00602557606782.rgb.jpg/400x400bb.jpg",
@@ -193,7 +193,7 @@
   },
   "cyclops": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "david kushner": {
    "none": true,
@@ -299,7 +299,7 @@
   },
   "flans": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "for king country": {
    "none": true,
@@ -339,17 +339,6 @@
    "none": true,
    "checked": "2026-11-27"
   },
-  "home free": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/7e/af/9a7eaf66-4494-a08b-fc0d-12cc4f79787e/886444416108.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/home-free/266440748",
-   "checked": "2026-11-17",
-   "last": "2026-12-16",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/80/b4/fe/80b4fe3b-7aae-f9e4-27db-af13b4975ce9/mzaf_16093817629052072437.plus.aac.p.m4a",
-    "t": "Sea Shanty Medley"
-   }
-  },
   "houndmouth": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6d/b9/fb/6db9fb9b-6570-e752-8afd-a0a57f8222cf/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -376,7 +365,7 @@
   },
   "hum": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "hurray for the riff raff": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/80/9e/50/809e5036-980d-8173-c402-31883ceafdb2/859708007688_cover.jpg/400x400bb.jpg",
@@ -396,7 +385,7 @@
   },
   "indigo hour": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "jack and jack": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/55/f7/cb55f74d-c020-0e58-2904-6ce6976f5779/artwork.jpg/400x400bb.jpg",
@@ -412,7 +401,7 @@
   },
   "jackson dean": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "james mcmurtry": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/20/06/cc/2006ccfd-9766-2ff8-8b79-923eb4341b5e/889326045816_Cover.jpg/400x400bb.jpg",
@@ -684,12 +673,17 @@
    "checked": "2026-11-27"
   },
   "modeling": {
-   "none": true,
-   "checked": "2026-11-17"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ed/99/a3/ed99a3cc-da92-aa11-0e61-dcec3bafb650/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1414742626,
+   "link": "https://music.apple.com/us/artist/modeling/1414742626",
+   "checked": "2026-12-17",
+   "last": "2027-01-23",
+   "pvNone": "2026-12-17"
   },
   "monday night jam session": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "monteverdi choir and english baroque soloists": {
@@ -839,7 +833,7 @@
   },
   "prairie winds festival with special guest boston brass": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "prof": {
@@ -1112,10 +1106,6 @@
    "none": true,
    "checked": "2026-11-20"
   },
-  "the hip hop nutcracker": {
-   "none": true,
-   "checked": "2026-11-27"
-  },
   "the legend of korra in concert": {
    "none": true,
    "checked": "2026-11-27"
@@ -1205,8 +1195,16 @@
    "checked": "2026-12-04"
   },
   "twrp": {
-   "none": true,
-   "checked": "2026-11-17"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/a8/d2/33a8d2bf-c147-0935-11be-34ab40e6b87f/f7489a2f-4d86-49a6-8987-46ec929b673f.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 410071172,
+   "link": "https://music.apple.com/us/artist/twrp/410071172",
+   "checked": "2026-12-17",
+   "last": "2027-04-29",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/c2/b1/47c2b1f8-fa0d-9090-6c4d-83c679d2808a/mzaf_18041001649883159935.plus.aac.p.m4a",
+    "t": "All Night Forever"
+   }
   },
   "united we dance": {
    "none": true,
@@ -1260,7 +1258,7 @@
   },
   "winterlude jazz festival": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "wynonna": {
@@ -1276,7 +1274,7 @@
   },
   "yamato": {
    "none": true,
-   "checked": "2026-11-17"
+   "checked": "2026-12-17"
   },
   "zoso": {
    "none": true,
@@ -1284,21 +1282,13 @@
   }
  },
  "shows": {
-  "2026-12-16-kcmidland-the-hip-hop-nutcracker": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
-  "2026-12-16-kcuptown-home-free": {
-   "none": true,
-   "checked": "2026-12-07"
-  },
   "2026-12-17-bottleneck-bayati": {
    "none": true,
    "checked": "2026-12-10"
   },
   "2026-12-17-kauffman-kansas-city-symphony--christmas-festival": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-17-kcsk8bar-tantric": {
    "img": "https://images.sk-static.com/images/media/img/col6/20100223-175954-706582.jpg",
@@ -1306,7 +1296,7 @@
   },
   "2026-12-17-kctruman-jackson-dean": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-blueroomkc-indigo-hour--chloe-mcfadden": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1196304890%252F2197883838193%252F1%252Foriginal.20261021-190207%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D466108084a88ecd28ea7af71c454fce6&w=940&q=75",
@@ -1322,19 +1312,19 @@
   },
   "2026-12-18-granadalawrence-rock-the-halls": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-18-kauffman-kansas-city-symphony--christmas-festival": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-granadalawrence-heavy-petty": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-kauffman-kansas-city-symphony--christmas-festival": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-19-tmobilecenter-for-king---country--a-drummer-boy-christmas": {
    "img": "https://www.t-mobilecenter.com/assets/img/default-thumb-5a92f0ec11.jpg",
@@ -1342,7 +1332,7 @@
   },
   "2026-12-20-kauffman-kansas-city-symphony--christmas-festival": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-21-blueroomkc-monday-night-jam-session--angela-ward---friends": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195886046%252F2197883838193%252F1%252Foriginal.20261015-175705%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D0e3158d33bb864d69784d2fb555cb8d1&w=940&q=75",
@@ -1350,11 +1340,11 @@
   },
   "2026-12-23-kauffman-kansas-city-symphony--the-polar-express-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-24-kauffman-kansas-city-symphony--the-polar-express-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-26-blueroomkc-tetsuya-nishiyama-trio": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885809%252F2197883838193%252F1%252Foriginal.20261015-175432%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D933bad0e7667d6412877e01e841b4c55&w=940&q=75",
@@ -1374,7 +1364,7 @@
   },
   "2026-12-29-tmobilecenter-trans-siberian-orchestra": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-bottleneck-new-year-s-eve-with-neon-dance-party": {
    "none": true,
@@ -1382,11 +1372,11 @@
   },
   "2026-12-31-granadalawrence-split-lip-rayfield": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-kcmadrid-cyclops": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-kctruman-united-we-dance--nye-rave": {
    "none": true,
@@ -1394,11 +1384,11 @@
   },
   "2026-12-31-kcuptown-the-elders": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2026-12-31-voodookc-disco-dick-and-the-mirrorballs": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-08-granadalawrence-queens-of-country": {
    "none": true,
@@ -1406,19 +1396,19 @@
   },
   "2027-01-08-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-09-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-09-kctruman-dead-original": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-10-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-14-kauffman-kansas-city-symphony--on-stage-with-blake-pouliot": {
    "none": true,
@@ -1430,19 +1420,19 @@
   },
   "2027-01-15-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-15-voodookc-petey-pablo": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-granadalawrence-latino-landia---pa-la-calle": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-16-kctruman-the-taylor-party--taylor-swift-night": {
    "none": true,
@@ -1450,15 +1440,15 @@
   },
   "2027-01-17-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-17-kcmidland-kenny-g": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-19-kcuptown-smith---myers": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-21-bottleneck-lotus": {
    "none": true,
@@ -1470,7 +1460,7 @@
   },
   "2027-01-22-kauffman-kansas-city-symphony--classical-celebration--mozart---haydn": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-22-kctruman-the-emo-night-tour": {
    "none": true,
@@ -1482,15 +1472,15 @@
   },
   "2027-01-23-granadalawrence-i-heart-r-b": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-23-kauffman-kansas-city-symphony--classical-celebration--mozart---haydn": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-23-kcreplay-modeling": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-23-tmobilecenter-winter-jam-2027": {
    "img": "https://www.t-mobilecenter.com/assets/img/01.23.27-Winter-Jam-1355x530-48c76aaae1.jpg",
@@ -1498,27 +1488,27 @@
   },
   "2027-01-24-kauffman-kansas-city-symphony--classical-celebration--mozart---haydn": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-24-midwesttrust-skerryvore": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-28-granadalawrence-casey-donahew": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-28-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-29-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-29-kauffman-marty-stuart-and-his-fabulous-superlatives": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-bottleneck-crimewave--a-darkwave-party": {
    "none": true,
@@ -1526,7 +1516,7 @@
   },
   "2027-01-30-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-kauffman-twilight-in-concert": {
    "none": true,
@@ -1538,79 +1528,79 @@
   },
   "2027-01-30-knuckleheads-eric-johanson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-midwesttrust-mtc-kids-jam--allegra-levy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-30-voodookc-the-rock-gods": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-31-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-31-kclied-basso-vox": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-01-31-midwesttrust-cantus--simple-gifts": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-03-granadalawrence-randy-rogers-band": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-03-libertyhall-richard-thompson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-04-voodookc-atmosphere": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-kauffman-kansas-city-symphony--beethoven---beyond--piano-concerto-no--4": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-kcuptown-josh-meloy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-05-voodookc-revisiting-creedence": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-kauffman-classic-albums-live--the-eagles---hotel-california": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-kauffman-kansas-city-symphony--beethoven---beyond--piano-concerto-no--4": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-kclied-prairie-winds-festival-with-special-guest-boston-brass": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-knuckleheads-bumpin-uglies": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-06-midwesttrust-cultural-crossroads--dvo--k-in-america": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-07-kauffman-kansas-city-symphony--beethoven---beyond--piano-concerto-no--4": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-07-kauffman-the-legend-of-korra-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-10-kauffman-kansas-city-symphony--baroque-at-7-00---bach-and-vivaldi": {
    "none": true,
@@ -1618,15 +1608,15 @@
   },
   "2027-02-11-kclied-ku-symphony-orchestra-with-liberty-north-high-school": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-11-knuckleheads-lydia-loveless": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-12-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-12-kctruman-houndmouth": {
    "none": true,
@@ -1634,11 +1624,11 @@
   },
   "2027-02-13-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-14-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-15-bottleneck-back-alley": {
    "none": true,
@@ -1646,15 +1636,15 @@
   },
   "2027-02-15-kctruman-public-image-ltd--pil-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-16-kclied-rhiannon-giddens": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-16-kcuptown-trombone-shorty---orleans-avenue": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-18-kauffman-monteverdi-choir-and-english-baroque-soloists": {
    "none": true,
@@ -1662,23 +1652,23 @@
   },
   "2027-02-18-kcuptown-wynonna": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-19-kauffman-andrew-mcmahon-with-the-kansas-city-symphony": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-19-libertyhall-conor-oberst": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-19-midwesttrust-black-panther-in-concert--the-north-american-tour": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-20-kcmidland-meshuggah": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-20-kctruman-rumours-atl--a-fleetwood-mac-tribute": {
    "none": true,
@@ -1686,7 +1676,7 @@
   },
   "2027-02-20-voodookc-elton-dan---the-rocket-band": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-21-bottleneck-jonathan-richman": {
    "none": true,
@@ -1694,11 +1684,11 @@
   },
   "2027-02-21-kauffman-kansas-city-symphony--peter-and-the-wolf": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-23-kcmidland-needtobreathe": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-25-kauffman-kansas-city-symphony--happy-hour---the-end-of-romanticism": {
    "none": true,
@@ -1706,15 +1696,15 @@
   },
   "2027-02-25-kctruman-grace-potter": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-25-kcuptown-bethel-music": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-26-kcuptown-wheeler-walker--jr-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-02-26-tmobilecenter-phoebe-bridgers": {
    "img": "https://www.t-mobilecenter.com/assets/img/default-thumb-5a92f0ec11.jpg",
@@ -1722,7 +1712,7 @@
   },
   "2027-02-27-midwesttrust-chicken-wire-empire": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-02-bottleneck-noah-gundersen": {
    "none": true,
@@ -1730,19 +1720,19 @@
   },
   "2027-03-02-kauffman-samara-joy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-02-kctruman-dinosaur-jr-": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-04-kauffman-kansas-city-symphony--on-stage-with-emanuel-ax": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-04-kctruman-liquid-stranger": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-05-granadalawrence-nirvana-grunge-night": {
    "none": true,
@@ -1750,39 +1740,39 @@
   },
   "2027-03-05-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-05-kcmidland-flans": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-05-knuckleheads-james-mcmurtry": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-granadalawrence-mico": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-kcameristar-rick-springfield": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-kcuptown-amerifloyd": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-06-midwesttrust-winterlude-jazz-festival--mardi-gras-mambo": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-07-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-09-bottleneck-strike": {
    "none": true,
@@ -1794,7 +1784,7 @@
   },
   "2027-03-09-kcmadrid-pepper": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-09-kctruman-comehelpglo": {
    "none": true,
@@ -1806,15 +1796,15 @@
   },
   "2027-03-12-granadalawrence-zoso": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-12-kauffman-kansas-city-symphony--tropical-rock-for-five-o-clock-somewhere--jimmy-buffett-and-friends": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-12-kcmidland-dexter-and-the-moonrocks": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-13-granadalawrence-2000-s-rave": {
    "none": true,
@@ -1822,11 +1812,11 @@
   },
   "2027-03-13-kauffman-kansas-city-symphony--tropical-rock-for-five-o-clock-somewhere--jimmy-buffett-and-friends": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-14-kauffman-kansas-city-symphony--tropical-rock-for-five-o-clock-somewhere--jimmy-buffett-and-friends": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-14-kctruman-boundaries": {
    "img": "https://images.sk-static.com/images/media/img/col6/20140119-200127-453485.jpg",
@@ -1842,11 +1832,11 @@
   },
   "2027-03-18-kcmadrid-effin": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-19-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-20-bottleneck-willi-carlisle": {
    "none": true,
@@ -1858,11 +1848,11 @@
   },
   "2027-03-20-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-21-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-22-bottleneck-haywire": {
    "img": "https://images.sk-static.com/images/media/img/col6/20120808-091919-991402.jpg",
@@ -1870,7 +1860,7 @@
   },
   "2027-03-22-kcencore-ruby-waters": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-23-bottleneck-ninth-key": {
    "none": true,
@@ -1878,11 +1868,11 @@
   },
   "2027-03-24-kctruman-beach-bunny": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-25-knuckleheads-kaitlin-butts": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-26-kauffman-kansas-city-jazz-orchestra--songs-in-the-key-of-life---a-tribute-to-stevie-wonder": {
    "none": true,
@@ -1890,11 +1880,11 @@
   },
   "2027-03-26-kcmidland-sonic-live-in-concert": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-26-kctruman-sevendust": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-27-bottleneck-hurray-for-the-riff-raff": {
    "none": true,
@@ -1902,11 +1892,11 @@
   },
   "2027-03-27-kcmidland-sullivan-king": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-27-midwesttrust-yamato": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-03-30-kctruman-david-kushner": {
    "none": true,
@@ -1914,23 +1904,23 @@
   },
   "2027-03-30-kcuptown-nathaniel-rateliff---the-night-sweats": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-01-kcmidland-warren-zeiders": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-01-kctruman-elderbrook": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-02-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-03-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-04-bottleneck-jack-and-jack": {
    "none": true,
@@ -1938,23 +1928,23 @@
   },
   "2027-04-04-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-04-kcencore-alex-sampson": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-04-kcmidland-lsdream": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-04-voodookc-from-ashes-to-new": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-05-kcuptown-prof": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-07-knuckleheads-marc-broussard": {
    "img": "https://www.jambase.com/wp-content/uploads/2017/04/marc-broussard-marc-broussard-2571a6dc-fdb7-4db2-978c-02832bd141b7_230271_RETINA_LANDSCAPE_16_9-1200x675.jpg",
@@ -1966,31 +1956,31 @@
   },
   "2027-04-09-kauffman-kansas-city-symphony--wagner-s-valkyrie": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-10-kauffman-kansas-city-symphony--wagner-s-valkyrie": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-10-libertyhall-brakence": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-10-midwesttrust-the-electric-light-orchestra-experience-featuring-evil-woman--the-american-elo": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-10-tmobilecenter-staind": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-11-kauffman-kansas-city-symphony--wagner-s-valkyrie": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-12-kcmidland-the-plot-in-you": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-13-granadalawrence-b-a": {
    "none": true,
@@ -2002,19 +1992,19 @@
   },
   "2027-04-14-kcmidland-todd-rundgren": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-14-knuckleheads-the-brothers-comatose": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-16-kauffman-kansas-city-symphony--the-voice-of-whitney--a-symphonic-celebration": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-17-kauffman-kansas-city-symphony--the-voice-of-whitney--a-symphonic-celebration": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-17-kctruman-movements": {
    "none": true,
@@ -2022,19 +2012,19 @@
   },
   "2027-04-17-midwesttrust-rodney-marsalis-with-bach-aria-soloists--from-bach-to-bernstein": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-18-kauffman-kansas-city-symphony--the-voice-of-whitney--a-symphonic-celebration": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-18-kcmadrid-the-chats": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-18-kcmidland-tinashe": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-21-granadalawrence-shadow-of-intent": {
    "none": true,
@@ -2054,11 +2044,11 @@
   },
   "2027-04-24-kcmidland-hum": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-26-tmobilecenter-def-leppard": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-29-kauffman-kansas-city-symphony--happy-hour---steampunk": {
    "none": true,
@@ -2066,11 +2056,11 @@
   },
   "2027-04-29-kcmadrid-twrp": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-30-knuckleheads-max-cooper-iii": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-01-kauffman-kansas-city-symphony--steve-hackman-s-beethoven-x-beyonc-": {
    "none": true,
@@ -2078,7 +2068,7 @@
   },
   "2027-05-02-kcuptown-scott-bradlee-s-postmodern-jukebox": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-04-bottleneck-mei-semones": {
    "none": true,
@@ -2086,7 +2076,7 @@
   },
   "2027-05-04-kcmidland-slash-featuring-myles-kennedy-and-the-conspirators": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-05-bottleneck-mei-semones": {
    "none": true,
@@ -2094,31 +2084,31 @@
   },
   "2027-05-05-kctruman-tori-kelly": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-07-kauffman-kansas-city-symphony--songs-of-the-sea--britten---vaughan-williams": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-07-kcuptown-dylan-gossett": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-08-kauffman-kansas-city-symphony--songs-of-the-sea--britten---vaughan-williams": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-08-kcuptown-jesse---joy": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-08-midwesttrust-mtc-kids-jam--23-skidoo---the-secret-agency": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-09-kauffman-kansas-city-symphony--songs-of-the-sea--britten---vaughan-williams": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-09-kctruman-couch": {
    "none": true,
@@ -2126,15 +2116,15 @@
   },
   "2027-05-11-kcmidland-remi-wolf": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-16-kcmidland-jason-isbell-and-the-400-unit": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-17-kcmidland-lizzy-mcalpine": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-05-19-kauffman-kansas-city-symphony--baroque-at-7-00---brandenburg-finale": {
    "none": true,

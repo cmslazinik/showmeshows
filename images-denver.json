@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-16T10:36:03.692Z",
+ "updated": "2026-12-17T01:42:51.705Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -568,7 +568,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-16",
+   "last": "2026-12-17",
    "pvNone": "2026-11-23"
   },
   "colorado symphony": {
@@ -766,7 +766,7 @@
   },
   "drag the river": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "drew s blues and boogaloos feat derek banach": {
@@ -899,7 +899,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/face-vocal-band/1172986605",
    "checked": "2026-11-18",
-   "last": "2026-12-16",
+   "last": "2026-12-19",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/ee/15/63/ee1563a0-7a80-d537-9f31-3d31f42979d3/mzaf_18323703490027582632.plus.aac.p.m4a",
     "t": "The Parting Glass"
@@ -1342,10 +1342,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/04/7a/20/047a200b-ee7c-c193-f266-99a56ec63144/mzaf_13284083896818213030.plus.aac.p.m4a",
     "t": "Hymn #101"
    }
-  },
-  "john denver a rocky mountain christmas with the colorado symphony": {
-   "none": true,
-   "checked": "2026-11-18"
   },
   "john hollier and the reverie": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b3/4f/10/b34f10de-cce5-32e7-3676-17f82db3e54d/1963621166298_cover.jpg/400x400bb.jpg",
@@ -1811,7 +1807,7 @@
   },
   "nora en pure presents purified red rocks": {
    "none": true,
-   "checked": "2026-11-17",
+   "checked": "2026-12-17",
    "skip": "event"
   },
   "north mississippi allstars": {
@@ -2915,18 +2911,6 @@
    "none": true,
    "checked": "2026-11-22"
   },
-  "yellowman": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/v4/08/09/ac/0809ac7a-1921-428d-4617-245e4306c287/V4HttpAssetRepositoryClient-ticket.oskjuuqq.jpg-7843037599999899045.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 2531410,
-   "link": "https://music.apple.com/us/artist/yellowman/2531410",
-   "checked": "2026-12-10",
-   "last": "2026-12-16",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b8/cf/7b/b8cf7b3a-a49c-3801-ca75-744dc3ece056/mzaf_11803357520212842413.plus.aac.p.m4a",
-    "t": "Nobody Move Nobody Get Hurt"
-   }
-  },
   "yheti b2b toadface": {
    "none": true,
    "checked": "2026-11-22"
@@ -2971,34 +2955,6 @@
   }
  },
  "shows": {
-  "2026-12-16-boettcher-john-denver---a-rocky-mountain-christmas-with-the-colorado-symphony": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/John-Denver-Holiday-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-16-bouldertheater-face-vocal-band": {
-   "img": "https://www.jambase.com/wp-content/uploads/2017/02/boulder-theater-boulder-theater-7007v.jpg",
-   "src": "venue"
-  },
-  "2026-12-16-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-16-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-16-roxybroadway-open-jazz-jam": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
-  "2026-12-16-soileddove-yellowman": {
-   "img": "https://img.evbuc.com/https%3A%2F%2Fcdn.evbuc.com%2Fimages%2F1187335445%2F263069407054%2F1%2Foriginal.20260621-004741?w=2000&auto=format%2Ccompress&q=75&sharp=10&rect=0%2C0%2C2400%2C2400&s=4f05d075ad5ee2b114cfa861b818061d",
-   "src": "venue"
-  },
-  "2026-12-16-stampede-ladies-night---noche-sonidera": {
-   "img": "https://i.ticketweb.com/i/00/12/87/25/04_Edp.jpg?v=4",
-   "src": "venue"
-  },
   "2026-12-17-blackbox-purple-mammoth-sound-takeover--ghast--lounge-": {
    "none": true,
    "checked": "2026-12-08"
@@ -4337,7 +4293,7 @@
   },
   "2027-04-14-redrocks-barry-can-t-swim": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-04-15-marquis-the-chats": {
    "none": true,
@@ -4597,7 +4553,7 @@
   },
   "2027-06-01-redrocks-nelly---ashanti": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-06-03-redrocks-hermanos-guti-rrez": {
    "none": true,
@@ -4605,7 +4561,7 @@
   },
   "2027-06-07-redrocks-stick-figure": {
    "none": true,
-   "checked": "2026-12-07"
+   "checked": "2026-12-17"
   },
   "2027-06-08-redrocks-jackson-browne": {
    "none": true,
