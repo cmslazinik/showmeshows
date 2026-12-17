@@ -6,7 +6,7 @@ The site is https://showmeshows.net, a free live-music calendar (the owner takes
 
 ## Step 0 — Is today a run day?
 
-Find your city in `updates/cities.json`. If today's date (in the city's time zone) equals the city's `extra_deep_date`, today is a run day and a deep sweep: continue. Otherwise, if today's weekday (in the city's time zone, as Mon/Tue/…) is not in its `run_days`, AND the city's listings file was updated less than 5 days ago, stop right away: do nothing else and end with "Not a run day for <city>." Otherwise continue. (Tasks are triggered daily; this keeps off days nearly free.)
+Find your city in `updates/cities.json`. If today's date (in the city's time zone) equals the city's `extra_deep_date`, today is a run day and a deep sweep: continue. Otherwise, if today's weekday (in the city's time zone, as Mon/Tue/…) is not in its `run_days`, AND the city's listings file was updated less than 5 days ago, do ONLY the cancellation check (light pass step 9), limited to shows in the next 3 days and at most 10 of them; if it changed anything, set `updated`, validate, commit and push as usual. Then stop and end with "Not a run day for <city>." (plus how many cancellations you marked, if any). Otherwise continue. (Tasks are triggered daily; this keeps off days nearly free.)
 
 ## Step 1 — Repo and push access
 
