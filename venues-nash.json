@@ -7,7 +7,8 @@
     "type": "Theater",
     "lat": 36.1612,
     "lon": -86.7785,
-    "cap": 2362
+    "cap": 2362,
+    "ig": "theryman"
   },
   "bridgestonearena": {
     "name": "Bridgestone Arena",
@@ -47,7 +48,8 @@
     "type": "Theater",
     "lat": 36.1595,
     "lon": -86.776,
-    "cap": 1844
+    "cap": 1844,
+    "ig": "nashvillesymphony"
   },
   "tpac": {
     "name": "TPAC (Tennessee Performing Arts Center)",
@@ -57,7 +59,8 @@
     "type": "Theater",
     "lat": 36.1658,
     "lon": -86.782,
-    "cap": 2472
+    "cap": 2472,
+    "ig": "tennesseepac"
   },
   "cmatheater": {
     "name": "CMA Theater at the Country Music Hall of Fame",
