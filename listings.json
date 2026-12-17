@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T10:35:05Z",
+ "updated": "2026-12-17T01:39:28Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -4085,8 +4085,9 @@
    "venue": "factory",
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/rene-vaca-that-mexican-ot-saint-louis-missouri-12-16-2026/event/2100652D18A87965",
-   "source": "https://thefactorystl.com/",
-   "genreGuess": "Hip-Hop/Rap"
+   "source": "https://www.ticketmaster.com/that-mexican-ot-tickets/artist/2857187",
+   "genreGuess": "Hip-Hop/Rap",
+   "status": "cancelled"
   },
   {
    "id": "2026-12-17-bob-drew-lance---friends",
