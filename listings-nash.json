@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-13T09:54:11Z",
+ "updated": "2026-12-17T09:54:00Z",
  "note": "Nashville listings. Refreshed by the Nashville scheduled update (see updates/RULES.md).",
  "shows": [
+  {
+   "id": "2026-12-08-grandoleopry-grand-ole-opry",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "Chase Rice, The Del McCoury Band, Jackson Dean, Dailey & Vincent, Steve Wariner, Katy Nichole, Wendy Moten, Sister Sadie",
+   "venue": "grandoleopry",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2026-12-08-grand-ole-opry-opry-100-at-7-pm",
+   "source": "https://www.opry.com/calendar",
+   "added": "2026-12-08",
+   "genreGuess": "Country"
+  },
   {
    "id": "2026-12-08-ryman-little-big-town",
    "date": "2026-12-08",
@@ -107,19 +120,6 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2026-12-08-grandoleopry-grand-ole-opry",
-   "date": "2026-12-08",
-   "time": "19:00",
-   "artist": "Grand Ole Opry",
-   "support": "Chase Rice, The Del McCoury Band, Jackson Dean, Dailey & Vincent, Steve Wariner, Katy Nichole, Wendy Moten, Sister Sadie",
-   "venue": "grandoleopry",
-   "price": "Ticketed",
-   "tickets": "https://www.opry.com/show/2026-12-08-grand-ole-opry-opry-100-at-7-pm",
-   "source": "https://www.opry.com/calendar",
-   "added": "2026-12-08",
-   "genreGuess": "Country"
-  },
-  {
    "id": "2026-12-09-ryman-little-big-town",
    "date": "2026-12-09",
    "time": "",
@@ -196,19 +196,6 @@
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
    "genreGuess": "Americana/Folk/Bluegrass"
-  },
-  {
-   "id": "2026-12-10-eastsidebowl-ron-pope",
-   "date": "2026-12-10",
-   "time": "",
-   "artist": "Ron Pope",
-   "support": "",
-   "venue": "eastsidebowl",
-   "price": "Ticketed",
-   "tickets": "https://www.eastsidebowl.com",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Singer-Songwriter"
   },
   {
    "id": "2026-12-10-grandoleopry-jo-dee-messina",
@@ -291,30 +278,17 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-11-schermerhorn-drew---ellie-holcomb",
-   "date": "2026-12-11",
+   "id": "2026-12-10-eastsidebowl-ron-pope",
+   "date": "2026-12-10",
    "time": "",
-   "artist": "Drew & Ellie Holcomb",
+   "artist": "Ron Pope",
    "support": "",
-   "venue": "schermerhorn",
+   "venue": "eastsidebowl",
    "price": "Ticketed",
-   "tickets": "https://www.nashvillesymphony.org/events",
+   "tickets": "https://www.eastsidebowl.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "Gospel/Christian"
-  },
-  {
-   "id": "2026-12-11-citywinerynash-sister-hazel",
-   "date": "2026-12-11",
-   "time": "",
-   "artist": "Sister Hazel",
-   "support": "",
-   "venue": "citywinerynash",
-   "price": "Ticketed",
-   "tickets": "https://citywinery.com/nashville",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Rock"
+   "genreGuess": "Singer-Songwriter"
   },
   {
    "id": "2026-12-11-grandoleopry-grand-ole-opry",
@@ -372,43 +346,30 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-12-blueroomtmr-thee-sinseers",
-   "date": "2026-12-12",
+   "id": "2026-12-11-schermerhorn-drew---ellie-holcomb",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Thee Sinseers",
+   "artist": "Drew & Ellie Holcomb",
    "support": "",
-   "venue": "blueroomtmr",
+   "venue": "schermerhorn",
    "price": "Ticketed",
-   "tickets": "https://thirdmanrecords.com/pages/nashville-events",
+   "tickets": "https://www.nashvillesymphony.org/events",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "R&B/Soul"
+   "genreGuess": "Gospel/Christian"
   },
   {
-   "id": "2026-12-12-marathonmw-emo-night-nashville",
-   "date": "2026-12-12",
+   "id": "2026-12-11-citywinerynash-sister-hazel",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Emo Night Nashville",
-   "support": "The Emo Band",
-   "venue": "marathonmw",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1611245/emo-night-nashville-tickets?skin=marathonmusicworks",
-   "source": "https://www.marathonmusicworks.com/events",
-   "added": "2026-12-10",
-   "genreGuess": "Punk/Emo"
-  },
-  {
-   "id": "2026-12-12-citywinerynash-glenn-jones",
-   "date": "2026-12-12",
-   "time": "",
-   "artist": "Glenn Jones",
+   "artist": "Sister Hazel",
    "support": "",
    "venue": "citywinerynash",
    "price": "Ticketed",
-   "tickets": "https://citywinery.com/pages/events/nashville",
+   "tickets": "https://citywinery.com/nashville",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-10",
-   "genreGuess": "R&B/Soul"
+   "added": "2026-12-08",
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-12-exitin-leanna-firestone",
@@ -536,43 +497,43 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-12-13-listeningroom-writers--round--victoria-banks--tenille-townes--carolyn-dawn-johnson",
-   "date": "2026-12-13",
+   "id": "2026-12-12-blueroomtmr-thee-sinseers",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Writers' round: Victoria Banks, Tenille Townes, Carolyn Dawn Johnson",
+   "artist": "Thee Sinseers",
    "support": "",
-   "venue": "listeningroom",
+   "venue": "blueroomtmr",
    "price": "Ticketed",
-   "tickets": "https://www.listeningroomcafe.com",
+   "tickets": "https://thirdmanrecords.com/pages/nashville-events",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "Singer-Songwriter"
+   "genreGuess": "R&B/Soul"
   },
   {
-   "id": "2026-12-13-eastsidebowl-sheldon-smith",
-   "date": "2026-12-13",
+   "id": "2026-12-12-marathonmw-emo-night-nashville",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Sheldon Smith",
-   "support": "",
-   "venue": "eastsidebowl",
+   "artist": "Emo Night Nashville",
+   "support": "The Emo Band",
+   "venue": "marathonmw",
    "price": "Ticketed",
-   "tickets": "https://www.eastsidebowl.com",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Country"
+   "tickets": "https://www.axs.com/events/1611245/emo-night-nashville-tickets?skin=marathonmusicworks",
+   "source": "https://www.marathonmusicworks.com/events",
+   "added": "2026-12-10",
+   "genreGuess": "Punk/Emo"
   },
   {
-   "id": "2026-12-13-skullsrainbow-heidi-burson",
-   "date": "2026-12-13",
+   "id": "2026-12-12-citywinerynash-glenn-jones",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Heidi Burson",
+   "artist": "Glenn Jones",
    "support": "",
-   "venue": "skullsrainbow",
+   "venue": "citywinerynash",
    "price": "Ticketed",
-   "tickets": "https://skullsrainbow.com",
+   "tickets": "https://citywinery.com/pages/events/nashville",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Jazz"
+   "added": "2026-12-10",
+   "genreGuess": "R&B/Soul"
   },
   {
    "id": "2026-12-13-bluebirdcafe-eric-burgett",
@@ -655,30 +616,43 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2026-12-14-citywinerynash-october-london",
-   "date": "2026-12-14",
+   "id": "2026-12-13-listeningroom-writers--round--victoria-banks--tenille-townes--carolyn-dawn-johnson",
+   "date": "2026-12-13",
    "time": "",
-   "artist": "October London",
+   "artist": "Writers' round: Victoria Banks, Tenille Townes, Carolyn Dawn Johnson",
    "support": "",
-   "venue": "citywinerynash",
+   "venue": "listeningroom",
    "price": "Ticketed",
-   "tickets": "https://citywinery.com/nashville",
+   "tickets": "https://www.listeningroomcafe.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "R&B/Soul"
+   "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-12-14-bluebirdcafe-blue-monday",
-   "date": "2026-12-14",
+   "id": "2026-12-13-eastsidebowl-sheldon-smith",
+   "date": "2026-12-13",
    "time": "",
-   "artist": "Blue Monday",
+   "artist": "Sheldon Smith",
    "support": "",
-   "venue": "bluebirdcafe",
+   "venue": "eastsidebowl",
    "price": "Ticketed",
-   "tickets": "https://bluebirdcafe.com",
+   "tickets": "https://www.eastsidebowl.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "Blues"
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-13-skullsrainbow-heidi-burson",
+   "date": "2026-12-13",
+   "time": "",
+   "artist": "Heidi Burson",
+   "support": "",
+   "venue": "skullsrainbow",
+   "price": "Ticketed",
+   "tickets": "https://skullsrainbow.com",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "added": "2026-12-08",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2026-12-14-grandoleopry-kathy-mattea",
@@ -735,43 +709,30 @@
    "genreGuess": "Gospel/Christian"
   },
   {
-   "id": "2026-12-15-thirdlindsley-amelia-eisenhauer",
-   "date": "2026-12-15",
+   "id": "2026-12-14-citywinerynash-october-london",
+   "date": "2026-12-14",
    "time": "",
-   "artist": "Amelia Eisenhauer",
+   "artist": "October London",
    "support": "",
-   "venue": "thirdlindsley",
+   "venue": "citywinerynash",
    "price": "Ticketed",
-   "tickets": "https://3rdandlindsley.com",
+   "tickets": "https://citywinery.com/nashville",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "Singer-Songwriter"
+   "genreGuess": "R&B/Soul"
   },
   {
-   "id": "2026-12-15-schermerhorn-charles-esten",
-   "date": "2026-12-15",
+   "id": "2026-12-14-bluebirdcafe-blue-monday",
+   "date": "2026-12-14",
    "time": "",
-   "artist": "Charles Esten",
-   "support": "Victoria Banks, Lee Brice",
-   "venue": "schermerhorn",
+   "artist": "Blue Monday",
+   "support": "",
+   "venue": "bluebirdcafe",
    "price": "Ticketed",
-   "tickets": "https://www.nashvillesymphony.org/events",
+   "tickets": "https://bluebirdcafe.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "Country"
-  },
-  {
-   "id": "2026-12-15-schermerhorn-nashville-symphony--bluebird-christmas",
-   "date": "2026-12-15",
-   "time": "",
-   "artist": "Nashville Symphony: Bluebird Christmas",
-   "support": "",
-   "venue": "schermerhorn",
-   "price": "Ticketed",
-   "tickets": "https://www.nashvillesymphony.org/tickets/concert/2026-2027-season/bluebird-christmas/",
-   "source": "https://www.nashvillesymphony.org/events",
-   "added": "2026-12-08",
-   "genreGuess": "Classical/Orchestra"
+   "genreGuess": "Blues"
   },
   {
    "id": "2026-12-15-grandoleopry-for-king---country",
@@ -856,17 +817,43 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2026-12-16-grandoleopry-for-king---country",
-   "date": "2026-12-16",
+   "id": "2026-12-15-thirdlindsley-amelia-eisenhauer",
+   "date": "2026-12-15",
    "time": "",
-   "artist": "for KING + COUNTRY",
+   "artist": "Amelia Eisenhauer",
    "support": "",
-   "venue": "grandoleopry",
+   "venue": "thirdlindsley",
    "price": "Ticketed",
-   "tickets": "https://www.opry.com/calendar",
+   "tickets": "https://3rdandlindsley.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "Gospel/Christian"
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2026-12-15-schermerhorn-charles-esten",
+   "date": "2026-12-15",
+   "time": "",
+   "artist": "Charles Esten",
+   "support": "Victoria Banks, Lee Brice",
+   "venue": "schermerhorn",
+   "price": "Ticketed",
+   "tickets": "https://www.nashvillesymphony.org/events",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "added": "2026-12-08",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-15-schermerhorn-nashville-symphony--bluebird-christmas",
+   "date": "2026-12-15",
+   "time": "",
+   "artist": "Nashville Symphony: Bluebird Christmas",
+   "support": "",
+   "venue": "schermerhorn",
+   "price": "Ticketed",
+   "tickets": "https://www.nashvillesymphony.org/tickets/concert/2026-2027-season/bluebird-christmas/",
+   "source": "https://www.nashvillesymphony.org/events",
+   "added": "2026-12-08",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-12-16-bluebirdcafe-joe-scutella",
@@ -924,21 +911,8 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-17-bridgestonearena-107-5-the-river-s-jingle-ball",
-   "date": "2026-12-17",
-   "time": "",
-   "artist": "107.5 The River's Jingle Ball",
-   "support": "Alex Warren, Hilary Duff, Teddy Swims, OneRepublic, Nickelback, Stella Lefty, The Beaches, JYT",
-   "venue": "bridgestonearena",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/1B006537D7F35E38",
-   "source": "https://www.bridgestonearena.com/events",
-   "added": "2026-12-08",
-   "genreGuess": "Pop"
-  },
-  {
-   "id": "2026-12-17-grandoleopry-for-king---country",
-   "date": "2026-12-17",
+   "id": "2026-12-16-grandoleopry-for-king---country",
+   "date": "2026-12-16",
    "time": "",
    "artist": "for KING + COUNTRY",
    "support": "",
@@ -948,19 +922,6 @@
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
    "genreGuess": "Gospel/Christian"
-  },
-  {
-   "id": "2026-12-17-blueroomtmr-whitmer-thomas",
-   "date": "2026-12-17",
-   "time": "",
-   "artist": "whitmer thomas",
-   "support": "",
-   "venue": "blueroomtmr",
-   "price": "Ticketed",
-   "tickets": "https://thirdmanrecords.com/pages/nashville-events",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-12-17-ryman-amy-grant",
@@ -1003,43 +964,43 @@
    "genreGuess": "R&B/Soul"
   },
   {
-   "id": "2026-12-18-grandoleopry-for-king---country",
-   "date": "2026-12-18",
+   "id": "2026-12-17-bridgestonearena-107-5-the-river-s-jingle-ball",
+   "date": "2026-12-17",
    "time": "",
-   "artist": "for KING + COUNTRY",
+   "artist": "107.5 The River's Jingle Ball",
+   "support": "Alex Warren, Hilary Duff, Teddy Swims, OneRepublic, Nickelback, Stella Lefty, The Beaches, JYT",
+   "venue": "bridgestonearena",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/1B006537D7F35E38",
+   "source": "https://www.bridgestonearena.com/events",
+   "added": "2026-12-08",
+   "genreGuess": "Pop"
+  },
+  {
+   "id": "2026-12-17-grandoleopry-for-king---country",
+   "date": "2026-12-17",
+   "time": "",
+   "artist": "for KING + COUNTRY: A Drummer Boy Christmas",
    "support": "",
    "venue": "grandoleopry",
    "price": "Ticketed",
    "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "source": "https://www.opry.com/calendar",
    "added": "2026-12-08",
-   "genreGuess": "Gospel/Christian"
+   "genre": "Gospel/Christian"
   },
   {
-   "id": "2026-12-18-exitin-filmore",
-   "date": "2026-12-18",
+   "id": "2026-12-17-blueroomtmr-whitmer-thomas",
+   "date": "2026-12-17",
    "time": "",
-   "artist": "Filmore",
+   "artist": "whitmer thomas",
    "support": "",
-   "venue": "exitin",
+   "venue": "blueroomtmr",
    "price": "Ticketed",
-   "tickets": "https://www.exitin.com",
+   "tickets": "https://thirdmanrecords.com/pages/nashville-events",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-12-18-schermerhorn-nashville-symphony--handel-s-messiah",
-   "date": "2026-12-18",
-   "time": "",
-   "artist": "Nashville Symphony: Handel's Messiah",
-   "support": "",
-   "venue": "schermerhorn",
-   "price": "Ticketed",
-   "tickets": "https://www.nashvillesymphony.org/tickets/concert/2026-2027-season/handels-messiah/",
-   "source": "https://www.nashvillesymphony.org/events",
-   "added": "2026-12-08",
-   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-12-18-ryman-smith---myers",
@@ -1082,47 +1043,34 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-19-ryman-amy-grant",
-   "date": "2026-12-19",
+   "id": "2026-12-18-grandoleopry-for-king---country",
+   "date": "2026-12-18",
    "time": "",
-   "artist": "Amy Grant",
+   "artist": "for KING + COUNTRY: A Drummer Boy Christmas",
    "support": "",
-   "venue": "ryman",
+   "venue": "grandoleopry",
    "price": "Ticketed",
-   "tickets": "https://www.ryman.com/event/amy-grant-vince-gill-christmas",
-   "source": "https://www.ryman.com/event/amy-grant-vince-gill-christmas",
+   "tickets": "https://www.opry.com/calendar",
+   "source": "https://www.opry.com/calendar",
    "added": "2026-12-08",
-   "genreGuess": "Gospel/Christian"
+   "genre": "Gospel/Christian"
   },
   {
-   "id": "2026-12-19-pinnaclenash-daily-bread",
-   "date": "2026-12-19",
+   "id": "2026-12-18-exitin-filmore",
+   "date": "2026-12-18",
    "time": "",
-   "artist": "Daily Bread",
+   "artist": "Filmore",
    "support": "",
-   "venue": "pinnaclenash",
+   "venue": "exitin",
    "price": "Ticketed",
-   "tickets": "https://www.thepinnaclenashville.com",
+   "tickets": "https://www.exitin.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "genreGuess": "Other"
+   "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-12-19-pinnaclenash-vincent-antone",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "Vincent Antone",
-   "support": "",
-   "venue": "pinnaclenash",
-   "price": "Ticketed",
-   "tickets": "https://www.thepinnaclenashville.com",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Other"
-  },
-  {
-   "id": "2026-12-19-schermerhorn-nashville-symphony--handel-s-messiah",
-   "date": "2026-12-19",
+   "id": "2026-12-18-schermerhorn-nashville-symphony--handel-s-messiah",
+   "date": "2026-12-18",
    "time": "",
    "artist": "Nashville Symphony: Handel's Messiah",
    "support": "",
@@ -1185,6 +1133,71 @@
    "added": "2026-12-08",
    "ages": "21+",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2026-12-19-ryman-amy-grant",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Amy Grant",
+   "support": "",
+   "venue": "ryman",
+   "price": "Ticketed",
+   "tickets": "https://www.ryman.com/event/amy-grant-vince-gill-christmas",
+   "source": "https://www.ryman.com/event/amy-grant-vince-gill-christmas",
+   "added": "2026-12-08",
+   "genreGuess": "Gospel/Christian"
+  },
+  {
+   "id": "2026-12-19-pinnaclenash-daily-bread",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Daily Bread",
+   "support": "",
+   "venue": "pinnaclenash",
+   "price": "Ticketed",
+   "tickets": "https://www.thepinnaclenashville.com",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "added": "2026-12-08",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-12-19-pinnaclenash-vincent-antone",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Vincent Antone",
+   "support": "",
+   "venue": "pinnaclenash",
+   "price": "Ticketed",
+   "tickets": "https://www.thepinnaclenashville.com",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "added": "2026-12-08",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2026-12-19-schermerhorn-nashville-symphony--handel-s-messiah",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Nashville Symphony: Handel's Messiah",
+   "support": "",
+   "venue": "schermerhorn",
+   "price": "Ticketed",
+   "tickets": "https://www.nashvillesymphony.org/tickets/concert/2026-2027-season/handels-messiah/",
+   "source": "https://www.nashvillesymphony.org/events",
+   "added": "2026-12-08",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-20-grandoleopry-jamey-johnson",
+   "date": "2026-12-20",
+   "time": "19:00",
+   "artist": "Opry Country Christmas",
+   "support": "Jon Pardi, John Foster, Riders In The Sky, Mandy Barnett, Dailey & Vincent, Anne Wilson",
+   "venue": "grandoleopry",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/calendar",
+   "source": "https://www.opry.com/calendar",
+   "added": "2026-12-08",
+   "genre": "Country"
   },
   {
    "id": "2026-12-20-ryman-amy-grant",
@@ -1252,17 +1265,44 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2026-12-20-grandoleopry-jamey-johnson",
-   "date": "2026-12-20",
+   "id": "2026-12-21-grandoleopry-steven-curtis-chapman",
+   "date": "2026-12-21",
    "time": "19:00",
-   "artist": "Jamey Johnson",
-   "support": "",
+   "artist": "Opry Country Christmas",
+   "support": "Steven Curtis Chapman, John Berry, John Foster, Riders In The Sky, Mandy Barnett, Dailey & Vincent, Alicia Witt",
    "venue": "grandoleopry",
    "price": "Ticketed",
    "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "source": "https://www.opry.com/calendar",
+   "added": "2026-12-08",
+   "genre": "Country"
+  },
+  {
+   "id": "2026-12-21-ryman-lady-a",
+   "date": "2026-12-21",
+   "time": "19:30",
+   "artist": "Lady A",
+   "support": "",
+   "venue": "ryman",
+   "price": "Ticketed",
+   "tickets": "https://www.ryman.com/event/2026-lady-a",
+   "source": "https://www.ryman.com/event/2026-lady-a",
    "added": "2026-12-08",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-21-bluebirdcafe-blue-monday",
+   "date": "2026-12-21",
+   "time": "21:00",
+   "artist": "Blue Monday",
+   "support": "Kevin McKendree, Steve Mackey, Yates McKendree",
+   "venue": "bluebirdcafe",
+   "price": "Ticketed",
+   "tickets": "https://bluebirdcafe.com",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "added": "2026-12-08",
+   "priceRange": "$27.63",
+   "genreGuess": "Blues"
   },
   {
    "id": "2026-12-21-ryman-amy-grant",
@@ -1304,44 +1344,45 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2026-12-21-grandoleopry-steven-curtis-chapman",
-   "date": "2026-12-21",
-   "time": "19:00",
-   "artist": "Steven Curtis Chapman",
-   "support": "",
-   "venue": "grandoleopry",
-   "price": "Ticketed",
-   "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Gospel/Christian"
-  },
-  {
-   "id": "2026-12-21-ryman-lady-a",
-   "date": "2026-12-21",
-   "time": "19:30",
-   "artist": "Lady A",
-   "support": "",
-   "venue": "ryman",
-   "price": "Ticketed",
-   "tickets": "https://www.ryman.com/event/2026-lady-a",
-   "source": "https://www.ryman.com/event/2026-lady-a",
-   "added": "2026-12-08",
-   "genreGuess": "Country"
-  },
-  {
-   "id": "2026-12-21-bluebirdcafe-blue-monday",
-   "date": "2026-12-21",
-   "time": "21:00",
-   "artist": "Blue Monday",
-   "support": "Kevin McKendree, Steve Mackey, Yates McKendree",
+   "id": "2026-12-22-bluebirdcafe-jeff-batson",
+   "date": "2026-12-22",
+   "time": "18:00",
+   "artist": "Jeff Batson",
+   "support": "Eric Haines, Pat Alger, Steve Williams",
    "venue": "bluebirdcafe",
    "price": "Ticketed",
    "tickets": "https://bluebirdcafe.com",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
-   "priceRange": "$27.63",
-   "genreGuess": "Blues"
+   "priceRange": "$21.49",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2026-12-22-grandoleopry-tasha-layton",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "artist": "Opry Country Christmas",
+   "support": "Tasha Layton, John Foster, Riders In The Sky, Mandy Barnett, Dailey & Vincent, Charles Esten, The Whites",
+   "venue": "grandoleopry",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/calendar",
+   "source": "https://www.opry.com/calendar",
+   "added": "2026-12-08",
+   "genre": "Country"
+  },
+  {
+   "id": "2026-12-22-basementnash-new-faces-night",
+   "date": "2026-12-22",
+   "time": "19:00",
+   "artist": "New Faces Night",
+   "support": "",
+   "venue": "basementnash",
+   "price": "Ticketed",
+   "tickets": "https://thebasementnashville.com",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "added": "2026-12-08",
+   "ages": "21+",
+   "genreGuess": "Singer-Songwriter"
   },
   {
    "id": "2026-12-22-ryman-amy-grant",
@@ -1368,47 +1409,6 @@
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "added": "2026-12-08",
    "genreGuess": "Country"
-  },
-  {
-   "id": "2026-12-22-bluebirdcafe-jeff-batson",
-   "date": "2026-12-22",
-   "time": "18:00",
-   "artist": "Jeff Batson",
-   "support": "Eric Haines, Pat Alger, Steve Williams",
-   "venue": "bluebirdcafe",
-   "price": "Ticketed",
-   "tickets": "https://bluebirdcafe.com",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "priceRange": "$21.49",
-   "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2026-12-22-grandoleopry-tasha-layton",
-   "date": "2026-12-22",
-   "time": "19:00",
-   "artist": "Tasha Layton",
-   "support": "",
-   "venue": "grandoleopry",
-   "price": "Ticketed",
-   "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Gospel/Christian"
-  },
-  {
-   "id": "2026-12-22-basementnash-new-faces-night",
-   "date": "2026-12-22",
-   "time": "19:00",
-   "artist": "New Faces Night",
-   "support": "",
-   "venue": "basementnash",
-   "price": "Ticketed",
-   "tickets": "https://thebasementnashville.com",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "ages": "21+",
-   "genreGuess": "Singer-Songwriter"
   },
   {
    "id": "2026-12-23-ryman-amy-grant",
@@ -1452,15 +1452,15 @@
   {
    "id": "2026-12-25-grandoleopry-the-gatlin-brothers",
    "date": "2026-12-25",
-   "time": "",
-   "artist": "The Gatlin Brothers",
-   "support": "Rhonda Vincent, Elizabeth Cook, Riders In the Sky, Charlie McCoy",
+   "time": "19:00",
+   "artist": "Grand Ole Opry: OPRY 100",
+   "support": "The Gatlin Brothers, Rhonda Vincent & Family, Elizabeth Cook, Riders In The Sky, Charlie McCoy, JD Shelburne, Christian Lopez",
    "venue": "grandoleopry",
    "price": "Ticketed",
    "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "source": "https://www.opry.com/calendar",
    "added": "2026-12-08",
-   "genreGuess": "Country"
+   "genre": "Country"
   },
   {
    "id": "2026-12-26-grandoleopry-steve-earle",
@@ -1489,19 +1489,6 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-12-27-citywinerynash-the-babys",
-   "date": "2026-12-27",
-   "time": "",
-   "artist": "The Babys",
-   "support": "",
-   "venue": "citywinerynash",
-   "price": "Ticketed",
-   "tickets": "https://citywinery.com/nashville",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Rock"
-  },
-  {
    "id": "2026-12-27-ryman-john-oliver-live",
    "date": "2026-12-27",
    "time": "20:00",
@@ -1513,6 +1500,19 @@
    "source": "https://www.ryman.com/event/2026-12-27-john-oliver-at-8-pm",
    "added": "2026-12-08",
    "genreGuess": "Other"
+  },
+  {
+   "id": "2026-12-27-citywinerynash-the-babys",
+   "date": "2026-12-27",
+   "time": "",
+   "artist": "The Babys",
+   "support": "",
+   "venue": "citywinerynash",
+   "price": "Ticketed",
+   "tickets": "https://citywinery.com/nashville",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
+   "added": "2026-12-08",
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-28-ryman-toy-factory-project",
@@ -1593,19 +1593,6 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2027-01-08-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates",
-   "date": "2027-01-08",
-   "time": "",
-   "artist": "Nashville Symphony: Magical Menagerie: Teller Narrates",
-   "support": "",
-   "venue": "schermerhorn",
-   "price": "Ticketed",
-   "tickets": "https://www.nashvillesymphony.org/tickets/concert/2026-2027-season/magical-menagerie-teller-narrates/",
-   "source": "https://www.nashvillesymphony.org/events",
-   "added": "2026-12-08",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
    "id": "2027-01-08-ryman-grand-ole-opry--opry-at-the-ryman",
    "date": "2027-01-08",
    "time": "19:00",
@@ -1619,8 +1606,8 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2027-01-09-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates",
-   "date": "2027-01-09",
+   "id": "2027-01-08-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates",
+   "date": "2027-01-08",
    "time": "",
    "artist": "Nashville Symphony: Magical Menagerie: Teller Narrates",
    "support": "",
@@ -1643,6 +1630,19 @@
    "source": "https://www.ryman.com/events",
    "added": "2026-12-10",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-01-09-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates",
+   "date": "2027-01-09",
+   "time": "",
+   "artist": "Nashville Symphony: Magical Menagerie: Teller Narrates",
+   "support": "",
+   "venue": "schermerhorn",
+   "price": "Ticketed",
+   "tickets": "https://www.nashvillesymphony.org/tickets/concert/2026-2027-season/magical-menagerie-teller-narrates/",
+   "source": "https://www.nashvillesymphony.org/events",
+   "added": "2026-12-08",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2027-01-16-schermerhorn-nashville-symphony--bluebird-2",
@@ -1684,18 +1684,6 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2027-01-30-marathonmw-liquid-stranger-presents--electric-helix",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Liquid Stranger Presents: Electric Helix",
-   "support": "Sully, CHOZEN",
-   "venue": "marathonmw",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1679508/liquid-stranger-presents-electric-helix-tickets?skin=marathonmusicworks",
-   "source": "https://www.marathonmusicworks.com/events",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
    "id": "2027-01-30-ryman-grand-ole-opry",
    "date": "2027-01-30",
    "time": "19:00",
@@ -1706,6 +1694,18 @@
    "tickets": "https://www.ryman.com/event/2027-01-30-grand-ole-opry-opry-at-the-ryman-at-7-pm",
    "source": "https://www.ryman.com/events",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-01-30-marathonmw-liquid-stranger-presents--electric-helix",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Liquid Stranger Presents: Electric Helix",
+   "support": "Sully, CHOZEN",
+   "venue": "marathonmw",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1679508/liquid-stranger-presents-electric-helix-tickets?skin=marathonmusicworks",
+   "source": "https://www.marathonmusicworks.com/events",
+   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2027-02-03-marathonmw-chelsea-cutler",
@@ -1960,6 +1960,18 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-03-09-ryman-michael-shannon---jason-narducy-and-friends-play-r-e-m--s-document",
+   "date": "2027-03-09",
+   "time": "19:00",
+   "artist": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
+   "support": "",
+   "venue": "ryman",
+   "price": "Ticketed",
+   "tickets": "https://www.ryman.com/event/2027-03-09-michael-shannon-jason-narducy-and-friends-play-rems-document-at-7-pm",
+   "source": "https://www.ryman.com/events",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2027-03-09-marathonmw-babyfxce-e",
    "date": "2027-03-09",
    "time": "",
@@ -1972,16 +1984,16 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2027-03-09-ryman-michael-shannon---jason-narducy-and-friends-play-r-e-m--s-document",
-   "date": "2027-03-09",
-   "time": "19:00",
-   "artist": "Michael Shannon & Jason Narducy and Friends play R.E.M.'s Document",
+   "id": "2027-03-10-ryman-bachman-turner-overdrive",
+   "date": "2027-03-10",
+   "time": "19:30",
+   "artist": "Bachman-Turner Overdrive",
    "support": "",
    "venue": "ryman",
    "price": "Ticketed",
-   "tickets": "https://www.ryman.com/event/2027-03-09-michael-shannon-jason-narducy-and-friends-play-rems-document-at-7-pm",
+   "tickets": "https://www.ryman.com/event/2027-03-10-bachman-turner-overdrive-at-7-30-pm",
    "source": "https://www.ryman.com/events",
-   "genreGuess": "Indie/Alt"
+   "genreGuess": "Rock"
   },
   {
    "id": "2027-03-10-marathonmw-tiffany-day",
@@ -2006,18 +2018,6 @@
    "tickets": "https://citywinery.com/pages/events/nashville",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "genreGuess": "Singer-Songwriter"
-  },
-  {
-   "id": "2027-03-10-ryman-bachman-turner-overdrive",
-   "date": "2027-03-10",
-   "time": "19:30",
-   "artist": "Bachman-Turner Overdrive",
-   "support": "",
-   "venue": "ryman",
-   "price": "Ticketed",
-   "tickets": "https://www.ryman.com/event/2027-03-10-bachman-turner-overdrive-at-7-30-pm",
-   "source": "https://www.ryman.com/events",
-   "genreGuess": "Rock"
   },
   {
    "id": "2027-03-11-ryman-sammy-rae---the-friends",
@@ -2056,18 +2056,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-03-17-marathonmw-the-starting-line",
-   "date": "2027-03-17",
-   "time": "",
-   "artist": "The Starting Line",
-   "support": "Cartel, Weatherbox",
-   "venue": "marathonmw",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1722461/the-starting-line-tickets?skin=marathonmusicworks",
-   "source": "https://www.marathonmusicworks.com/events",
-   "genreGuess": "Punk/Emo"
-  },
-  {
    "id": "2027-03-17-ryman-band-as-one-nashville-with-the-war-and-treaty---friends",
    "date": "2027-03-17",
    "time": "19:00",
@@ -2078,6 +2066,18 @@
    "tickets": "https://www.ryman.com/event/2027-03-17-band-as-one-nashville-with-the-war-and-treaty-friends-at-7-pm",
    "source": "https://www.ryman.com/events",
    "genreGuess": "R&B/Soul"
+  },
+  {
+   "id": "2027-03-17-marathonmw-the-starting-line",
+   "date": "2027-03-17",
+   "time": "",
+   "artist": "The Starting Line",
+   "support": "Cartel, Weatherbox",
+   "venue": "marathonmw",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1722461/the-starting-line-tickets?skin=marathonmusicworks",
+   "source": "https://www.marathonmusicworks.com/events",
+   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2027-03-18-marathonmw-brakence",
@@ -2188,18 +2188,6 @@
    "genreGuess": "Pop"
   },
   {
-   "id": "2027-03-24-ryman-ashe",
-   "date": "2027-03-24",
-   "time": "",
-   "artist": "Ashe",
-   "support": "",
-   "venue": "ryman",
-   "price": "Ticketed",
-   "tickets": "https://www.ryman.com/event/2027-ashe",
-   "source": "https://www.ryman.com/events",
-   "genreGuess": "Pop"
-  },
-  {
    "id": "2027-03-24-grandoleopry-tommee-profitt--the-resurrection-of-a-king",
    "date": "2027-03-24",
    "time": "19:30",
@@ -2212,16 +2200,16 @@
    "genreGuess": "Gospel/Christian"
   },
   {
-   "id": "2027-03-25-brooklynbowlnash-josh-ross",
-   "date": "2027-03-25",
+   "id": "2027-03-24-ryman-ashe",
+   "date": "2027-03-24",
    "time": "",
-   "artist": "Josh Ross",
+   "artist": "Ashe",
    "support": "",
-   "venue": "brooklynbowlnash",
+   "venue": "ryman",
    "price": "Ticketed",
-   "tickets": "https://www.brooklynbowl.com/nashville/shows",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "genreGuess": "Country"
+   "tickets": "https://www.ryman.com/event/2027-ashe",
+   "source": "https://www.ryman.com/events",
+   "genreGuess": "Pop"
   },
   {
    "id": "2027-03-25-ryman-jamey-johnson",
@@ -2233,6 +2221,18 @@
    "price": "Ticketed",
    "tickets": "https://www.ryman.com/event/2027-03-25-jamey-johnson-at-7-30-pm",
    "source": "https://www.ryman.com/events",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2027-03-25-brooklynbowlnash-josh-ross",
+   "date": "2027-03-25",
+   "time": "",
+   "artist": "Josh Ross",
+   "support": "",
+   "venue": "brooklynbowlnash",
+   "price": "Ticketed",
+   "tickets": "https://www.brooklynbowl.com/nashville/shows",
+   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "genreGuess": "Country"
   },
   {
