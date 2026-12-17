@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-17T01:51:10.802Z",
+ "updated": "2026-12-17T09:54:16.202Z",
  "artists": {
   "107 5 the river s jingle ball": {
    "none": true,
@@ -286,7 +286,7 @@
    "appleId": 81030634,
    "link": "https://music.apple.com/us/artist/jamey-johnson/81030634",
    "checked": "2026-12-08",
-   "last": "2026-12-20",
+   "last": "2027-03-25",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/d6/31/23d63159-7329-18aa-4afe-bf43fe882ff4/mzaf_7619270412941785869.plus.aac.p.m4a",
     "t": "In Color"
@@ -496,6 +496,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/32/03/9732034d-bc5e-b1e1-a608-5f7f607fc53d/mzaf_11009104696925653725.plus.aac.p.m4a",
     "t": "Wagon Wheel"
    }
+  },
+  "opry country christmas": {
+   "none": true,
+   "checked": "2026-12-17"
   },
   "pure prairie league": {
    "none": true,
