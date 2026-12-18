@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-17T01:45:35.726Z",
+ "updated": "2026-12-18T10:44:26.354Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -58,10 +58,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "bayati": {
-   "none": true,
-   "checked": "2026-11-20"
-  },
   "beach bunny": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5a/d6/c6/5ad6c63d-a5b2-7a38-023d-4e45bd1e031c/199066752685.jpg/400x400bb.jpg",
    "src": "apple",
@@ -79,7 +75,7 @@
   },
   "black panther in concert": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "boa": {
    "none": true,
@@ -189,7 +185,7 @@
   },
   "cultural crossroads": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "cyclops": {
    "none": true,
@@ -246,7 +242,7 @@
   },
   "disco dick and the mirrorballs": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "dylan gossett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d8/99/0c/d8990cd5-20ae-f4fa-4fc9-884013af5a6c/23UM1IM15450.rgb.jpg/400x400bb.jpg",
@@ -283,7 +279,7 @@
   },
   "elton dan and the rocket band": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "eric johanson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/ca/33/0c/ca330c91-696b-c1f5-511a-4ff3dbe96d7d/040232590184.jpg/400x400bb.jpg",
@@ -398,10 +394,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/a0/81/d7a0814a-f4e7-e40d-ed6d-ab867e8cbf81/mzaf_5808144137263739282.plus.aac.p.m4a",
     "t": "Like That (Jack's Version)"
    }
-  },
-  "jackson dean": {
-   "none": true,
-   "checked": "2026-12-17"
   },
   "james mcmurtry": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/20/06/cc/2006ccfd-9766-2ff8-8b79-923eb4341b5e/889326045816_Cover.jpg/400x400bb.jpg",
@@ -522,7 +514,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-symphony/215824247",
    "checked": "2026-11-18",
-   "last": "2026-12-17",
+   "last": "2026-12-18",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/60/21/0d6021c0-6021-096a-50e7-12bb0b8951ec/mzaf_11541663737041635755.plus.aac.p.m4a",
     "t": "American Symphony: III. Rondo"
@@ -541,7 +533,7 @@
   },
   "ku symphony orchestra with liberty north high school": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "lang lang": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/b0/00/4f/mzi.qkooolpg.jpg/400x400bb.jpg",
@@ -696,7 +688,7 @@
   },
   "mtc kids jam": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "nardo wick": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/9e/08/a2/9e08a2ef-3b03-e69c-44cf-96f4d71f8bb3/886449517886.jpg/400x400bb.jpg",
@@ -891,15 +883,15 @@
   },
   "revisiting creedence": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "rhiannon giddens": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "richard thompson": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "rick springfield": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/f0/97/fa/f097fae2-a1a3-67b3-54c7-c52c023ea32f/dj.rldfaeas.jpg/400x400bb.jpg",
@@ -918,7 +910,7 @@
   },
   "rodney marsalis with bach aria soloists": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "ruby waters": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/c9/53/e3c953f6-740f-9280-2c4d-4786ff51e006/276059.jpg/400x400bb.jpg",
@@ -1056,20 +1048,9 @@
     "t": "Fall Apart"
    }
   },
-  "tantric": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/a7/a9/mzi.utgqehls.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/tantric/1248961",
-   "checked": "2026-11-17",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/5e/10/305e1026-f421-1519-eebb-5a20703f5b1e/mzaf_7976159928898726532.plus.aac.p.m4a",
-    "t": "Breakdown"
-   }
-  },
   "tetsuya nishiyama trio": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "the brothers comatose": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/04/99/2d/04992d46-6ea4-cf43-54a3-53c832cfd708/196700238420_cover.jpg/400x400bb.jpg",
@@ -1100,7 +1081,7 @@
   },
   "the electric light orchestra experience featuring evil woman the american elo": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "the emo night tour": {
    "none": true,
@@ -1123,7 +1104,7 @@
   },
   "the r and j playerz band": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "the rock gods": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3e/8d/7b/3e8d7b78-1098-8577-bc2d-106e73b3eaf8/822685404399.jpg/400x400bb.jpg",
@@ -1188,7 +1169,7 @@
   },
   "trombone shorty and orleans avenue": {
    "none": true,
-   "checked": "2026-11-18"
+   "checked": "2026-12-18"
   },
   "twilight in concert": {
    "none": true,
@@ -1282,22 +1263,6 @@
   }
  },
  "shows": {
-  "2026-12-17-bottleneck-bayati": {
-   "none": true,
-   "checked": "2026-12-10"
-  },
-  "2026-12-17-kauffman-kansas-city-symphony--christmas-festival": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-17-kcsk8bar-tantric": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20100223-175954-706582.jpg",
-   "src": "venue"
-  },
-  "2026-12-17-kctruman-jackson-dean": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "2026-12-18-blueroomkc-indigo-hour--chloe-mcfadden": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1196304890%252F2197883838193%252F1%252Foriginal.20261021-190207%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D466108084a88ecd28ea7af71c454fce6&w=940&q=75",
    "src": "venue"

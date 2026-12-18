@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-17T01:51:10.797Z",
+ "updated": "2026-12-18T10:46:55.692Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -810,18 +810,6 @@
    "last": "2026-12-18",
    "pvNone": "2026-12-05"
   },
-  "dave specter": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/ab/3a/13/ab3a1337-efe6-f8e2-7cee-c8adf98686cb/853043002186_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 41450224,
-   "link": "https://music.apple.com/us/artist/dave-specter/41450224",
-   "checked": "2026-12-05",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0c/8e/1e/0c8e1e86-95d9-d951-54fb-efb8699e4d3a/mzaf_9905362830012792836.plus.aac.p.m4a",
-    "t": "New West Side Stroll"
-   }
-  },
   "death from above 1979": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/4f/af/75/4faf7572-5faf-08fa-0036-66c966247930/s06.jyftvoux.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1074,18 +1062,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/f8/89/58f8897f-ccbf-8c82-23ea-e24bf9340244/mzaf_17157251846480708425.plus.aac.p.m4a",
     "t": "Dive (Ellie's Version)"
-   }
-  },
-  "emily cavanagh": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/2e/19/5d/2e195da1-f84e-4757-d5f5-e519ed0e92a6/707541549394.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 308716437,
-   "link": "https://music.apple.com/us/artist/emily-cavanagh/308716437",
-   "checked": "2026-12-05",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/35/f3/7d/35f37d87-99fb-8b9d-f4fd-e7e322c4081f/mzaf_7163655523000746538.plus.aac.p.m4a",
-    "t": "Treehouse"
    }
   },
   "empress of": {
@@ -1661,10 +1637,6 @@
     "t": "Raye"
    }
   },
-  "johnnascus": {
-   "none": true,
-   "checked": "2026-12-05"
-  },
   "johnnyswim": {
    "none": true,
    "checked": "2026-12-06"
@@ -2156,18 +2128,6 @@
     "t": "unrequited"
    }
   },
-  "midwest blender company": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/12/89/b5/1289b541-7439-0cf1-b710-d1bf6f7fdc05/1597539.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1716582728,
-   "link": "https://music.apple.com/us/artist/midwest-blender-company/1716582728",
-   "checked": "2026-12-05",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/66/bd/a1/66bda1ea-40eb-f68e-38b6-0b3a340696b2/mzaf_5617913039954756784.plus.aac.p.m4a",
-    "t": "(in charge of) Breaking My Heart"
-   }
-  },
   "mike viola": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/44/8d/d1/mzi.vhcrppzy.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2306,18 +2266,6 @@
     "t": "This Town"
    }
   },
-  "nick cannon": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/bd/4d/aa/bd4daa90-35dd-d848-66cc-d9f03bedbb8a/888915632291_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 3641339,
-   "link": "https://music.apple.com/us/artist/nick-cannon/3641339",
-   "checked": "2026-12-05",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2a/60/40/2a604025-e437-a64f-13f0-73e2deb2e887/mzaf_17893312971249501945.plus.aac.p.m4a",
-    "t": "Gigolo (feat. R. Kelly)"
-   }
-  },
   "nickelback": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/e4/40/bae44075-8cd6-ca2e-7f90-845983f30a70/mzi.tprsucpv.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2421,15 +2369,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/54/3a/f3543ace-3b5e-d6da-6408-ae19e41d34de/mzaf_2324000805748518888.plus.aac.p.m4a",
     "t": "I Want You to Be My Love"
    }
-  },
-  "packaging": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c1/63/e6/c163e65a-7496-1481-9780-a8dc1608e5c0/098787604665.png/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1817282870,
-   "link": "https://music.apple.com/us/artist/packaging/1817282870",
-   "checked": "2026-12-05",
-   "last": "2026-12-17",
-   "pvNone": "2026-12-05"
   },
   "paloma morphy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cf/cb/80/cfcb80a8-efc0-0f21-7d9a-7098d256c54d/196874729991.jpg/400x400bb.jpg",
@@ -3887,30 +3826,6 @@
   }
  },
  "shows": {
-  "2026-12-17-emptybottle-packaging": {
-   "none": true,
-   "checked": "2026-12-14"
-  },
-  "2026-12-17-evanstonspace-dave-specter": {
-   "none": true,
-   "checked": "2026-12-15"
-  },
-  "2026-12-17-lincolnhall-midwest-blender-company--ep-release-": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/10/mosaicpic-scaled.jpg",
-   "src": "venue"
-  },
-  "2026-12-17-schubas-emily-cavanagh": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/09/12-17-2026-emily-cavanagh.png",
-   "src": "venue"
-  },
-  "2026-12-17-subterranean-johnnascus": {
-   "none": true,
-   "checked": "2026-12-15"
-  },
-  "2026-12-17-unitedcenter-nick-cannon": {
-   "none": true,
-   "checked": "2026-12-14"
-  },
   "2026-12-18-emptybottle-repent": {
    "none": true,
    "checked": "2026-12-15"
@@ -3929,7 +3844,7 @@
   },
   "2026-12-18-martyrs-local-honeys": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-18-parkwest-dj-meredith-marks--you--can--dance--tour": {
    "none": true,
@@ -4025,7 +3940,7 @@
   },
   "2026-12-21-hideoutchi-liam-kazar---sima-cunningham": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-21-schubas-miriah": {
    "img": "https://lh-st.com/wp-content/uploads/2026/11/12-21-2027-miriah.png",

@@ -1,30 +1,14 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-17T09:54:16.202Z",
+ "updated": "2026-12-18T10:47:24.042Z",
  "artists": {
-  "107 5 the river s jingle ball": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "alanna royale": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/65/7b/59/657b59ac-5ea5-5934-d67c-bad4f32ab6b7/724101776113.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 600083590,
-   "link": "https://music.apple.com/us/artist/alanna-royale/600083590",
-   "checked": "2026-12-08",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/0d/37/af/0d37afa5-e0ee-b226-d9b8-93340909822b/mzaf_16336046108417696998.plus.aac.p.m4a",
-    "t": "Fall In Love Again"
-   }
-  },
   "amy grant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
    "src": "apple",
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-17",
+   "last": "2026-12-19",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -326,18 +310,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b5/de/42/b5de427f-b417-8286-84c2-01b63a6212ff/mzaf_14692753882036545749.plus.aac.p.m4a",
     "t": "Single Again"
-   }
-  },
-  "josiah and the bonnevilles": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b6/eb/8d/b6eb8d6b-fa33-a887-251d-dee26c37cb34/25CRGIM53100.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1101954493,
-   "link": "https://music.apple.com/us/artist/josiah-and-the-bonnevilles/1101954493",
-   "checked": "2026-12-08",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a4/18/e7/a418e787-de27-c19b-3b93-6f07a067f06b/mzaf_3228781167601427788.plus.aac.p.m4a",
-    "t": "Nothing Else Matters (feat. Mon Rovîa) [Apple Music Sessions]"
    }
   },
   "keller williams": {
@@ -733,18 +705,6 @@
     "t": "Late Nights"
    }
   },
-  "whitmer thomas": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1d/fa/23/1dfa23af-775d-586f-e41f-012af539b0e8/098787312263.png/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1491347092,
-   "link": "https://music.apple.com/us/artist/whitmer-thomas/1491347092",
-   "checked": "2026-12-08",
-   "last": "2026-12-17",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/70/79/71/70797140-e674-99cd-0488-2ebf01349c3e/mzaf_16137732188611321930.plus.aac.p.m4a",
-    "t": "Bronco Buster"
-   }
-  },
   "windhand": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/0c/43/bb/0c43bb56-1543-74c7-9766-12df1a1dbdce/781676723621.jpg/400x400bb.jpg",
    "src": "apple",
@@ -772,33 +732,9 @@
   }
  },
  "shows": {
-  "2026-12-17-basementeast-alanna-royale": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-17-blueroomtmr-whitmer-thomas": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-17-bridgestonearena-107-5-the-river-s-jingle-ball": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-17-brooklynbowlnash-josiah-and-the-bonnevilles": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-17-grandoleopry-for-king---country": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "2026-12-17-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
   "2026-12-18-brooklynbowlnash-emancipator-and-lapa": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-18-canneryhall-infekt": {
    "img": "https://canneryhall.com/wp-content/uploads/2023/11/Cannery-Hall_Search-Image.png",
@@ -806,11 +742,11 @@
   },
   "2026-12-18-exitin-filmore": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-18-grandoleopry-for-king---country": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-18-ryman-smith---myers": {
    "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa2b1f94b7b6.jpg",
@@ -818,19 +754,19 @@
   },
   "2026-12-18-schermerhorn-nashville-symphony--handel-s-messiah": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-19-basementnash-slurry": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-19-brooklynbowlnash-grahame-lesh": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-19-citywinerynash-pure-prairie-league": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-19-grandoleopry-grand-ole-opry": {
    "none": true,
@@ -850,11 +786,11 @@
   },
   "2026-12-19-schermerhorn-nashville-symphony--handel-s-messiah": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-20-grandoleopry-jamey-johnson": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-20-ryman-amy-grant": {
    "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
@@ -862,15 +798,15 @@
   },
   "2026-12-20-schermerhorn-nashville-symphony--handel-s-messiah": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-20-skullsrainbow-heidi-burson": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-20-thirdlindsley-good-vibes-only-holiday-celebration-2026": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-20-tpac-michael-w--smith": {
    "img": "https://www.tpac.org/assets/img/1124-TPAC-Audience-CMCNANEY_1357-Enhanced-NR-1-c01fed1166.jpg",
@@ -878,15 +814,15 @@
   },
   "2026-12-21-bluebirdcafe-blue-monday": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-21-citywinerynash-nappy-roots": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-21-grandoleopry-steven-curtis-chapman": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-21-listeningroom-joseph-gallant-and-chad-michael-jervis": {
    "img": "https://listeningroomcafe.com/wp-content/uploads/2026/06/tmp2_do8w4z.webp",
@@ -902,15 +838,15 @@
   },
   "2026-12-22-basementnash-new-faces-night": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-22-bluebirdcafe-jeff-batson": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-22-grandoleopry-tasha-layton": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-22-ryman-amy-grant": {
    "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
@@ -918,11 +854,11 @@
   },
   "2026-12-22-thirdlindsley-ty-herndon-and-payton-rae": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-23-citywinerynash-harlem": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-23-ryman-amy-grant": {
    "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
@@ -930,23 +866,23 @@
   },
   "2026-12-23-thirdlindsley-tabitha-fair": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-25-grandoleopry-the-gatlin-brothers": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-26-citywinerynash-sarah-potenza": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-26-grandoleopry-steve-earle": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-27-citywinerynash-the-babys": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2026-12-27-ryman-john-oliver-live": {
    "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a75fd6a32ac7.jpg",
@@ -982,7 +918,7 @@
   },
   "2027-01-08-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2027-01-09-ryman-grand-ole-opry": {
    "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
@@ -990,11 +926,11 @@
   },
   "2027-01-09-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2027-01-16-schermerhorn-nashville-symphony--bluebird-2": {
    "none": true,
-   "checked": "2026-12-08"
+   "checked": "2026-12-18"
   },
   "2027-01-22-ryman-chris-janson": {
    "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa8312c8b125.jpg",
