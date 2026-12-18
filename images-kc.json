@@ -1,10 +1,14 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-18T10:44:26.354Z",
+ "updated": "2026-12-18T11:56:27.198Z",
  "artists": {
   "2000 s rave": {
    "none": true,
    "checked": "2026-12-04"
+  },
+  "a tribute to lilith fair": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "alex sampson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/84/b6/ec/84b6ecd6-262e-3771-ebfe-edd770c18df8/054391271075.jpg/400x400bb.jpg",
@@ -43,6 +47,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/eb/d1/fc/ebd1fc8c-63b6-b44d-4656-7af7308b6edb/mzaf_16436378261354727254.plus.aac.p.m4a",
     "t": "Nostalgia"
+   }
+  },
+  "august burns red": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/6c/7f/5c/6c7f5c68-cc43-96e2-981f-0d382f474726/19CRGIM17676.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 47796394,
+   "link": "https://music.apple.com/us/artist/august-burns-red/47796394",
+   "checked": "2026-12-18",
+   "last": "2027-04-10",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/a4/3e/45a43ef6-1ef8-e6de-8c51-371136f8ed5e/mzaf_11725896252559118774.plus.aac.p.m4a",
+    "t": "White Washed"
    }
   },
   "back alley": {
@@ -111,6 +127,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "capstan": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "carpenter brut": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f3/67/b9/f367b929-406d-ef08-6b62-a4322c62c8da/00602557606782.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -153,6 +173,10 @@
   "classic albums live": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "combat": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "comehelpglo": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/3b/d6/233bd696-96a3-6255-1a55-a686e216fa6f/808391380721.jpg/400x400bb.jpg",
@@ -244,6 +268,14 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "driftmist v": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "dumb nathan fielder rave": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "dylan gossett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d8/99/0c/d8990cd5-20ae-f4fa-4fc9-884013af5a6c/23UM1IM15450.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -312,6 +344,18 @@
     "t": "Die for You"
    }
   },
+  "gorilla biscuits and terror": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/c0/a3/b3/c0a3b3d1-cf7e-ebef-7b89-affa2216aace/dj.odvslupg.tif/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 90254185,
+   "link": "https://music.apple.com/us/artist/gorilla-biscuits/90254185",
+   "checked": "2026-12-18",
+   "last": "2027-03-29",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/1d/ab/111dab74-5a65-d23b-ef00-ffb5f91f2df5/mzaf_8132445002194899404.plus.aac.p.m4a",
+    "t": "New Direction"
+   }
+  },
   "grace potter": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9d/76/b0/9d76b00f-f30c-ac3f-e553-986a21f59df6/19CRGIM11892.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -334,6 +378,10 @@
   "heavy petty": {
    "none": true,
    "checked": "2026-11-27"
+  },
+  "hole": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "houndmouth": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6d/b9/fb/6db9fb9b-6570-e752-8afd-a0a57f8222cf/cover.jpg/400x400bb.jpg",
@@ -394,6 +442,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d7/a0/81/d7a0814a-f4e7-e40d-ed6d-ab867e8cbf81/mzaf_5808144137263739282.plus.aac.p.m4a",
     "t": "Like That (Jack's Version)"
    }
+  },
+  "jacki becker": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "james mcmurtry": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/20/06/cc/2006ccfd-9766-2ff8-8b79-923eb4341b5e/889326045816_Cover.jpg/400x400bb.jpg",
@@ -520,6 +572,11 @@
     "t": "American Symphony: III. Rondo"
    }
   },
+  "kansas free for arts turnpike revue regional band showcase": {
+   "none": true,
+   "checked": "2026-12-18",
+   "skip": "event"
+  },
   "kenny g": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/c8/f9/8f/c8f98f47-e8cf-2de4-7618-9a2782ee4c9f/dj.wwlvfoqt.jpg/400x400bb.jpg",
    "src": "apple",
@@ -572,6 +629,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/52/b7/7b52b754-157a-6946-1a7f-3885d0d4b45f/mzaf_11031506980503485356.plus.aac.p.m4a",
     "t": "ceilings"
    }
+  },
+  "loren broaddus trio": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "lotus": {
    "none": true,
@@ -635,6 +696,22 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/73/3a/54/733a541c-31f5-568a-2732-8ec13f659e99/mzaf_11826793222300863103.plus.aac.p.m4a",
     "t": "Cooler Than Me"
+   }
+  },
+  "maylene and the sons of disaster x he is legend": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "mdou moctar": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/68/67/2b/68672bd6-d91c-8e17-b9c2-7cbf8fa7442f/191401161459.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 552742374,
+   "link": "https://music.apple.com/us/artist/mdou-moctar/552742374",
+   "checked": "2026-12-18",
+   "last": "2027-03-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/9d/73/d0/9d73d0f2-77b0-7d45-64a7-a531c4a30a9e/mzaf_9138346429758714103.plus.aac.p.m4a",
+    "t": "Tala Tannam"
    }
   },
   "mei semones": {
@@ -995,6 +1072,10 @@
     "t": "Flying Blind (feat. Myles Kennedy & The Conspirators)"
    }
   },
+  "slow pulp": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "smith and myers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/6f/bb/c56fbb2a-8da3-3a75-8126-ec1023c4978e/075679944122.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1106,6 +1187,10 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "the rat pack is back": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "the rock gods": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3e/8d/7b/3e8d7b78-1098-8577-bc2d-106e73b3eaf8/822685404399.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1186,6 +1271,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/c2/b1/47c2b1f8-fa0d-9090-6c4d-83c679d2808a/mzaf_18041001649883159935.plus.aac.p.m4a",
     "t": "All Night Forever"
    }
+  },
+  "tx2": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "united we dance": {
    "none": true,
@@ -1283,6 +1372,14 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2026-12-19-blueroomkc-loren-broaddus-trio": {
+   "img": "https://americanjazzmuseum.org/_astro/620bccf102b2b91329f59b3f-the-blue-room.BcC7rN6S_24eL7g.jpg",
+   "src": "venue"
+  },
+  "2026-12-19-bottleneck-driftmist-v--blackacidriftmist": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "2026-12-19-granadalawrence-heavy-petty": {
    "none": true,
    "checked": "2026-12-17"
@@ -1330,6 +1427,10 @@
   "2026-12-29-tmobilecenter-trans-siberian-orchestra": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2026-12-30-bottleneck-hole--an-open-show": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "2026-12-31-bottleneck-new-year-s-eve-with-neon-dance-party": {
    "none": true,
@@ -1391,6 +1492,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-01-16-bottleneck-jacki-becker--fuck-cancer-benefit-show---night-1": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "2027-01-16-granadalawrence-latino-landia---pa-la-calle": {
    "none": true,
    "checked": "2026-12-17"
@@ -1402,6 +1507,10 @@
   "2027-01-16-kctruman-the-taylor-party--taylor-swift-night": {
    "none": true,
    "checked": "2026-12-10"
+  },
+  "2027-01-17-bottleneck-jacki-becker--fuck-cancer-benefit-show---night-2": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "2027-01-17-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart": {
    "none": true,
@@ -1579,6 +1688,14 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-02-12-bottleneck-kansas-free-for-arts--turnpike-revue-regional-band-showcase": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-02-12-granadalawrence-a-tribute-to-lilith-fair": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "2027-02-12-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
    "checked": "2026-12-17"
@@ -1586,6 +1703,10 @@
   "2027-02-12-kctruman-houndmouth": {
    "none": true,
    "checked": "2026-12-15"
+  },
+  "2027-02-13-granadalawrence-dumb-nathan-fielder-rave": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "2027-02-13-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
@@ -1618,6 +1739,10 @@
   "2027-02-18-kcuptown-wynonna": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-02-19-bottleneck-maylene---the-sons-of-disaster-x-he-is-legend": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "2027-02-19-kauffman-andrew-mcmahon-with-the-kansas-city-symphony": {
    "none": true,
@@ -1699,6 +1824,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-03-05-bottleneck-capstan": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "2027-03-05-granadalawrence-nirvana-grunge-night": {
    "none": true,
    "checked": "2026-12-14"
@@ -1714,6 +1843,10 @@
   "2027-03-05-knuckleheads-james-mcmurtry": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-03-06-bottleneck-mdou-moctar--solo-": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "2027-03-06-granadalawrence-mico": {
    "none": true,
@@ -1734,6 +1867,10 @@
   "2027-03-06-midwesttrust-winterlude-jazz-festival--mardi-gras-mambo": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-03-07-bottleneck-combat": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "2027-03-07-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life": {
    "none": true,
@@ -1863,6 +2000,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-03-29-granadalawrence-gorilla-biscuits---terror": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "2027-03-30-kctruman-david-kushner": {
    "none": true,
    "checked": "2026-12-15"
@@ -1911,6 +2052,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-04-07-granadalawrence-slow-pulp": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "2027-04-07-knuckleheads-marc-broussard": {
    "img": "https://www.jambase.com/wp-content/uploads/2017/04/marc-broussard-marc-broussard-2571a6dc-fdb7-4db2-978c-02832bd141b7_230271_RETINA_LANDSCAPE_16_9-1200x675.jpg",
    "src": "venue"
@@ -1926,6 +2071,10 @@
   "2027-04-10-kauffman-kansas-city-symphony--wagner-s-valkyrie": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-04-10-kctruman-august-burns-red": {
+   "none": true,
+   "checked": "2026-12-18"
   },
   "2027-04-10-libertyhall-brakence": {
    "none": true,
@@ -2083,6 +2232,18 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-05-14-kauffman-kansas-city-symphony--schubert-s-ninth-symphony": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-05-15-kauffman-kansas-city-symphony--schubert-s-ninth-symphony": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-05-16-kauffman-kansas-city-symphony--schubert-s-ninth-symphony": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
   "2027-05-16-kcmidland-jason-isbell-and-the-400-unit": {
    "none": true,
    "checked": "2026-12-17"
@@ -2102,6 +2263,46 @@
   "2027-05-21-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony": {
    "none": true,
    "checked": "2026-12-10"
+  },
+  "2027-05-22-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-05-23-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-05-27-kauffman-kansas-city-symphony--dungeons---dragons--honor-among-thieves-in-concert": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-05-28-kauffman-kansas-city-symphony--dungeons---dragons--honor-among-thieves-in-concert": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-05-30-granadalawrence-tx2": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-06-03-kauffman-kansas-city-symphony--on-stage-with-joyce-didonato": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-06-04-kauffman-kansas-city-symphony--matthias-conducts-mahler--symphony-no--1": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-06-05-kauffman-kansas-city-symphony--matthias-conducts-mahler--symphony-no--1": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-06-05-kauffman-the-rat-pack-is-back-": {
+   "none": true,
+   "checked": "2026-12-18"
+  },
+  "2027-06-06-kauffman-kansas-city-symphony--matthias-conducts-mahler--symphony-no--1": {
+   "none": true,
+   "checked": "2026-12-18"
   }
  },
  "generic": [
