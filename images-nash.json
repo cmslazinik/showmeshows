@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-18T10:47:24.042Z",
+ "updated": "2026-12-19T10:40:02.274Z",
  "artists": {
   "amy grant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
@@ -142,10 +142,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "emancipator and lapa": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "emily ann roberts": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/36/b9/3e36b9cc-9f4f-629f-eca4-569d26012cef/196873523552.jpg/400x400bb.jpg",
    "src": "apple",
@@ -169,14 +165,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/de/30/57/de305719-14f6-3972-fd38-5a9751be2b4d/mzaf_9385644888734571474.plus.aac.p.m4a",
     "t": "Whatcha Gon' Do"
    }
-  },
-  "filmore": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "for king country": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "gillian welch and david rawlings play grateful dead acoustic reckoning": {
    "none": true,
@@ -241,10 +229,6 @@
    "pvNone": "2026-12-09"
   },
   "heidi burson": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
-  "infekt": {
    "none": true,
    "checked": "2026-12-08"
   },
@@ -431,7 +415,7 @@
    "appleId": 254564159,
    "link": "https://music.apple.com/us/artist/nashville-symphony/254564159",
    "checked": "2026-12-08",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b4/98/4a/b4984a38-2172-98e8-b736-7eb16349b9c4/mzaf_9920571242737346243.plus.aac.p.m4a",
     "t": "Symphony No. 5"
@@ -548,18 +532,6 @@
   "slurry": {
    "none": true,
    "checked": "2026-12-08"
-  },
-  "smith and myers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/6f/bb/c56fbb2a-8da3-3a75-8126-ec1023c4978e/075679944122.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 797363260,
-   "link": "https://music.apple.com/us/artist/smith-myers/797363260",
-   "checked": "2026-12-08",
-   "last": "2026-12-18",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/1a/9d/b1/1a9db19c-bda7-555b-d94d-8a0bd11423c5/mzaf_15984074185715943689.plus.aac.p.m4a",
-    "t": "NOT MAD ENOUGH"
-   }
   },
   "stella lefty": {
    "none": true,
@@ -732,30 +704,6 @@
   }
  },
  "shows": {
-  "2026-12-18-brooklynbowlnash-emancipator-and-lapa": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-18-canneryhall-infekt": {
-   "img": "https://canneryhall.com/wp-content/uploads/2023/11/Cannery-Hall_Search-Image.png",
-   "src": "venue"
-  },
-  "2026-12-18-exitin-filmore": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-18-grandoleopry-for-king---country": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-18-ryman-smith---myers": {
-   "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa2b1f94b7b6.jpg",
-   "src": "venue"
-  },
-  "2026-12-18-schermerhorn-nashville-symphony--handel-s-messiah": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "2026-12-19-basementnash-slurry": {
    "none": true,
    "checked": "2026-12-18"

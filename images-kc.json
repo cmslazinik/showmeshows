@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-18T11:56:27.198Z",
+ "updated": "2026-12-19T10:38:22.986Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -427,10 +427,6 @@
    "none": true,
    "checked": "2026-11-27"
   },
-  "indigo hour": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "jack and jack": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/cb/55/f7/cb55f74d-c020-0e58-2904-6ce6976f5779/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -566,7 +562,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-symphony/215824247",
    "checked": "2026-11-18",
-   "last": "2026-12-18",
+   "last": "2026-12-19",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/60/21/0d6021c0-6021-096a-50e7-12bb0b8951ec/mzaf_11541663737041635755.plus.aac.p.m4a",
     "t": "American Symphony: III. Rondo"
@@ -892,10 +888,6 @@
     "t": "Sympathique"
    }
   },
-  "playdead": {
-   "none": true,
-   "checked": "2026-11-20"
-  },
   "power trip": {
    "none": true,
    "checked": "2026-12-04"
@@ -980,10 +972,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/e6/55/a8e65519-f3e4-6fc9-df6f-0d73a7c68394/mzaf_17578836478971851490.plus.aac.p.m4a",
     "t": "Jessie's Girl"
    }
-  },
-  "rock the halls": {
-   "none": true,
-   "checked": "2026-11-27"
   },
   "rodney marsalis with bach aria soloists": {
    "none": true,
@@ -1183,10 +1171,6 @@
     "t": "Left Behind"
    }
   },
-  "the r and j playerz band": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "the rat pack is back": {
    "none": true,
    "checked": "2026-12-18"
@@ -1352,26 +1336,6 @@
   }
  },
  "shows": {
-  "2026-12-18-blueroomkc-indigo-hour--chloe-mcfadden": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1196304890%252F2197883838193%252F1%252Foriginal.20261021-190207%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D466108084a88ecd28ea7af71c454fce6&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-18-blueroomkc-the-r-j-playerz-band": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1196304903%252F2197883838193%252F1%252Foriginal.20261021-190216%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3Dcccefdaeb1f5f0088328d9dac76841c3&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-18-bottleneck-playdead--grateful-holiday-jam": {
-   "none": true,
-   "checked": "2026-12-10"
-  },
-  "2026-12-18-granadalawrence-rock-the-halls": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-18-kauffman-kansas-city-symphony--christmas-festival": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "2026-12-19-blueroomkc-loren-broaddus-trio": {
    "img": "https://americanjazzmuseum.org/_astro/620bccf102b2b91329f59b3f-the-blue-room.BcC7rN6S_24eL7g.jpg",
    "src": "venue"

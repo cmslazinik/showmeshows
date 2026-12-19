@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-18T10:46:54.168Z",
+ "updated": "2026-12-19T10:40:02.259Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -405,7 +405,7 @@
   },
   "cleopatrick": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "cloud nothings": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/54/be/f5/54bef559-3ae8-980b-a4c3-d2341e356803/642610484476.jpg/400x400bb.jpg",
@@ -422,20 +422,17 @@
    "none": true,
    "checked": "2026-12-18"
   },
-  "cold shott and the hurricane horns": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m07/d19/h14/s05.dcyiyhfc.tif/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/cold-shott-and-the-hurricane-horns/18706669",
-   "checked": "2026-11-18",
-   "last": "2026-12-18",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music/v4/2e/e8/d9/2ee8d911-accc-6f8c-97dd-2c9031c962c2/mzaf_2435580826703156920.plus.aac.p.m4a",
-    "t": "Let the Good Times Roll"
-   }
-  },
   "cory branan": {
-   "none": true,
-   "checked": "2026-11-19"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/cb/be/94/mzi.rxdhylzh.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 5214117,
+   "link": "https://music.apple.com/us/artist/cory-branan/5214117",
+   "checked": "2026-12-19",
+   "last": "2027-04-03",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b4/e4/be/b4e4bebf-42f8-4ac1-c696-1d94fcc88912/mzaf_4118842844290879903.plus.aac.p.m4a",
+    "t": "Sour Mash"
+   }
   },
   "crooked fingers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/50/4d/fc/mzi.ipguvkhl.tif/400x400bb.jpg",
@@ -589,22 +586,13 @@
     "t": "Revolution (feat. Faustix & Imanos and Kai)"
    }
   },
-  "dj boomer soul funk world hip hop": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/db/45/00/db450029-b943-d248-169d-3a4a39dce62b/5064150539471_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1604253453,
-   "link": "https://music.apple.com/us/artist/dj-boomer/1604253453",
-   "checked": "2026-12-13",
-   "last": "2026-12-18",
-   "pvNone": "2026-12-13"
-  },
   "dj matty rob funk disco hip hop r and b electronic house": {
    "none": true,
    "checked": "2026-12-13"
   },
   "dogpark": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "dogs in a pile": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/b6/d5/82b6d582-54ed-8729-9a28-4d9674f2cf63/artwork.jpg/400x400bb.jpg",
@@ -722,17 +710,6 @@
     "t": "Ups and Downs"
    }
   },
-  "el vez": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/50/0a/62/500a62e0-415e-ec51-dc1e-a1937cc46645/790168303661.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/el-vez/4208479",
-   "checked": "2026-11-17",
-   "last": "2026-12-18",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/c3/ed/72c3ed75-5029-8eef-dbe5-f92eb1ad170e/mzaf_1747744698592360496.plus.aac.p.m4a",
-    "t": "It's Now or Never"
-   }
-  },
   "elevation worship": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/f7/5e/db/f75edbda-f25e-63c1-5750-b418f85f53a9/mzm.ncfungoa.jpg/400x400bb.jpg",
    "src": "apple",
@@ -742,17 +719,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/92/07/4c/92074ca4-7f88-7ed7-ae79-9950c7000969/mzaf_6849252024047969715.plus.aac.p.m4a",
     "t": "God I'm Just Grateful"
-   }
-  },
-  "eli and fur": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/97/ff/b6/97ffb6fa-1318-56e7-c5ff-c8ae8e28bbc1/5039060353790.png/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/eli-fur/763301261",
-   "checked": "2026-11-17",
-   "last": "2026-12-18",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/2a/a3/94/2aa3949e-08dd-d450-5f57-c86f9ce8de58/mzaf_933565797984926740.plus.aac.p.m4a",
-    "t": "Strange"
    }
   },
   "elias": {
@@ -831,7 +797,7 @@
   },
   "feid": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "flo": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/d0/91/79/d091790e-872b-c66a-7617-aea13e47f080/22UMGIM67844.rgb.jpg/400x400bb.jpg",
@@ -986,8 +952,16 @@
    }
   },
   "ha ash": {
-   "none": true,
-   "checked": "2026-11-19"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/10/7d/8b/107d8b7e-d2e8-0213-9bb1-eb6828ca29f9/886444904490.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 17241280,
+   "link": "https://music.apple.com/us/artist/ha-ash/17241280",
+   "checked": "2026-12-19",
+   "last": "2027-05-08",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c8/41/b4/c841b435-08d0-d007-f298-377bac8edde4/mzaf_14986764314244443532.plus.aac.p.m4a",
+    "t": "No Pasa Nada"
+   }
   },
   "haiden henderson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/46/0a/51/460a5113-242e-c382-d3d5-210f63895d08/610012511120_cover.jpg/400x400bb.jpg",
@@ -1012,8 +986,16 @@
    }
   },
   "hans zimmer": {
-   "none": true,
-   "checked": "2026-11-19"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/ca/e9/facae98b-9cf4-4c8e-be22-f47225eb8316/mzi.wevryeas.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 454295032,
+   "link": "https://music.apple.com/us/artist/hans-zimmer/454295032",
+   "checked": "2026-12-19",
+   "last": "2027-03-30",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/1d/a4/e01da4a2-a75f-7ebf-9971-3d49e17efc57/mzaf_10500078769097048384.plus.aac.p.m4a",
+    "t": "Time"
+   }
   },
   "haute and freddy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a9/81/ab/a981ab03-874c-0400-caea-d6146b9ba6c0/075679595843.jpg/400x400bb.jpg",
@@ -1076,7 +1058,7 @@
   },
   "hudson freeman and sean solomon": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "indian school": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music41/v4/99/44/94/994494b0-f89c-210d-6e38-21d68afee142/mzm.cxfskwxb.jpg/400x400bb.jpg",
@@ -1218,7 +1200,7 @@
   },
   "kaylee rose": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "lead into gold": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/3e/a1/1f/3ea11f1f-65a2-77fe-f7e0-d190de1cdb48/854339002668_cover.jpg/400x400bb.jpg",
@@ -1268,10 +1250,6 @@
     "t": "Dissolve"
    }
   },
-  "llama": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "loomer": {
    "none": true,
    "checked": "2026-12-02"
@@ -1288,8 +1266,16 @@
    }
   },
   "los parras": {
-   "none": true,
-   "checked": "2026-11-19"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6c/9e/24/6c9e24ea-38f0-f369-d7ea-31ac90ba94fe/859773707476_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 922007054,
+   "link": "https://music.apple.com/us/artist/los-parras/922007054",
+   "checked": "2026-12-19",
+   "last": "2027-03-27",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/37/2b/7e/372b7e75-518d-46b3-f692-737953e1e868/mzaf_14819715714372310426.plus.aac.p.m4a",
+    "t": "Sí, Si Eres Tú"
+   }
   },
   "los tucanes de tijuana": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/fc/0b/00/fc0b0020-aaac-4804-e556-d10f73e7f905/018736747175_cover.jpg/400x400bb.jpg",
@@ -1370,7 +1356,7 @@
   },
   "mark winters": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "marmalade skies": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/42/33/13/423313b7-75c0-0792-2a5d-caa745b122f1/198595156056.jpg/400x400bb.jpg",
@@ -1581,7 +1567,7 @@
   },
   "nothing but thieves": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "oscar lindsey": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/67/5a/1c675af1-d69b-ce51-4e31-aff9c83a503e/810090099743_Cover.jpg/400x400bb.jpg",
@@ -1653,24 +1639,13 @@
    "none": true,
    "checked": "2026-12-13"
   },
-  "phyphr": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/72/c6/2b/72c62b24-a5c1-7a73-0c3c-0aab8c51e70e/196922340918_Cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/phyphr/1492371526",
-   "checked": "2026-11-17",
-   "last": "2026-12-18",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/8b/a5/48/8ba54815-131a-79aa-56f0-2c37ebf462a0/mzaf_6551967207359530025.plus.aac.p.m4a",
-    "t": "The 80's"
-   }
-  },
   "pigeon john": {
    "none": true,
    "checked": "2026-12-17"
   },
   "poison the well and alexisonfire": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "polyphia": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/5c/00/575c009a-6d69-6ac4-7c91-7e307d920279/794558040969.jpg/400x400bb.jpg",
@@ -1727,7 +1702,7 @@
   },
   "reggae rise up arizona": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "ricky montgomery": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/c0/ab/b6/c0abb693-1fbe-2ef4-ceb5-f41721a4f1eb/859712633231_cover.tif/400x400bb.jpg",
@@ -1773,11 +1748,19 @@
   },
   "sadurn": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "sam fender": {
-   "none": true,
-   "checked": "2026-11-19"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9a/f1/f4/9af1f46f-65a2-fd9b-a3b0-73a50bf605ab/21UMGIM44469.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1213989970,
+   "link": "https://music.apple.com/us/artist/sam-fender/1213989970",
+   "checked": "2026-12-19",
+   "last": "2027-05-01",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/58/6e/ab/586eab96-fa49-1d56-2a95-547447ccd6a3/mzaf_9349709733899481827.plus.aac.p.m4a",
+    "t": "People Watching"
+   }
   },
   "saxsquatch": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/47/97/65/47976507-4d37-caee-6f79-9159a4bd995a/cover.jpg/400x400bb.jpg",
@@ -1864,7 +1847,7 @@
   },
   "sueno": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "sugaray rayford": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/dc/81/9f/dc819f21-653a-ff16-de05-88d26655ee10/4053.jpg/400x400bb.jpg",
@@ -1924,7 +1907,7 @@
   },
   "terrian": {
    "none": true,
-   "checked": "2026-11-19"
+   "checked": "2026-12-19"
   },
   "thao and the get down stay down": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8f/4c/67/8f4c6780-8217-efc8-3d2d-b64d073ae950/Thao_The_Get_Down_Stay_Down_-_We_The_Common.jpg/400x400bb.jpg",
@@ -2278,8 +2261,16 @@
    }
   },
   "twrp": {
-   "none": true,
-   "checked": "2026-11-19"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/a8/d2/33a8d2bf-c147-0935-11be-34ab40e6b87f/f7489a2f-4d86-49a6-8987-46ec929b673f.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 410071172,
+   "link": "https://music.apple.com/us/artist/twrp/410071172",
+   "checked": "2026-12-19",
+   "last": "2027-04-16",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/47/c2/b1/47c2b1f8-fa0d-9090-6c4d-83c679d2808a/mzaf_18041001649883159935.plus.aac.p.m4a",
+    "t": "All Night Forever"
+   }
   },
   "ulrika spacek": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/25/87/d1/2587d1f9-24ec-3bea-6f14-dd2c4a10604f/5060626469358_cover.jpg/400x400bb.jpg",
@@ -2451,34 +2442,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "2026-12-18-lastexit-llama": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-18-rhythmroom-cold-shott-and-the-hurricane-horns": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-18-thunderbird-phyphr": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-18-valleybar-130-club--hip-hop---r-b-w--dj-pootiecat": {
-   "img": "https://i.ticketweb.com/i/00/13/66/74/53_Original.jpg?v=3",
-   "src": "venue"
-  },
-  "2026-12-18-valleybar-dj-boomer----soul---funk---world---hip-hop": {
-   "img": "https://i.ticketweb.com/i/00/13/66/74/43_Original.jpg?v=3",
-   "src": "venue"
-  },
-  "2026-12-18-valleybar-el-vez": {
-   "img": "https://i.ticketweb.com/i/00/13/10/07/84_Original.jpg?v=9",
-   "src": "venue"
-  },
-  "2026-12-18-walterwherehouse-eli---fur": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "2026-12-19-crescentballroom-eyes-set-to-kill": {
    "img": "https://i.ticketweb.com/i/00/13/59/72/43_Original.jpg?v=8",
    "src": "venue"
@@ -2568,8 +2531,8 @@
    "checked": "2026-12-17"
   },
   "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends": {
-   "none": true,
-   "checked": "2026-12-09"
+   "img": "https://i.ticketweb.com/i/00/13/66/47/73_Original.jpg?v=9",
+   "src": "venue"
   },
   "2026-12-31-rebellounge-spin-lizzy": {
    "none": true,
@@ -2936,8 +2899,8 @@
    "checked": "2026-12-17"
   },
   "2027-02-09-vanburen-mania--the-abba-tribute": {
-   "none": true,
-   "checked": "2026-12-09"
+   "img": "https://s1.ticketm.net/dam/a/171/b9169b7f-161a-4414-baf0-0b19f5ff9171_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-02-10-valleybar-never-easy": {
    "none": true,
@@ -3220,8 +3183,8 @@
    "checked": "2026-12-17"
   },
   "2027-03-15-vanburen-starset": {
-   "none": true,
-   "checked": "2026-12-09"
+   "img": "https://s1.ticketm.net/dam/a/5c1/5411015c-8b13-4be7-9510-5104c14615c1_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-15-walterstudios-saxsquatch": {
    "none": true,
@@ -3232,8 +3195,8 @@
    "checked": "2026-12-17"
   },
   "2027-03-16-vanburen-david-kushner": {
-   "none": true,
-   "checked": "2026-12-09"
+   "img": "https://s1.ticketm.net/dam/a/6a5/bb9d6d6d-ab89-45ec-9dcf-945d68ea96a5_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-17-mimtheater-the-hot-sardines": {
    "none": true,
@@ -3256,8 +3219,8 @@
    "checked": "2026-12-17"
   },
   "2027-03-20-vanburen-tori-kelly": {
-   "none": true,
-   "checked": "2026-12-09"
+   "img": "https://s1.ticketm.net/dam/a/fe6/c8162101-855b-4e55-98e5-549f77bb1fe6_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-21-crescentballroom-cursive": {
    "none": true,
@@ -3312,8 +3275,8 @@
    "checked": "2026-12-17"
   },
   "2027-03-23-vanburen-bigxthaplug": {
-   "none": true,
-   "checked": "2026-12-09"
+   "img": "https://s1.ticketm.net/dam/a/89e/a9785766-5c1a-434c-b09b-ce92c20b089e_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-24-rhythmroom-the-jive-aces": {
    "none": true,
@@ -3348,8 +3311,8 @@
    "checked": "2026-12-17"
   },
   "2027-03-26-vanburen-grateful-shred": {
-   "none": true,
-   "checked": "2026-12-09"
+   "img": "https://s1.ticketm.net/dam/a/0f3/b59a211c-3d5e-4817-9313-c32bedb790f3_TABLET_LANDSCAPE_LARGE_16_9.jpg",
+   "src": "venue"
   },
   "2027-03-27-footprint-los-parras": {
    "none": true,
