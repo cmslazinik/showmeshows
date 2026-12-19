@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:34:50Z",
+ "updated": "2026-12-19T10:34:57Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -4768,8 +4768,7 @@
    "tickets": "https://www.ticketmaster.com/event/0600654EE1DCDD76",
    "source": "https://www.thepageant.com/calendar/",
    "added": "2026-11-10",
-   "genreGuess": "Funk/Jam",
-   "status": "soldout"
+   "genreGuess": "Funk/Jam"
   },
   {
    "id": "2026-12-26-bluestrawberry-twangkeys-and-friend--almost-new-year-s-eve-classic-rock-show",
@@ -6785,6 +6784,18 @@
    "tickets": "",
    "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
    "genreGuess": "Gospel/Christian"
+  },
+  {
+   "id": "2027-03-20-factory-one-night-of-queen",
+   "date": "2027-03-20",
+   "time": "",
+   "artist": "One Night of Queen",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/one-night-of-queen-saint-louis-missouri-03-20-2027/event/21006589E19425BC",
+   "source": "https://thefactorystl.com/",
+   "added": "2026-12-19"
   },
   {
    "id": "2027-03-21-pageant-nails",
