@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-19T10:35:53.507Z",
+ "updated": "2026-12-20T09:54:56.583Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -72,14 +72,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/65/0c/c1/650cc180-93e4-6cbc-d9c5-989ca50283fc/mzaf_2271400400422685507.plus.aac.p.m4a",
     "t": "Pretty Baby"
    }
-  },
-  "all roostered up": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "alligator wine": {
-   "none": true,
-   "checked": "2026-12-18"
   },
   "amira elfeky": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/dd/24/04dd2474-11ef-c30f-abc2-7fb80e1ef095/075679660244.jpg/400x400bb.jpg",
@@ -493,8 +485,16 @@
    }
   },
   "frank turner and the sleeping souls": {
-   "none": true,
-   "checked": "2026-11-20"
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/57/35/f9/5735f9cb-9d76-2116-bb5a-4b887ccd6989/19UMGIM54886.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 108696785,
+   "link": "https://music.apple.com/us/artist/frank-turner/108696785",
+   "checked": "2026-12-20",
+   "last": "2027-04-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/34/cf/c3/34cfc333-7983-ec6b-3c65-8242a5630d52/mzaf_9396319606320564085.plus.aac.p.m4a",
+    "t": "I Still Believe"
+   }
   },
   "fred hammond": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/94/72/779472ff-83fa-f2a6-5184-7581158a3eca/mzi.kwbyudft.jpg/400x400bb.jpg",
@@ -512,7 +512,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/funky-butt-brass-band/332471169",
    "checked": "2026-11-18",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/Music1/v4/08/74/2a/08742abb-c15b-0689-16ed-ef1efc04d601/mzaf_4788030784184131878.plus.aac.p.m4a",
     "t": "Funk in the Trunk (feat. Dave Grelle & Matt Henry)"
@@ -707,17 +707,6 @@
     "t": "Somewhere Down the Road"
    }
   },
-  "jon pardi": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/c5/a8/b5/c5a8b504-f792-77eb-91a8-131be96b3a99/19UMGIM43785.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/jon-pardi/371085834",
-   "checked": "2026-11-17",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/45/2c/e0/452ce0f3-b8a7-3a55-2b66-d97b3a6eda72/mzaf_15500652240759112635.plus.aac.p.m4a",
-    "t": "Head Over Boots"
-   }
-  },
   "jon spencer": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/9b/16/1d9b1600-378c-82e1-bf3c-5656be5bcda6/13956.jpg/400x400bb.jpg",
    "src": "apple",
@@ -820,17 +809,6 @@
   "kpop night": {
    "none": true,
    "checked": "2026-12-17"
-  },
-  "kris kringle and the jolly jingles": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/4d/6f/f2/4d6ff2f0-8a9b-a3b0-a19e-322915cc129e/859751692244_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/kris-kringle-the-jolly-jingles/1541514779",
-   "checked": "2026-11-17",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/21/0c/0b210c77-787b-b4f3-82c9-a14007aaca94/mzaf_16986253696181449078.plus.aac.p.m4a",
-    "t": "Ho! Ho! Ho!"
-   }
   },
   "lake street dive": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/09/e4/e809e4a7-aa3e-2c00-27a0-ad3bfed1eb9c/mzm.eprdrqim.jpg/400x400bb.jpg",
@@ -1342,19 +1320,6 @@
     "t": "For the Departed"
    }
   },
-  "shinsings orchestra": {
-   "none": true,
-   "checked": "2026-12-17",
-   "skip": "event"
-  },
-  "sir eddie c and friends v": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9a/13/b3/9a13b356-806a-7935-a6a3-d412c96da9e8/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/sir-eddie-c/1218669758",
-   "checked": "2026-11-18",
-   "last": "2026-12-19",
-   "pvNone": "2026-11-24"
-  },
   "slso mercy holiday celebration with norm lewis": {
    "none": true,
    "checked": "2026-12-17",
@@ -1403,17 +1368,6 @@
   "sullivan king anthems of the afterlife tour": {
    "none": true,
    "checked": "2026-12-07"
-  },
-  "tantric": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/a7/a9/mzi.utgqehls.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/tantric/1248961",
-   "checked": "2026-11-17",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/30/5e/10/305e1026-f421-1519-eebb-5a20703f5b1e/mzaf_7976159928898726532.plus.aac.p.m4a",
-    "t": "Breakdown"
-   }
   },
   "taylor steele and the love preachers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/75/d8/ed/75d8ed56-91c6-2799-e7cc-8f319fc4723b/888295905053.jpg/400x400bb.jpg",
@@ -1521,17 +1475,6 @@
   "the fab four": {
    "none": true,
    "checked": "2026-12-18"
-  },
-  "the hirelings": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/b7/1c/77/b71c7768-3c88-1f5f-f01a-96af42028bc5/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-hirelings/1602541607",
-   "checked": "2026-11-23",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/d9/46/33/d946336a-7620-5d61-cc72-36e5651870e0/mzaf_286537262918405585.plus.aac.p.m4a",
-    "t": "Don't Sell"
-   }
   },
   "the interrupters": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/ee/56/13ee560f-87ad-87ba-d371-49e7c7f69a18/0045778053308.png/400x400bb.jpg",
@@ -1899,54 +1842,6 @@
   }
  },
  "shows": {
-  "2026-12-19-bob-all-roostered-up": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-bob-alligator-wine": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-delmar-funky-butt-brass-band": {
-   "img": "https://www.thepageant.com/wp-content/uploads/2026/10/121826_FBBB_website.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-delmar-funky-butt-brass-band-matinee": {
-   "img": "https://www.thepageant.com/wp-content/uploads/2026/10/121826_FBBB_website.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-duck-the-hirelings": {
-   "none": true,
-   "checked": "2026-12-13"
-  },
-  "2026-12-19-factory-jon-pardi": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-miners-shinsings-orchestra--sinatra-big-band-christmas-celebration": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1188755548%252F191575892281%252F1%252Foriginal.20260713-150949%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3D920e88418cbaa90db9ff58d87b9b8068&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-19-offbroadway-kris-kringle---the-jolly-jingles": {
-   "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6ad13b4f518d71efddd2c310_26-12-19_KrisKringle_FBEvent.jpeg",
-   "src": "venue"
-  },
-  "2026-12-19-pageant-el-monstero": {
-   "img": "https://www.thepageant.com/wp-content/uploads/2022/10/El-Monstero22_Website.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-pops-tantric": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-powell-slso-mercy-holiday-celebration-with-norm-lewis": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-sovereign-sir-eddie-c---friends-v": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "2026-12-20-bob-broken-jukebox": {
    "none": true,
    "checked": "2026-12-17"
@@ -2165,7 +2060,7 @@
   },
   "2027-01-16-orh-taylor-steele---the-love-preachers": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-01-16-pageant-the-phil-collins-experience": {
    "none": true,
@@ -2437,7 +2332,7 @@
   },
   "2027-02-26-orh-kaitlin-butts": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-02-27-orh-sons-of-seattle": {
    "none": true,
@@ -2669,7 +2564,7 @@
   },
   "2027-03-25-orh-j--roddy-walston---the-automatic-band": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-25-sheldon-modi": {
    "img": "https://www.metrotix.com/assets/img/Modi_spotlight-d6cd23a05c.jpg",
@@ -2821,7 +2716,7 @@
   },
   "2027-04-20-sovereign-frank-turner---the-sleeping-souls": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-04-21-offbroadway-magenta-wave": {
    "img": "https://cdn.prod.website-files.com/6980d8a38bcfd54d2ba0eacd/6aff3ca750248db4a2bef1fa_27-04-21_MagentaWave_FBEvent.jpeg",

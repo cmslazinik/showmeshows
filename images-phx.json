@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-19T10:40:02.259Z",
+ "updated": "2026-12-20T09:59:43.161Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -762,17 +762,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "eyes set to kill": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/16/37/2f/16372f6d-c566-c5e5-9dd2-413ae16bdf66/886446627236.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/eyes-set-to-kill/271973862",
-   "checked": "2026-11-17",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f8/e3/64/f8e3648f-1735-b62e-0b16-0b3947ede53f/mzaf_170426243881451458.plus.aac.p.m4a",
-    "t": "Darling"
-   }
-  },
   "fantasia": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/a2/c8/2ba2c805-4145-7dd6-0213-d09f93141bbc/886443865136.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1443,21 +1432,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "miniature tigers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0c/ac/31/0cac3103-7526-2e98-dd3d-f89b2eb5aeb5/856375005702.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/miniature-tigers/159132058",
-   "checked": "2026-11-17",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/52/cc/cd/52cccd97-05d9-4464-bac6-80766f82afbc/mzaf_12334453167360780358.plus.aac.p.m4a",
-    "t": "Like or Like Like"
-   }
-  },
-  "mitch freedom lo fi beats instrumental hip hop": {
-   "none": true,
-   "checked": "2026-12-13"
-  },
   "moontricks": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/58/be/42/58be427a-77f5-70af-ea13-ad7271d7bce4/WWR017.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1624,17 +1598,6 @@
     "t": "Mercy"
    }
   },
-  "pentatonix": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/f7/88/0f/f7880fb0-8087-de0f-c9b3-821a5d3733d7/886444686716.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/pentatonix/466047278",
-   "checked": "2026-11-22",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/68/af/7d/68af7d1c-f649-2015-ab37-c23f21081d4d/mzaf_7497355821501099151.plus.aac.p.m4a",
-    "t": "Hallelujah"
-   }
-  },
   "phoenix rock lottery": {
    "none": true,
    "checked": "2026-12-13"
@@ -1743,7 +1706,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/sad-boujee/1439550573",
    "checked": "2026-11-17",
-   "last": "2026-12-19",
+   "last": "2027-01-02",
    "pvNone": "2026-11-24"
   },
   "sadurn": {
@@ -1859,10 +1822,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/cc/df/d1/ccdfd1ff-a9ef-81eb-5639-909442b18111/mzaf_7921634516713530071.plus.aac.p.m4a",
     "t": "Ain't That a Man"
    }
-  },
-  "sully and gunpoint": {
-   "none": true,
-   "checked": "2026-12-18"
   },
   "sungazer": {
    "none": true,
@@ -2103,17 +2062,6 @@
    "last": "2027-01-23",
    "pvNone": "2026-12-13"
   },
-  "the milk carton kids": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/dd/6e/60/dd6e60cd-282a-b2ce-b481-f97eaa04bcbe/194491216115.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-milk-carton-kids/447349428",
-   "checked": "2026-11-18",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e3/3b/47/e33b47c6-67c3-286c-1ded-1358b2d9e50d/mzaf_7257963093817008878.plus.aac.p.m4a",
-    "t": "Michigan"
-   }
-  },
   "the mountain goats": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cc/e1/75/cce175c1-b3a0-2cab-44c5-fd415d5fa7de/652637221589.png/400x400bb.jpg",
    "src": "apple",
@@ -2163,7 +2111,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/the-sugar-thieves/489305795",
    "checked": "2026-11-18",
-   "last": "2026-12-19",
+   "last": "2027-01-16",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview111/v4/5d/7d/61/5d7d61b8-84ce-cf48-7a3a-81793af842bc/mzaf_9216104817113848662.plus.aac.p.m4a",
     "t": "Ain't You Proud"
@@ -2198,17 +2146,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0c/6e/49/0c6e49bf-b30b-f671-754e-e90ba2e036c8/mzaf_6664693886841911191.plus.aac.p.m4a",
     "t": "Dozen Roses"
-   }
-  },
-  "thunderpuss": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e7/3a/76/e73a762e-0ecc-aa46-3441-44a9b6ba1c08/196589802378.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/thunderpuss/5468278",
-   "checked": "2026-11-17",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/ad/0c/19/ad0c1989-85a3-7f5e-d193-5029f899e92e/mzaf_5977122479034683397.plus.aac.p.m4a",
-    "t": "Papa's Got a Brand New Pigbag (Thunderpuss Mixshow Edit)"
    }
   },
   "tim cappello": {
@@ -2439,46 +2376,6 @@
  },
  "shows": {
   "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-crescentballroom-eyes-set-to-kill": {
-   "img": "https://i.ticketweb.com/i/00/13/59/72/43_Original.jpg?v=8",
-   "src": "venue"
-  },
-  "2026-12-19-desertdiamond-pentatonix": {
-   "img": "https://assets.simpleviewinc.com/simpleview/image/upload/c_limit,h_1200,q_75,w_1200/v1/crm/asm-glendale/Static_Outdoor-ConcertVision_1920x1080_Pentatonix_2026_Regional_DesertDiamondArena_1219_49C32EE9-D5F6-92C7-6DFD349426A05573_49e029ae-95f1-aacf-7a3298443428f075.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-mimtheater-the-milk-carton-kids": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-rebellounge-sad---boujee": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-rhythmroom-the-sugar-thieves": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-thunderbird-thunderpuss": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-19-valleybar-130-club--hip-hop---r-b-w--dj-acronym": {
-   "img": "https://i.ticketweb.com/i/00/13/66/74/73_Original.jpg?v=3",
-   "src": "venue"
-  },
-  "2026-12-19-valleybar-mitch-freedom----lo-fi---beats---instrumental-hip-hop": {
-   "img": "https://i.ticketweb.com/i/00/13/66/74/63_Original.jpg?v=3",
-   "src": "venue"
-  },
-  "2026-12-19-vanburen-miniature-tigers": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20091111-045838-709438.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-walterstudios-sully-and-gunpoint": {
    "none": true,
    "checked": "2026-12-17"
   },

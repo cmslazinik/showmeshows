@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-19T10:40:02.274Z",
+ "updated": "2026-12-20T10:00:03.137Z",
  "artists": {
   "amy grant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
@@ -8,7 +8,7 @@
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -126,10 +126,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "daily bread": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "david foster": {
    "none": true,
    "checked": "2026-12-10"
@@ -198,10 +194,6 @@
    "none": true,
    "checked": "2026-12-08",
    "skip": "event"
-  },
-  "grahame lesh": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "grand ole opry": {
    "none": true,
@@ -415,7 +407,7 @@
    "appleId": 254564159,
    "link": "https://music.apple.com/us/artist/nashville-symphony/254564159",
    "checked": "2026-12-08",
-   "last": "2026-12-19",
+   "last": "2026-12-20",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b4/98/4a/b4984a38-2172-98e8-b736-7eb16349b9c4/mzaf_9920571242737346243.plus.aac.p.m4a",
     "t": "Symphony No. 5"
@@ -456,10 +448,6 @@
   "opry country christmas": {
    "none": true,
    "checked": "2026-12-17"
-  },
-  "pure prairie league": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "randy rogers band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d10/h15/mzi.mftdvpqi.tif/400x400bb.jpg",
@@ -528,10 +516,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/db/6c/c2/db6cc284-0384-38a3-0a6c-88c6ab2d9814/mzaf_9105124563116581811.plus.aac.p.m4a",
     "t": "Denial"
    }
-  },
-  "slurry": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "stella lefty": {
    "none": true,
@@ -665,18 +649,6 @@
    "none": true,
    "checked": "2026-12-09"
   },
-  "vincent antone": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/2b/3f/e32b3f64-2f0f-5813-e3df-6f4538438b07/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1485458975,
-   "link": "https://music.apple.com/us/artist/vincent-antone/1485458975",
-   "checked": "2026-12-08",
-   "last": "2026-12-19",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/32/d1/30/32d13078-8715-c6e9-64bb-25c758476d18/mzaf_13306518772401192424.plus.aac.p.m4a",
-    "t": "Late Nights"
-   }
-  },
   "windhand": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/0c/43/bb/0c43bb56-1543-74c7-9766-12df1a1dbdce/781676723621.jpg/400x400bb.jpg",
    "src": "apple",
@@ -704,38 +676,6 @@
   }
  },
  "shows": {
-  "2026-12-19-basementnash-slurry": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-19-brooklynbowlnash-grahame-lesh": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-19-citywinerynash-pure-prairie-league": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-19-grandoleopry-grand-ole-opry": {
-   "none": true,
-   "checked": "2026-12-13"
-  },
-  "2026-12-19-pinnaclenash-daily-bread": {
-   "img": "https://aegwebprod.blob.core.windows.net/content/seo_images/549/q45qtlXul7Nf3lBmWuD3TahXflAlQ1V1pttOuPAW.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-pinnaclenash-vincent-antone": {
-   "img": "https://aegwebprod.blob.core.windows.net/content/seo_images/549/q45qtlXul7Nf3lBmWuD3TahXflAlQ1V1pttOuPAW.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
-  "2026-12-19-schermerhorn-nashville-symphony--handel-s-messiah": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "2026-12-20-grandoleopry-jamey-johnson": {
    "none": true,
    "checked": "2026-12-18"
@@ -890,7 +830,7 @@
   },
   "2027-01-30-marathonmw-liquid-stranger-presents--electric-helix": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-01-30-ryman-grand-ole-opry": {
    "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
@@ -898,11 +838,11 @@
   },
   "2027-02-03-marathonmw-chelsea-cutler": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-02-05-eastsidebowl-knoll": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-02-06-ryman-randy-rogers-band": {
    "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad8c9cdbb5b4.jpg",
@@ -918,7 +858,7 @@
   },
   "2027-02-17-citywinerynash-matt-nathanson": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-02-17-ryman-stella-lefty": {
    "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a85c2d417a3d.jpg",
@@ -934,7 +874,7 @@
   },
   "2027-02-20-citywinerynash-young-dubliners": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-02-20-ryman-joe-bonamassa": {
    "img": "https://images.discovery-prod.axs.com/2026/06/uploadedimage_6a3a8d3fe8b5c.jpg",
@@ -954,11 +894,11 @@
   },
   "2027-02-27-marathonmw-demola-live-": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-02-27-pinnaclenash-intocable": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-02-27-ryman-michelle-branch": {
    "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a7a13746cd3f.jpg",
@@ -982,7 +922,7 @@
   },
   "2027-03-09-marathonmw-babyfxce-e": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-09-ryman-michael-shannon---jason-narducy-and-friends-play-r-e-m--s-document": {
    "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6ab6af9b0a081.jpg",
@@ -990,11 +930,11 @@
   },
   "2027-03-10-citywinerynash-glen-phillips": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-10-marathonmw-tiffany-day": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-10-ryman-bachman-turner-overdrive": {
    "img": "https://images.discovery-prod.axs.com/2026/05/uploadedimage_6a19c0657a166.jpg",
@@ -1010,11 +950,11 @@
   },
   "2027-03-13-basementeast-new-translations": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-17-marathonmw-the-starting-line": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-17-ryman-band-as-one-nashville-with-the-war-and-treaty---friends": {
    "img": "https://images.discovery-prod.axs.com/2026/12/uploadedimage_6b103f5bb699a.jpg",
@@ -1022,11 +962,11 @@
   },
   "2027-03-18-basementeast-j-roddy-walston---the-business": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-18-marathonmw-brakence": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-19-ryman-greensky-bluegrass": {
    "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6adbc5f2dec9c.jpg",
@@ -1038,11 +978,11 @@
   },
   "2027-03-21-blueroomtmr-rose-city-band": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-21-citywinerynash-david-wilcox": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-21-grandoleopry-cece-winans": {
    "img": "https://www.ryman.com/assets/img/default_thumb-8b33fd0372.jpg",
@@ -1066,7 +1006,7 @@
   },
   "2027-03-25-brooklynbowlnash-josh-ross": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-03-25-ryman-jamey-johnson": {
    "img": "https://images.discovery-prod.axs.com/2026/11/uploadedimage_6aedee8702fc7.jpg",
@@ -1098,43 +1038,43 @@
   },
   "2027-04-01-marathonmw-goldie-boutilier": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-04-03-citywinerynash-eric-gales": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-04-03-marathonmw-sevendust": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-04-11-thirdlindsley-rasputina": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-04-13-brooklynbowlnash-noga-erez": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-04-17-thirdlindsley-keller-williams": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-04-20-marathonmw-tinashe": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-05-11-schermerhorn-david-foster": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-05-12-marathonmw-loathe": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   },
   "2027-06-10-basementeast-windhand": {
    "none": true,
-   "checked": "2026-12-10"
+   "checked": "2026-12-20"
   }
  },
  "generic": [
