@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-20T09:59:43.161Z",
+ "updated": "2026-12-20T12:22:09.788Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -677,6 +677,15 @@
     "t": "NO KINGS"
    }
   },
+  "earthsurfaceopen soul reggae house amapiano dancehall": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/f7/d5/8f/f7d58f78-2b5c-2aa1-2899-f9ff76c73d3f/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1558545403,
+   "link": "https://music.apple.com/us/artist/earthsurfaceopen/1558545403",
+   "checked": "2026-12-20",
+   "last": "2027-01-02",
+   "pvNone": "2026-12-20"
+  },
   "echoes in ashes": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/62/84/bc6284bf-fbb2-b3d0-e0d4-18809c224b58/199332309360_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1008,6 +1017,10 @@
     "t": "S.O.S. (Suffocating On Sorrow)"
    }
   },
+  "heat transfer ep release show": {
+   "none": true,
+   "checked": "2026-12-20"
+  },
   "hillbilly devilspeak": {
    "none": true,
    "checked": "2026-12-18"
@@ -1097,6 +1110,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/66/4a/a2/664aa284-d579-2b9e-a2f9-8027586ebc3d/mzaf_7690339946183669666.plus.aac.p.m4a",
     "t": "Caffeine"
    }
+  },
+  "jacob eary quintet plays the american songbook": {
+   "none": true,
+   "checked": "2026-12-20"
   },
   "james marriott": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/78/d4/c778d4a1-9ab3-2c18-2555-4a90b5046345/199350410109.jpg/400x400bb.jpg",
@@ -1431,6 +1448,10 @@
   "mingle": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "mitch freedom lo fi beats instrumental hip hop": {
+   "none": true,
+   "checked": "2026-12-20"
   },
   "moontricks": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/58/be/42/58be427a-77f5-70af-ea13-ad7271d7bce4/WWR017.jpg/400x400bb.jpg",
@@ -1826,6 +1847,10 @@
   "sungazer": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "super drive single release show": {
+   "none": true,
+   "checked": "2026-12-20"
   },
   "surfer girl": {
    "none": true,
@@ -2415,6 +2440,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2026-12-27-valleybar-jacob-eary-quintet-plays-the-american-songbook": {
+   "img": "https://i.ticketweb.com/i/00/13/71/12/73_Edp.jpg?v=6",
+   "src": "venue"
+  },
   "2026-12-29-valleybar-mingle": {
    "img": "https://i.ticketweb.com/i/00/13/64/46/83_Original.jpg?v=3",
    "src": "venue"
@@ -2467,6 +2496,10 @@
    "none": true,
    "checked": "2026-12-12"
   },
+  "2027-01-02-valleybar-earthsurfaceopen----soul---reggae---house---amapiano---dancehall": {
+   "img": "https://i.ticketweb.com/i/00/13/70/51/43_Edp.jpg?v=3",
+   "src": "venue"
+  },
   "2027-01-02-walterstudios-selective-response": {
    "none": true,
    "checked": "2026-12-17"
@@ -2487,6 +2520,14 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-01-08-valleybar-heat-transfer-ep-release-show": {
+   "img": "https://i.ticketweb.com/i/00/13/69/92/33_Edp.jpg?v=3",
+   "src": "venue"
+  },
+  "2027-01-08-valleybar-mitch-freedom----lo-fi---beats---instrumental-hip-hop": {
+   "img": "https://i.ticketweb.com/i/00/13/70/51/63_Edp.jpg?v=3",
+   "src": "venue"
+  },
   "2027-01-08-walterstudios-gentlemens-club": {
    "none": true,
    "checked": "2026-12-17"
@@ -2506,6 +2547,10 @@
   "2027-01-09-rebellounge-chris-simpson": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-01-09-valleybar-super-drive-single-release-show": {
+   "img": "https://i.ticketweb.com/i/00/13/66/95/13_Edp.jpg?v=7",
+   "src": "venue"
   },
   "2027-01-09-vanburen-steely-dead": {
    "img": "https://s1.ticketm.net/dam/c/ab4/6367448e-7474-4650-bd2d-02a8f7166ab4_106161_TABLET_LANDSCAPE_LARGE_16_9.jpg",
