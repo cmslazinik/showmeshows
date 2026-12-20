@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T09:54:00Z",
+ "updated": "2026-12-20T09:54:15Z",
  "note": "Nashville listings. Refreshed by the Nashville scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -1465,15 +1465,14 @@
   {
    "id": "2026-12-26-grandoleopry-steve-earle",
    "date": "2026-12-26",
-   "time": "",
-   "artist": "Steve Earle",
-   "support": "Sister Sadie, Riders In the Sky, Charlie McCoy",
+   "time": "19:00",
+   "artist": "Grand Ole Opry: OPRY 100",
+   "support": "Steve Earle, Sister Sadie, Riders In The Sky, Charlie McCoy, Sunny Sweeney, Ana Cristina Cash, The Kody Norris Show, Opry Square Dancers",
    "venue": "grandoleopry",
    "price": "Ticketed",
    "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
-   "added": "2026-12-08",
-   "genreGuess": "Americana/Folk/Bluegrass"
+   "source": "https://www.opry.com/calendar",
+   "added": "2026-12-08"
   },
   {
    "id": "2026-12-26-citywinerynash-sarah-potenza",
@@ -1571,7 +1570,7 @@
    "date": "2027-01-01",
    "time": "19:00",
    "artist": "Grand Ole Opry: Opry at the Ryman",
-   "support": "",
+   "support": "Charlie Worsham, Owen Riegling, Randall King, Mark Wills",
    "venue": "ryman",
    "price": "Ticketed",
    "tickets": "https://www.ryman.com/event/2027-01-01-grand-ole-opry-opry-at-the-ryman-at-7-pm",
