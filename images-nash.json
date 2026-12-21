@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-20T10:00:03.137Z",
+ "updated": "2026-12-21T10:38:31.597Z",
  "artists": {
   "amy grant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
@@ -8,7 +8,7 @@
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-20",
+   "last": "2026-12-21",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -190,11 +190,6 @@
     "t": "King of Possibilities"
    }
   },
-  "good vibes only holiday celebration 2026": {
-   "none": true,
-   "checked": "2026-12-08",
-   "skip": "event"
-  },
   "grand ole opry": {
    "none": true,
    "checked": "2026-12-08"
@@ -219,10 +214,6 @@
    "checked": "2026-12-09",
    "last": "2026-12-23",
    "pvNone": "2026-12-09"
-  },
-  "heidi burson": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "intocable": {
    "none": true,
@@ -365,18 +356,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "michael w smith": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/47/45/30/mzi.vacafnpf.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 824592,
-   "link": "https://music.apple.com/us/artist/michael-w-smith/824592",
-   "checked": "2026-12-09",
-   "last": "2026-12-20",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d3/54/03/d354032c-6698-0889-4f46-2d5488b2b0fe/mzaf_1792878480706338366.plus.aac.p.m4a",
-    "t": "Awesome God"
-   }
-  },
   "michelle branch": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features124/v4/1d/27/ab/1d27ab9a-5aaf-8509-1129-fc6bac9561e0/dj.komggcpa.jpg/400x400bb.jpg",
    "src": "apple",
@@ -407,7 +386,7 @@
    "appleId": 254564159,
    "link": "https://music.apple.com/us/artist/nashville-symphony/254564159",
    "checked": "2026-12-08",
-   "last": "2026-12-20",
+   "last": "2027-01-08",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/b4/98/4a/b4984a38-2172-98e8-b736-7eb16349b9c4/mzaf_9920571242737346243.plus.aac.p.m4a",
     "t": "Symphony No. 5"
@@ -676,30 +655,6 @@
   }
  },
  "shows": {
-  "2026-12-20-grandoleopry-jamey-johnson": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-20-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
-  "2026-12-20-schermerhorn-nashville-symphony--handel-s-messiah": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-20-skullsrainbow-heidi-burson": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-20-thirdlindsley-good-vibes-only-holiday-celebration-2026": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-20-tpac-michael-w--smith": {
-   "img": "https://www.tpac.org/assets/img/1124-TPAC-Audience-CMCNANEY_1357-Enhanced-NR-1-c01fed1166.jpg",
-   "src": "venue"
-  },
   "2026-12-21-bluebirdcafe-blue-monday": {
    "none": true,
    "checked": "2026-12-18"

@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-20T12:22:09.788Z",
+ "updated": "2026-12-21T10:38:31.586Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -1061,17 +1061,6 @@
   "hudson freeman and sean solomon": {
    "none": true,
    "checked": "2026-12-19"
-  },
-  "indian school": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music41/v4/99/44/94/994494b0-f89c-210d-6e38-21d68afee142/mzm.cxfskwxb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/indian-school/498538082",
-   "checked": "2026-11-17",
-   "last": "2026-12-20",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/90/fd/9d/90fd9dd1-ee78-e30f-b61b-175eb4b245a7/mzaf_11203013261614126076.plus.aac.p.m4a",
-    "t": "Rob Your House"
-   }
   },
   "innings festival": {
    "none": true,
@@ -2319,17 +2308,6 @@
     "t": "Round Of Applause At The End Of The World"
    }
   },
-  "willi carlisle": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cc/0a/03/cc0a03eb-c8ec-f18f-93eb-e6bd38208094/128092.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/willi-carlisle/1166038141",
-   "checked": "2026-11-17",
-   "last": "2026-12-20",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4e/5b/88/4e5b8891-bde1-89cc-3c4e-1f063a9952b7/mzaf_781647920538845470.plus.aac.p.m4a",
-    "t": "Gas Station"
-   }
-  },
   "winona fighter": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/33/43/89/334389d9-eaa9-66ab-7219-ad50a0e7c897/4099964114713.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2403,14 +2381,6 @@
   "2026-12-05-rebellounge-znora": {
    "none": true,
    "checked": "2026-12-17"
-  },
-  "2026-12-20-rebellounge-indian-school": {
-   "img": "https://images.sk-static.com/images/media/img/col6/20120815-233237-229578.jpg",
-   "src": "venue"
-  },
-  "2026-12-20-valleybar-willi-carlisle": {
-   "img": "https://i.ticketweb.com/i/00/12/96/45/34_Original.jpg?v=11",
-   "src": "venue"
   },
   "2026-12-21-rebellounge-gateway": {
    "none": true,

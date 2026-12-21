@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-20T09:59:43.236Z",
+ "updated": "2026-12-21T10:38:31.594Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -16,18 +16,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/a5/a0/73a5a0d3-d7f0-c8f9-c06f-ce73e02fdcae/mzaf_9379163292005781973.plus.aac.p.m4a",
     "t": "Girl"
-   }
-  },
-  "action adventure": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/7f/ee/7c/7fee7c8b-763a-aa7b-cde5-8aa760e97e37/199538474015.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 535629554,
-   "link": "https://music.apple.com/us/artist/action-adventure/535629554",
-   "checked": "2026-12-19",
-   "last": "2026-12-20",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d0/5b/58/d05b58f2-f110-566d-943b-327430fed705/mzaf_4043057570972510987.plus.aac.p.m4a",
-    "t": "Spiral"
    }
   },
   "adrian sherwood": {
@@ -402,18 +390,6 @@
    "checked": "2026-12-06",
    "last": "2027-01-30",
    "pvNone": "2026-12-06"
-  },
-  "bike routes": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/26/90/5426901b-4168-3d1c-a5f0-f617208f5239/198588385180.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1507733686,
-   "link": "https://music.apple.com/us/artist/bike-routes/1507733686",
-   "checked": "2026-12-05",
-   "last": "2026-12-20",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/50/97/7a509796-3453-5794-e76f-cd25bfc0564e/mzaf_16429203477070581981.plus.aac.p.m4a",
-    "t": "World Apart"
-   }
   },
   "bleech 9": {
    "none": true,
@@ -1905,18 +1881,6 @@
    "none": true,
    "checked": "2026-12-06"
   },
-  "mariachi herencia de mexico": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/e0/36/f4/e036f4e3-4a19-4fb7-3e4b-95807b5f7c63/859765434816_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1233450733,
-   "link": "https://music.apple.com/us/artist/mariachi-herencia-de-mexico/1233450733",
-   "checked": "2026-12-05",
-   "last": "2026-12-20",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/be/53/9c/be539cdc-328b-8abb-cc1d-db9d429e35c4/mzaf_161595263628026987.plus.aac.p.m4a",
-    "t": "El Gavilán"
-   }
-  },
   "marian hill": {
    "none": true,
    "checked": "2026-12-06"
@@ -2052,15 +2016,6 @@
   "michael shannon and jason narducy and friends play r e m s document": {
    "none": true,
    "checked": "2026-12-07"
-  },
-  "midnight blue": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/4d/71/c6/4d71c6aa-d073-c452-c261-18e41f298cd4/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 319226315,
-   "link": "https://music.apple.com/us/artist/midnight-blue/319226315",
-   "checked": "2026-12-05",
-   "last": "2026-12-20",
-   "pvNone": "2026-12-05"
   },
   "midrift": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/5d/6a/e4/5d6ae468-b5eb-c628-bb01-050cfc8719f4/193436463973_PvfGafIRNKUzgMUDKalbumcover.jpg/400x400bb.jpg",
@@ -3700,22 +3655,6 @@
   }
  },
  "shows": {
-  "2026-12-20-bottomlounge-action-adventure": {
-   "img": "https://s3.amazonaws.com/opendate-aws-assets/confirms/website_event_images/000/798/791/compressed/Screenshot_2026-11-10_at_8.53.11%E2%80%AFAM.jpg?1794329659",
-   "src": "venue"
-  },
-  "2026-12-20-schubas-bike-routes": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/10/12-20-2026-bike-routes.png",
-   "src": "venue"
-  },
-  "2026-12-20-subterranean-midnight-blue": {
-   "none": true,
-   "checked": "2026-12-15"
-  },
-  "2026-12-20-thaliahall-mariachi-herencia-de-mexico": {
-   "none": true,
-   "checked": "2026-12-15"
-  },
   "2026-12-21-beatkitchen-extraordinary-popular-delusions": {
    "none": true,
    "checked": "2026-12-15"
