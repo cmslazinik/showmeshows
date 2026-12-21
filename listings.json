@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T10:34:57Z",
+ "updated": "2026-12-21T10:34:38Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -4768,7 +4768,8 @@
    "tickets": "https://www.ticketmaster.com/event/0600654EE1DCDD76",
    "source": "https://www.thepageant.com/calendar/",
    "added": "2026-11-10",
-   "genreGuess": "Funk/Jam"
+   "genreGuess": "Funk/Jam",
+   "status": "soldout"
   },
   {
    "id": "2026-12-26-bluestrawberry-twangkeys-and-friend--almost-new-year-s-eve-classic-rock-show",
