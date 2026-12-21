@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T11:23:42Z",
+ "updated": "2026-12-21T11:21:10Z",
  "note": "Denver-area listings, refreshed every morning by a scheduled task.",
  "lastDeep": "2026-11-21",
  "shows": [
@@ -7335,6 +7335,18 @@
    "added": "2026-12-17"
   },
   {
+   "id": "2026-12-27-globehall-37",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "artist": "37",
+   "support": "Luna Jade, Sierra Mae, Jun Raine",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2026-12-27-larumba-salsa-sundays-at-la-rumba",
    "date": "2026-12-27",
    "time": "19:00",
@@ -7539,6 +7551,18 @@
    "genreGuess": "Cover/Tribute"
   },
   {
+   "id": "2027-01-01-globehall-michael-morrow---the-culprits",
+   "date": "2027-01-01",
+   "time": "20:00",
+   "artist": "Michael Morrow & The Culprits",
+   "support": "Atomic Shine, Alkaid, Floondog",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-01-larimer-open-house-feat--housewife",
    "date": "2027-01-01",
    "time": "21:00",
@@ -7662,6 +7686,18 @@
    "added": "2026-12-17"
   },
   {
+   "id": "2027-01-03-globehall-the-165",
+   "date": "2027-01-03",
+   "time": "17:00",
+   "artist": "The 165",
+   "support": "The Valleymen, Honey & The Hive Mind, Ripcords",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-07-larimer-westwood",
    "date": "2027-01-07",
    "time": "20:00",
@@ -7674,6 +7710,18 @@
    "added": "2026-11-21",
    "ages": "16+",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-01-07-globehall-new-house",
+   "date": "2027-01-07",
+   "time": "20:00",
+   "artist": "New House",
+   "support": "The Flowermancer, Small Town America",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-01-07-otherside-shift-ft--barnacle-boi",
@@ -7725,6 +7773,18 @@
    "source": "https://cervantesmasterpiece.com/events/",
    "added": "2026-11-21",
    "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2027-01-08-globehall-o-connor-brothers-band",
+   "date": "2027-01-08",
+   "time": "20:00",
+   "artist": "O'Connor Brothers Band",
+   "support": "Catfish Earl",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-01-08-otherside-2000-s-rave",
@@ -7828,6 +7888,18 @@
    "added": "2026-11-21"
   },
   {
+   "id": "2027-01-09-globehall-the-runaway-grooms",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "artist": "The Runaway Grooms",
+   "support": "Graham Good & the Painters",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-09-larimer-open-house-feat--coven-collective-takeover",
    "date": "2027-01-09",
    "time": "21:00",
@@ -7891,6 +7963,18 @@
    "genre": "Classical/Orchestra"
   },
   {
+   "id": "2027-01-10-globehall-harvey-shark",
+   "date": "2027-01-10",
+   "time": "17:00",
+   "artist": "Harvey Shark",
+   "support": "Public Picasso, Steven Hartman, Make It So",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-10-larimer-bj-barham--of-american-aquarium-",
    "date": "2027-01-10",
    "time": "20:00",
@@ -7929,6 +8013,18 @@
    "added": "2026-11-21",
    "ages": "21+",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-01-14-globehall-rosewood-bitters",
+   "date": "2027-01-14",
+   "time": "20:00",
+   "artist": "Rosewood Bitters",
+   "support": "The Alpine Pickers, Satellite Friend, Cliffhouse",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-01-14-otherside-shift-ft--bass--bars----beatbox",
@@ -7979,6 +8075,18 @@
    "tickets": "https://coloradosymphony.org/",
    "source": "https://www.jambase.com/show/colorado-symphony-boettcher-concert-hall-20270115",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-01-15-globehall-road-to-winterwondergrass---battle-of-the-bands",
+   "date": "2027-01-15",
+   "time": "19:30",
+   "artist": "Road To WinterWonderGrass – Battle of the Bands",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-01-15-otherside-other-brothers--allman-brothers-band-tribute-",
@@ -8180,6 +8288,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-01-17-globehall-global-sound-studios-advanced-bands",
+   "date": "2027-01-17",
+   "time": "16:00",
+   "artist": "Global Sound Studios Advanced Bands",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-17-larimer-heir-to-nothing",
    "date": "2027-01-17",
    "time": "17:00",
@@ -8243,6 +8363,18 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-01-21-globehall-terracotta",
+   "date": "2027-01-21",
+   "time": "20:00",
+   "artist": "Terracotta",
+   "support": "My November Guest, Daniel Vigil",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-21-cervantes-shift-ft--adam-deitch-x-borahm-lee",
    "date": "2027-01-21",
    "time": "20:30",
@@ -8278,6 +8410,18 @@
    "tickets": "https://www.etix.com/ticket/p/45925473/austin-ashtin-denver-larimer-lounge?partner_id=100",
    "source": "https://www.etix.com/ticket/p/45925473/austin-ashtin-denver-larimer-lounge?partner_id=100",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-01-22-globehall-kade-hoffman",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "artist": "Kade Hoffman",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-01-22-paramount-patty-griffin-and-rickie-lee-jones",
@@ -8490,6 +8634,18 @@
    "added": "2026-12-17"
   },
   {
+   "id": "2027-01-28-globehall-rogue-island",
+   "date": "2027-01-28",
+   "time": "20:00",
+   "artist": "Rogue Island",
+   "support": "Unearthly, Flower Head",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-28-otherside-shift-ft--black-wolf---oomah",
    "date": "2027-01-28",
    "time": "20:30",
@@ -8605,6 +8761,18 @@
    "status": "soldout"
   },
   {
+   "id": "2027-01-30-globehall-five-minutes-out",
+   "date": "2027-01-30",
+   "time": "20:00",
+   "artist": "Five Minutes Out",
+   "support": "Hippy Crypt",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-01-30-otherside-papajay",
    "date": "2027-01-30",
    "time": "20:30",
@@ -8705,6 +8873,18 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
+   "id": "2027-02-03-globehall-nat---alex-wolff",
+   "date": "2027-02-03",
+   "time": "20:00",
+   "artist": "Nat & Alex Wolff",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-02-03-ballarena-don-omar",
    "date": "2027-02-03",
    "time": "",
@@ -8739,6 +8919,18 @@
    "tickets": "https://www.etix.com/ticket/p/93930147/heh-wkiru-denver-larimer-lounge?partner_id=100",
    "source": "https://www.etix.com/ticket/p/93930147/heh-wkiru-denver-larimer-lounge?partner_id=100",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-02-04-globehall-hot-like-mars",
+   "date": "2027-02-04",
+   "time": "20:00",
+   "artist": "Hot Like Mars",
+   "support": "The Midnight Soulbirds",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-02-04-otherside-shift-ft--gunpoint",
@@ -8841,6 +9033,18 @@
    "source": "https://cervantesmasterpiece.com/events/",
    "added": "2026-11-21",
    "genreGuess": "Reggae/Ska"
+  },
+  {
+   "id": "2027-02-06-globehall-heavy-diamond-ring-x-madeline-hawthorne",
+   "date": "2027-02-06",
+   "time": "20:00",
+   "artist": "Heavy Diamond Ring x Madeline Hawthorne",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-02-06-cervantes-crawdad-sniper",
@@ -9113,7 +9317,8 @@
    "tickets": "https://globehall.com/event/not-a-toy/globe-hall/denver-colorado/",
    "source": "https://globehall.com/events/",
    "added": "2026-11-21",
-   "genreGuess": "Other"
+   "genreGuess": "Other",
+   "status": "soldout"
   },
   {
    "id": "2027-02-13-cervantes-duffrey",
@@ -9289,6 +9494,18 @@
    "tickets": "https://www.etix.com/ticket/p/44742923/sportmode-wjadomrechase-rachel-turner-denver-larimer-lounge?partner_id=100",
    "source": "https://www.etix.com/ticket/p/44742923/sportmode-wjadomrechase-rachel-turner-denver-larimer-lounge?partner_id=100",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-02-18-globehall-the-bright-light-social-hour",
+   "date": "2027-02-18",
+   "time": "20:00",
+   "artist": "The Bright Light Social Hour",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-02-18-cervantes-shift-ft--black-carl-",
@@ -10191,6 +10408,18 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2027-03-12-globehall-wild-horses",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "artist": "Wild Horses",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-03-12-otherside-habitaat",
    "date": "2027-03-12",
    "time": "21:00",
@@ -10580,6 +10809,18 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-03-26-globehall-gwenifer-raymond",
+   "date": "2027-03-26",
+   "time": "20:00",
+   "artist": "Gwenifer Raymond",
+   "support": "Beefheart & McQuinn",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-03-26-bouldertheater-moe-",
    "date": "2027-03-26",
    "time": "",
@@ -10741,6 +10982,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-04-01-globehall-bay-ledges",
+   "date": "2027-04-01",
+   "time": "20:00",
+   "artist": "Bay Ledges",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-04-01-bluebird-dan-reeder",
    "date": "2027-04-01",
    "time": "",
@@ -10790,6 +11043,18 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2027-04-02-globehall-benjamin-tod---live---alone-tour--night-1-",
+   "date": "2027-04-02",
+   "time": "20:00",
+   "artist": "Benjamin Tod – Live & Alone Tour (Night 1)",
+   "support": "Wes Shipp",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-04-02-ogden-saxsquatch---bridge-band",
    "date": "2027-04-02",
    "time": "",
@@ -10825,6 +11090,18 @@
    "source": "https://cervantesmasterpiece.com/events/",
    "added": "2026-11-21",
    "genreGuess": "Reggae/Ska"
+  },
+  {
+   "id": "2027-04-03-globehall-benjamin-tod---live---alone-tour--night-2-",
+   "date": "2027-04-03",
+   "time": "20:00",
+   "artist": "Benjamin Tod – Live & Alone Tour (Night 2)",
+   "support": "Wes Shipp",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-04-03-gothic-jersey",
@@ -10948,6 +11225,18 @@
    "tickets": "https://www.etix.com/ticket/p/44056069/orca-wkinji-denver-larimer-lounge?partner_id=100",
    "source": "https://www.etix.com/ticket/p/44056069/orca-wkinji-denver-larimer-lounge?partner_id=100",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-04-07-globehall-surfing-for-daisy",
+   "date": "2027-04-07",
+   "time": "20:00",
+   "artist": "Surfing for Daisy",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-04-07-bluebird-hudson-freeman",
@@ -11096,6 +11385,18 @@
    "source": "https://cervantesmasterpiece.com/events/",
    "added": "2026-11-21",
    "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2027-04-10-globehall-frail-talk",
+   "date": "2027-04-10",
+   "time": "20:00",
+   "artist": "Frail Talk",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-04-10-ogden-boy-throb",
@@ -11556,6 +11857,18 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-04-30-globehall-adam-doleac",
+   "date": "2027-04-30",
+   "time": "20:00",
+   "artist": "Adam Doleac",
+   "support": "",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
+  },
+  {
    "id": "2027-04-30-ogden-ricky-montgomery",
    "date": "2027-04-30",
    "time": "",
@@ -11578,6 +11891,18 @@
    "tickets": "https://www.axs.com/events/1640232/cloonee-tickets?skin=redrocks",
    "source": "https://www.redrocksonline.com/events/cloonee-1640232/",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-05-01-globehall-forager",
+   "date": "2027-05-01",
+   "time": "20:00",
+   "artist": "FORAGER",
+   "support": "Lauren Frihauf",
+   "venue": "globehall",
+   "price": "Ticketed",
+   "tickets": "https://globehall.com/events/",
+   "source": "https://globehall.com/events/",
+   "added": "2026-12-21"
   },
   {
    "id": "2027-05-01-otherside-maaps",
@@ -12173,6 +12498,42 @@
    "tickets": "https://www.redrocksonline.com/events/wiz-khalifa-1725128/",
    "source": "https://www.redrocksonline.com/events",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-06-19-redrocks-o-a-r--s-colorado-road-trip-2027",
+   "date": "2027-06-19",
+   "time": "18:30",
+   "artist": "O.A.R.'s Colorado Road Trip 2027",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "2027-06-20-redrocks-stephen-wilson-jr----impression-of-a-human-tour",
+   "date": "2027-06-20",
+   "time": "19:30",
+   "artist": "Stephen Wilson Jr. – Impression of a Human Tour",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-21"
+  },
+  {
+   "id": "2027-06-21-redrocks-papa-roach--rise-of-the-roach-tour",
+   "date": "2027-06-21",
+   "time": "19:00",
+   "artist": "Papa Roach: Rise of the Roach Tour",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events",
+   "added": "2026-12-21"
   }
  ]
 }
