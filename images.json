@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-21T10:35:03.374Z",
+ "updated": "2026-12-22T09:54:27.977Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -1102,10 +1102,6 @@
    "checked": "2026-12-19",
    "skip": "event"
   },
-  "opera edwardsville holiday concert": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "oscar lindsey": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/67/5a/1c675af1-d69b-ce51-4e31-aff9c83a503e/810090099743_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1300,10 +1296,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/7f/7e/be/7f7ebe54-3fc9-646d-e900-903d9c20030e/mzaf_6168329303014882695.plus.aac.p.m4a",
     "t": "Alice (Walk in Wonderland)"
    }
-  },
-  "soulard blues band": {
-   "none": true,
-   "checked": "2026-12-18"
   },
   "st louis blues society presents": {
    "none": true,
@@ -1791,18 +1783,6 @@
   }
  },
  "shows": {
-  "2026-12-21-bob-soulard-blues-band": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-21-pageant-el-monstero": {
-   "img": "https://www.thepageant.com/wp-content/uploads/2022/10/El-Monstero22_Website.jpg",
-   "src": "venue"
-  },
-  "2026-12-21-wildey-opera-edwardsville-holiday-concert": {
-   "img": "https://www.riversandroutes.com/imager/files_idss_com/C391/1c8dae74-578a-499f-b679-c15f7d9da12b_91852798b59be8b28fc00edfe4aec23a.jpg",
-   "src": "venue"
-  },
   "2026-12-22-bob-ethan-jones": {
    "none": true,
    "checked": "2026-12-17"
@@ -1941,7 +1921,7 @@
   },
   "2027-01-10-orh-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase": {
    "none": true,
-   "checked": "2026-12-12"
+   "checked": "2026-12-22"
   },
   "2027-01-12-duck-the-retrograde": {
    "img": "https://blueberryhill.com/wp-content/uploads/2026/10/011227_TheRetrograde_Squarejpg.jpg",

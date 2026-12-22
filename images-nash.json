@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-21T10:38:31.597Z",
+ "updated": "2026-12-22T09:55:20.527Z",
  "artists": {
   "amy grant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
@@ -8,7 +8,7 @@
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-21",
+   "last": "2026-12-22",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -53,10 +53,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7a/13/6a/7a136ab1-a07d-a01c-b262-a715abd666c2/mzaf_12774453707293967527.plus.aac.p.m4a",
     "t": "Dust in a Baggie"
    }
-  },
-  "blue monday": {
-   "none": true,
-   "checked": "2026-12-08"
   },
   "brakence": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/aa/db/1d/aadb1d21-85f1-057a-f308-6f0ac84809dc/196589611031.jpg/400x400bb.jpg",
@@ -263,10 +259,6 @@
    "none": true,
    "checked": "2026-12-09"
   },
-  "joseph gallant and chad michael jervis": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
   "josh ross": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/9e/15/459e1598-4eab-b095-4b20-e12b4ed82079/25UMGIM84498.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -294,18 +286,6 @@
   "knoll": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "lady a": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/8f/60/92/8f6092a6-8efb-c71b-20d1-81da6be2a716/13UABIM57670.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 215542909,
-   "link": "https://music.apple.com/us/artist/lady-a/215542909",
-   "checked": "2026-12-09",
-   "last": "2026-12-21",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/bf/e6/5ebfe6d2-5cce-c801-11cf-5e885a6a2adf/mzaf_7332504426986884692.plus.aac.p.m4a",
-    "t": "Need You Now"
-   }
   },
   "leftover salmon": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2004/m04/d19/h11/s05.ugqmejed.jpg/400x400bb.jpg",
@@ -366,18 +346,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/53/86/6e/53866e75-ec78-3973-5b6a-70ba411ce805/mzaf_13782215738281412572.plus.aac.p.m4a",
     "t": "Everywhere"
-   }
-  },
-  "nappy roots": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/00/65/89/006589bf-7cfd-defd-8357-f84113db2286/mzi.kuwiutpe.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 885525,
-   "link": "https://music.apple.com/us/artist/nappy-roots/885525",
-   "checked": "2026-12-09",
-   "last": "2026-12-21",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/bc/28/55bc2811-1256-d6d5-bff3-3a7d79b80672/mzaf_6591717770827410081.plus.aac.p.m4a",
-    "t": "Po' Folks (feat. Anthony Hamilton) [New Version]"
    }
   },
   "nashville symphony": {
@@ -512,18 +480,6 @@
     "t": "Copperhead Road"
    }
   },
-  "steven curtis chapman": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/83/4f/b6/834fb6ec-5da4-6528-9487-20871555ca92/886444167833.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 494115,
-   "link": "https://music.apple.com/us/artist/steven-curtis-chapman/494115",
-   "checked": "2026-12-09",
-   "last": "2026-12-21",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/b4/f6/eab4f66c-32d9-6f2f-ce8e-915afa00ed2f/mzaf_2907082882797511281.plus.aac.p.m4a",
-    "t": "I Will Be Here"
-   }
-  },
   "tabitha fair": {
    "none": true,
    "checked": "2026-12-09"
@@ -655,30 +611,6 @@
   }
  },
  "shows": {
-  "2026-12-21-bluebirdcafe-blue-monday": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-21-citywinerynash-nappy-roots": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-21-grandoleopry-steven-curtis-chapman": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-21-listeningroom-joseph-gallant-and-chad-michael-jervis": {
-   "img": "https://listeningroomcafe.com/wp-content/uploads/2026/06/tmp2_do8w4z.webp",
-   "src": "venue"
-  },
-  "2026-12-21-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
-  "2026-12-21-ryman-lady-a": {
-   "img": "https://images.discovery-prod.axs.com/2026/06/uploadedimage_6a21ce7e0e9e4.jpg",
-   "src": "venue"
-  },
   "2026-12-22-basementnash-new-faces-night": {
    "none": true,
    "checked": "2026-12-18"
