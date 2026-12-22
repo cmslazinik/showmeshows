@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-22T09:55:20.523Z",
+ "updated": "2026-12-22T12:54:37.599Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -431,6 +431,10 @@
    "none": true,
    "checked": "2026-12-07"
   },
+  "brendan whalen fury inside out": {
+   "none": true,
+   "checked": "2026-12-22"
+  },
   "brian dunne": {
    "none": true,
    "checked": "2026-12-06"
@@ -481,6 +485,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/dd/64/98dd6479-1897-c0de-00a8-083853b68650/mzaf_4134237101880966720.plus.aac.p.m4a",
     "t": "Feel So Close (Radio Edit)"
+   }
+  },
+  "camp edwards": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/19/9c/fc/199cfc94-7e78-4072-71d3-23dd496f8a47/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1481657585,
+   "link": "https://music.apple.com/us/artist/camp-edwards/1481657585",
+   "checked": "2026-12-22",
+   "last": "2026-12-30",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9d/47/fc/9d47fca9-282f-c105-9d71-e3062e94403f/mzaf_13001436268972345987.plus.aac.p.m4a",
+    "t": "Beloit"
    }
   },
   "can t feel my face": {
@@ -2060,6 +2076,18 @@
     "t": "Piano Sonata No. 16 in C, K. 545 \"Sonata facile\": I. Allegro"
    }
   },
+  "mollie elizabeth": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b8/ff/6d/b8ff6d43-9681-9a9c-3940-6c34d6ad97d6/26UM1IM13743.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1780515318,
+   "link": "https://music.apple.com/us/artist/mollie-elizabeth/1780515318",
+   "checked": "2026-12-22",
+   "last": "2027-01-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/2e/b3/1f2eb3bd-adf0-8ca4-4672-c12b7434be0b/mzaf_17016554554409672899.plus.aac.p.m4a",
+    "t": "Rabbit Run (Run Rabbit)"
+   }
+  },
   "molly santana": {
    "none": true,
    "checked": "2026-12-12"
@@ -2083,6 +2111,10 @@
   "morris and shea andrew hoyt": {
    "none": true,
    "checked": "2026-12-06"
+  },
+  "mr dave baby rave": {
+   "none": true,
+   "checked": "2026-12-22"
   },
   "my new band believe threshold": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1f/d1/7a/1fd17a69-ee3c-0f0a-ce28-fbc990935d7f/191402060072.png/400x400bb.jpg",
@@ -2212,6 +2244,11 @@
   "omni": {
    "none": true,
    "checked": "2026-12-06"
+  },
+  "one night live folk alliance pre party": {
+   "none": true,
+   "checked": "2026-12-22",
+   "skip": "event"
   },
   "oscar lindsey": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/67/5a/1c675af1-d69b-ce51-4e31-aff9c83a503e/810090099743_Cover.jpg/400x400bb.jpg",
@@ -2474,6 +2511,18 @@
     "t": "Delay"
    }
   },
+  "red pk": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/bb/3e/9e/bb3e9eab-3a2f-42d3-f34a-389559c1326c/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1739968883,
+   "link": "https://music.apple.com/us/artist/red-pk/1739968883",
+   "checked": "2026-12-22",
+   "last": "2027-01-14",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/73/02/fe/7302fe13-46a0-8700-396b-50561195e79d/mzaf_1273218123223739599.plus.aac.p.m4a",
+    "t": "Brother"
+   }
+  },
   "regulator watts": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/e6/56/36e656d0-3153-e761-4464-671922fd96de/109206.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2694,6 +2743,18 @@
   "second hand news": {
    "none": true,
    "checked": "2026-12-05"
+  },
+  "shabazz palaces": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/34/bb/b0/34bbb011-d7c6-028a-1516-0e0532e275cf/dj.msvxwupj.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 432012935,
+   "link": "https://music.apple.com/us/artist/shabazz-palaces/432012935",
+   "checked": "2026-12-22",
+   "last": "2027-01-27",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/44/08/81/44088194-0126-be0b-cd30-2939b12f9028/mzaf_13897212507877622348.plus.aac.p.m4a",
+    "t": "An Echo from the Hosts That Profess Infinitum"
+   }
   },
   "shadow of intent": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/00/fd/4300fdb3-9713-4ff9-74f3-01fc0f997b6b/859720290785_cover.jpg/400x400bb.jpg",
@@ -3291,6 +3352,11 @@
    "last": "2027-03-21",
    "pvNone": "2026-12-07"
   },
+  "tnk 2027 kick off party": {
+   "none": true,
+   "checked": "2026-12-22",
+   "skip": "event"
+  },
   "tommy lefroy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/db/aa/9e/dbaa9e0d-0f00-ceb0-6a8c-b67d64106754/197338904091.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3681,6 +3747,10 @@
    "none": true,
    "checked": "2026-12-15"
   },
+  "2026-12-30-schubas-camp-edwards": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/12/12-30-2026-camp-edwards.png",
+   "src": "venue"
+  },
   "2026-12-31-avondalemusichall-dj-slugo": {
    "none": true,
    "checked": "2026-12-15"
@@ -3700,6 +3770,10 @@
   "2026-12-31-evanstonspace-ben-kweller": {
    "none": true,
    "checked": "2026-12-15"
+  },
+  "2026-12-31-lincolnhall-mr--dave-baby-rave": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/Mr.-Dave-Baby-Rave-12.31.26.png",
+   "src": "venue"
   },
   "2026-12-31-metrochicago-sparkling-queen---new-year-s-eve": {
    "none": true,
@@ -3748,6 +3822,10 @@
   "2027-01-05-emptybottle-arm-candy": {
    "none": true,
    "checked": "2026-12-14"
+  },
+  "2027-01-06-schubas-tnk-2027-kick-off-party": {
+   "none": true,
+   "checked": "2026-12-22"
   },
   "2027-01-06-unitedcenter-katseye": {
    "none": true,
@@ -3897,6 +3975,10 @@
    "none": true,
    "checked": "2026-12-14"
   },
+  "2027-01-14-schubas-red-pk": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/12/01-14-2027-red-pk.png",
+   "src": "venue"
+  },
   "2027-01-15-emptybottle-regulator-watts": {
    "none": true,
    "checked": "2026-12-15"
@@ -3976,6 +4058,14 @@
   "2027-01-19-schubas-jon-spencer": {
    "none": true,
    "checked": "2026-12-15"
+  },
+  "2027-01-20-lincolnhall-mollie-elizabeth--people-pleaser-live": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/10/01-20-2027-mollie-elizabeth.png",
+   "src": "venue"
+  },
+  "2027-01-20-schubas-brendan-whalen---fury---inside-out": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/12/01-29-2027-brendan-whalen-fury-inside-out.png",
+   "src": "venue"
   },
   "2027-01-21-emptybottle-stalled": {
    "none": true,
@@ -4065,9 +4155,17 @@
    "none": true,
    "checked": "2026-12-15"
   },
+  "2027-01-26-schubas-one-night-live-folk-alliance-pre-party": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/12/01-26-2027-folk-alliance-pre-party.png",
+   "src": "venue"
+  },
   "2027-01-27-evanstonspace-yonder-mountain-string-band": {
    "none": true,
    "checked": "2026-12-15"
+  },
+  "2027-01-27-lincolnhall-shabazz-palaces": {
+   "img": "https://lh-st.com/wp-content/uploads/2026/12/01-27-2027-shabazz-palaces.png",
+   "src": "venue"
   },
   "2027-01-27-metrochicago-feeble-little-horse": {
    "none": true,
