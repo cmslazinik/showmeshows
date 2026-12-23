@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:20:59Z",
+ "updated": "2026-12-23T12:20:56Z",
  "note": "Phoenix listings. Refreshed by the Phoenix scheduled update (see updates/RULES.md).",
  "lastDeep": "2026-11-15",
  "shows": [
@@ -2922,6 +2922,18 @@
    "img": "https://s1.ticketm.net/dam/a/c4d/5bb3a3a2-34d9-4751-9923-60a605f7dc4d_TABLET_LANDSCAPE_LARGE_16_9.jpg"
   },
   {
+   "id": "2026-12-30-valleybar-popular-underdog----post-suns-game-in-the-rose-room",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "artist": "Popular Underdog // Post Suns Game In The Rose Room",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/popular-underdog-post-suns-valley-bar-tickets/15080853?pl=valleybar",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-12-23"
+  },
+  {
    "id": "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends",
    "date": "2026-12-31",
    "time": "19:30",
@@ -2933,6 +2945,18 @@
    "source": "https://www.crescentphx.com/tm-event/new-years-eve-2027-with-playboy-manbaby-and-friends/",
    "added": "2026-11-29",
    "genreGuess": "Punk/Emo"
+  },
+  {
+   "id": "2026-12-31-valleybar-valley-bar-s-5th-annual-nye-block-party-",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "artist": "Valley Bar's 5th Annual NYE Block Party!",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/valley-bars-5th-annual-nye-valley-bar-tickets/14425714?pl=valleybar",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-12-23"
   },
   {
    "id": "2026-12-31-vanburen-emo-nite",
@@ -3045,6 +3069,18 @@
    "added": "2026-12-20"
   },
   {
+   "id": "2027-01-02-valleybar-130-club--hip-hop---r-b-w--dj-jme-lee",
+   "date": "2027-01-02",
+   "time": "22:00",
+   "artist": "130 CLUB: HIP HOP + R&B w/ DJ JME LEE",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15112563?pl=valleybar",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-12-23"
+  },
+  {
    "id": "2027-01-02-marqueetempe-atomic-punks",
    "date": "2027-01-02",
    "time": "",
@@ -3116,6 +3152,18 @@
    "tickets": "https://www.ticketweb.com/event/mitch-freedom-lo-fi-valley-bar-tickets/15112663?pl=valleybar",
    "source": "https://www.ticketweb.com/event/mitch-freedom-lo-fi-valley-bar-tickets/15112663?pl=valleybar",
    "added": "2026-12-20"
+  },
+  {
+   "id": "2027-01-08-valleybar-130-club--hip-hop---r-b-w--dj-james-why",
+   "date": "2027-01-08",
+   "time": "22:00",
+   "artist": "130 CLUB: HIP HOP + R&B w/ DJ JAMES WHY",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15112573?pl=valleybar",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-12-23"
   },
   {
    "id": "2027-01-08-marqueetempe-mickey-avalon",
@@ -3190,6 +3238,18 @@
    "added": "2026-12-20"
   },
   {
+   "id": "2027-01-09-valleybar-stlb3----funk---soul---jazz---world",
+   "date": "2027-01-09",
+   "time": "18:30",
+   "artist": "STLB3 // FUNK / SOUL / JAZZ / WORLD",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/stlb3-funk-soul-valley-bar-tickets/15112673?pl=valleybar",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-12-23"
+  },
+  {
    "id": "2027-01-09-vanburen-steely-dead",
    "date": "2027-01-09",
    "time": "20:00",
@@ -3213,6 +3273,18 @@
    "tickets": "https://www.ticketweb.com/event/buena-vista-social-club-performed-crescent-ballroom-tickets/15105493",
    "source": "https://www.crescentphx.com/tm-event/buena-vista-social-club-performed-by-cafe-jaleo/",
    "added": "2026-12-13"
+  },
+  {
+   "id": "2027-01-09-valleybar-130-club--hip-hop---r-b-w--dj-javin",
+   "date": "2027-01-09",
+   "time": "22:00",
+   "artist": "130 CLUB: HIP HOP + R&B w/ DJ JAVIN",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/130-club-hip-hop-valley-bar-tickets/15112583?pl=valleybar",
+   "source": "https://www.valleybarphx.com/",
+   "added": "2026-12-23"
   },
   {
    "id": "2027-01-09-rebellounge-chris-simpson",
@@ -3950,13 +4022,13 @@
   {
    "id": "2027-02-04-valleybar-city-of-the-sun",
    "date": "2027-02-04",
-   "time": "",
+   "time": "19:30",
    "artist": "City of the Sun",
    "support": "",
    "venue": "valleybar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43322688-city-of-the-sun-at-valley-bar",
-   "source": "https://www.songkick.com/concerts/43322688-city-of-the-sun-at-valley-bar",
+   "tickets": "https://www.ticketweb.com/event/new-date-moved-to-valley-valley-bar-tickets/14248404",
+   "source": "https://crescentphx.com/events/",
    "genreGuess": "Rock"
   },
   {
@@ -3971,6 +4043,18 @@
    "source": "https://www.livenation.com/event/17k8v0G61Lto1CB/blue-october",
    "genreGuess": "Rock",
    "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
+   "id": "2027-02-05-crescentballroom-elijah-scott",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "artist": "Elijah Scott",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/elijah-scott-the-person-crescent-ballroom-tickets/14394144",
+   "source": "https://crescentphx.com/events/",
+   "added": "2026-12-23"
   },
   {
    "id": "2027-02-05-azfinancial-polyphia",
@@ -4008,6 +4092,18 @@
    "source": "https://www.livenation.com/event/17k8v0G61LtK12k/blue-october",
    "genreGuess": "Rock",
    "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg"
+  },
+  {
+   "id": "2027-02-06-crescentballroom-daft-disko",
+   "date": "2027-02-06",
+   "time": "21:00",
+   "artist": "Daft Disko",
+   "support": "",
+   "venue": "crescentballroom",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/daft-disko-a-crescent-ballroom-tickets/15105623",
+   "source": "https://crescentphx.com/events/",
+   "added": "2026-12-23"
   },
   {
    "id": "2027-02-06-marqueetempe-dropkick-murphys",
@@ -4099,13 +4195,13 @@
   {
    "id": "2027-02-09-crescentballroom-galdive",
    "date": "2027-02-09",
-   "time": "",
+   "time": "19:30",
    "artist": "Galdive",
    "support": "rum·gold",
    "venue": "crescentballroom",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43497692-galdive-at-crescent-ballroom",
-   "source": "https://www.songkick.com/concerts/43497692-galdive-at-crescent-ballroom",
+   "tickets": "https://www.ticketweb.com/event/galdive-rumgold-a-friend-crescent-ballroom-tickets/14416034",
+   "source": "https://crescentphx.com/events/",
    "genreGuess": "Indie/Alt"
   },
   {
