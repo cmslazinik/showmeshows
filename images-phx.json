@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-23T10:36:23.326Z",
+ "updated": "2026-12-23T12:21:56.633Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -460,6 +460,10 @@
     "t": "The Recluse"
    }
   },
+  "daft disko": {
+   "none": true,
+   "checked": "2026-12-23"
+  },
   "danielle ponder": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b1/21/06/b1210695-ae63-74bc-356c-601960aeda37/cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -733,6 +737,10 @@
   "elias": {
    "none": true,
    "checked": "2026-12-02"
+  },
+  "elijah scott": {
+   "none": true,
+   "checked": "2026-12-23"
   },
   "emily ann roberts": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/36/b9/3e36b9cc-9f4f-629f-eca4-569d26012cef/196873523552.jpg/400x400bb.jpg",
@@ -1805,6 +1813,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "stlb3 funk soul jazz world": {
+   "none": true,
+   "checked": "2026-12-23"
+  },
   "sueno": {
    "none": true,
    "checked": "2026-12-19"
@@ -2251,6 +2263,11 @@
     "t": "Always"
    }
   },
+  "valley bar s 5th annual nye block party": {
+   "none": true,
+   "checked": "2026-12-23",
+   "skip": "event"
+  },
   "vansire": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/52/51/6e/52516e65-8c20-cc2b-aeaf-3452ab8c9c25/195729693104_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2397,6 +2414,10 @@
    "img": "https://i.ticketweb.com/i/00/13/64/46/83_Original.jpg?v=3",
    "src": "venue"
   },
+  "2026-12-30-valleybar-popular-underdog----post-suns-game-in-the-rose-room": {
+   "none": true,
+   "checked": "2026-12-23"
+  },
   "2026-12-30-vanburen-doknow": {
    "img": "https://s1.ticketm.net/dam/a/c4d/5bb3a3a2-34d9-4751-9923-60a605f7dc4d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "src": "venue"
@@ -2416,6 +2437,10 @@
   "2026-12-31-rhythmroom-jimi-primetime-smith": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2026-12-31-valleybar-valley-bar-s-5th-annual-nye-block-party-": {
+   "none": true,
+   "checked": "2026-12-23"
   },
   "2026-12-31-vanburen-emo-nite": {
    "img": "https://s1.ticketm.net/dam/a/bd6/32e3c503-5c23-4d1b-96fe-887a218c0bd6_1035051_TABLET_LANDSCAPE_LARGE_16_9.jpg",
@@ -2445,6 +2470,10 @@
    "none": true,
    "checked": "2026-12-22"
   },
+  "2027-01-02-valleybar-130-club--hip-hop---r-b-w--dj-jme-lee": {
+   "none": true,
+   "checked": "2026-12-23"
+  },
   "2027-01-02-valleybar-earthsurfaceopen----soul---reggae---house---amapiano---dancehall": {
    "img": "https://i.ticketweb.com/i/00/13/70/51/43_Edp.jpg?v=3",
    "src": "venue"
@@ -2468,6 +2497,10 @@
   "2027-01-08-rebellounge-lead-into-gold": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-01-08-valleybar-130-club--hip-hop---r-b-w--dj-james-why": {
+   "none": true,
+   "checked": "2026-12-23"
   },
   "2027-01-08-valleybar-heat-transfer-ep-release-show": {
    "img": "https://i.ticketweb.com/i/00/13/69/92/33_Edp.jpg?v=3",
@@ -2496,6 +2529,14 @@
   "2027-01-09-rebellounge-chris-simpson": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-01-09-valleybar-130-club--hip-hop---r-b-w--dj-javin": {
+   "none": true,
+   "checked": "2026-12-23"
+  },
+  "2027-01-09-valleybar-stlb3----funk---soul---jazz---world": {
+   "none": true,
+   "checked": "2026-12-23"
   },
   "2027-01-09-valleybar-super-drive-single-release-show": {
    "img": "https://i.ticketweb.com/i/00/13/66/95/13_Edp.jpg?v=7",
@@ -2745,6 +2786,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-02-05-crescentballroom-elijah-scott": {
+   "none": true,
+   "checked": "2026-12-23"
+  },
   "2027-02-05-rhythmroom-eddie-9v": {
    "none": true,
    "checked": "2026-12-17"
@@ -2752,6 +2797,10 @@
   "2027-02-05-vanburen-blue-october": {
    "img": "https://s1.ticketm.net/dam/a/472/1426901f-6f24-44ff-986e-54c2f1743472_TABLET_LANDSCAPE_LARGE_16_9.jpg",
    "src": "venue"
+  },
+  "2027-02-06-crescentballroom-daft-disko": {
+   "none": true,
+   "checked": "2026-12-23"
   },
   "2027-02-06-footprint-valentine-s-super-love-jam": {
    "none": true,
