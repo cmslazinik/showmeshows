@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:34:38Z",
+ "updated": "2026-12-23T10:35:11Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -5336,6 +5336,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-01-22-offbroadway-hard-rock-v--hardcore",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "artist": "Hard Rock V. Hardcore",
+   "support": "Threegon, Hang Your Hate, Inner City Witches, WISEMARY",
+   "venue": "offbroadway",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/hard-rock-v-hardcore-22-jan",
+   "source": "https://www.offbroadwaystl.com",
+   "added": "2026-12-23"
+  },
+  {
    "id": "2027-01-22-sheldon-tommy-emmanuel--cgp",
    "date": "2027-01-22",
    "time": "",
@@ -5778,6 +5790,19 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-12-orh-pop-punk-night-by-van-full-of-nuns",
+   "date": "2027-02-12",
+   "time": "20:00",
+   "artist": "Pop Punk Night by Van Full of Nuns",
+   "support": "",
+   "venue": "orh",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/84028149/pop-punk-night-by-van-full-of-nuns-stlouis-old-rock-house",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-23",
+   "ages": "All Ages"
+  },
+  {
    "id": "2027-02-12-pageant-badfish---a-tribute-to-sublime",
    "date": "2027-02-12",
    "time": "",
@@ -6198,6 +6223,18 @@
    "tickets": "https://www.redflagstl.com/shows/trapt-27-feb",
    "source": "https://www.redflagstl.com/shows",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-02-27-offbroadway-jed-harrelson",
+   "date": "2027-02-27",
+   "time": "",
+   "artist": "Jed Harrelson",
+   "support": "",
+   "venue": "offbroadway",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/jed-harrelson-27-feb",
+   "source": "https://www.offbroadwaystl.com",
+   "added": "2026-12-23"
   },
   {
    "id": "2027-02-28-factory-lake-street-dive",
@@ -7043,6 +7080,18 @@
    "source": "https://www.thefactorystl.com/events",
    "added": "2026-12-07",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-04-01-offbroadway-dear-maryanne---thoughts-on-bowling",
+   "date": "2027-04-01",
+   "time": "",
+   "artist": "Dear Maryanne & Thoughts On Bowling",
+   "support": "",
+   "venue": "offbroadway",
+   "price": "Ticketed",
+   "tickets": "https://www.offbroadwaystl.com/shows/dear-maryanne-01-apr",
+   "source": "https://www.offbroadwaystl.com",
+   "added": "2026-12-23"
   },
   {
    "id": "2027-04-02-hawthorn-sevendust",
