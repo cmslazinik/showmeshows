@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-22T09:55:03.724Z",
+ "updated": "2026-12-23T10:36:16.842Z",
  "artists": {
   "37": {
    "none": true,
@@ -563,8 +563,8 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-22",
-   "pvNone": "2026-11-23"
+   "last": "2026-12-23",
+   "pvNone": "2026-12-23"
   },
   "colorado symphony": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/31/9b/c1319be9-8b93-c97c-7221-c2db3f97e804/mzi.ltdhdjhy.jpg/400x400bb.jpg",
@@ -1109,10 +1109,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a7/4b/de/a74bde57-6e1a-5179-b640-d20ac76b6443/mzaf_17440000773883198156.plus.aac.p.m4a",
     "t": "Shy Girl"
    }
-  },
-  "hazel miller": {
-   "none": true,
-   "checked": "2026-12-10"
   },
   "he h": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c8/47/68/c84768a8-a82d-d5b5-08f4-20e3137331e9/859728213762_cover.jpg/400x400bb.jpg",
@@ -3340,22 +3336,6 @@
   }
  },
  "shows": {
-  "2026-12-22-boettcher-disney-s-the-muppet-christmas-carol-in-concert---colorado-symphony": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/Muppet-Christmas-Carol-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-22-buffalorose-hazel-miller": {
-   "none": true,
-   "checked": "2026-12-20"
-  },
-  "2026-12-22-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-22-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "2026-12-23-boettcher-disney-s-the-muppet-christmas-carol-in-concert---colorado-symphony": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/Muppet-Christmas-Carol-720x400-1.jpg",
    "src": "venue"
@@ -3374,7 +3354,7 @@
   },
   "2026-12-23-roxybroadway-open-jazz-jam": {
    "none": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-23"
   },
   "2026-12-23-stampede-ladies-night---noche-sonidera": {
    "img": "https://i.ticketweb.com/i/00/12/87/25/04_Edp.jpg?v=4",
@@ -5022,7 +5002,7 @@
   },
   "2027-05-24-redrocks-chris-tomlin-worship-under-the-stars": {
    "none": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-23"
   },
   "2027-05-25-redrocks-crowded-house---the-far-beyond-tour-2027": {
    "none": true,
@@ -5046,7 +5026,7 @@
   },
   "2027-06-03-redrocks-hermanos-guti-rrez": {
    "none": true,
-   "checked": "2026-12-13"
+   "checked": "2026-12-23"
   },
   "2027-06-07-redrocks-stick-figure": {
    "none": true,

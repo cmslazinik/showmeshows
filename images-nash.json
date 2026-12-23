@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-22T09:55:20.527Z",
+ "updated": "2026-12-23T10:36:23.340Z",
  "artists": {
   "amy grant": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/f7/93/e9/f793e94a-b1c5-e20b-4a6a-d7b4859e9b61/13UACIM70122.rgb.jpg/400x400bb.jpg",
@@ -8,7 +8,7 @@
    "appleId": 94363,
    "link": "https://music.apple.com/us/artist/amy-grant/94363",
    "checked": "2026-12-08",
-   "last": "2026-12-22",
+   "last": "2026-12-23",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/62/3f/ef/623fefa0-4f18-4f9a-496a-313cd01cbf9e/mzaf_7566889146956109718.plus.aac.p.m4a",
     "t": "Baby, Baby"
@@ -239,10 +239,6 @@
     "t": "In Color"
    }
   },
-  "jeff batson": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
   "joe bonamassa": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/cb/55/bacb559a-7a1b-a581-15ff-5800339dfaaa/0804879535645_Cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -360,10 +356,6 @@
     "t": "Symphony No. 5"
    }
   },
-  "new faces night": {
-   "none": true,
-   "checked": "2026-12-08"
-  },
   "new translations": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/92/fe/d7/92fed723-f0a1-d6f7-ab09-bb27d253efb1/093624841913.jpg/400x400bb.jpg",
    "src": "apple",
@@ -391,10 +383,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/32/03/9732034d-bc5e-b1e1-a608-5f7f607fc53d/mzaf_11009104696925653725.plus.aac.p.m4a",
     "t": "Wagon Wheel"
    }
-  },
-  "opry country christmas": {
-   "none": true,
-   "checked": "2026-12-17"
   },
   "randy rogers band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d10/h15/mzi.mftdvpqi.tif/400x400bb.jpg",
@@ -484,18 +472,6 @@
    "none": true,
    "checked": "2026-12-09"
   },
-  "tasha layton": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/aa/26/91/aa269155-0208-6354-4c0b-b4e3f32cc71e/810539025272.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 991916276,
-   "link": "https://music.apple.com/us/artist/tasha-layton/991916276",
-   "checked": "2026-12-09",
-   "last": "2026-12-22",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/39/21/db392140-6474-cbd5-c6f7-7be4effa1c72/mzaf_12359419658160854461.plus.aac.p.m4a",
-    "t": "Look What You've Done"
-   }
-  },
   "the babys": {
    "none": true,
    "checked": "2026-12-09"
@@ -580,10 +556,6 @@
     "t": "Anymore"
    }
   },
-  "ty herndon and payton rae": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
   "windhand": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/0c/43/bb/0c43bb56-1543-74c7-9766-12df1a1dbdce/781676723621.jpg/400x400bb.jpg",
    "src": "apple",
@@ -611,26 +583,6 @@
   }
  },
  "shows": {
-  "2026-12-22-basementnash-new-faces-night": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-22-bluebirdcafe-jeff-batson": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-22-grandoleopry-tasha-layton": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-22-ryman-amy-grant": {
-   "img": "https://images.discovery-prod.axs.com/2026/03/uploadedimage_69bab4bf55261.jpg",
-   "src": "venue"
-  },
-  "2026-12-22-thirdlindsley-ty-herndon-and-payton-rae": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "2026-12-23-citywinerynash-harlem": {
    "none": true,
    "checked": "2026-12-18"
