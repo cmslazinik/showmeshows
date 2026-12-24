@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-21T11:21:10Z",
+ "updated": "2026-12-24T12:10:00Z",
  "note": "Denver-area listings, refreshed every morning by a scheduled task.",
- "lastDeep": "2026-11-21",
+ "lastDeep": "2026-12-24",
  "shows": [
   {
    "id": "2026-11-12-trident-bitterroot",
@@ -7246,6 +7246,18 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2026-12-24-redrocks-christmas-in-color",
+   "date": "2026-12-24",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-36/",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2026-12-26-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-",
    "date": "2026-12-26",
    "time": "13:00",
@@ -7257,6 +7269,18 @@
    "source": "https://coloradoballet.org/The-Nutcracker",
    "added": "2026-11-12",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-26-redrocks-christmas-in-color",
+   "date": "2026-12-26",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-1/",
+   "added": "2026-12-24"
   },
   {
    "id": "2026-12-26-littlebear-jakarta-feat--isaac-points",
@@ -7347,6 +7371,18 @@
    "added": "2026-12-21"
   },
   {
+   "id": "2026-12-27-redrocks-christmas-in-color",
+   "date": "2026-12-27",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-2/",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2026-12-27-larumba-salsa-sundays-at-la-rumba",
    "date": "2026-12-27",
    "time": "19:00",
@@ -7372,6 +7408,42 @@
    "source": "https://nocturnejazz.com/music?date=2026-12-01",
    "added": "2026-11-12",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-12-28-redrocks-christmas-in-color",
+   "date": "2026-12-28",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-3/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "2026-12-29-redrocks-christmas-in-color",
+   "date": "2026-12-29",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-4/",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "2026-12-30-redrocks-christmas-in-color",
+   "date": "2026-12-30",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-5/",
+   "added": "2026-12-24"
   },
   {
    "id": "2026-12-30-dazzle-otis-taylor",
@@ -7422,6 +7494,18 @@
    "tickets": "https://www.bouldertheater.com/",
    "source": "https://songkick.com/venues/30382-boulder-theater/calendar",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2026-12-31-redrocks-christmas-in-color",
+   "date": "2026-12-31",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-6/",
+   "added": "2026-12-24"
   },
   {
    "id": "2026-12-31-boettcher-a-night-in-vienna---colorado-symphony",
@@ -7551,6 +7635,18 @@
    "genreGuess": "Cover/Tribute"
   },
   {
+   "id": "2027-01-01-redrocks-christmas-in-color",
+   "date": "2027-01-01",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-7/",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-01-01-globehall-michael-morrow---the-culprits",
    "date": "2027-01-01",
    "time": "20:00",
@@ -7597,6 +7693,18 @@
    "tickets": "https://www.axs.com/venues/101141",
    "source": "https://songkick.com/venues/537-ogden-theatre/calendar",
    "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2027-01-02-redrocks-christmas-in-color",
+   "date": "2027-01-02",
+   "time": "17:00",
+   "artist": "Christmas in Color",
+   "support": "",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://wonderteam.ticketspice.com/christmas-in-color-red-rocks-26",
+   "source": "https://www.redrocksonline.com/events/christmas-in-color-2-8/",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-01-02-globehall-waiting-for-dani",
@@ -7989,6 +8097,19 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-01-12-boettcher-dr--martin-luther-king--jr--tribute",
+   "date": "2027-01-12",
+   "time": "19:00",
+   "artist": "Dr. Martin Luther King, Jr. Tribute",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7961",
+   "source": "https://tickets.coloradosymphony.org/7961",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-01-13-paramount-the-temptations",
    "date": "2027-01-13",
    "time": "",
@@ -8188,6 +8309,19 @@
    "added": "2026-12-17"
   },
   {
+   "id": "2027-01-16-boettcher-vivaldi-the-four-seasons-recomposed---mozart-no--25",
+   "date": "2027-01-16",
+   "time": "19:30",
+   "artist": "Vivaldi The Four Seasons Recomposed & Mozart No. 25",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7780",
+   "source": "https://tickets.coloradosymphony.org/7780",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-01-16-otherside-squash",
    "date": "2027-01-16",
    "time": "20:00",
@@ -8288,6 +8422,19 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-01-17-boettcher-vivaldi-the-four-seasons-recomposed---mozart-no--25",
+   "date": "2027-01-17",
+   "time": "13:00",
+   "artist": "Vivaldi The Four Seasons Recomposed & Mozart No. 25",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7780",
+   "source": "https://tickets.coloradosymphony.org/7780",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-01-17-globehall-global-sound-studios-advanced-bands",
    "date": "2027-01-17",
    "time": "16:00",
@@ -8349,6 +8496,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-21-boettcher-philip-glass--celebrating-90-years",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "artist": "Philip Glass: Celebrating 90 Years",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7952",
+   "source": "https://tickets.coloradosymphony.org/7952",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-01-21-larimer-dev",
    "date": "2027-01-21",
    "time": "20:00",
@@ -8385,6 +8545,19 @@
    "tickets": "https://www.cervantesmasterpiece.com/events",
    "source": "https://www.cervantesmasterpiece.com/events",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-01-22-boettcher-dyao-side-by-side",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "artist": "DYAO Side-by-Side",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Free",
+   "tickets": "https://tickets.coloradosymphony.org/7962",
+   "source": "https://tickets.coloradosymphony.org/7962",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-01-22-cervantes-lotus",
@@ -8483,6 +8656,19 @@
    "tickets": "https://www.etix.com/ticket/p/57717583/lostnote-wkevin-bangadam-hill-and-the-itty-bitty-ditty-committee-denver-larimer-lounge?partner_id=100",
    "source": "https://www.etix.com/ticket/p/57717583/lostnote-wkevin-bangadam-hill-and-the-itty-bitty-ditty-committee-denver-larimer-lounge?partner_id=100",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-01-23-boettcher-revolution--the-music-of-the-beatles",
+   "date": "2027-01-23",
+   "time": "19:30",
+   "artist": "Revolution: The Music of The Beatles",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7915",
+   "source": "https://tickets.coloradosymphony.org/7915",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-01-23-cervantes-lotus",
@@ -8672,6 +8858,19 @@
    "genreGuess": "Funk/Jam"
   },
   {
+   "id": "2027-01-29-boettcher-rachmaninoff-s-3rd-symphony---stewart-goodyear",
+   "date": "2027-01-29",
+   "time": "19:30",
+   "artist": "Rachmaninoff's 3rd Symphony & Stewart Goodyear",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7781",
+   "source": "https://tickets.coloradosymphony.org/7781",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-01-29-cervantes-paul-wall",
    "date": "2027-01-29",
    "time": "20:00",
@@ -8761,6 +8960,19 @@
    "status": "soldout"
   },
   {
+   "id": "2027-01-30-boettcher-rachmaninoff-s-3rd-symphony---stewart-goodyear",
+   "date": "2027-01-30",
+   "time": "19:30",
+   "artist": "Rachmaninoff's 3rd Symphony & Stewart Goodyear",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7781",
+   "source": "https://tickets.coloradosymphony.org/7781",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-01-30-globehall-five-minutes-out",
    "date": "2027-01-30",
    "time": "20:00",
@@ -8771,6 +8983,18 @@
    "tickets": "https://globehall.com/events/",
    "source": "https://globehall.com/events/",
    "added": "2026-12-21"
+  },
+  {
+   "id": "2027-01-30-ogden-fly",
+   "date": "2027-01-30",
+   "time": "20:00",
+   "artist": "FLY",
+   "support": "",
+   "venue": "ogden",
+   "price": "Ticketed",
+   "tickets": "https://cervantesmasterpiece.com/event/fly-at-ogden-theatre/ogden-theatre/denver-colorado/",
+   "source": "https://cervantesmasterpiece.com/event/fly-at-ogden-theatre/ogden-theatre/denver-colorado/",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-01-30-otherside-papajay",
@@ -8820,6 +9044,19 @@
    "tickets": "https://www.axs.com/venues/127278",
    "source": "https://www.songkick.com/venues/4184264-mission-ballroom/calendar",
    "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2027-01-31-boettcher-rachmaninoff-s-3rd-symphony---stewart-goodyear",
+   "date": "2027-01-31",
+   "time": "13:00",
+   "artist": "Rachmaninoff's 3rd Symphony & Stewart Goodyear",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7781",
+   "source": "https://tickets.coloradosymphony.org/7781",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-01-31-cervantes-party-pupils--yacht-house--2nd-night-",
@@ -8958,6 +9195,19 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
+   "id": "2027-02-05-boettcher-the-lord-of-the-rings--the-return-of-the-king---in-concert",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "artist": "The Lord of the Rings: The Return of the King – In Concert",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7865",
+   "source": "https://tickets.coloradosymphony.org/7865",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-02-05-otherside-satsang",
    "date": "2027-02-05",
    "time": "20:00",
@@ -8983,6 +9233,18 @@
    "added": "2026-11-21",
    "ages": "18+",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-02-05-larimer-no-static",
+   "date": "2027-02-05",
+   "time": "21:00",
+   "artist": "No Static",
+   "support": "",
+   "venue": "larimer",
+   "price": "Ticketed",
+   "tickets": "https://larimerlounge.com/event/no-static/larimer-lounge/denver-colorado/",
+   "source": "https://larimerlounge.com/event/no-static/larimer-lounge/denver-colorado/",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-02-05-mission-lumasi-and-chmura",
@@ -9020,6 +9282,19 @@
    "tickets": "https://www.etix.com/ticket/p/85178598/prism-breakwampus-cat-third-turn-denver-larimer-lounge?partner_id=100",
    "source": "https://www.etix.com/ticket/p/85178598/prism-breakwampus-cat-third-turn-denver-larimer-lounge?partner_id=100",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-02-06-boettcher-the-lord-of-the-rings--the-return-of-the-king---in-concert",
+   "date": "2027-02-06",
+   "time": "19:00",
+   "artist": "The Lord of the Rings: The Return of the King – In Concert",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7865",
+   "source": "https://tickets.coloradosymphony.org/7865",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-02-06-otherside-untz-is-dead--15th-annual-bob-marley-birthday-celebration-",
@@ -9119,6 +9394,31 @@
    "source": "https://www.songkick.com/venues/224-marquis-theater/calendar",
    "added": "2026-12-10",
    "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2027-02-07-boettcher-the-lord-of-the-rings--the-return-of-the-king---in-concert",
+   "date": "2027-02-07",
+   "time": "14:00",
+   "artist": "The Lord of the Rings: The Return of the King – In Concert",
+   "support": "",
+   "venue": "boettcher",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://tickets.coloradosymphony.org/7865",
+   "source": "https://tickets.coloradosymphony.org/7865",
+   "added": "2026-12-24"
+  },
+  {
+   "id": "2027-02-07-larimer-black-dagger-presents--reapthehaunted",
+   "date": "2027-02-07",
+   "time": "17:00",
+   "artist": "Black Dagger Presents: Reapthehaunted",
+   "support": "Eramis, Burning Silence",
+   "venue": "larimer",
+   "price": "Ticketed",
+   "tickets": "https://larimerlounge.com/event/black-dagger-presents-reapthehaunted-w-eramis-burning-silence/larimer-lounge/denver-colorado/",
+   "source": "https://larimerlounge.com/event/black-dagger-presents-reapthehaunted-w-eramis-burning-silence/larimer-lounge/denver-colorado/",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-02-07-marquis-el-david-aguilar",
@@ -9851,6 +10151,19 @@
    "added": "2026-12-17"
   },
   {
+   "id": "2027-02-25-otherside-for-the-good-times---a-tribute-to-elvis",
+   "date": "2027-02-25",
+   "time": "20:00",
+   "artist": "For The Good Times – A Tribute to Elvis",
+   "support": "Bloodkin",
+   "venue": "otherside",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://cervantesmasterpiece.com/event/for-the-good-times-a-tribute-to-elvis-ft-robby-peoples-neal-evans-matt-flaherty-eric-luba-more-w-special-guest-bloodkin/cervantes-other-side/denver-colorado/",
+   "source": "https://cervantesmasterpiece.com/event/for-the-good-times-a-tribute-to-elvis-ft-robby-peoples-neal-evans-matt-flaherty-eric-luba-more-w-special-guest-bloodkin/cervantes-other-side/denver-colorado/",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-02-25-bluebird-1tbsp",
    "date": "2027-02-25",
    "time": "",
@@ -10420,6 +10733,18 @@
    "added": "2026-12-21"
   },
   {
+   "id": "2027-03-12-cervantes-bluegrass-generals",
+   "date": "2027-03-12",
+   "time": "20:00",
+   "artist": "Bluegrass Generals",
+   "support": "",
+   "venue": "cervantes",
+   "price": "Ticketed",
+   "tickets": "https://cervantesmasterpiece.com/event/bluegrass-generals-ft-chris-pandolfi-andy-hall-luke-black-more-w-silas-herman-the-tone-unit-friday-3-12/cervantes-masterpiece-ballroom/denver-colorado/",
+   "source": "https://cervantesmasterpiece.com/event/bluegrass-generals-ft-chris-pandolfi-andy-hall-luke-black-more-w-silas-herman-the-tone-unit-friday-3-12/cervantes-masterpiece-ballroom/denver-colorado/",
+   "added": "2026-12-24"
+  },
+  {
    "id": "2027-03-12-otherside-habitaat",
    "date": "2027-03-12",
    "time": "21:00",
@@ -10479,6 +10804,18 @@
    "tickets": "https://www.cervantesmasterpiece.com/events",
    "source": "https://www.cervantesmasterpiece.com/events",
    "added": "2026-12-17"
+  },
+  {
+   "id": "2027-03-13-cervantes-bluegrass-generals",
+   "date": "2027-03-13",
+   "time": "20:00",
+   "artist": "Bluegrass Generals",
+   "support": "",
+   "venue": "cervantes",
+   "price": "Ticketed",
+   "tickets": "https://cervantesmasterpiece.com/event/bluegrass-generals-ft-chris-pandolfi-andy-hall-luke-black-drury-anderson-emma-rose-w-bonfire-dub-saturday-3-13/cervantes-masterpiece-ballroom/denver-colorado/",
+   "source": "https://cervantesmasterpiece.com/event/bluegrass-generals-ft-chris-pandolfi-andy-hall-luke-black-drury-anderson-emma-rose-w-bonfire-dub-saturday-3-13/cervantes-masterpiece-ballroom/denver-colorado/",
+   "added": "2026-12-24"
   },
   {
    "id": "2027-03-13-mission-heyz",
@@ -11492,7 +11829,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1700595/barry-can-t-swim-tickets?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/barry-can-t-swim-1700595/",
    "added": "2026-12-07",
    "genreGuess": "Electronic/DJ"
   },
@@ -11977,7 +12314,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1732841?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/jack-white-1732841/",
    "added": "2026-12-10",
    "genreGuess": "Rock"
   },
@@ -12028,7 +12365,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1744559/wooli-tickets",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/wooli-1744559/",
    "added": "2026-12-17"
   },
   {
@@ -12052,7 +12389,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1737267/hudson-westbrook-tickets",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/hudson-westbrook-1737267/",
    "added": "2026-12-17"
   },
   {
@@ -12330,7 +12667,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1705149/chris-tomlin-worship-under-the-stars-tickets?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/chris-tomlin-worship-under-the-stars-1705149/",
    "added": "2026-11-23",
    "genreGuess": "Gospel/Christian"
   },
@@ -12343,7 +12680,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1732835?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/crowded-house-1732835/",
    "added": "2026-12-10",
    "genreGuess": "Rock"
   },
@@ -12382,7 +12719,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1737163/primus-spring-2027-tickets",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/primus-1737163/",
    "added": "2026-12-17"
   },
   {
@@ -12394,7 +12731,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1698248/nelly---ashanti-tickets?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/nelly-ashanti-1698248/",
    "added": "2026-12-07",
    "genreGuess": "Hip-Hop/Rap"
   },
@@ -12407,7 +12744,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.redrocksonline.com/events",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/hermanos-gutierrez-1718688/",
    "added": "2026-12-03",
    "genreGuess": "Latin"
   },
@@ -12420,7 +12757,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1651189/stick-figure-tickets?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/stick-figure-1651189/",
    "added": "2026-12-07",
    "genreGuess": "Reggae/Ska"
   },
@@ -12433,7 +12770,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1712974?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/jackson-browne-1712974/",
    "added": "2026-12-10",
    "genreGuess": "Singer-Songwriter"
   },
@@ -12472,7 +12809,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1730159/big-head-todd-and-the-monsters-tickets?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/big-head-todd-and-the-monsters-1730159/",
    "added": "2026-12-14"
   },
   {
@@ -12484,19 +12821,19 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.axs.com/events/1722566/heilung-tickets?skin=redrocks",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/heilung-1722566/",
    "added": "2026-12-14"
   },
   {
    "id": "2027-06-18-redrocks-wiz-khalifa",
    "date": "2027-06-18",
-   "time": "",
+   "time": "18:00",
    "artist": "Wiz Khalifa",
    "support": "Fetty Wap, OhGeesy, Chevy Woods, DJ Bonics",
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.redrocksonline.com/events/wiz-khalifa-1725128/",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/wiz-khalifa-1725128/",
    "added": "2026-12-17"
   },
   {
@@ -12508,7 +12845,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.redrocksonline.com/events",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/o-a-r-ys-colorado-road-trip-2027-1732813/",
    "added": "2026-12-21"
   },
   {
@@ -12520,7 +12857,7 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.redrocksonline.com/events",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/stephen-wilson-jr-y-impression-of-a-human-tour-1699382/",
    "added": "2026-12-21"
   },
   {
@@ -12532,8 +12869,20 @@
    "venue": "redrocks",
    "price": "Ticketed",
    "tickets": "https://www.redrocksonline.com/events",
-   "source": "https://www.redrocksonline.com/events",
+   "source": "https://www.redrocksonline.com/events/papa-roach-rise-of-the-roach-tour-w-ice-nine-kills-ninth-key-1660146/",
    "added": "2026-12-21"
+  },
+  {
+   "id": "2027-06-24-redrocks-third-eye-blind---311",
+   "date": "2027-06-24",
+   "time": "18:15",
+   "artist": "Third Eye Blind & 311",
+   "support": "Saves The Day",
+   "venue": "redrocks",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1731000/third-eye-blind-311-tickets?skin=redrocks",
+   "source": "https://www.redrocksonline.com/events/third-eye-blind-311-1731000/",
+   "added": "2026-12-24"
   }
  ]
 }
