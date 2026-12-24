@@ -47,7 +47,8 @@
     "type": "Club",
     "cap": 400,
     "lat": 38.6155,
-    "lon": -90.1957
+    "lon": -90.1957,
+    "ig": "oldrockhousestl"
   },
   "offbroadway": {
     "name": "Off Broadway",
@@ -127,7 +128,8 @@
     "lat": 38.656,
     "lon": -90.3075,
     "lab": "nw",
-    "transit": "Delmar Loop MetroLink (short walk)"
+    "transit": "Delmar Loop MetroLink (short walk)",
+    "ig": "blueberryhillstl"
   },
   "golden": {
     "name": "The Golden Record",
@@ -145,7 +147,8 @@
     "area": "Metro East",
     "type": "Theater",
     "lat": 38.8129,
-    "lon": -89.9532
+    "lon": -89.9532,
+    "ig": "wildeytheatre"
   },
   "pops": {
     "name": "Pop's Nightclub & Concert Venue",
