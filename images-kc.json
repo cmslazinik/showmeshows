@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-23T10:36:23.318Z",
+ "updated": "2026-12-24T09:55:19.950Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -185,7 +185,7 @@
    "link": "https://music.apple.com/us/artist/comehelpglo/1743324158",
    "checked": "2026-11-24",
    "last": "2027-03-09",
-   "pvNone": "2026-11-24"
+   "pvNone": "2026-12-24"
   },
   "conor oberst": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/61/41/c6/6141c622-ed23-baed-e618-a1f640fcaee6/075597956054.jpg/400x400bb.jpg",
@@ -550,7 +550,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-symphony/215824247",
    "checked": "2026-11-18",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/60/21/0d6021c0-6021-096a-50e7-12bb0b8951ec/mzaf_11541663737041635755.plus.aac.p.m4a",
     "t": "American Symphony: III. Rondo"
@@ -765,7 +765,7 @@
    "link": "https://music.apple.com/us/artist/natalie-macmaster-and-donnell-leahy/1613664908",
    "checked": "2026-11-20",
    "last": "2027-04-24",
-   "pvNone": "2026-11-24"
+   "pvNone": "2026-12-24"
   },
   "nathaniel rateliff and the night sweats": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/7b/8f/fa7b8f66-da81-7cb4-a1a8-38ebb38f5c7b/21CRGIM28140.rgb.jpg/400x400bb.jpg",
@@ -1320,10 +1320,6 @@
   }
  },
  "shows": {
-  "2026-12-23-kauffman-kansas-city-symphony--the-polar-express-in-concert": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "2026-12-24-kauffman-kansas-city-symphony--the-polar-express-in-concert": {
    "none": true,
    "checked": "2026-12-17"
@@ -1378,7 +1374,7 @@
   },
   "2027-01-08-granadalawrence-queens-of-country": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-01-08-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony": {
    "none": true,
@@ -1402,7 +1398,7 @@
   },
   "2027-01-14-kctruman-nardo-wick": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-01-15-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart": {
    "none": true,
@@ -1514,11 +1510,11 @@
   },
   "2027-01-30-kauffman-twilight-in-concert": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-01-30-kctruman-reggaeton-rave": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-01-30-knuckleheads-eric-johanson": {
    "none": true,
@@ -1750,7 +1746,7 @@
   },
   "2027-03-05-granadalawrence-nirvana-grunge-night": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-03-05-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life": {
    "none": true,
@@ -1810,7 +1806,7 @@
   },
   "2027-03-09-kctruman-comehelpglo": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-03-10-kauffman-pink-martini": {
    "none": true,
@@ -1830,7 +1826,7 @@
   },
   "2027-03-13-granadalawrence-2000-s-rave": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-03-13-kauffman-kansas-city-symphony--tropical-rock-for-five-o-clock-somewhere--jimmy-buffett-and-friends": {
    "none": true,
@@ -1866,7 +1862,7 @@
   },
   "2027-03-20-granadalawrence-power-trip": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-03-20-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
@@ -2018,7 +2014,7 @@
   },
   "2027-04-13-granadalawrence-b-a": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-04-13-kauffman-lang-lang": {
    "none": true,
@@ -2062,7 +2058,7 @@
   },
   "2027-04-21-granadalawrence-shadow-of-intent": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-04-23-bottleneck-howling-giant": {
    "none": true,

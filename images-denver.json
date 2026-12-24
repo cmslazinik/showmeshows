@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-23T10:36:16.842Z",
+ "updated": "2026-12-24T09:55:04.674Z",
  "artists": {
   "37": {
    "none": true,
@@ -563,7 +563,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-23",
+   "last": "2026-12-24",
    "pvNone": "2026-12-23"
   },
   "colorado symphony": {
@@ -572,7 +572,7 @@
    "link": "https://music.apple.com/us/artist/colorado-symphony/29769512",
    "checked": "2026-11-18",
    "last": "2027-01-03",
-   "pvNone": "2026-11-24"
+   "pvNone": "2026-12-24"
   },
   "colorado symphony with yumi hwang williams": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c1/31/9b/c1319be9-8b93-c97c-7221-c2db3f97e804/mzi.ltdhdjhy.jpg/400x400bb.jpg",
@@ -731,10 +731,6 @@
   "diamante": {
    "none": true,
    "checked": "2026-12-10"
-  },
-  "disney s the muppet christmas carol in concert colorado symphony": {
-   "none": true,
-   "checked": "2026-12-19"
   },
   "don omar": {
    "none": true,
@@ -1591,10 +1587,6 @@
     "t": "Bulletproof"
    }
   },
-  "ladies night and noche sonidera": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "lambrini girls": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/54/74/4f547436-b0c2-b61b-f87a-9b778652408d/4250506850869_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1958,10 +1950,6 @@
     "t": "Save My Soul"
    }
   },
-  "nocturne holiday sessions": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "nora en pure presents purified red rocks": {
    "none": true,
    "checked": "2026-12-17",
@@ -2041,18 +2029,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "open house feat tattunes takeover": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "open house feat tok about it ugly sweater party": {
    "none": true,
    "checked": "2026-12-17",
    "skip": "event"
-  },
-  "open jazz jam": {
-   "none": true,
-   "checked": "2026-11-29"
   },
   "orca": {
    "none": true,
@@ -3336,30 +3316,6 @@
   }
  },
  "shows": {
-  "2026-12-23-boettcher-disney-s-the-muppet-christmas-carol-in-concert---colorado-symphony": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/Muppet-Christmas-Carol-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-23-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-23-larimer-open-house-feat--tattunes-takeover": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-23-nocturne-nocturne-holiday-sessions--the-david-mesquitic-quintet": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-23-roxybroadway-open-jazz-jam": {
-   "none": true,
-   "checked": "2026-12-23"
-  },
-  "2026-12-23-stampede-ladies-night---noche-sonidera": {
-   "img": "https://i.ticketweb.com/i/00/12/87/25/04_Edp.jpg?v=4",
-   "src": "venue"
-  },
   "2026-12-24-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
    "checked": "2026-12-18"
@@ -5046,11 +5002,11 @@
   },
   "2027-06-12-redrocks-big-head-todd-and-the-monsters": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-06-13-redrocks-heilung": {
    "none": true,
-   "checked": "2026-12-14"
+   "checked": "2026-12-24"
   },
   "2027-06-18-redrocks-wiz-khalifa": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/08090516/wiz-khalifa-tickets_06-18-27_18_6b177b3775671.png",
