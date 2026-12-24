@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-24T09:55:04.674Z",
+ "updated": "2026-12-24T11:26:14.434Z",
  "artists": {
   "37": {
    "none": true,
@@ -355,6 +355,11 @@
     "t": "Madeline"
    }
   },
+  "black dagger presents": {
+   "none": true,
+   "checked": "2026-12-24",
+   "skip": "event"
+  },
   "blighted": {
    "none": true,
    "checked": "2026-12-17"
@@ -373,6 +378,10 @@
   "blue oyster cult and uriah heep": {
    "none": true,
    "checked": "2026-12-20"
+  },
+  "bluegrass generals": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "bo staloch": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/18/93/04189383-12c9-8fdd-a9df-da7c0cb892f8/24UM1IM09990.rgb.jpg/400x400bb.jpg",
@@ -511,6 +520,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a0/6f/17/a06f1799-4e94-02d4-db8d-60d10feab495/mzaf_3913032410654580171.plus.aac.p.m4a",
     "t": "Good News Of Great Joy"
    }
+  },
+  "christmas in color": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "cid": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music62/v4/bb/7f/1a/bb7f1acf-126a-a9f4-f441-4295251fcdad/075679905796.jpg/400x400bb.jpg",
@@ -736,6 +749,10 @@
    "none": true,
    "checked": "2026-12-19"
   },
+  "dr martin luther king jr tribute": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
   "drew s blues and boogaloos feat derek banach": {
    "none": true,
    "checked": "2026-12-19"
@@ -762,6 +779,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/8a/d4/b8/8ad4b860-af5d-15ba-7bfb-ff90577c08de/mzaf_14015330544388678975.plus.aac.p.m4a",
     "t": "I Wish You Would (feat. Skerik & Troy Andrews)"
    }
+  },
+  "dyao side by side": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "dylan scott": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/07/9c/b7/079cb7f8-e67b-970d-8896-33b6f63e8a38/Dylan_Scott_Cover.jpg/400x400bb.jpg",
@@ -880,6 +901,14 @@
   "flans": {
    "none": true,
    "checked": "2026-12-20"
+  },
+  "fly": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
+  "for the good times a tribute to elvis": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "forager": {
    "none": true,
@@ -1939,6 +1968,10 @@
     "t": "tokyo"
    }
   },
+  "no static": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
   "noah rinker": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d5/90/cb/d590cb88-d6f5-78f3-1872-8cfe6d6e81e4/093624839286.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2168,6 +2201,18 @@
     "t": "Mercy"
    }
   },
+  "philip glass": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/bc/5a/d1/bc5ad1cf-17f6-628e-dcad-8683dd321170/contsched.apmmhmuv.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 791154,
+   "link": "https://music.apple.com/us/artist/philip-glass/791154",
+   "checked": "2026-12-24",
+   "last": "2027-01-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/00/8e/f6/008ef6a5-b267-adad-ad5c-b22e344e9bc1/mzaf_8545230674105960563.plus.aac.p.m4a",
+    "t": "Opening"
+   }
+  },
   "phrva": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/fd/7d/99/fd7d9913-66e5-9a14-057c-67810bdebaf1/25SYMIM22542.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2278,6 +2323,10 @@
     "t": "No One Knows"
    }
   },
+  "rachmaninoff s 3rd symphony and stewart goodyear": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
   "radio free alice": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/ed/6e/07ed6e4c-5ad1-462a-7d81-5f3f72b168ea/075679560346.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2347,6 +2396,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e4/b8/8c/e4b88c3a-882c-244f-d2d0-1caec97d06da/mzaf_4261596819870939871.plus.aac.p.m4a",
     "t": "I Won’t Cry"
    }
+  },
+  "revolution": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "richard thompson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/84/fa/fe/84fafe4c-a216-e110-2669-d7b7d679af81/886444698627.jpg/400x400bb.jpg",
@@ -2955,6 +3008,15 @@
     "t": "Honey"
    }
   },
+  "the lord of the rings": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/22/b8/97/mzi.tjzmyivc.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 3991450,
+   "link": "https://music.apple.com/us/artist/the-lord-of-the-rings/3991450",
+   "checked": "2026-12-24",
+   "last": "2027-02-05",
+   "pvNone": "2026-12-24"
+  },
   "the movement and collie buddz": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c5/a3/87/c5a38731-8698-1fda-f166-8b99dbc5ea9a/193872250861_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3048,6 +3110,18 @@
    "checked": "2026-11-20",
    "last": "2027-04-09",
    "pvNone": "2026-11-27"
+  },
+  "third eye blind and 311": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/42/21/mzi.uiahpqeo.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 733629,
+   "link": "https://music.apple.com/us/artist/third-eye-blind/733629",
+   "checked": "2026-12-24",
+   "last": "2027-06-24",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a3/f7/5f/a3f75f95-b6d1-0ae3-7d92-cbaf7ece7411/mzaf_1266828192416438605.plus.aac.p.m4a",
+    "t": "How's It Going to Be"
+   }
   },
   "till lindemann": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/b0/a6/b8/b0a6b839-7356-9fb8-8754-9befce010a1d/21UMGIM40540.rgb.jpg/400x400bb.jpg",
@@ -3200,6 +3274,10 @@
    "none": true,
    "checked": "2026-12-20"
   },
+  "vivaldi the four seasons recomposed and mozart no 25": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
   "vs self": {
    "none": true,
    "checked": "2026-12-10",
@@ -3320,6 +3398,10 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "2026-12-24-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
+  },
   "2026-12-26-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
    "checked": "2026-12-18"
@@ -3339,6 +3421,10 @@
   "2026-12-26-ogden-sidequest": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "2026-12-26-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
   },
   "2026-12-27-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
@@ -3360,6 +3446,18 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "2026-12-27-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
+  },
+  "2026-12-28-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
+  },
+  "2026-12-29-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
+  },
   "2026-12-30-bouldertheater-the-infamous-stringdusters": {
    "none": true,
    "checked": "2026-12-18"
@@ -3374,6 +3472,10 @@
   },
   "2026-12-30-otherside-deadphish-orchestra": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/deadphish-orchestra-w-rado-wednesday-12-30.jpeg",
+   "src": "venue"
+  },
+  "2026-12-30-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
    "src": "venue"
   },
   "2026-12-31-boettcher-a-night-in-vienna---colorado-symphony": {
@@ -3416,6 +3518,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/deadphish-orchestra-w-rado-wednesday-12-30.jpeg",
    "src": "venue"
   },
+  "2026-12-31-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
+  },
   "2027-01-01-globehall-michael-morrow---the-culprits": {
    "none": true,
    "checked": "2026-12-21"
@@ -3431,6 +3537,10 @@
   "2027-01-01-ogden-umphrey-s-mcgee": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "2027-01-01-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
   },
   "2027-01-02-cervantes-itchy-o": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/itchy-o-w-legs-the-band.jpeg",
@@ -3451,6 +3561,10 @@
   "2027-01-02-mission-pretty-lights": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "2027-01-02-redrocks-christmas-in-color": {
+   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
+   "src": "venue"
   },
   "2027-01-03-boettcher-colorado-symphony--an-evening-of-mozart--christopher-dragon--cond---yumi-hwang-williams--basil-vendryes-": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/2627-an-afternoon-of-mozart-720x400-1.jpg",
@@ -3556,6 +3670,10 @@
    "img": "https://larimerlounge.com/wp-content/uploads/2026/10/bj-barham-of-american-aquarium.jpeg",
    "src": "venue"
   },
+  "2027-01-12-boettcher-dr--martin-luther-king--jr--tribute": {
+   "img": "https://coloradosymphony.org/app/uploads/2022/10/MLK-720x400-1.jpg",
+   "src": "venue"
+  },
   "2027-01-13-paramount-the-temptations": {
    "none": true,
    "checked": "2026-12-18"
@@ -3616,6 +3734,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/other-brothers-allman-brothers-band-tribute-w-taylor-scott-band-vinyl-release-show.jpeg",
    "src": "venue"
   },
+  "2027-01-16-boettcher-vivaldi-the-four-seasons-recomposed---mozart-no--25": {
+   "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-7-Four-Seasons-Richter-720x400-2.jpg",
+   "src": "venue"
+  },
   "2027-01-16-cervantes-yonder-mountain-string-band": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/yonder-mountain-string-band-w-remedy-tree-friday-1-15-1.jpeg",
    "src": "venue"
@@ -3652,6 +3774,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/squash-w-huck-n-pray-bluehouse.jpeg",
    "src": "venue"
   },
+  "2027-01-17-boettcher-vivaldi-the-four-seasons-recomposed---mozart-no--25": {
+   "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-7-Four-Seasons-Richter-720x400-2.jpg",
+   "src": "venue"
+  },
   "2027-01-17-globehall-global-sound-studios-advanced-bands": {
    "none": true,
    "checked": "2026-12-21"
@@ -3672,6 +3798,10 @@
    "none": true,
    "checked": "2026-12-20"
   },
+  "2027-01-21-boettcher-philip-glass--celebrating-90-years": {
+   "img": "https://coloradosymphony.org/app/uploads/2022/10/OTX-Outside-the-Box-720x400-1.png",
+   "src": "venue"
+  },
   "2027-01-21-cervantes-shift-ft--adam-deitch-x-borahm-lee": {
    "none": true,
    "checked": "2026-12-17"
@@ -3687,6 +3817,10 @@
   "2027-01-22-bluebird-the-lone-bellow": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "2027-01-22-boettcher-dyao-side-by-side": {
+   "img": "https://coloradosymphony.org/app/uploads/2022/10/DYAO-Side-by-Side-FY23-720x400-3.jpg",
+   "src": "venue"
   },
   "2027-01-22-cervantes-lotus": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/lotus-w-michael-wilbur-of-moon-hooch-mike-greenfield-late-set-friday-1-22.jpeg",
@@ -3715,6 +3849,10 @@
   "2027-01-23-bluebird-a-brother-s-fountain": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "2027-01-23-boettcher-revolution--the-music-of-the-beatles": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "2027-01-23-cervantes-lotus": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/lotus-w-michael-wilbur-of-moon-hooch-mike-greenfield-late-set-friday-1-22.jpeg",
@@ -3776,6 +3914,10 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "2027-01-29-boettcher-rachmaninoff-s-3rd-symphony---stewart-goodyear": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
   "2027-01-29-cervantes-paul-wall": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/06/paul-wall-w-special-guests.jpg",
    "src": "venue"
@@ -3800,6 +3942,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/dave-watts-annual-birthday-jam-ft-wattsananda-league-of-sound-disciples-w-ethno-dj-sleepy.jpeg",
    "src": "venue"
   },
+  "2027-01-30-boettcher-rachmaninoff-s-3rd-symphony---stewart-goodyear": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
   "2027-01-30-cervantes-party-pupils--yacht-house": {
    "none": true,
    "checked": "2026-12-17"
@@ -3820,9 +3966,17 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "2027-01-30-ogden-fly": {
+   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/fly-at-ogden-theatre-1.jpeg",
+   "src": "venue"
+  },
   "2027-01-30-otherside-papajay": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/papajay.jpeg",
    "src": "venue"
+  },
+  "2027-01-31-boettcher-rachmaninoff-s-3rd-symphony---stewart-goodyear": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "2027-01-31-cervantes-party-pupils--yacht-house--2nd-night-": {
    "none": true,
@@ -3868,6 +4022,10 @@
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-gunpoint-w-zondo.jpeg",
    "src": "venue"
   },
+  "2027-02-05-boettcher-the-lord-of-the-rings--the-return-of-the-king---in-concert": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
   "2027-02-05-cervantes-conrad-taylor---360-in-the-round": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/conrad-taylor-360-in-the-round-w-ehgo-gabeskii.jpeg",
    "src": "venue"
@@ -3875,6 +4033,10 @@
   "2027-02-05-grizzlyrose-josh-abbott-band": {
    "none": true,
    "checked": "2026-12-20"
+  },
+  "2027-02-05-larimer-no-static": {
+   "img": "https://larimerlounge.com/wp-content/uploads/2026/12/no-static.jpeg",
+   "src": "venue"
   },
   "2027-02-05-mission-lumasi-and-chmura": {
    "none": true,
@@ -3887,6 +4049,10 @@
   "2027-02-06-bluebird-aj-lee-and-blue-summit": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "2027-02-06-boettcher-the-lord-of-the-rings--the-return-of-the-king---in-concert": {
+   "none": true,
+   "checked": "2026-12-24"
   },
   "2027-02-06-bouldertheater-richard-thompson": {
    "none": true,
@@ -3918,6 +4084,14 @@
   },
   "2027-02-06-otherside-untz-is-dead--15th-annual-bob-marley-birthday-celebration-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/untz-is-dead-ft-allen-aucoin-dylan-teifer-elie-herzog-fleeb-thomas-and-wake-up-live-a-bob-marley-tribute.jpeg",
+   "src": "venue"
+  },
+  "2027-02-07-boettcher-the-lord-of-the-rings--the-return-of-the-king---in-concert": {
+   "none": true,
+   "checked": "2026-12-24"
+  },
+  "2027-02-07-larimer-black-dagger-presents--reapthehaunted": {
+   "img": "https://larimerlounge.com/wp-content/uploads/2026/12/black-dagger-presents-reapthehaunted-w-eramis-burning-silence.jpeg",
    "src": "venue"
   },
   "2027-02-07-marquis-el-david-aguilar": {
@@ -4160,6 +4334,10 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "2027-02-25-otherside-for-the-good-times---a-tribute-to-elvis": {
+   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/12/for-the-good-times-a-tribute-to-elvis-ft-robby-peoples-neal-evans-matt-flaherty-eric-luba-more-w-special-guest-bloodkin.jpeg",
+   "src": "venue"
+  },
   "2027-02-26-cervantes-angrybaby": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/angrybaby.jpeg",
    "src": "venue"
@@ -4340,6 +4518,10 @@
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-11-Beethoven-5-720x400-2.jpg",
    "src": "venue"
   },
+  "2027-03-12-cervantes-bluegrass-generals": {
+   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/12/bluegrass-generals-ft-chris-pandolfi-andy-hall-luke-black-more-w-silas-herman-the-tone-unit-friday-3-12.jpeg",
+   "src": "venue"
+  },
   "2027-03-12-globehall-wild-horses": {
    "none": true,
    "checked": "2026-12-21"
@@ -4354,6 +4536,10 @@
   },
   "2027-03-13-boettcher-colorado-symphony--beethoven-s-fifth---emperor-concerto-with-kahane---oundjian": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY27-11-Beethoven-5-720x400-2.jpg",
+   "src": "venue"
+  },
+  "2027-03-13-cervantes-bluegrass-generals": {
+   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/12/bluegrass-generals-ft-chris-pandolfi-andy-hall-luke-black-more-w-silas-herman-the-tone-unit-friday-3-12.jpeg",
    "src": "venue"
   },
   "2027-03-13-gothic-rayland-baxter": {
@@ -5023,6 +5209,10 @@
   "2027-06-21-redrocks-papa-roach--rise-of-the-roach-tour": {
    "none": true,
    "checked": "2026-12-21"
+  },
+  "2027-06-24-redrocks-third-eye-blind---311": {
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/07083531/third-eye-blind-311-tickets_06-24-27_18_6b11fdc662c45.jpg",
+   "src": "venue"
   }
  },
  "generic": [
