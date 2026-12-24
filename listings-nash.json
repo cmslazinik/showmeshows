@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:54:06Z",
+ "updated": "2026-12-24T09:54:10Z",
  "note": "Nashville listings. Refreshed by the Nashville scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -1458,7 +1458,7 @@
    "venue": "grandoleopry",
    "price": "Ticketed",
    "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.opry.com/calendar",
+   "source": "https://www.opry.com/show/2026-12-25-grand-ole-opry-opry-100-at-7-pm",
    "added": "2026-12-08",
    "genre": "Country"
   },
@@ -1471,7 +1471,7 @@
    "venue": "grandoleopry",
    "price": "Ticketed",
    "tickets": "https://www.opry.com/calendar",
-   "source": "https://www.opry.com/calendar",
+   "source": "https://www.opry.com/show/2026-12-26-grand-ole-opry-opry-100-at-7-pm",
    "added": "2026-12-08"
   },
   {
@@ -1516,7 +1516,7 @@
   {
    "id": "2026-12-28-ryman-toy-factory-project",
    "date": "2026-12-28",
-   "time": "",
+   "time": "19:30",
    "artist": "Toy Factory Project",
    "support": "",
    "venue": "ryman",
@@ -1529,7 +1529,7 @@
   {
    "id": "2026-12-29-ryman-toy-factory-project",
    "date": "2026-12-29",
-   "time": "",
+   "time": "19:30",
    "artist": "Toy Factory Project",
    "support": "",
    "venue": "ryman",
@@ -1542,9 +1542,9 @@
   {
    "id": "2026-12-30-ryman-old-crow-medicine-show",
    "date": "2026-12-30",
-   "time": "",
+   "time": "20:00",
    "artist": "Old Crow Medicine Show",
-   "support": "",
+   "support": "North Mississippi Allstars",
    "venue": "ryman",
    "price": "Ticketed",
    "tickets": "https://www.ryman.com/event/old-crow-medicine-show-new-years-eve",
@@ -1555,9 +1555,9 @@
   {
    "id": "2026-12-31-ryman-old-crow-medicine-show",
    "date": "2026-12-31",
-   "time": "",
+   "time": "21:00",
    "artist": "Old Crow Medicine Show",
-   "support": "",
+   "support": "North Mississippi Allstars, Alaskan Sunnyside Sisters",
    "venue": "ryman",
    "price": "Ticketed",
    "tickets": "https://www.ryman.com/event/old-crow-medicine-show-new-years-eve",
@@ -1583,11 +1583,11 @@
    "date": "2027-01-02",
    "time": "19:00",
    "artist": "Grand Ole Opry: Opry at the Ryman",
-   "support": "",
+   "support": "Rhett Akins, Wyatt McCubbin, The Cleverlys, Tia Sillers, Charlie McCoy",
    "venue": "ryman",
    "price": "Ticketed",
    "tickets": "https://www.ryman.com/event/2027-01-02-grand-ole-opry-opry-at-the-ryman-at-7-pm",
-   "source": "https://www.ryman.com/event/2027-01-02-grand-ole-opry-opry-at-the-ryman-at-7-pm",
+   "source": "https://www.opry.com/show/2027-01-02-grand-ole-opry-opry-at-the-ryman-at-7-pm",
    "added": "2026-12-08",
    "genreGuess": "Country"
   },
@@ -1596,11 +1596,11 @@
    "date": "2027-01-08",
    "time": "19:00",
    "artist": "Grand Ole Opry: Opry at the Ryman",
-   "support": "",
+   "support": "Jordan Davis, Hayes Carll, Mandy Barnett, Charles Wesley Godwin",
    "venue": "ryman",
    "price": "Ticketed",
    "tickets": "https://www.ryman.com/event/2027-01-08-grand-ole-opry-opry-at-the-ryman-at-7-pm",
-   "source": "https://www.ryman.com/event/2027-01-08-grand-ole-opry-opry-at-the-ryman-at-7-pm",
+   "source": "https://www.opry.com/show/2027-01-08-grand-ole-opry-opry-at-the-ryman-at-7-pm",
    "added": "2026-12-08",
    "genreGuess": "Country"
   },
@@ -1622,11 +1622,11 @@
    "date": "2027-01-09",
    "time": "19:00",
    "artist": "Grand Ole Opry",
-   "support": "",
+   "support": "Zach John King, Ian Munsick, Steve Earle, Ashley Anne",
    "venue": "ryman",
    "price": "Ticketed",
    "tickets": "https://www.ryman.com/event/2027-01-09-grand-ole-opry-opry-at-the-ryman-at-7-pm",
-   "source": "https://www.ryman.com/events",
+   "source": "https://www.opry.com/show/2027-01-09-grand-ole-opry-opry-at-the-ryman-at-7-pm",
    "added": "2026-12-10",
    "genreGuess": "Country"
   },
