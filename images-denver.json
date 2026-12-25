@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-24T11:26:14.434Z",
+ "updated": "2026-12-25T10:36:42.107Z",
  "artists": {
   "37": {
    "none": true,
@@ -542,7 +542,7 @@
    "link": "https://music.apple.com/us/artist/clay-street-unit/1648140695",
    "checked": "2026-11-20",
    "last": "2027-02-27",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "cloonee": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/0a/60/4c0a608d-d45c-e672-81b5-90649f849a69/cover.jpg/400x400bb.jpg",
@@ -576,7 +576,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-24",
+   "last": "2026-12-26",
    "pvNone": "2026-12-23"
   },
   "colorado symphony": {
@@ -601,7 +601,7 @@
    "link": "https://music.apple.com/us/artist/comehelpglo/1743324158",
    "checked": "2026-11-21",
    "last": "2027-02-28",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "conrad taylor 360 in the round": {
    "none": true,
@@ -1304,7 +1304,7 @@
    "link": "https://music.apple.com/us/artist/ian-snow/367304215",
    "checked": "2026-11-21",
    "last": "2027-01-14",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "interplanetary criminal": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/f3/df/5b/f3df5b83-5e1a-0fff-b05d-91eae8b071e8/5054197307126.jpg/400x400bb.jpg",
@@ -2142,7 +2142,7 @@
    "link": "https://music.apple.com/us/artist/papajay/1758643683",
    "checked": "2026-11-21",
    "last": "2027-01-30",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "paris jackson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/9b/1e/bd9b1e4c-c651-6ed3-c92b-3fde1253dbfe/20UM1IM00052.rgb.jpg/400x400bb.jpg",
@@ -2230,7 +2230,7 @@
    "link": "https://music.apple.com/us/artist/pivot-gang/977483086",
    "checked": "2026-11-20",
    "last": "2027-03-17",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "poison the well": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/49/e7/3b/49e73b54-6614-4a55-df66-72e2cccd46a8/dj.fphxbira.jpg/400x400bb.jpg",
@@ -2619,7 +2619,7 @@
    "link": "https://music.apple.com/us/artist/silas-herman/1555617274",
    "checked": "2026-11-21",
    "last": "2026-12-31",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "sippy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e0/18/2a/e0182ac8-c18a-97b3-8883-d624176858a3/23UMGIM01730.rgb.jpg/400x400bb.jpg",
@@ -2650,7 +2650,7 @@
    "link": "https://music.apple.com/us/artist/skysia/1453901677",
    "checked": "2026-11-19",
    "last": "2027-01-23",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "slash featuring myles kennedy and the conspirators": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/69/d3/c9/69d3c98a-c03e-f0ac-ecc0-dccce1590b76/mzi.ivgabvqb.jpg/400x400bb.jpg",
@@ -3173,7 +3173,7 @@
    "link": "https://music.apple.com/us/artist/trever-m-keith/1876958330",
    "checked": "2026-11-21",
    "last": "2027-03-09",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "turnpike troubadours": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/85/ff/ba/85ffbab3-54c6-58fd-1420-ec2bdcf8d006/Cover.jpg/400x400bb.jpg",
@@ -3312,7 +3312,7 @@
    "link": "https://music.apple.com/us/artist/westwood/1740184477",
    "checked": "2026-11-21",
    "last": "2027-01-07",
-   "pvNone": "2026-11-25"
+   "pvNone": "2026-12-25"
   },
   "wild horses": {
    "none": true,
@@ -3394,14 +3394,6 @@
   }
  },
  "shows": {
-  "2026-12-24-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-24-redrocks-christmas-in-color": {
-   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
-   "src": "venue"
-  },
   "2026-12-26-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
    "checked": "2026-12-18"

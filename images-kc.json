@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-24T09:55:19.950Z",
+ "updated": "2026-12-25T10:36:46.924Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -550,7 +550,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/kansas-city-symphony/215824247",
    "checked": "2026-11-18",
-   "last": "2026-12-24",
+   "last": "2027-01-08",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0d/60/21/0d6021c0-6021-096a-50e7-12bb0b8951ec/mzaf_11541663737041635755.plus.aac.p.m4a",
     "t": "American Symphony: III. Rondo"
@@ -1320,10 +1320,6 @@
   }
  },
  "shows": {
-  "2026-12-24-kauffman-kansas-city-symphony--the-polar-express-in-concert": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "2026-12-26-blueroomkc-tetsuya-nishiyama-trio": {
    "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1195885809%252F2197883838193%252F1%252Foriginal.20261015-175432%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D933bad0e7667d6412877e01e841b4c55&w=940&q=75",
    "src": "venue"
@@ -1618,7 +1614,7 @@
   },
   "2027-02-12-kctruman-houndmouth": {
    "none": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-25"
   },
   "2027-02-13-granadalawrence-dumb-nathan-fielder-rave": {
    "none": true,
@@ -1922,7 +1918,7 @@
   },
   "2027-03-30-kctruman-david-kushner": {
    "none": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-25"
   },
   "2027-03-30-kcuptown-nathaniel-rateliff---the-night-sweats": {
    "none": true,
@@ -2038,7 +2034,7 @@
   },
   "2027-04-17-kctruman-movements": {
    "none": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-25"
   },
   "2027-04-17-midwesttrust-rodney-marsalis-with-bach-aria-soloists--from-bach-to-bernstein": {
    "none": true,
@@ -2142,7 +2138,7 @@
   },
   "2027-05-09-kctruman-couch": {
    "none": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-25"
   },
   "2027-05-11-kcmidland-remi-wolf": {
    "none": true,
@@ -2174,7 +2170,7 @@
   },
   "2027-05-19-kctruman-carpenter-brut": {
    "none": true,
-   "checked": "2026-12-15"
+   "checked": "2026-12-25"
   },
   "2027-05-21-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony": {
    "none": true,
