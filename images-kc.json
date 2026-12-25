@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-25T10:36:46.924Z",
+ "updated": "2026-12-25T11:53:46.632Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -363,6 +363,18 @@
    "none": true,
    "checked": "2026-12-11"
   },
+  "hans zimmer": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/ca/e9/facae98b-9cf4-4c8e-be22-f47225eb8316/mzi.wevryeas.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 454295032,
+   "link": "https://music.apple.com/us/artist/hans-zimmer/454295032",
+   "checked": "2026-12-25",
+   "last": "2027-03-19",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e0/1d/a4/e01da4a2-a75f-7ebf-9971-3d49e17efc57/mzaf_10500078769097048384.plus.aac.p.m4a",
+    "t": "Time"
+   }
+  },
   "haywire": {
    "none": true,
    "checked": "2026-12-11"
@@ -474,6 +486,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/ac/58/8dac5844-8e57-c323-ec3d-055f08a2f1ca/mzaf_4468545744565461130.plus.aac.p.m4a",
     "t": "¡Corre!"
+   }
+  },
+  "jhene aiko": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/3e/99/b0/3e99b08a-12ba-053d-5f5a-6736022fd6e3/20UMGIM09141.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 198431322,
+   "link": "https://music.apple.com/us/artist/jhen%C3%A9-aiko/198431322",
+   "checked": "2026-12-25",
+   "last": "2027-03-15",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/02/ae/fb/02aefbde-ea52-cdd8-67ea-62b4f9a224a2/mzaf_3965706904787227094.plus.aac.p.m4a",
+    "t": "W.A.Y.S."
    }
   },
   "johnnie guilbert": {
@@ -1709,8 +1733,8 @@
    "checked": "2026-12-17"
   },
   "2027-02-26-tmobilecenter-phoebe-bridgers": {
-   "img": "https://www.t-mobilecenter.com/assets/img/default-thumb-5a92f0ec11.jpg",
-   "src": "venue"
+   "none": true,
+   "checked": "2026-12-25"
   },
   "2027-02-27-midwesttrust-chicken-wire-empire": {
    "none": true,
@@ -1836,6 +1860,10 @@
    "img": "https://images.sk-static.com/images/media/img/col6/20140119-200127-453485.jpg",
    "src": "venue"
   },
+  "2027-03-15-tmobilecenter-jhen--aiko": {
+   "none": true,
+   "checked": "2026-12-25"
+  },
   "2027-03-16-bottleneck-johnnie-guilbert": {
    "none": true,
    "checked": "2026-12-21"
@@ -1851,6 +1879,10 @@
   "2027-03-19-kauffman-kansas-city-symphony--skyfall-in-concert": {
    "none": true,
    "checked": "2026-12-17"
+  },
+  "2027-03-19-tmobilecenter-hans-zimmer": {
+   "none": true,
+   "checked": "2026-12-25"
   },
   "2027-03-20-bottleneck-willi-carlisle": {
    "none": true,
@@ -2220,6 +2252,7 @@
  "generic": [
   "https://assets.livenationcdn.com/map-images/KovZpZAE7eeA_MAP.png",
   "https://www.kauffmancenter.org/wp-content/uploads/2024/04/Rectangle-92.jpg",
-  "https://www.thetrumankc.com/assets/img/default-c9014c47ae.png"
+  "https://www.thetrumankc.com/assets/img/default-c9014c47ae.png",
+  "https://www.t-mobilecenter.com/assets/img/default-thumb-5a92f0ec11.jpg"
  ]
 }
