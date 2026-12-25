@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:35:11Z",
+ "updated": "2026-12-25T10:35:27Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -4840,27 +4840,31 @@
   {
    "id": "2026-12-26-pageant-el-monstero",
    "date": "2026-12-26",
-   "time": "",
+   "time": "20:00",
    "artist": "El Monstero",
    "support": "",
    "venue": "pageant",
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/event/06006536AE49C404?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=5",
+   "source": "https://www.thepageant.com/event/el-monstero-122626/",
    "genreGuess": "Cover/Tribute",
-   "status": "soldout"
+   "status": "soldout",
+   "ages": "All ages",
+   "priceRange": "$32.50 adv / $37.50 door"
   },
   {
    "id": "2026-12-26-delmar-dr--zhivegas-x-prince---the-revolution-tribute",
    "date": "2026-12-26",
-   "time": "",
+   "time": "20:15",
    "artist": "Dr. Zhivegas X Prince & The Revolution Tribute",
    "support": "",
    "venue": "delmar",
    "genre": "Cover/Tribute",
    "price": "Ticketed",
    "tickets": "https://www.ticketmaster.com/event/06006553EA4ADCA4?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=5"
+   "source": "https://www.thepageant.com/event/dr-zhivegas-122626/",
+   "ages": "All ages",
+   "priceRange": "$20 adv / $25 door"
   },
   {
    "id": "2026-12-27-wildey-breakfast-in-america",
@@ -7031,18 +7035,6 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2027-03-30-factory-dylan-gossett",
-   "date": "2027-03-30",
-   "time": "",
-   "artist": "Dylan Gossett",
-   "support": "",
-   "venue": "factory",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/2100653E42D4C750",
-   "source": "https://www.stlmag.com/culture/the-big-st-louis-concert-list/",
-   "genreGuess": "Country"
-  },
-  {
    "id": "2027-03-31-stifel-nathaniel-rateliff---the-night-sweats---endless-horizon-tour",
    "date": "2027-03-31",
    "time": "20:00",
@@ -7185,6 +7177,30 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-04-03-factory-gavin-adcock--the-day-i-hang-it-up-tour-2027",
+   "date": "2027-04-03",
+   "time": "",
+   "artist": "Gavin Adcock: The Day I Hang It Up Tour 2027",
+   "support": "Blake Whiten",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/gavin-adcock-the-day-i-hang-saint-louis-missouri-04-03-2027/event/21006547D4CE69EA",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-25"
+  },
+  {
+   "id": "2027-04-05-factory-fonseca---antes-que-el-tiempo-se-vaya-tour",
+   "date": "2027-04-05",
+   "time": "",
+   "artist": "Fonseca – Antes Que El Tiempo se Vaya Tour",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/fonseca-antes-que-el-tiempo-se-saint-louis-missouri-04-05-2027/event/2100654E321F950D",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-25"
+  },
+  {
    "id": "2027-04-06-offbroadway-worldpeace-dmt",
    "date": "2027-04-06",
    "time": "20:00",
@@ -7325,6 +7341,18 @@
    "source": "https://www.offbroadwaystl.com/",
    "added": "2026-12-07",
    "genreGuess": "Pop"
+  },
+  {
+   "id": "2027-04-13-factory-the-simon---garfunkel-story",
+   "date": "2027-04-13",
+   "time": "",
+   "artist": "The Simon & Garfunkel Story",
+   "support": "",
+   "venue": "factory",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/the-simon-garfunkel-story-saint-louis-missouri-04-13-2027/event/2100655035E74220",
+   "source": "https://www.thefactorystl.com/events",
+   "added": "2026-12-25"
   },
   {
    "id": "2027-04-14-delmar-matt-nathanson",
