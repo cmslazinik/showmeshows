@@ -1,33 +1,7 @@
 {
- "updated": "2026-12-22T11:52:55Z",
+ "updated": "2026-12-25T11:53:09Z",
  "note": "Kansas City listings. Refreshed by the Kansas City scheduled update (see updates/RULES.md).",
  "shows": [
-  {
-   "id": "2026-11-12-blueroomkc-jazz---noon--homage",
-   "date": "2026-11-12",
-   "time": "12:00",
-   "artist": "Jazz @ Noon: Homage",
-   "support": "",
-   "venue": "blueroomkc",
-   "price": "Free",
-   "tickets": "https://www.eventbrite.com/e/jazz-noon-homage-at-the-blue-room-tickets-2003470807116?aff=ajmsite",
-   "source": "https://americanjazzmuseum.org/the-blue-room",
-   "added": "2026-11-12",
-   "genreGuess": "Jazz"
-  },
-  {
-   "id": "2026-11-12-kcblackdolphin-mark-slimm-duo",
-   "date": "2026-11-12",
-   "time": "20:00",
-   "artist": "Mark Slimm Duo",
-   "support": "",
-   "venue": "kcblackdolphin",
-   "price": "Ticketed",
-   "tickets": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
-   "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
-   "added": "2026-11-12",
-   "genreGuess": "Jazz"
-  },
   {
    "id": "2026-11-12-bottleneck-julien-baker",
    "date": "2026-11-12",
@@ -94,64 +68,23 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-11-13-kclevee-elwood-and-the-blues-masters",
-   "date": "2026-11-13",
-   "time": "17:00",
-   "artist": "Elwood and The Blues Masters",
-   "support": "",
-   "venue": "kclevee",
-   "price": "Ticketed",
-   "tickets": "https://blueskc.org/events/month",
-   "source": "https://blueskc.org/events/month",
-   "added": "2026-11-12",
-   "genreGuess": "Blues"
-  },
-  {
-   "id": "2026-11-13-blueroomkc-indigo-hour--kevin--church--johnson",
-   "date": "2026-11-13",
-   "time": "17:30",
-   "artist": "Indigo Hour: Kevin \"Church\" Johnson",
+   "id": "2026-11-12-blueroomkc-jazz---noon--homage",
+   "date": "2026-11-12",
+   "time": "12:00",
+   "artist": "Jazz @ Noon: Homage",
    "support": "",
    "venue": "blueroomkc",
-   "price": "Ticketed",
-   "tickets": "https://www.eventbrite.com/e/indigo-hour-kevin-church-johnson-at-the-blue-room-tickets-2003470818149?aff=ajmsite",
+   "price": "Free",
+   "tickets": "https://www.eventbrite.com/e/jazz-noon-homage-at-the-blue-room-tickets-2003470807116?aff=ajmsite",
    "source": "https://americanjazzmuseum.org/the-blue-room",
    "added": "2026-11-12",
-   "priceRange": "$5",
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-13-kcblackdolphin-mark-slimm-duo",
-   "date": "2026-11-13",
-   "time": "18:30",
+   "id": "2026-11-12-kcblackdolphin-mark-slimm-duo",
+   "date": "2026-11-12",
+   "time": "20:00",
    "artist": "Mark Slimm Duo",
-   "support": "",
-   "venue": "kcblackdolphin",
-   "price": "Ticketed",
-   "tickets": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
-   "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
-   "added": "2026-11-12",
-   "genreGuess": "Jazz"
-  },
-  {
-   "id": "2026-11-13-blueroomkc-stacy---the-band",
-   "date": "2026-11-13",
-   "time": "20:30",
-   "artist": "Stacy & the Band",
-   "support": "",
-   "venue": "blueroomkc",
-   "price": "Ticketed",
-   "tickets": "https://www.eventbrite.com/e/stacy-the-band-at-the-blue-room-tickets-2003470829182?aff=ajmsite",
-   "source": "https://americanjazzmuseum.org/the-blue-room",
-   "added": "2026-11-12",
-   "priceRange": "$10 per set",
-   "genreGuess": "Jazz"
-  },
-  {
-   "id": "2026-11-13-kcblackdolphin-rss-trio",
-   "date": "2026-11-13",
-   "time": "21:45",
-   "artist": "RSS Trio",
    "support": "",
    "venue": "kcblackdolphin",
    "price": "Ticketed",
@@ -239,10 +172,37 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2026-11-14-kcblackdolphin-sam-platt-trio",
-   "date": "2026-11-14",
+   "id": "2026-11-13-kclevee-elwood-and-the-blues-masters",
+   "date": "2026-11-13",
+   "time": "17:00",
+   "artist": "Elwood and The Blues Masters",
+   "support": "",
+   "venue": "kclevee",
+   "price": "Ticketed",
+   "tickets": "https://blueskc.org/events/month",
+   "source": "https://blueskc.org/events/month",
+   "added": "2026-11-12",
+   "genreGuess": "Blues"
+  },
+  {
+   "id": "2026-11-13-blueroomkc-indigo-hour--kevin--church--johnson",
+   "date": "2026-11-13",
+   "time": "17:30",
+   "artist": "Indigo Hour: Kevin \"Church\" Johnson",
+   "support": "",
+   "venue": "blueroomkc",
+   "price": "Ticketed",
+   "tickets": "https://www.eventbrite.com/e/indigo-hour-kevin-church-johnson-at-the-blue-room-tickets-2003470818149?aff=ajmsite",
+   "source": "https://americanjazzmuseum.org/the-blue-room",
+   "added": "2026-11-12",
+   "priceRange": "$5",
+   "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-13-kcblackdolphin-mark-slimm-duo",
+   "date": "2026-11-13",
    "time": "18:30",
-   "artist": "Sam Platt Trio",
+   "artist": "Mark Slimm Duo",
    "support": "",
    "venue": "kcblackdolphin",
    "price": "Ticketed",
@@ -252,61 +212,22 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-14-kcbbslawnside-the-mgd-s",
-   "date": "2026-11-14",
-   "time": "19:00",
-   "artist": "The MGD's",
-   "support": "",
-   "venue": "kcbbslawnside",
-   "price": "Ticketed",
-   "tickets": "https://blueskc.org/events/month",
-   "source": "https://blueskc.org/events/month",
-   "added": "2026-11-12",
-   "genreGuess": "Blues"
-  },
-  {
-   "id": "2026-11-14-midwesttrust-blind-boys-of-alabama--songs-in-the-key-of-life",
-   "date": "2026-11-14",
-   "time": "19:30",
-   "artist": "Blind Boys of Alabama: Songs in the Key of Life",
-   "support": "",
-   "venue": "midwesttrust",
-   "price": "Ticketed",
-   "tickets": "https://www.jccc.edu/midwest-trust-center/events/",
-   "source": "https://www.jccc.edu/midwest-trust-center/events/",
-   "added": "2026-11-12",
-   "genreGuess": "Gospel/Christian"
-  },
-  {
-   "id": "2026-11-14-kauffman-kansas-city-symphony--the-music-of-studio-ghibli",
-   "date": "2026-11-14",
-   "time": "20:00",
-   "artist": "Kansas City Symphony: The Music of Studio Ghibli",
-   "support": "Wilbur Lin, guest conductor",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/",
-   "added": "2026-11-12",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-11-14-blueroomkc-david-watson-s-re-birthing-the-cool--bebop-n-beyond-kc",
-   "date": "2026-11-14",
+   "id": "2026-11-13-blueroomkc-stacy---the-band",
+   "date": "2026-11-13",
    "time": "20:30",
-   "artist": "David Watson's Re-Birthing The Cool, Bebop N Beyond KC",
+   "artist": "Stacy & the Band",
    "support": "",
    "venue": "blueroomkc",
    "price": "Ticketed",
-   "tickets": "https://www.eventbrite.com/e/david-watson-at-the-blue-room-tickets-2003470855260?aff=ajmsite",
+   "tickets": "https://www.eventbrite.com/e/stacy-the-band-at-the-blue-room-tickets-2003470829182?aff=ajmsite",
    "source": "https://americanjazzmuseum.org/the-blue-room",
    "added": "2026-11-12",
    "priceRange": "$10 per set",
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-14-kcblackdolphin-rss-trio",
-   "date": "2026-11-14",
+   "id": "2026-11-13-kcblackdolphin-rss-trio",
+   "date": "2026-11-13",
    "time": "21:45",
    "artist": "RSS Trio",
    "support": "",
@@ -435,10 +356,23 @@
    "genreGuess": "Gospel/Christian"
   },
   {
-   "id": "2026-11-15-kcbbslawnside-brody-buster-one-man-band",
-   "date": "2026-11-15",
-   "time": "17:00",
-   "artist": "Brody Buster One Man Band",
+   "id": "2026-11-14-kcblackdolphin-sam-platt-trio",
+   "date": "2026-11-14",
+   "time": "18:30",
+   "artist": "Sam Platt Trio",
+   "support": "",
+   "venue": "kcblackdolphin",
+   "price": "Ticketed",
+   "tickets": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
+   "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
+   "added": "2026-11-12",
+   "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-14-kcbbslawnside-the-mgd-s",
+   "date": "2026-11-14",
+   "time": "19:00",
+   "artist": "The MGD's",
    "support": "",
    "venue": "kcbbslawnside",
    "price": "Ticketed",
@@ -448,31 +382,57 @@
    "genreGuess": "Blues"
   },
   {
-   "id": "2026-11-15-kcfolly-200-voice-community-gospel-choir",
-   "date": "2026-11-15",
-   "time": "19:00",
-   "artist": "200 Voice Community Gospel Choir",
+   "id": "2026-11-14-midwesttrust-blind-boys-of-alabama--songs-in-the-key-of-life",
+   "date": "2026-11-14",
+   "time": "19:30",
+   "artist": "Blind Boys of Alabama: Songs in the Key of Life",
    "support": "",
-   "venue": "kcfolly",
+   "venue": "midwesttrust",
    "price": "Ticketed",
-   "tickets": "https://follytheater.org/event/200-voice-community-gospel-choir/",
-   "source": "https://follytheater.org/upcoming-events/",
+   "tickets": "https://www.jccc.edu/midwest-trust-center/events/",
+   "source": "https://www.jccc.edu/midwest-trust-center/events/",
    "added": "2026-11-12",
    "genreGuess": "Gospel/Christian"
   },
   {
-   "id": "2026-11-15-recordbar-mike-baggetta",
-   "date": "2026-11-15",
-   "time": "19:00",
-   "artist": "Mike Baggetta",
-   "support": "Eli Winter",
-   "venue": "recordbar",
+   "id": "2026-11-14-kauffman-kansas-city-symphony--the-music-of-studio-ghibli",
+   "date": "2026-11-14",
+   "time": "20:00",
+   "artist": "Kansas City Symphony: The Music of Studio Ghibli",
+   "support": "Wilbur Lin, guest conductor",
+   "venue": "kauffman",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/concerts/43342908-mike-baggetta-at-recordbar",
-   "source": "https://songkick.com/concerts/43342908-mike-baggetta-at-recordbar",
-   "timeNote": "doors",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/",
    "added": "2026-11-12",
-   "genreGuess": "Indie/Alt"
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-11-14-blueroomkc-david-watson-s-re-birthing-the-cool--bebop-n-beyond-kc",
+   "date": "2026-11-14",
+   "time": "20:30",
+   "artist": "David Watson's Re-Birthing The Cool, Bebop N Beyond KC",
+   "support": "",
+   "venue": "blueroomkc",
+   "price": "Ticketed",
+   "tickets": "https://www.eventbrite.com/e/david-watson-at-the-blue-room-tickets-2003470855260?aff=ajmsite",
+   "source": "https://americanjazzmuseum.org/the-blue-room",
+   "added": "2026-11-12",
+   "priceRange": "$10 per set",
+   "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-14-kcblackdolphin-rss-trio",
+   "date": "2026-11-14",
+   "time": "21:45",
+   "artist": "RSS Trio",
+   "support": "",
+   "venue": "kcblackdolphin",
+   "price": "Ticketed",
+   "tickets": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
+   "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
+   "added": "2026-11-12",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2026-11-15-kcamericanroyal-los-huracanes-del-norte",
@@ -514,6 +474,46 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2026-11-15-kcbbslawnside-brody-buster-one-man-band",
+   "date": "2026-11-15",
+   "time": "17:00",
+   "artist": "Brody Buster One Man Band",
+   "support": "",
+   "venue": "kcbbslawnside",
+   "price": "Ticketed",
+   "tickets": "https://blueskc.org/events/month",
+   "source": "https://blueskc.org/events/month",
+   "added": "2026-11-12",
+   "genreGuess": "Blues"
+  },
+  {
+   "id": "2026-11-15-kcfolly-200-voice-community-gospel-choir",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "artist": "200 Voice Community Gospel Choir",
+   "support": "",
+   "venue": "kcfolly",
+   "price": "Ticketed",
+   "tickets": "https://follytheater.org/event/200-voice-community-gospel-choir/",
+   "source": "https://follytheater.org/upcoming-events/",
+   "added": "2026-11-12",
+   "genreGuess": "Gospel/Christian"
+  },
+  {
+   "id": "2026-11-15-recordbar-mike-baggetta",
+   "date": "2026-11-15",
+   "time": "19:00",
+   "artist": "Mike Baggetta",
+   "support": "Eli Winter",
+   "venue": "recordbar",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/concerts/43342908-mike-baggetta-at-recordbar",
+   "source": "https://songkick.com/concerts/43342908-mike-baggetta-at-recordbar",
+   "timeNote": "doors",
+   "added": "2026-11-12",
+   "genreGuess": "Indie/Alt"
+  },
+  {
    "id": "2026-11-16-blueroomkc-monday-night-jam-session--the-henry-fears-quartet",
    "date": "2026-11-16",
    "time": "19:00",
@@ -552,6 +552,19 @@
    "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
    "added": "2026-11-12",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-17-bottleneck-a-killers-confession",
+   "date": "2026-11-17",
+   "time": "",
+   "artist": "A Killers Confession",
+   "support": "",
+   "venue": "bottleneck",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/1297-bottleneck",
+   "source": "https://songkick.com/venues/1297-bottleneck",
+   "added": "2026-11-12",
+   "genreGuess": "Metal/Hardcore"
   },
   {
    "id": "2026-11-17-kcbbslawnside-kelsey-miles",
@@ -608,17 +621,17 @@
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-17-bottleneck-a-killers-confession",
-   "date": "2026-11-17",
+   "id": "2026-11-18-bottleneck-ethan-regan",
+   "date": "2026-11-18",
    "time": "",
-   "artist": "A Killers Confession",
+   "artist": "Ethan Regan",
    "support": "",
    "venue": "bottleneck",
    "price": "Ticketed",
    "tickets": "https://songkick.com/venues/1297-bottleneck",
    "source": "https://songkick.com/venues/1297-bottleneck",
    "added": "2026-11-12",
-   "genreGuess": "Metal/Hardcore"
+   "genreGuess": "Country"
   },
   {
    "id": "2026-11-18-kcbbslawnside-hudspeth---taylor",
@@ -661,17 +674,17 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-18-bottleneck-ethan-regan",
-   "date": "2026-11-18",
+   "id": "2026-11-19-kcreplay-crobot",
+   "date": "2026-11-19",
    "time": "",
-   "artist": "Ethan Regan",
-   "support": "",
-   "venue": "bottleneck",
+   "artist": "Crobot",
+   "support": "Low Forest, Reptile House",
+   "venue": "kcreplay",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/1297-bottleneck",
-   "source": "https://songkick.com/venues/1297-bottleneck",
+   "tickets": "https://songkick.com/venues/11287-replay-lounge",
+   "source": "https://songkick.com/venues/11287-replay-lounge",
    "added": "2026-11-12",
-   "genreGuess": "Country"
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-11-19-kcaztecshawnee-four-on-the-floor",
@@ -740,15 +753,28 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-19-kcreplay-crobot",
-   "date": "2026-11-19",
+   "id": "2026-11-20-granadalawrence-mainliners",
+   "date": "2026-11-20",
    "time": "",
-   "artist": "Crobot",
-   "support": "Low Forest, Reptile House",
-   "venue": "kcreplay",
+   "artist": "Mainliners",
+   "support": "",
+   "venue": "granadalawrence",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/11287-replay-lounge",
-   "source": "https://songkick.com/venues/11287-replay-lounge",
+   "tickets": "https://tickets.songkick.com/venues/918-granada-theatre",
+   "source": "https://tickets.songkick.com/venues/918-granada-theatre",
+   "added": "2026-11-12",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-11-20-voodookc-easy-tiger",
+   "date": "2026-11-20",
+   "time": "",
+   "artist": "Easy Tiger",
+   "support": "",
+   "venue": "voodookc",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/concerts/43348602-easy-tiger-at-voodoo-lounge-harrahs-kansas-city",
+   "source": "https://songkick.com/venues/108297-voodoo-lounge-harrahs-kansas-city",
    "added": "2026-11-12",
    "genreGuess": "Rock"
   },
@@ -860,29 +886,42 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-20-granadalawrence-mainliners",
-   "date": "2026-11-20",
+   "id": "2026-11-21-kcoutlawcigar-saving-abel",
+   "date": "2026-11-21",
    "time": "",
-   "artist": "Mainliners",
-   "support": "",
-   "venue": "granadalawrence",
+   "artist": "Saving Abel",
+   "support": "Unbroken, Scotty Austin, Peter Dante, Davey Allen, Detroit Trouble",
+   "venue": "kcoutlawcigar",
    "price": "Ticketed",
-   "tickets": "https://tickets.songkick.com/venues/918-granada-theatre",
-   "source": "https://tickets.songkick.com/venues/918-granada-theatre",
+   "tickets": "https://songkick.com/concerts/43468053-saving-abel-at-outlaw-cigar-brewery",
+   "source": "https://songkick.com/metro-areas/5961-us-kansas-city/genre/hip-hop",
    "added": "2026-11-12",
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-11-20-voodookc-easy-tiger",
-   "date": "2026-11-20",
+   "id": "2026-11-21-kcuptown-little-river-band",
+   "date": "2026-11-21",
    "time": "",
-   "artist": "Easy Tiger",
+   "artist": "Little River Band",
    "support": "",
-   "venue": "voodookc",
+   "venue": "kcuptown",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/concerts/43348602-easy-tiger-at-voodoo-lounge-harrahs-kansas-city",
-   "source": "https://songkick.com/venues/108297-voodoo-lounge-harrahs-kansas-city",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
    "added": "2026-11-12",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-11-21-knuckleheads-katy-guillen-and-the-drive",
+   "date": "2026-11-21",
+   "time": "",
+   "artist": "Katy Guillen and The Drive",
+   "support": "",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43434513-katy-guillen-and-the-drive-at-knuckleheads",
+   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "added": "2026-11-14",
    "genreGuess": "Rock"
   },
   {
@@ -1006,43 +1045,30 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-21-kcoutlawcigar-saving-abel",
-   "date": "2026-11-21",
+   "id": "2026-11-22-granadalawrence-chat-pile",
+   "date": "2026-11-22",
    "time": "",
-   "artist": "Saving Abel",
-   "support": "Unbroken, Scotty Austin, Peter Dante, Davey Allen, Detroit Trouble",
-   "venue": "kcoutlawcigar",
+   "artist": "Chat Pile",
+   "support": "Soul Glo, Shallowater",
+   "venue": "granadalawrence",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/concerts/43468053-saving-abel-at-outlaw-cigar-brewery",
-   "source": "https://songkick.com/metro-areas/5961-us-kansas-city/genre/hip-hop",
+   "tickets": "https://tickets.songkick.com/venues/918-granada-theatre",
+   "source": "https://tickets.songkick.com/venues/918-granada-theatre",
    "added": "2026-11-12",
-   "genreGuess": "Rock"
+   "genreGuess": "Metal/Hardcore"
   },
   {
-   "id": "2026-11-21-kcuptown-little-river-band",
-   "date": "2026-11-21",
+   "id": "2026-11-22-kcmidland-udit-narayan",
+   "date": "2026-11-22",
    "time": "",
-   "artist": "Little River Band",
+   "artist": "Udit Narayan",
    "support": "",
-   "venue": "kcuptown",
+   "venue": "kcmidland",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "tickets": "https://www.songkick.com/venues/16906-midland-theatre/calendar",
+   "source": "https://www.songkick.com/venues/16906-midland-theatre/calendar",
    "added": "2026-11-12",
-   "genreGuess": "Rock"
-  },
-  {
-   "id": "2026-11-21-knuckleheads-katy-guillen-and-the-drive",
-   "date": "2026-11-21",
-   "time": "",
-   "artist": "Katy Guillen and The Drive",
-   "support": "",
-   "venue": "knuckleheads",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43434513-katy-guillen-and-the-drive-at-knuckleheads",
-   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-14",
-   "genreGuess": "Rock"
+   "genreGuess": "Pop"
   },
   {
    "id": "2026-11-22-kauffman-kansas-city-symphony--brahms--german-requiem",
@@ -1100,32 +1126,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-11-22-granadalawrence-chat-pile",
-   "date": "2026-11-22",
-   "time": "",
-   "artist": "Chat Pile",
-   "support": "Soul Glo, Shallowater",
-   "venue": "granadalawrence",
-   "price": "Ticketed",
-   "tickets": "https://tickets.songkick.com/venues/918-granada-theatre",
-   "source": "https://tickets.songkick.com/venues/918-granada-theatre",
-   "added": "2026-11-12",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2026-11-22-kcmidland-udit-narayan",
-   "date": "2026-11-22",
-   "time": "",
-   "artist": "Udit Narayan",
-   "support": "",
-   "venue": "kcmidland",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/16906-midland-theatre/calendar",
-   "source": "https://www.songkick.com/venues/16906-midland-theatre/calendar",
-   "added": "2026-11-12",
-   "genreGuess": "Pop"
-  },
-  {
    "id": "2026-11-23-blueroomkc-monday-night-jam-session--stan-kessler-quartet",
    "date": "2026-11-23",
    "time": "19:00",
@@ -1151,6 +1151,19 @@
    "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
    "added": "2026-11-12",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-24-libertyhall-yung-gravy",
+   "date": "2026-11-24",
+   "time": "",
+   "artist": "Yung Gravy",
+   "support": "Pertinence",
+   "venue": "libertyhall",
+   "price": "Ticketed",
+   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "added": "2026-11-12",
+   "genreGuess": "Hip-Hop/Rap"
   },
   {
    "id": "2026-11-24-kcbbslawnside-road-to-memphis-fundraiser",
@@ -1179,17 +1192,30 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-24-libertyhall-yung-gravy",
-   "date": "2026-11-24",
+   "id": "2026-11-25-kcmadrid-wonkywilla",
+   "date": "2026-11-25",
    "time": "",
-   "artist": "Yung Gravy",
-   "support": "Pertinence",
-   "venue": "libertyhall",
+   "artist": "WonkyWilla",
+   "support": "",
+   "venue": "kcmadrid",
    "price": "Ticketed",
-   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "tickets": "https://www.songkick.com/concerts/43432524-wonkywilla-at-madrid-theatre",
+   "source": "https://www.songkick.com/concerts/43432524-wonkywilla-at-madrid-theatre",
    "added": "2026-11-12",
-   "genreGuess": "Hip-Hop/Rap"
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-11-25-knuckleheads-found-a-job",
+   "date": "2026-11-25",
+   "time": "",
+   "artist": "Found a Job",
+   "support": "",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43434522-found-a-job-at-knuckleheads",
+   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "added": "2026-11-14",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2026-11-25-kcbbslawnside-howard-mahan-s-turkey-eve-bash",
@@ -1246,32 +1272,6 @@
    "genreGuess": "Cover/Tribute"
   },
   {
-   "id": "2026-11-25-kcmadrid-wonkywilla",
-   "date": "2026-11-25",
-   "time": "",
-   "artist": "WonkyWilla",
-   "support": "",
-   "venue": "kcmadrid",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43432524-wonkywilla-at-madrid-theatre",
-   "source": "https://www.songkick.com/concerts/43432524-wonkywilla-at-madrid-theatre",
-   "added": "2026-11-12",
-   "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2026-11-25-knuckleheads-found-a-job",
-   "date": "2026-11-25",
-   "time": "",
-   "artist": "Found a Job",
-   "support": "",
-   "venue": "knuckleheads",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43434522-found-a-job-at-knuckleheads",
-   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-14",
-   "genreGuess": "Indie/Alt"
-  },
-  {
    "id": "2026-11-26-kcblackdolphin-mark-slimm-duo",
    "date": "2026-11-26",
    "time": "20:00",
@@ -1283,6 +1283,19 @@
    "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
    "added": "2026-11-12",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-11-27-kauffman-kansas-city-symphony--the-muppet-christmas-carol-in-concert",
+   "date": "2026-11-27",
+   "time": "",
+   "artist": "Kansas City Symphony: The Muppet Christmas Carol in Concert",
+   "support": "",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
+   "added": "2026-11-12",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-11-27-blueroomkc-indigo-hour--the-lori-tucker-quartet",
@@ -1380,8 +1393,8 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-27-kauffman-kansas-city-symphony--the-muppet-christmas-carol-in-concert",
-   "date": "2026-11-27",
+   "id": "2026-11-28-kauffman-kansas-city-symphony--the-muppet-christmas-carol-in-concert",
+   "date": "2026-11-28",
    "time": "",
    "artist": "Kansas City Symphony: The Muppet Christmas Carol in Concert",
    "support": "",
@@ -1391,6 +1404,19 @@
    "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
    "added": "2026-11-12",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-11-28-kcuptown-danielle-nicole",
+   "date": "2026-11-28",
+   "time": "",
+   "artist": "Danielle Nicole",
+   "support": "",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "added": "2026-11-12",
+   "genreGuess": "Blues"
   },
   {
    "id": "2026-11-28-kcblackdolphin-sam-platt-trio",
@@ -1487,8 +1513,8 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-11-28-kauffman-kansas-city-symphony--the-muppet-christmas-carol-in-concert",
-   "date": "2026-11-28",
+   "id": "2026-11-29-kauffman-kansas-city-symphony--the-muppet-christmas-carol-in-concert",
+   "date": "2026-11-29",
    "time": "",
    "artist": "Kansas City Symphony: The Muppet Christmas Carol in Concert",
    "support": "",
@@ -1498,19 +1524,6 @@
    "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
    "added": "2026-11-12",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-11-28-kcuptown-danielle-nicole",
-   "date": "2026-11-28",
-   "time": "",
-   "artist": "Danielle Nicole",
-   "support": "",
-   "venue": "kcuptown",
-   "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "added": "2026-11-12",
-   "genreGuess": "Blues"
   },
   {
    "id": "2026-11-29-kcbbslawnside-brody-buster-one-man-band",
@@ -1541,17 +1554,17 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2026-11-29-kauffman-kansas-city-symphony--the-muppet-christmas-carol-in-concert",
-   "date": "2026-11-29",
+   "id": "2026-11-30-libertyhall-your-arms-are-my-cocoon",
+   "date": "2026-11-30",
    "time": "",
-   "artist": "Kansas City Symphony: The Muppet Christmas Carol in Concert",
-   "support": "",
-   "venue": "kauffman",
+   "artist": "Your Arms Are My Cocoon",
+   "support": "February, Sadness",
+   "venue": "libertyhall",
    "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
+   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
    "added": "2026-11-12",
-   "genreGuess": "Classical/Orchestra"
+   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2026-11-30-blueroomkc-monday-night-jam-session",
@@ -1623,19 +1636,6 @@
    "genreGuess": "Pop"
   },
   {
-   "id": "2026-11-30-libertyhall-your-arms-are-my-cocoon",
-   "date": "2026-11-30",
-   "time": "",
-   "artist": "Your Arms Are My Cocoon",
-   "support": "February, Sadness",
-   "venue": "libertyhall",
-   "price": "Ticketed",
-   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "added": "2026-11-12",
-   "genreGuess": "Punk/Emo"
-  },
-  {
    "id": "2026-12-01-kcbbslawnside-kelsey-miles",
    "date": "2026-12-01",
    "time": "19:00",
@@ -1686,6 +1686,32 @@
    "source": "https://kclive411.com/venue/entry/6999/?venue=Black+Dolphin",
    "added": "2026-11-12",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2026-12-03-kcrino-echos",
+   "date": "2026-12-03",
+   "time": "",
+   "artist": "Echos",
+   "support": "",
+   "venue": "kcrino",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43493521-echos-at-rino",
+   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
+   "added": "2026-11-12",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2026-12-03-knuckleheads-mike-farris",
+   "date": "2026-12-03",
+   "time": "",
+   "artist": "Mike Farris",
+   "support": "",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "added": "2026-11-27",
+   "genreGuess": "Blues"
   },
   {
    "id": "2026-12-03-blueroomkc-jazz---noon--kckcc-blue-devil-funk-band",
@@ -1742,30 +1768,56 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-03-kcrino-echos",
-   "date": "2026-12-03",
+   "id": "2026-12-04-kauffman-kansas-city-symphony--handel-s-messiah",
+   "date": "2026-12-04",
    "time": "",
-   "artist": "Echos",
-   "support": "",
-   "venue": "kcrino",
+   "artist": "Kansas City Symphony: Handel's Messiah",
+   "support": "Kansas City Symphony Chorus",
+   "venue": "kauffman",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43493521-echos-at-rino",
-   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
    "added": "2026-11-12",
-   "genreGuess": "Electronic/DJ"
+   "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2026-12-03-knuckleheads-mike-farris",
-   "date": "2026-12-03",
+   "id": "2026-12-04-kccabledahmer-sam-barber",
+   "date": "2026-12-04",
    "time": "",
-   "artist": "Mike Farris",
+   "artist": "Sam Barber",
+   "support": "Josiah and the Bonnevilles, Wild Horses",
+   "venue": "kccabledahmer",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/venues/4388287-cable-dahmer-arena",
+   "source": "https://www.songkick.com/venues/4388287-cable-dahmer-arena",
+   "added": "2026-11-12",
+   "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-04-knuckleheads-los-lobos",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Los Lobos",
    "support": "",
    "venue": "knuckleheads",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "tickets": "https://www.jambase.com/show/los-lobos-knuckleheads-saloon-20261204",
+   "source": "https://www.jambase.com/show/los-lobos-knuckleheads-saloon-20261204",
+   "added": "2026-11-12",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2026-12-04-knuckleheads-jeff-black",
+   "date": "2026-12-04",
+   "time": "",
+   "artist": "Jeff Black",
+   "support": "",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43434536-jeff-black-at-knuckleheads",
    "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-27",
-   "genreGuess": "Blues"
+   "added": "2026-11-14",
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2026-12-04-blueroomkc-indigo-hour--pure-sweetness",
@@ -1849,8 +1901,8 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-04-kauffman-kansas-city-symphony--handel-s-messiah",
-   "date": "2026-12-04",
+   "id": "2026-12-05-kauffman-kansas-city-symphony--handel-s-messiah",
+   "date": "2026-12-05",
    "time": "",
    "artist": "Kansas City Symphony: Handel's Messiah",
    "support": "Kansas City Symphony Chorus",
@@ -1862,43 +1914,30 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2026-12-04-kccabledahmer-sam-barber",
-   "date": "2026-12-04",
-   "time": "",
-   "artist": "Sam Barber",
-   "support": "Josiah and the Bonnevilles, Wild Horses",
-   "venue": "kccabledahmer",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/4388287-cable-dahmer-arena",
-   "source": "https://www.songkick.com/venues/4388287-cable-dahmer-arena",
-   "added": "2026-11-12",
-   "genreGuess": "Country"
-  },
-  {
-   "id": "2026-12-04-knuckleheads-los-lobos",
-   "date": "2026-12-04",
+   "id": "2026-12-05-knuckleheads-los-lobos",
+   "date": "2026-12-05",
    "time": "",
    "artist": "Los Lobos",
    "support": "",
    "venue": "knuckleheads",
    "price": "Ticketed",
-   "tickets": "https://www.jambase.com/show/los-lobos-knuckleheads-saloon-20261204",
+   "tickets": "https://www.jambase.com/show/los-lobos-knuckleheads-saloon-20261205",
    "source": "https://www.jambase.com/show/los-lobos-knuckleheads-saloon-20261204",
    "added": "2026-11-12",
    "genreGuess": "Rock"
   },
   {
-   "id": "2026-12-04-knuckleheads-jeff-black",
-   "date": "2026-12-04",
+   "id": "2026-12-05-knuckleheads-scott-h--biram",
+   "date": "2026-12-05",
    "time": "",
-   "artist": "Jeff Black",
+   "artist": "Scott H. Biram",
    "support": "",
    "venue": "knuckleheads",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43434536-jeff-black-at-knuckleheads",
+   "tickets": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
    "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-14",
-   "genreGuess": "Americana/Folk/Bluegrass"
+   "added": "2026-11-27",
+   "genreGuess": "Blues"
   },
   {
    "id": "2026-12-05-bottleneck-not-so-silent-night-iii",
@@ -1996,8 +2035,8 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-05-kauffman-kansas-city-symphony--handel-s-messiah",
-   "date": "2026-12-05",
+   "id": "2026-12-06-kauffman-kansas-city-symphony--handel-s-messiah",
+   "date": "2026-12-06",
    "time": "",
    "artist": "Kansas City Symphony: Handel's Messiah",
    "support": "Kansas City Symphony Chorus",
@@ -2009,30 +2048,30 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2026-12-05-knuckleheads-los-lobos",
-   "date": "2026-12-05",
+   "id": "2026-12-06-kcuptown-imminence",
+   "date": "2026-12-06",
    "time": "",
-   "artist": "Los Lobos",
-   "support": "",
-   "venue": "knuckleheads",
+   "artist": "Imminence",
+   "support": "Dying Wish, GAEREA",
+   "venue": "kcuptown",
    "price": "Ticketed",
-   "tickets": "https://www.jambase.com/show/los-lobos-knuckleheads-saloon-20261205",
-   "source": "https://www.jambase.com/show/los-lobos-knuckleheads-saloon-20261204",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
    "added": "2026-11-12",
-   "genreGuess": "Rock"
+   "genreGuess": "Metal/Hardcore"
   },
   {
-   "id": "2026-12-05-knuckleheads-scott-h--biram",
-   "date": "2026-12-05",
+   "id": "2026-12-06-knuckleheads-david-cook",
+   "date": "2026-12-06",
    "time": "",
-   "artist": "Scott H. Biram",
+   "artist": "David Cook",
    "support": "",
    "venue": "knuckleheads",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "tickets": "https://www.songkick.com/concerts/43401039-david-cook-at-knuckleheads",
    "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-27",
-   "genreGuess": "Blues"
+   "added": "2026-11-14",
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-06-granadalawrence-the-2026-pedal-steel-festival",
@@ -2116,59 +2155,6 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2026-12-06-kauffman-kansas-city-symphony--handel-s-messiah",
-   "date": "2026-12-06",
-   "time": "",
-   "artist": "Kansas City Symphony: Handel's Messiah",
-   "support": "Kansas City Symphony Chorus",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/2026/06/15/kansas-city-symphony-announces-single-tickets-on-sale-for-2026-27-season/",
-   "added": "2026-11-12",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-12-06-kcuptown-imminence",
-   "date": "2026-12-06",
-   "time": "",
-   "artist": "Imminence",
-   "support": "Dying Wish, GAEREA",
-   "venue": "kcuptown",
-   "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "added": "2026-11-12",
-   "genreGuess": "Metal/Hardcore"
-  },
-  {
-   "id": "2026-12-06-knuckleheads-david-cook",
-   "date": "2026-12-06",
-   "time": "",
-   "artist": "David Cook",
-   "support": "",
-   "venue": "knuckleheads",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43401039-david-cook-at-knuckleheads",
-   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-14",
-   "genreGuess": "Rock"
-  },
-  {
-   "id": "2026-12-07-blueroomkc-monday-night-jam-session--chris-hazelton",
-   "date": "2026-12-07",
-   "time": "19:00",
-   "artist": "Monday Night Jam Session: Chris Hazelton",
-   "support": "",
-   "venue": "blueroomkc",
-   "price": "Ticketed",
-   "tickets": "https://www.eventbrite.com/e/monday-night-jam-session-chris-hazelton-at-the-blue-room-tickets-2003471257463?aff=ajmsite",
-   "source": "https://americanjazzmuseum.org/the-blue-room",
-   "added": "2026-11-12",
-   "priceRange": "$10",
-   "genreGuess": "Jazz"
-  },
-  {
    "id": "2026-12-07-minibarkc-rat-tally",
    "date": "2026-12-07",
    "time": "",
@@ -2195,6 +2181,20 @@
    "genreGuess": "Gospel/Christian"
   },
   {
+   "id": "2026-12-07-blueroomkc-monday-night-jam-session--chris-hazelton",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "artist": "Monday Night Jam Session: Chris Hazelton",
+   "support": "",
+   "venue": "blueroomkc",
+   "price": "Ticketed",
+   "tickets": "https://www.eventbrite.com/e/monday-night-jam-session-chris-hazelton-at-the-blue-room-tickets-2003471257463?aff=ajmsite",
+   "source": "https://americanjazzmuseum.org/the-blue-room",
+   "added": "2026-11-12",
+   "priceRange": "$10",
+   "genreGuess": "Jazz"
+  },
+  {
    "id": "2026-12-08-kauffman-kansas-city-jazz-orchestra--a-charlie-brown-christmas",
    "date": "2026-12-08",
    "time": "19:00",
@@ -2219,6 +2219,19 @@
    "source": "https://www.midlandkc.com/events",
    "added": "2026-11-12",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2026-12-09-kcuptown-robert-earl-keen",
+   "date": "2026-12-09",
+   "time": "",
+   "artist": "Robert Earl Keen",
+   "support": "Drayton Farley",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "added": "2026-11-12",
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2026-12-09-kauffman-u-s--air-force-band-of-mid-america--spirit-of-the-season",
@@ -2250,17 +2263,17 @@
    "genreGuess": "Country"
   },
   {
-   "id": "2026-12-09-kcuptown-robert-earl-keen",
-   "date": "2026-12-09",
+   "id": "2026-12-11-brickkc-hudson-electric",
+   "date": "2026-12-11",
    "time": "",
-   "artist": "Robert Earl Keen",
-   "support": "Drayton Farley",
-   "venue": "kcuptown",
+   "artist": "Hudson Electric",
+   "support": "",
+   "venue": "brickkc",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "tickets": "https://app.songkick.com/concerts/43369548-hudson-electric-at-brick",
+   "source": "https://app.songkick.com/venues/71239-brick",
    "added": "2026-11-12",
-   "genreGuess": "Americana/Folk/Bluegrass"
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-11-blueroomkc-indigo-hour--sir-james-atwood",
@@ -2332,17 +2345,17 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-11-brickkc-hudson-electric",
-   "date": "2026-12-11",
+   "id": "2026-12-12-libertyhall-kansas-city-jazz-orchestra",
+   "date": "2026-12-12",
    "time": "",
-   "artist": "Hudson Electric",
+   "artist": "Kansas City Jazz Orchestra",
    "support": "",
-   "venue": "brickkc",
+   "venue": "libertyhall",
    "price": "Ticketed",
-   "tickets": "https://app.songkick.com/concerts/43369548-hudson-electric-at-brick",
-   "source": "https://app.songkick.com/venues/71239-brick",
+   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
    "added": "2026-11-12",
-   "genreGuess": "Rock"
+   "genreGuess": "Jazz"
   },
   {
    "id": "2026-12-12-kcfolly-holiday-harmonies-2026",
@@ -2402,17 +2415,17 @@
    "genreGuess": "Jazz"
   },
   {
-   "id": "2026-12-12-libertyhall-kansas-city-jazz-orchestra",
-   "date": "2026-12-12",
+   "id": "2026-12-13-kcreplay-hudson-electric",
+   "date": "2026-12-13",
    "time": "",
-   "artist": "Kansas City Jazz Orchestra",
+   "artist": "Hudson Electric",
    "support": "",
-   "venue": "libertyhall",
+   "venue": "kcreplay",
    "price": "Ticketed",
-   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "tickets": "https://songkick.com/venues/11287-replay-lounge",
+   "source": "https://songkick.com/venues/11287-replay-lounge",
    "added": "2026-11-12",
-   "genreGuess": "Jazz"
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-13-kcfolly-preservation-hall-jazz-band",
@@ -2442,19 +2455,6 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2026-12-13-kcreplay-hudson-electric",
-   "date": "2026-12-13",
-   "time": "",
-   "artist": "Hudson Electric",
-   "support": "",
-   "venue": "kcreplay",
-   "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/11287-replay-lounge",
-   "source": "https://songkick.com/venues/11287-replay-lounge",
-   "added": "2026-11-12",
-   "genreGuess": "Rock"
-  },
-  {
    "id": "2026-12-14-blueroomkc-monday-night-jam-session",
    "date": "2026-12-14",
    "time": "19:00",
@@ -2467,19 +2467,6 @@
    "added": "2026-11-12",
    "priceRange": "$10",
    "genreGuess": "Jazz"
-  },
-  {
-   "id": "2026-12-15-kcfolly-bach-s-musical-offering--chamber-music-society-of-lincoln-center-",
-   "date": "2026-12-15",
-   "time": "19:00",
-   "artist": "Bach's Musical Offering (Chamber Music Society of Lincoln Center)",
-   "support": "",
-   "venue": "kcfolly",
-   "price": "Ticketed",
-   "tickets": "https://chambermusic.org/event/bachs-musical-offering/",
-   "source": "https://follytheater.org/upcoming-events/",
-   "added": "2026-11-12",
-   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2026-12-15-kclied-ashley-davis--winter-solstice-concert--a-midwinter-gathering",
@@ -2496,6 +2483,32 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2026-12-15-kcfolly-bach-s-musical-offering--chamber-music-society-of-lincoln-center-",
+   "date": "2026-12-15",
+   "time": "19:00",
+   "artist": "Bach's Musical Offering (Chamber Music Society of Lincoln Center)",
+   "support": "",
+   "venue": "kcfolly",
+   "price": "Ticketed",
+   "tickets": "https://chambermusic.org/event/bachs-musical-offering/",
+   "source": "https://follytheater.org/upcoming-events/",
+   "added": "2026-11-12",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-16-kcuptown-home-free",
+   "date": "2026-12-16",
+   "time": "",
+   "artist": "Home Free",
+   "support": "",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "added": "2026-11-12",
+   "genreGuess": "Country"
+  },
+  {
    "id": "2026-12-16-kcmidland-the-hip-hop-nutcracker",
    "date": "2026-12-16",
    "time": "19:30",
@@ -2510,17 +2523,17 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2026-12-16-kcuptown-home-free",
-   "date": "2026-12-16",
+   "id": "2026-12-17-kcsk8bar-tantric",
+   "date": "2026-12-17",
    "time": "",
-   "artist": "Home Free",
+   "artist": "Tantric",
    "support": "",
-   "venue": "kcuptown",
+   "venue": "kcsk8bar",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "tickets": "https://www.songkick.com/concerts/43493714-tantric-at-sk8bar",
+   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
    "added": "2026-11-12",
-   "genreGuess": "Country"
+   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-17-kauffman-kansas-city-symphony--christmas-festival",
@@ -2563,19 +2576,6 @@
    "ages": "All ages",
    "priceRange": "$20",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2026-12-17-kcsk8bar-tantric",
-   "date": "2026-12-17",
-   "time": "",
-   "artist": "Tantric",
-   "support": "",
-   "venue": "kcsk8bar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43493714-tantric-at-sk8bar",
-   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
-   "added": "2026-11-12",
-   "genreGuess": "Rock"
   },
   {
    "id": "2026-12-18-blueroomkc-indigo-hour--chloe-mcfadden",
@@ -2649,6 +2649,32 @@
    "genreGuess": "Funk/Jam"
   },
   {
+   "id": "2026-12-19-kauffman-kansas-city-symphony--christmas-festival",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "Kansas City Symphony: Christmas Festival",
+   "support": "Kansas City Symphony Chorus",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/upcoming-events/",
+   "added": "2026-11-12",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-19-tmobilecenter-for-king---country--a-drummer-boy-christmas",
+   "date": "2026-12-19",
+   "time": "",
+   "artist": "for KING + COUNTRY: A Drummer Boy Christmas",
+   "support": "",
+   "venue": "tmobilecenter",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1527101/for-king-country-a-drummer-boy-christmas-tickets",
+   "source": "https://www.t-mobilecenter.com/events",
+   "added": "2026-11-20",
+   "genreGuess": "Gospel/Christian"
+  },
+  {
    "id": "2026-12-19-granadalawrence-heavy-petty",
    "date": "2026-12-19",
    "time": "19:00",
@@ -2689,32 +2715,6 @@
    "source": "https://americanjazzmuseum.org/the-blue-room",
    "added": "2026-12-18",
    "priceRange": "$10 per set"
-  },
-  {
-   "id": "2026-12-19-kauffman-kansas-city-symphony--christmas-festival",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "Kansas City Symphony: Christmas Festival",
-   "support": "Kansas City Symphony Chorus",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/upcoming-events/",
-   "added": "2026-11-12",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2026-12-19-tmobilecenter-for-king---country--a-drummer-boy-christmas",
-   "date": "2026-12-19",
-   "time": "",
-   "artist": "for KING + COUNTRY: A Drummer Boy Christmas",
-   "support": "",
-   "venue": "tmobilecenter",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1527101/for-king-country-a-drummer-boy-christmas-tickets",
-   "source": "https://www.t-mobilecenter.com/events",
-   "added": "2026-11-20",
-   "genreGuess": "Gospel/Christian"
   },
   {
    "id": "2026-12-20-kauffman-kansas-city-symphony--christmas-festival",
@@ -2849,6 +2849,31 @@
    "priceRange": "$8"
   },
   {
+   "id": "2026-12-31-voodookc-disco-dick-and-the-mirrorballs",
+   "date": "2026-12-31",
+   "time": "",
+   "artist": "Disco Dick and The Mirrorballs",
+   "support": "The Zeros KC, Dolewite",
+   "venue": "voodookc",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/060064D7BFF1CE9E",
+   "source": "https://www.caesars.com/harrahs-kansas-city/events",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2026-12-31-kcuptown-the-elders",
+   "date": "2026-12-31",
+   "time": "",
+   "artist": "The Elders",
+   "support": "",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://www.songkick.com/venues/631-uptown-theater/calendar",
+   "added": "2026-11-27",
+   "genreGuess": "Rock"
+  },
+  {
    "id": "2026-12-31-bottleneck-new-year-s-eve-with-neon-dance-party",
    "date": "2026-12-31",
    "time": "20:00",
@@ -2906,31 +2931,6 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2026-12-31-voodookc-disco-dick-and-the-mirrorballs",
-   "date": "2026-12-31",
-   "time": "",
-   "artist": "Disco Dick and The Mirrorballs",
-   "support": "The Zeros KC, Dolewite",
-   "venue": "voodookc",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060064D7BFF1CE9E",
-   "source": "https://www.caesars.com/harrahs-kansas-city/events",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2026-12-31-kcuptown-the-elders",
-   "date": "2026-12-31",
-   "time": "",
-   "artist": "The Elders",
-   "support": "",
-   "venue": "kcuptown",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://www.songkick.com/venues/631-uptown-theater/calendar",
-   "added": "2026-11-27",
-   "genreGuess": "Rock"
-  },
-  {
    "id": "2027-01-08-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony",
    "date": "2027-01-08",
    "time": "20:00",
@@ -2958,18 +2958,6 @@
    "priceRange": "$15"
   },
   {
-   "id": "2027-01-09-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony",
-   "date": "2027-01-09",
-   "time": "20:00",
-   "artist": "Kansas City Symphony: Tchaikovsky's Fifth Symphony",
-   "support": "Matthias Pintscher, conductor",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
    "id": "2027-01-09-kctruman-dead-original",
    "date": "2027-01-09",
    "time": "",
@@ -2981,6 +2969,18 @@
    "source": "https://www.songkick.com/venues/3600214-truman/calendar",
    "added": "2026-11-27",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-01-09-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "artist": "Kansas City Symphony: Tchaikovsky's Fifth Symphony",
+   "support": "Matthias Pintscher, conductor",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2027-01-10-kauffman-kansas-city-symphony--tchaikovsky-s-fifth-symphony",
@@ -3020,18 +3020,6 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
-   "id": "2027-01-15-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart",
-   "date": "2027-01-15",
-   "time": "20:00",
-   "artist": "Kansas City Symphony: Dvořák's Eighth with Mozart",
-   "support": "Matthias Pintscher, Blake Pouliot (violin)",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
    "id": "2027-01-15-voodookc-petey-pablo",
    "date": "2027-01-15",
    "time": "",
@@ -3042,6 +3030,18 @@
    "tickets": "https://songkick.com/concerts/43115558-petey-pablo-at-voodoo-lounge-harrahs-kansas-city",
    "source": "https://songkick.com/venues/108297-voodoo-lounge-harrahs-kansas-city",
    "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2027-01-15-kauffman-kansas-city-symphony--dvo--k-s-eighth-with-mozart",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "artist": "Kansas City Symphony: Dvořák's Eighth with Mozart",
+   "support": "Matthias Pintscher, Blake Pouliot (violin)",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2027-01-16-bottleneck-jacki-becker--fuck-cancer-benefit-show---night-1",
@@ -3204,6 +3204,31 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-01-23-kcreplay-modeling",
+   "date": "2027-01-23",
+   "time": "",
+   "artist": "Modeling",
+   "support": "",
+   "venue": "kcreplay",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/11287-replay-lounge",
+   "source": "https://songkick.com/venues/11287-replay-lounge",
+   "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-01-23-tmobilecenter-winter-jam-2027",
+   "date": "2027-01-23",
+   "time": "",
+   "artist": "Winter Jam 2027",
+   "support": "",
+   "venue": "tmobilecenter",
+   "price": "Ticketed",
+   "tickets": "https://www.t-mobilecenter.com/events/detail/wj2027",
+   "source": "https://www.t-mobilecenter.com/events",
+   "added": "2026-11-20",
+   "genreGuess": "Gospel/Christian"
+  },
+  {
    "id": "2027-01-23-kauffman-kansas-city-symphony--classical-celebration--mozart---haydn",
    "date": "2027-01-23",
    "time": "20:00",
@@ -3244,31 +3269,6 @@
    "ages": "21+",
    "genreGuess": "R&B/Soul",
    "priceRange": "$10 early bird / $15 adv / $20 door"
-  },
-  {
-   "id": "2027-01-23-kcreplay-modeling",
-   "date": "2027-01-23",
-   "time": "",
-   "artist": "Modeling",
-   "support": "",
-   "venue": "kcreplay",
-   "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/11287-replay-lounge",
-   "source": "https://songkick.com/venues/11287-replay-lounge",
-   "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-01-23-tmobilecenter-winter-jam-2027",
-   "date": "2027-01-23",
-   "time": "",
-   "artist": "Winter Jam 2027",
-   "support": "",
-   "venue": "tmobilecenter",
-   "price": "Ticketed",
-   "tickets": "https://www.t-mobilecenter.com/events/detail/wj2027",
-   "source": "https://www.t-mobilecenter.com/events",
-   "added": "2026-11-20",
-   "genreGuess": "Gospel/Christian"
   },
   {
    "id": "2027-01-24-kauffman-kansas-city-symphony--classical-celebration--mozart---haydn",
@@ -3347,6 +3347,31 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-01-30-voodookc-the-rock-gods",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "The Rock Gods",
+   "support": "",
+   "venue": "voodookc",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/the-rock-gods-kansas-city-missouri-01-30-2027/event/06006511E321F9C9",
+   "source": "https://www.caesars.com/harrahs-kansas-city/events",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-01-30-knuckleheads-eric-johanson",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Eric Johanson",
+   "support": "",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "added": "2026-11-27",
+   "genreGuess": "Blues"
+  },
+  {
    "id": "2027-01-30-midwesttrust-mtc-kids-jam--allegra-levy",
    "date": "2027-01-30",
    "time": "11:00",
@@ -3411,29 +3436,17 @@
    "genreGuess": "Latin"
   },
   {
-   "id": "2027-01-30-voodookc-the-rock-gods",
-   "date": "2027-01-30",
+   "id": "2027-01-31-kclied-basso-vox",
+   "date": "2027-01-31",
    "time": "",
-   "artist": "The Rock Gods",
+   "artist": "Basso Vox",
    "support": "",
-   "venue": "voodookc",
+   "venue": "kclied",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/the-rock-gods-kansas-city-missouri-01-30-2027/event/06006511E321F9C9",
-   "source": "https://www.caesars.com/harrahs-kansas-city/events",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2027-01-30-knuckleheads-eric-johanson",
-   "date": "2027-01-30",
-   "time": "",
-   "artist": "Eric Johanson",
-   "support": "",
-   "venue": "knuckleheads",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-27",
-   "genreGuess": "Blues"
+   "tickets": "https://lied.ku.edu/event/basso-vox/",
+   "source": "https://lied.ku.edu/events-all/page/2",
+   "priceRange": "$16–$30",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2027-01-31-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert",
@@ -3460,17 +3473,16 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2027-01-31-kclied-basso-vox",
-   "date": "2027-01-31",
+   "id": "2027-02-03-libertyhall-richard-thompson",
+   "date": "2027-02-03",
    "time": "",
-   "artist": "Basso Vox",
+   "artist": "Richard Thompson",
    "support": "",
-   "venue": "kclied",
+   "venue": "libertyhall",
    "price": "Ticketed",
-   "tickets": "https://lied.ku.edu/event/basso-vox/",
-   "source": "https://lied.ku.edu/events-all/page/2",
-   "priceRange": "$16–$30",
-   "genreGuess": "Classical/Orchestra"
+   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-02-03-granadalawrence-randy-rogers-band",
@@ -3488,18 +3500,6 @@
    "priceRange": "$30 adv / $35 door"
   },
   {
-   "id": "2027-02-03-libertyhall-richard-thompson",
-   "date": "2027-02-03",
-   "time": "",
-   "artist": "Richard Thompson",
-   "support": "",
-   "venue": "libertyhall",
-   "price": "Ticketed",
-   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "genreGuess": "Americana/Folk/Bluegrass"
-  },
-  {
    "id": "2027-02-04-voodookc-atmosphere",
    "date": "2027-02-04",
    "time": "",
@@ -3510,18 +3510,6 @@
    "tickets": "https://www.ticketmaster.com/event/0600653100933766",
    "source": "https://songkick.com/venues/108297-voodoo-lounge-harrahs-kansas-city",
    "genreGuess": "Hip-Hop/Rap"
-  },
-  {
-   "id": "2027-02-05-kauffman-kansas-city-symphony--beethoven---beyond--piano-concerto-no--4",
-   "date": "2027-02-05",
-   "time": "20:00",
-   "artist": "Kansas City Symphony: Beethoven & Beyond: Piano Concerto No. 4",
-   "support": "Matthias Pintscher, Inon Barnatan (piano)",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
-   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2027-02-05-kcuptown-josh-meloy",
@@ -3546,6 +3534,44 @@
    "tickets": "https://www.ticketmaster.com/event/060064B618EAD019",
    "source": "https://www.caesars.com/harrahs-kansas-city/events",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-02-05-kauffman-kansas-city-symphony--beethoven---beyond--piano-concerto-no--4",
+   "date": "2027-02-05",
+   "time": "20:00",
+   "artist": "Kansas City Symphony: Beethoven & Beyond: Piano Concerto No. 4",
+   "support": "Matthias Pintscher, Inon Barnatan (piano)",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-02-06-kclied-prairie-winds-festival-with-special-guest-boston-brass",
+   "date": "2027-02-06",
+   "time": "",
+   "artist": "Prairie Winds Festival with special guest Boston Brass",
+   "support": "",
+   "venue": "kclied",
+   "price": "Ticketed",
+   "tickets": "https://lied.ku.edu/event/prarie-winds-boston-brass/",
+   "source": "https://lied.ku.edu/events-all/page/2",
+   "priceRange": "$14–$25",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-02-06-knuckleheads-bumpin-uglies",
+   "date": "2027-02-06",
+   "time": "",
+   "artist": "Bumpin Uglies",
+   "support": "Jakobs Castle",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43487159-bumpin-uglies-at-knuckleheads",
+   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "added": "2026-11-14",
+   "genreGuess": "Reggae/Ska"
   },
   {
    "id": "2027-02-06-midwesttrust-cultural-crossroads--dvo--k-in-america",
@@ -3583,32 +3609,6 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/classical-series-2026-27/",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-02-06-kclied-prairie-winds-festival-with-special-guest-boston-brass",
-   "date": "2027-02-06",
-   "time": "",
-   "artist": "Prairie Winds Festival with special guest Boston Brass",
-   "support": "",
-   "venue": "kclied",
-   "price": "Ticketed",
-   "tickets": "https://lied.ku.edu/event/prarie-winds-boston-brass/",
-   "source": "https://lied.ku.edu/events-all/page/2",
-   "priceRange": "$14–$25",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-02-06-knuckleheads-bumpin-uglies",
-   "date": "2027-02-06",
-   "time": "",
-   "artist": "Bumpin Uglies",
-   "support": "Jakobs Castle",
-   "venue": "knuckleheads",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43487159-bumpin-uglies-at-knuckleheads",
-   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-14",
-   "genreGuess": "Reggae/Ska"
   },
   {
    "id": "2027-02-07-kauffman-kansas-city-symphony--beethoven---beyond--piano-concerto-no--4",
@@ -3675,6 +3675,18 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-02-12-kctruman-houndmouth",
+   "date": "2027-02-12",
+   "time": "",
+   "artist": "Houndmouth",
+   "support": "",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
+  },
+  {
    "id": "2027-02-12-granadalawrence-a-tribute-to-lilith-fair",
    "date": "2027-02-12",
    "time": "18:00",
@@ -3714,18 +3726,6 @@
    "added": "2026-12-18",
    "ages": "All ages",
    "priceRange": "$10 adv / $12 door"
-  },
-  {
-   "id": "2027-02-12-kctruman-houndmouth",
-   "date": "2027-02-12",
-   "time": "",
-   "artist": "Houndmouth",
-   "support": "",
-   "venue": "kctruman",
-   "price": "Ticketed",
-   "tickets": "https://www.thetrumankc.com/events",
-   "source": "https://www.thetrumankc.com/events",
-   "added": "2026-12-15"
   },
   {
    "id": "2027-02-13-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon",
@@ -3819,6 +3819,18 @@
    "genreGuess": "Funk/Jam"
   },
   {
+   "id": "2027-02-18-kcuptown-wynonna",
+   "date": "2027-02-18",
+   "time": "",
+   "artist": "Wynonna",
+   "support": "",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "genreGuess": "Country"
+  },
+  {
    "id": "2027-02-18-kauffman-monteverdi-choir-and-english-baroque-soloists",
    "date": "2027-02-18",
    "time": "19:00",
@@ -3832,16 +3844,16 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2027-02-18-kcuptown-wynonna",
-   "date": "2027-02-18",
+   "id": "2027-02-19-libertyhall-conor-oberst",
+   "date": "2027-02-19",
    "time": "",
-   "artist": "Wynonna",
+   "artist": "Conor Oberst",
    "support": "",
-   "venue": "kcuptown",
+   "venue": "libertyhall",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "genreGuess": "Country"
+   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "genreGuess": "Indie/Alt"
   },
   {
    "id": "2027-02-19-bottleneck-maylene---the-sons-of-disaster-x-he-is-legend",
@@ -3882,16 +3894,16 @@
    "genreGuess": "Pop"
   },
   {
-   "id": "2027-02-19-libertyhall-conor-oberst",
-   "date": "2027-02-19",
+   "id": "2027-02-20-voodookc-elton-dan---the-rocket-band",
+   "date": "2027-02-20",
    "time": "",
-   "artist": "Conor Oberst",
+   "artist": "Elton Dan & The Rocket Band",
    "support": "",
-   "venue": "libertyhall",
+   "venue": "voodookc",
    "price": "Ticketed",
-   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "genreGuess": "Indie/Alt"
+   "tickets": "https://www.ticketmaster.com/event/06006531F8DF1028",
+   "source": "https://www.caesars.com/harrahs-kansas-city/events",
+   "genreGuess": "Cover/Tribute"
   },
   {
    "id": "2027-02-20-kcmidland-meshuggah",
@@ -3917,18 +3929,6 @@
    "tickets": "https://www.axs.com/events/1637965/rumours-atl-a-fleetwood-mac-tribute-tickets?skin=trumankc",
    "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-20"
-  },
-  {
-   "id": "2027-02-20-voodookc-elton-dan---the-rocket-band",
-   "date": "2027-02-20",
-   "time": "",
-   "artist": "Elton Dan & The Rocket Band",
-   "support": "",
-   "venue": "voodookc",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006531F8DF1028",
-   "source": "https://www.caesars.com/harrahs-kansas-city/events",
-   "genreGuess": "Cover/Tribute"
   },
   {
    "id": "2027-02-21-kauffman-kansas-city-symphony--peter-and-the-wolf",
@@ -3970,6 +3970,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-02-25-kcuptown-bethel-music",
+   "date": "2027-02-25",
+   "time": "",
+   "artist": "Bethel Music",
+   "support": "",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "genreGuess": "Gospel/Christian"
+  },
+  {
    "id": "2027-02-25-kauffman-kansas-city-symphony--happy-hour---the-end-of-romanticism",
    "date": "2027-02-25",
    "time": "18:00",
@@ -3994,18 +4006,6 @@
    "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-14",
    "genreGuess": "Rock"
-  },
-  {
-   "id": "2027-02-25-kcuptown-bethel-music",
-   "date": "2027-02-25",
-   "time": "",
-   "artist": "Bethel Music",
-   "support": "",
-   "venue": "kcuptown",
-   "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "genreGuess": "Gospel/Christian"
   },
   {
    "id": "2027-02-26-kcuptown-wheeler-walker--jr-",
@@ -4045,6 +4045,18 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-03-02-kauffman-samara-joy",
+   "date": "2027-03-02",
+   "time": "",
+   "artist": "Samara Joy",
+   "support": "",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43236828-samara-joy-at-kauffman-center-for-the-performing-arts",
+   "source": "https://www.songkick.com/venues/1530548-kauffman-center-for-the-performing-arts",
+   "genreGuess": "Jazz"
+  },
+  {
    "id": "2027-03-02-bottleneck-noah-gundersen",
    "date": "2027-03-02",
    "time": "20:00",
@@ -4072,18 +4084,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-03-02-kauffman-samara-joy",
-   "date": "2027-03-02",
-   "time": "",
-   "artist": "Samara Joy",
-   "support": "",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43236828-samara-joy-at-kauffman-center-for-the-performing-arts",
-   "source": "https://www.songkick.com/venues/1530548-kauffman-center-for-the-performing-arts",
-   "genreGuess": "Jazz"
-  },
-  {
    "id": "2027-03-04-kauffman-kansas-city-symphony--on-stage-with-emanuel-ax",
    "date": "2027-03-04",
    "time": "20:00",
@@ -4107,6 +4107,19 @@
    "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-14",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-03-05-knuckleheads-james-mcmurtry",
+   "date": "2027-03-05",
+   "time": "",
+   "artist": "James McMurtry",
+   "support": "",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43511971-james-mcmurtry-at-knuckleheads",
+   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
+   "added": "2026-11-14",
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-03-05-bottleneck-capstan",
@@ -4162,17 +4175,40 @@
    "priceRange": "$18–$25"
   },
   {
-   "id": "2027-03-05-knuckleheads-james-mcmurtry",
-   "date": "2027-03-05",
+   "id": "2027-03-06-kcameristar-rick-springfield",
+   "date": "2027-03-06",
    "time": "",
-   "artist": "James McMurtry",
+   "artist": "Rick Springfield",
    "support": "",
-   "venue": "knuckleheads",
+   "venue": "kcameristar",
    "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43511971-james-mcmurtry-at-knuckleheads",
-   "source": "https://www.songkick.com/venues/58273-knuckleheads/calendar",
-   "added": "2026-11-14",
-   "genreGuess": "Americana/Folk/Bluegrass"
+   "tickets": "https://www.songkick.com/concerts/43472691-rick-springfield-at-ameristar-casino-and-hotel",
+   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-03-06-kcuptown-amerifloyd",
+   "date": "2027-03-06",
+   "time": "",
+   "artist": "Amerifloyd",
+   "support": "",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-03-06-midwesttrust-winterlude-jazz-festival--mardi-gras-mambo",
+   "date": "2027-03-06",
+   "time": "",
+   "artist": "Winterlude Jazz Festival: Mardi Gras Mambo",
+   "support": "The Dirty Dozen Brass Band, Nathan & The Zydeco Cha Chas",
+   "venue": "midwesttrust",
+   "price": "Ticketed",
+   "tickets": "https://www.jccc.edu/midwest-trust-center/events/",
+   "source": "https://www.jccc.edu/midwest-trust-center/events/",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2027-03-06-bottleneck-mdou-moctar--solo-",
@@ -4217,42 +4253,6 @@
    "priceRange": "$27.50 adv / $30 door"
   },
   {
-   "id": "2027-03-06-kcameristar-rick-springfield",
-   "date": "2027-03-06",
-   "time": "",
-   "artist": "Rick Springfield",
-   "support": "",
-   "venue": "kcameristar",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43472691-rick-springfield-at-ameristar-casino-and-hotel",
-   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
-   "genreGuess": "Rock"
-  },
-  {
-   "id": "2027-03-06-kcuptown-amerifloyd",
-   "date": "2027-03-06",
-   "time": "",
-   "artist": "Amerifloyd",
-   "support": "",
-   "venue": "kcuptown",
-   "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "genreGuess": "Cover/Tribute"
-  },
-  {
-   "id": "2027-03-06-midwesttrust-winterlude-jazz-festival--mardi-gras-mambo",
-   "date": "2027-03-06",
-   "time": "",
-   "artist": "Winterlude Jazz Festival: Mardi Gras Mambo",
-   "support": "The Dirty Dozen Brass Band, Nathan & The Zydeco Cha Chas",
-   "venue": "midwesttrust",
-   "price": "Ticketed",
-   "tickets": "https://www.jccc.edu/midwest-trust-center/events/",
-   "source": "https://www.jccc.edu/midwest-trust-center/events/",
-   "genreGuess": "Jazz"
-  },
-  {
    "id": "2027-03-07-kauffman-kansas-city-symphony--emanuel-ax-plays-mozart---strauss--a-hero-s-life",
    "date": "2027-03-07",
    "time": "14:00",
@@ -4277,6 +4277,18 @@
    "added": "2026-12-18",
    "ages": "All ages",
    "priceRange": "$18 adv / $22 door"
+  },
+  {
+   "id": "2027-03-09-kcmadrid-pepper",
+   "date": "2027-03-09",
+   "time": "",
+   "artist": "Pepper",
+   "support": "Sensamotion",
+   "venue": "kcmadrid",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43496331-pepper-at-madrid-theatre",
+   "source": "https://www.songkick.com/concerts/43496331-pepper-at-madrid-theatre",
+   "genreGuess": "Reggae/Ska"
   },
   {
    "id": "2027-03-09-kauffman-jazz-at-lincoln-center-orchestra-with-wynton-marsalis",
@@ -4317,18 +4329,6 @@
    "tickets": "https://www.axs.com/events/1716624/comehelpglo-tickets?skin=trumankc",
    "source": "https://www.thetrumankc.com/events",
    "genreGuess": "Hip-Hop/Rap"
-  },
-  {
-   "id": "2027-03-09-kcmadrid-pepper",
-   "date": "2027-03-09",
-   "time": "",
-   "artist": "Pepper",
-   "support": "Sensamotion",
-   "venue": "kcmadrid",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43496331-pepper-at-madrid-theatre",
-   "source": "https://www.songkick.com/concerts/43496331-pepper-at-madrid-theatre",
-   "genreGuess": "Reggae/Ska"
   },
   {
    "id": "2027-03-10-kauffman-pink-martini",
@@ -4435,6 +4435,18 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
+   "id": "2027-03-15-tmobilecenter-jhen--aiko",
+   "date": "2027-03-15",
+   "time": "",
+   "artist": "Jhené Aiko",
+   "support": "Swae Lee, Karri",
+   "venue": "tmobilecenter",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656DFBDB8956",
+   "source": "https://www.t-mobilecenter.com/events",
+   "added": "2026-12-25"
+  },
+  {
    "id": "2027-03-16-bottleneck-johnnie-guilbert",
    "date": "2027-03-16",
    "time": "19:00",
@@ -4475,6 +4487,18 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-03-19-tmobilecenter-hans-zimmer",
+   "date": "2027-03-19",
+   "time": "",
+   "artist": "Hans Zimmer",
+   "support": "",
+   "venue": "tmobilecenter",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1608354/hans-zimmer-tickets",
+   "source": "https://www.t-mobilecenter.com/events",
+   "added": "2026-12-25"
+  },
+  {
    "id": "2027-03-19-kauffman-kansas-city-symphony--skyfall-in-concert",
    "date": "2027-03-19",
    "time": "19:00",
@@ -4485,6 +4509,19 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/2026-27-special-presentation-concerts/",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-03-20-bottleneck-willi-carlisle",
+   "date": "2027-03-20",
+   "time": "",
+   "artist": "Willi Carlisle",
+   "support": "",
+   "venue": "bottleneck",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43550624-willi-carlisle-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43550624-willi-carlisle-at-bottleneck",
+   "added": "2026-12-11",
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-03-20-kauffman-kansas-city-symphony--skyfall-in-concert",
@@ -4512,19 +4549,6 @@
    "genreGuess": "Metal/Hardcore",
    "ages": "All ages",
    "priceRange": "$35 adv / $40 door"
-  },
-  {
-   "id": "2027-03-20-bottleneck-willi-carlisle",
-   "date": "2027-03-20",
-   "time": "",
-   "artist": "Willi Carlisle",
-   "support": "",
-   "venue": "bottleneck",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43550624-willi-carlisle-at-bottleneck",
-   "source": "https://www.songkick.com/concerts/43550624-willi-carlisle-at-bottleneck",
-   "added": "2026-12-11",
-   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-03-21-kauffman-kansas-city-symphony--skyfall-in-concert",
@@ -4603,6 +4627,19 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-03-26-kctruman-sevendust",
+   "date": "2027-03-26",
+   "time": "",
+   "artist": "Sevendust",
+   "support": "Soil, Drift Mothership",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-11-27",
+   "genreGuess": "Metal/Hardcore"
+  },
+  {
    "id": "2027-03-26-kauffman-kansas-city-jazz-orchestra--songs-in-the-key-of-life---a-tribute-to-stevie-wonder",
    "date": "2027-03-26",
    "time": "19:00",
@@ -4629,17 +4666,17 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2027-03-26-kctruman-sevendust",
-   "date": "2027-03-26",
+   "id": "2027-03-27-bottleneck-hurray-for-the-riff-raff",
+   "date": "2027-03-27",
    "time": "",
-   "artist": "Sevendust",
-   "support": "Soil, Drift Mothership",
-   "venue": "kctruman",
+   "artist": "Hurray for the Riff Raff",
+   "support": "",
+   "venue": "bottleneck",
    "price": "Ticketed",
-   "tickets": "https://www.thetrumankc.com/events",
-   "source": "https://www.thetrumankc.com/events",
-   "added": "2026-11-27",
-   "genreGuess": "Metal/Hardcore"
+   "tickets": "https://www.songkick.com/concerts/43559251-hurray-for-the-riff-raff-at-bottleneck",
+   "source": "https://www.songkick.com/concerts/43559251-hurray-for-the-riff-raff-at-bottleneck",
+   "added": "2026-12-11",
+   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-03-27-midwesttrust-yamato",
@@ -4665,19 +4702,6 @@
    "source": "https://www.midlandkc.com/events",
    "added": "2026-11-14",
    "genreGuess": "Electronic/DJ"
-  },
-  {
-   "id": "2027-03-27-bottleneck-hurray-for-the-riff-raff",
-   "date": "2027-03-27",
-   "time": "",
-   "artist": "Hurray for the Riff Raff",
-   "support": "",
-   "venue": "bottleneck",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43559251-hurray-for-the-riff-raff-at-bottleneck",
-   "source": "https://www.songkick.com/concerts/43559251-hurray-for-the-riff-raff-at-bottleneck",
-   "added": "2026-12-11",
-   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-03-29-granadalawrence-gorilla-biscuits---terror",
@@ -4719,18 +4743,6 @@
    "added": "2026-12-15"
   },
   {
-   "id": "2027-04-01-kcmidland-warren-zeiders",
-   "date": "2027-04-01",
-   "time": "19:30",
-   "artist": "Warren Zeiders",
-   "support": "Lakeview",
-   "venue": "kcmidland",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1642455/warren-zeiders-tickets",
-   "source": "https://www.midlandkc.com/events",
-   "genreGuess": "Country"
-  },
-  {
    "id": "2027-04-01-kctruman-elderbrook",
    "date": "2027-04-01",
    "time": "",
@@ -4742,6 +4754,18 @@
    "source": "https://www.thetrumankc.com/events",
    "added": "2026-11-14",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-04-01-kcmidland-warren-zeiders",
+   "date": "2027-04-01",
+   "time": "19:30",
+   "artist": "Warren Zeiders",
+   "support": "Lakeview",
+   "venue": "kcmidland",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1642455/warren-zeiders-tickets",
+   "source": "https://www.midlandkc.com/events",
+   "genreGuess": "Country"
   },
   {
    "id": "2027-04-02-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher",
@@ -4766,30 +4790,6 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/classical-series-2026-27/",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-04-04-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher",
-   "date": "2027-04-04",
-   "time": "14:00",
-   "artist": "Kansas City Symphony: Brahms' Second Symphony / Conrad Tao Plays Matthias Pintscher",
-   "support": "Matthias Pintscher, Conrad Tao (piano)",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://kcsymphony.org/season",
-   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-04-04-kcmidland-lsdream",
-   "date": "2027-04-04",
-   "time": "20:00",
-   "artist": "LSDREAM",
-   "support": "Sippy",
-   "venue": "kcmidland",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1684998/lsdream-tickets",
-   "source": "https://www.midlandkc.com/events",
-   "genreGuess": "Electronic/DJ"
   },
   {
    "id": "2027-04-04-kcencore-alex-sampson",
@@ -4829,6 +4829,30 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2027-04-04-kauffman-kansas-city-symphony--brahms--second-symphony---conrad-tao-plays-matthias-pintscher",
+   "date": "2027-04-04",
+   "time": "14:00",
+   "artist": "Kansas City Symphony: Brahms' Second Symphony / Conrad Tao Plays Matthias Pintscher",
+   "support": "Matthias Pintscher, Conrad Tao (piano)",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://kcsymphony.org/season",
+   "source": "https://www.kcsymphony.org/classical-series-2026-27/",
+   "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-04-04-kcmidland-lsdream",
+   "date": "2027-04-04",
+   "time": "20:00",
+   "artist": "LSDREAM",
+   "support": "Sippy",
+   "venue": "kcmidland",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1684998/lsdream-tickets",
+   "source": "https://www.midlandkc.com/events",
+   "genreGuess": "Electronic/DJ"
+  },
+  {
    "id": "2027-04-05-kcuptown-prof",
    "date": "2027-04-05",
    "time": "",
@@ -4840,6 +4864,18 @@
    "source": "https://www.songkick.com/venues/631-uptown-theater/calendar",
    "added": "2026-11-27",
    "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2027-04-07-knuckleheads-marc-broussard",
+   "date": "2027-04-07",
+   "time": "",
+   "artist": "Marc Broussard",
+   "support": "",
+   "venue": "knuckleheads",
+   "price": "Ticketed",
+   "tickets": "https://www.jambase.com/show/marc-broussard-knuckleheads-saloon-20270407",
+   "source": "https://www.jambase.com/show/marc-broussard-knuckleheads-saloon-20270407",
+   "genreGuess": "R&B/Soul"
   },
   {
    "id": "2027-04-07-granadalawrence-slow-pulp",
@@ -4854,18 +4890,6 @@
    "added": "2026-12-18",
    "ages": "All ages",
    "priceRange": "$27.50 adv / $30 door"
-  },
-  {
-   "id": "2027-04-07-knuckleheads-marc-broussard",
-   "date": "2027-04-07",
-   "time": "",
-   "artist": "Marc Broussard",
-   "support": "",
-   "venue": "knuckleheads",
-   "price": "Ticketed",
-   "tickets": "https://www.jambase.com/show/marc-broussard-knuckleheads-saloon-20270407",
-   "source": "https://www.jambase.com/show/marc-broussard-knuckleheads-saloon-20270407",
-   "genreGuess": "R&B/Soul"
   },
   {
    "id": "2027-04-08-kauffman-celebrating-meat-loaf--bat-50",
@@ -4891,6 +4915,30 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/classical-series-2026-27/",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-04-10-libertyhall-brakence",
+   "date": "2027-04-10",
+   "time": "",
+   "artist": "brakence",
+   "support": "",
+   "venue": "libertyhall",
+   "price": "Ticketed",
+   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
+   "genreGuess": "Pop"
+  },
+  {
+   "id": "2027-04-10-kctruman-august-burns-red",
+   "date": "2027-04-10",
+   "time": "",
+   "artist": "August Burns Red",
+   "support": "Currents, Malevolence, Synestia",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1733015/august-burns-red-tickets",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-18"
   },
   {
    "id": "2027-04-10-tmobilecenter-staind",
@@ -4927,30 +4975,6 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/classical-series-2026-27/",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-04-10-libertyhall-brakence",
-   "date": "2027-04-10",
-   "time": "",
-   "artist": "brakence",
-   "support": "",
-   "venue": "libertyhall",
-   "price": "Ticketed",
-   "tickets": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "source": "https://www.jambase.com/venue/liberty-hall-lawrence-ks-us",
-   "genreGuess": "Pop"
-  },
-  {
-   "id": "2027-04-10-kctruman-august-burns-red",
-   "date": "2027-04-10",
-   "time": "",
-   "artist": "August Burns Red",
-   "support": "Currents, Malevolence, Synestia",
-   "venue": "kctruman",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1733015/august-burns-red-tickets",
-   "source": "https://www.thetrumankc.com/events",
-   "added": "2026-12-18"
   },
   {
    "id": "2027-04-11-kauffman-kansas-city-symphony--wagner-s-valkyrie",
@@ -5003,19 +5027,6 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-04-14-kcmidland-todd-rundgren",
-   "date": "2027-04-14",
-   "time": "20:00",
-   "artist": "Todd Rundgren",
-   "support": "",
-   "venue": "kcmidland",
-   "price": "Ticketed",
-   "tickets": "https://www.axs.com/events/1695096/todd-rundgren-tickets",
-   "source": "https://www.midlandkc.com/events",
-   "added": "2026-11-14",
-   "genreGuess": "Rock"
-  },
-  {
    "id": "2027-04-14-knuckleheads-the-brothers-comatose",
    "date": "2027-04-14",
    "time": "",
@@ -5029,6 +5040,19 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-04-14-kcmidland-todd-rundgren",
+   "date": "2027-04-14",
+   "time": "20:00",
+   "artist": "Todd Rundgren",
+   "support": "",
+   "venue": "kcmidland",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1695096/todd-rundgren-tickets",
+   "source": "https://www.midlandkc.com/events",
+   "added": "2026-11-14",
+   "genreGuess": "Rock"
+  },
+  {
    "id": "2027-04-16-kauffman-kansas-city-symphony--the-voice-of-whitney--a-symphonic-celebration",
    "date": "2027-04-16",
    "time": "20:00",
@@ -5039,6 +5063,18 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/pops-series-2026-27/",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-04-17-kctruman-movements",
+   "date": "2027-04-17",
+   "time": "",
+   "artist": "Movements",
+   "support": "Free Throw, Wayside, Bike Routes",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
   },
   {
    "id": "2027-04-17-midwesttrust-rodney-marsalis-with-bach-aria-soloists--from-bach-to-bernstein",
@@ -5065,16 +5101,16 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2027-04-17-kctruman-movements",
-   "date": "2027-04-17",
+   "id": "2027-04-18-kcmadrid-the-chats",
+   "date": "2027-04-18",
    "time": "",
-   "artist": "Movements",
-   "support": "Free Throw, Wayside, Bike Routes",
-   "venue": "kctruman",
+   "artist": "The Chats",
+   "support": "Chain Whip, GYMSHORTS",
+   "venue": "kcmadrid",
    "price": "Ticketed",
-   "tickets": "https://www.thetrumankc.com/events",
-   "source": "https://www.thetrumankc.com/events",
-   "added": "2026-12-15"
+   "tickets": "https://www.songkick.com/concerts/43500101-chats-at-madrid-theatre",
+   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
+   "genreGuess": "Punk/Emo"
   },
   {
    "id": "2027-04-18-kauffman-kansas-city-symphony--the-voice-of-whitney--a-symphonic-celebration",
@@ -5101,18 +5137,6 @@
    "genreGuess": "R&B/Soul"
   },
   {
-   "id": "2027-04-18-kcmadrid-the-chats",
-   "date": "2027-04-18",
-   "time": "",
-   "artist": "The Chats",
-   "support": "Chain Whip, GYMSHORTS",
-   "venue": "kcmadrid",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43500101-chats-at-madrid-theatre",
-   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
-   "genreGuess": "Punk/Emo"
-  },
-  {
    "id": "2027-04-21-granadalawrence-shadow-of-intent",
    "date": "2027-04-21",
    "time": "19:00",
@@ -5128,19 +5152,6 @@
    "priceRange": "$29.50 adv / $35 door"
   },
   {
-   "id": "2027-04-23-kauffman-national-symphony-orchestra-with-gianandrea-noseda-and-ray-chen",
-   "date": "2027-04-23",
-   "time": "19:00",
-   "artist": "National Symphony Orchestra with Gianandrea Noseda and Ray Chen",
-   "support": "",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://tickets.kauffmancenter.org/overview/25677",
-   "source": "https://www.kauffmancenter.org/events/",
-   "added": "2026-11-20",
-   "genreGuess": "Classical/Orchestra"
-  },
-  {
    "id": "2027-04-23-bottleneck-howling-giant",
    "date": "2027-04-23",
    "time": "",
@@ -5152,6 +5163,19 @@
    "source": "https://www.songkick.com/concerts/43500370-howling-giant-at-bottleneck",
    "added": "2026-12-11",
    "genreGuess": "Metal/Hardcore"
+  },
+  {
+   "id": "2027-04-23-kauffman-national-symphony-orchestra-with-gianandrea-noseda-and-ray-chen",
+   "date": "2027-04-23",
+   "time": "19:00",
+   "artist": "National Symphony Orchestra with Gianandrea Noseda and Ray Chen",
+   "support": "",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://tickets.kauffmancenter.org/overview/25677",
+   "source": "https://www.kauffmancenter.org/events/",
+   "added": "2026-11-20",
+   "genreGuess": "Classical/Orchestra"
   },
   {
    "id": "2027-04-24-kauffman-natalie-macmaster---donnell-leahy--four-on-the-floor",
@@ -5191,6 +5215,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-04-29-kcmadrid-twrp",
+   "date": "2027-04-29",
+   "time": "",
+   "artist": "TWRP",
+   "support": "Jazz Emu",
+   "venue": "kcmadrid",
+   "price": "Ticketed",
+   "tickets": "https://www.songkick.com/concerts/43500588-twrp-at-madrid-theatre",
+   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
+   "genreGuess": "Funk/Jam"
+  },
+  {
    "id": "2027-04-29-kauffman-kansas-city-symphony--happy-hour---steampunk",
    "date": "2027-04-29",
    "time": "18:00",
@@ -5202,18 +5238,6 @@
    "source": "https://www.kauffmancenter.org/events/",
    "added": "2026-11-20",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-04-29-kcmadrid-twrp",
-   "date": "2027-04-29",
-   "time": "",
-   "artist": "TWRP",
-   "support": "Jazz Emu",
-   "venue": "kcmadrid",
-   "price": "Ticketed",
-   "tickets": "https://www.songkick.com/concerts/43500588-twrp-at-madrid-theatre",
-   "source": "https://www.songkick.com/metro-areas/5961-us-kansas-city/2026/genre/electronic",
-   "genreGuess": "Funk/Jam"
   },
   {
    "id": "2027-04-30-knuckleheads-max-cooper-iii",
@@ -5305,6 +5329,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-05-07-kcuptown-dylan-gossett",
+   "date": "2027-05-07",
+   "time": "",
+   "artist": "Dylan Gossett",
+   "support": "Clay Street Unit",
+   "venue": "kcuptown",
+   "price": "Ticketed",
+   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
+   "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
    "id": "2027-05-07-kauffman-kansas-city-symphony--songs-of-the-sea--britten---vaughan-williams",
    "date": "2027-05-07",
    "time": "20:00",
@@ -5317,16 +5353,16 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2027-05-07-kcuptown-dylan-gossett",
-   "date": "2027-05-07",
+   "id": "2027-05-08-kcuptown-jesse---joy",
+   "date": "2027-05-08",
    "time": "",
-   "artist": "Dylan Gossett",
-   "support": "Clay Street Unit",
+   "artist": "Jesse & Joy",
+   "support": "",
    "venue": "kcuptown",
    "price": "Ticketed",
    "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
    "source": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "genreGuess": "Americana/Folk/Bluegrass"
+   "genreGuess": "Latin"
   },
   {
    "id": "2027-05-08-midwesttrust-mtc-kids-jam--23-skidoo---the-secret-agency",
@@ -5353,16 +5389,16 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2027-05-08-kcuptown-jesse---joy",
-   "date": "2027-05-08",
+   "id": "2027-05-09-kctruman-couch",
+   "date": "2027-05-09",
    "time": "",
-   "artist": "Jesse & Joy",
-   "support": "",
-   "venue": "kcuptown",
+   "artist": "Couch",
+   "support": "BAILEN",
+   "venue": "kctruman",
    "price": "Ticketed",
-   "tickets": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "source": "https://songkick.com/venues/631-uptown-theater/calendar",
-   "genreGuess": "Latin"
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
   },
   {
    "id": "2027-05-09-kauffman-kansas-city-symphony--songs-of-the-sea--britten---vaughan-williams",
@@ -5375,18 +5411,6 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/classical-series-2026-27/",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-05-09-kctruman-couch",
-   "date": "2027-05-09",
-   "time": "",
-   "artist": "Couch",
-   "support": "BAILEN",
-   "venue": "kctruman",
-   "price": "Ticketed",
-   "tickets": "https://www.thetrumankc.com/events",
-   "source": "https://www.thetrumankc.com/events",
-   "added": "2026-12-15"
   },
   {
    "id": "2027-05-11-kcmidland-remi-wolf",
@@ -5466,6 +5490,18 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
+   "id": "2027-05-19-kctruman-carpenter-brut",
+   "date": "2027-05-19",
+   "time": "",
+   "artist": "Carpenter Brut",
+   "support": "Drab Majesty, Sacred Skin",
+   "venue": "kctruman",
+   "price": "Ticketed",
+   "tickets": "https://www.thetrumankc.com/events",
+   "source": "https://www.thetrumankc.com/events",
+   "added": "2026-12-15"
+  },
+  {
    "id": "2027-05-19-kauffman-kansas-city-symphony--baroque-at-7-00---brandenburg-finale",
    "date": "2027-05-19",
    "time": "19:00",
@@ -5477,18 +5513,6 @@
    "source": "https://www.kauffmancenter.org/events/",
    "added": "2026-11-20",
    "genreGuess": "Classical/Orchestra"
-  },
-  {
-   "id": "2027-05-19-kctruman-carpenter-brut",
-   "date": "2027-05-19",
-   "time": "",
-   "artist": "Carpenter Brut",
-   "support": "Drab Majesty, Sacred Skin",
-   "venue": "kctruman",
-   "price": "Ticketed",
-   "tickets": "https://www.thetrumankc.com/events",
-   "source": "https://www.thetrumankc.com/events",
-   "added": "2026-12-15"
   },
   {
    "id": "2027-05-21-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony",
@@ -5596,18 +5620,6 @@
    "genre": "Classical/Orchestra"
   },
   {
-   "id": "2027-06-05-kauffman-the-rat-pack-is-back-",
-   "date": "2027-06-05",
-   "time": "19:30",
-   "artist": "The Rat Pack is Back!",
-   "support": "",
-   "venue": "kauffman",
-   "price": "Ticketed",
-   "tickets": "https://tickets.kauffmancenter.org/overview/26281",
-   "source": "https://www.kauffmancenter.org/events/",
-   "added": "2026-12-18"
-  },
-  {
    "id": "2027-06-05-kauffman-kansas-city-symphony--matthias-conducts-mahler--symphony-no--1",
    "date": "2027-06-05",
    "time": "",
@@ -5619,6 +5631,18 @@
    "source": "https://www.kauffmancenter.org/events/",
    "added": "2026-12-18",
    "genre": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-06-05-kauffman-the-rat-pack-is-back-",
+   "date": "2027-06-05",
+   "time": "19:30",
+   "artist": "The Rat Pack is Back!",
+   "support": "",
+   "venue": "kauffman",
+   "price": "Ticketed",
+   "tickets": "https://tickets.kauffmancenter.org/overview/26281",
+   "source": "https://www.kauffmancenter.org/events/",
+   "added": "2026-12-18"
   },
   {
    "id": "2027-06-06-kauffman-kansas-city-symphony--matthias-conducts-mahler--symphony-no--1",
