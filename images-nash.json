@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-24T09:56:50.330Z",
+ "updated": "2026-12-26T09:56:07.297Z",
  "artists": {
   "ashe": {
    "none": true,
@@ -451,18 +451,6 @@
    "none": true,
    "checked": "2026-12-09"
   },
-  "the gatlin brothers": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9e/35/8d/mzi.krtglxur.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 505061,
-   "link": "https://music.apple.com/us/artist/the-gatlin-brothers/505061",
-   "checked": "2026-12-09",
-   "last": "2026-12-25",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c3/60/0d/c3600dc4-b9fa-8bcb-4a54-c73ad6843e82/mzaf_14496938813072957411.plus.aac.p.m4a",
-    "t": "I'll Fly Away"
-   }
-  },
   "the starting line": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/54/1f/cc541f8a-d8bd-9102-3a3b-d006390c76b1/00044006006321.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -558,10 +546,6 @@
   }
  },
  "shows": {
-  "2026-12-25-grandoleopry-the-gatlin-brothers": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "2026-12-26-citywinerynash-sarah-potenza": {
    "none": true,
    "checked": "2026-12-18"
