@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T12:53:02Z",
+ "updated": "2026-12-26T12:54:03Z",
  "note": "Chicago listings. Refreshed by the Chicago scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -2431,6 +2431,32 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2026-12-26-beatkitchen-bluegrass-brunch",
+   "date": "2026-12-26",
+   "time": "11:00",
+   "artist": "Bluegrass Brunch",
+   "support": "",
+   "venue": "beatkitchen",
+   "price": "Ticketed",
+   "tickets": "https://wl.seetickets.us/event/Bluegrass-Brunch/713083?afflky=BKBGManagementCo",
+   "source": "https://www.beatkitchen.com/",
+   "added": "2026-12-26",
+   "ages": "All ages"
+  },
+  {
+   "id": "2026-12-26-beatkitchen-dadderall--an-evening-with-dadderall-",
+   "date": "2026-12-26",
+   "time": "20:00",
+   "artist": "Dadderall (An Evening with Dadderall)",
+   "support": "",
+   "venue": "beatkitchen",
+   "price": "Ticketed",
+   "tickets": "https://wl.seetickets.us/event/an-evening-with-dadderall/712135?afflky=BKBGManagementCo",
+   "source": "https://www.beatkitchen.com/",
+   "added": "2026-12-26",
+   "ages": "21+"
+  },
+  {
    "id": "2026-12-26-concordmusichall-conrad-taylor",
    "date": "2026-12-26",
    "time": "",
@@ -2459,15 +2485,16 @@
   {
    "id": "2026-12-28-beatkitchen-extraordinary-popular-delusions",
    "date": "2026-12-28",
-   "time": "",
+   "time": "20:00",
    "artist": "Extraordinary Popular Delusions",
    "support": "",
    "venue": "beatkitchen",
    "price": "Ticketed",
-   "tickets": "https://www.beatkitchen.com/",
-   "source": "https://www.jambase.com/venue/beat-kitchen",
+   "tickets": "https://wl.seetickets.us/event/Extraordinary-Popular-Delusions/713069?afflky=BKBGManagementCo",
+   "source": "https://www.beatkitchen.com/",
    "added": "2026-12-05",
-   "genreGuess": "Funk/Jam"
+   "genreGuess": "Funk/Jam",
+   "ages": "21+"
   },
   {
    "id": "2026-12-29-lincolnhall-neptune-s-core",
@@ -2615,6 +2642,19 @@
    "tickets": "https://www.bottomlounge.com/shows/local-h-december-31-2026-792858/",
    "source": "https://www.bottomlounge.com/shows/local-h-december-31-2026-792858/",
    "added": "2026-12-19",
+   "ages": "21+"
+  },
+  {
+   "id": "2026-12-31-beatkitchen-music-for-the-masses--dark-80-s-new-wave-nite",
+   "date": "2026-12-31",
+   "time": "21:00",
+   "artist": "Music for the Masses: Dark 80's New Wave Nite",
+   "support": "",
+   "venue": "beatkitchen",
+   "price": "Ticketed",
+   "tickets": "https://wl.seetickets.us/event/music-for-the-masses-dark-80s-new-wave-new-years-eve/709114?afflky=BKBGManagementCo",
+   "source": "https://www.beatkitchen.com/",
+   "added": "2026-12-26",
    "ages": "21+"
   },
   {
@@ -3246,6 +3286,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-13-schubasupstairs-sam-dicke-and-friends",
+   "date": "2027-01-13",
+   "time": "20:00",
+   "artist": "Sam Dicke and Friends",
+   "support": "",
+   "venue": "schubasupstairs",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "21+"
+  },
+  {
    "id": "2027-01-13-beatkitchen-missio",
    "date": "2027-01-13",
    "time": "",
@@ -3566,6 +3619,19 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-01-20-schubasupstairs-foto-flo",
+   "date": "2027-01-20",
+   "time": "18:30",
+   "artist": "Foto Flo",
+   "support": "",
+   "venue": "schubasupstairs",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "21+"
+  },
+  {
    "id": "2027-01-20-lincolnhall-mollie-elizabeth--people-pleaser-live",
    "date": "2027-01-20",
    "time": "19:30",
@@ -3604,6 +3670,19 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-01-21-schubas-pool-hall",
+   "date": "2027-01-21",
+   "time": "20:00",
+   "artist": "Pool Hall",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-01-21-emptybottle-stalled",
@@ -4245,6 +4324,19 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
+   "id": "2027-01-31-schubas-schlupp",
+   "date": "2027-01-31",
+   "time": "20:00",
+   "artist": "Schlupp",
+   "support": "Jenny Scara, Sabina",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-02-01-schubas-la-reezy",
    "date": "2027-02-01",
    "time": "20:00",
@@ -4564,6 +4656,32 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2027-02-10-schubas-ruby-plume",
+   "date": "2027-02-10",
+   "time": "20:00",
+   "artist": "Ruby Plume",
+   "support": "Edie Mckenna",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
+   "id": "2027-02-11-lincolnhall-an-evening-with-dan-campbell",
+   "date": "2027-02-11",
+   "time": "20:00",
+   "artist": "An Evening with Dan Campbell",
+   "support": "",
+   "venue": "lincolnhall",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-02-11-unitedcenter-gracie-abrams",
    "date": "2027-02-11",
    "time": "",
@@ -4589,6 +4707,19 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-02-12-schubas-the-vulgar-boatmen",
+   "date": "2027-02-12",
+   "time": "20:00",
+   "artist": "The Vulgar Boatmen",
+   "support": "Keepsake 1 Million",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "21+"
   },
   {
    "id": "2027-02-12-allstatearena-greta-van-fleet",
@@ -4643,6 +4774,19 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2027-02-13-schubas-sgt--starling",
+   "date": "2027-02-13",
+   "time": "20:00",
+   "artist": "Sgt. Starling",
+   "support": "The Metalliques, Spider Baby",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-02-13-sleepingvillage-romare--live-",
    "date": "2027-02-13",
    "time": "21:00",
@@ -4694,6 +4838,19 @@
    "source": "https://www.jambase.com/venue/space-evanston",
    "added": "2026-12-05",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2027-02-15-schubas-isobel",
+   "date": "2027-02-15",
+   "time": "20:00",
+   "artist": "Isobel",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-02-16-subterranean-jackzebra",
@@ -4855,6 +5012,19 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-02-19-schubas-sheeba",
+   "date": "2027-02-19",
+   "time": "20:00",
+   "artist": "Sheeba",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-02-19-aragon-flo",
@@ -5145,6 +5315,19 @@
    "source": "https://www.songkick.com/concerts/43543089-aubory-bugg-at-schubas-tavern",
    "ages": "18+",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-02-25-lincolnhall-laya--lipstick-n--leather-tour-",
+   "date": "2027-02-25",
+   "time": "20:00",
+   "artist": "Laya (Lipstick N' Leather Tour)",
+   "support": "DJ Trauma",
+   "venue": "lincolnhall",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-02-25-aragon-polyphia",
@@ -6404,6 +6587,19 @@
    "genreGuess": "Punk/Emo"
   },
   {
+   "id": "2027-03-20-schubas-forager",
+   "date": "2027-03-20",
+   "time": "20:00",
+   "artist": "FORAGER",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-03-20-allstatearena-los-tigres-del-norte",
    "date": "2027-03-20",
    "time": "",
@@ -6602,6 +6798,19 @@
    "genreGuess": "Punk/Emo"
   },
   {
+   "id": "2027-03-24-schubas-couch-dog",
+   "date": "2027-03-24",
+   "time": "20:00",
+   "artist": "Couch Dog",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-03-24-emptybottle-mandy--indiana",
    "date": "2027-03-24",
    "time": "",
@@ -6751,6 +6960,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-03-28-schubas-jason-narducy",
+   "date": "2027-03-28",
+   "time": "13:00",
+   "artist": "Jason Narducy",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "21+"
+  },
+  {
    "id": "2027-03-28-schubas-dj-suzy--kira-krash-tour-",
    "date": "2027-03-28",
    "time": "20:00",
@@ -6765,6 +6987,19 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-03-28-lincolnhall-sebastian-mikael--seven-",
+   "date": "2027-03-28",
+   "time": "20:00",
+   "artist": "Sebastian Mikael (SEVEN)",
+   "support": "",
+   "venue": "lincolnhall",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-03-28-beatkitchen-love-letter",
    "date": "2027-03-28",
    "time": "",
@@ -6776,6 +7011,19 @@
    "source": "https://www.jambase.com/venue/beat-kitchen",
    "added": "2026-12-05",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-03-29-schubas-rockie-rode",
+   "date": "2027-03-29",
+   "time": "20:00",
+   "artist": "Rockie Rode",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-03-29-thaliahall-ruby-waters",
@@ -6803,6 +7051,19 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-03-31-schubas-under-the-rug",
+   "date": "2027-03-31",
+   "time": "20:00",
+   "artist": "Under the Rug",
+   "support": "Dedric Clark",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-04-01-metrochicago-vnv-nation",
@@ -7192,6 +7453,32 @@
    "genreGuess": "Punk/Emo"
   },
   {
+   "id": "2027-04-09-lincolnhall-bayaan--the-safar-tour-",
+   "date": "2027-04-09",
+   "time": "20:00",
+   "artist": "Bayaan (The Safar Tour)",
+   "support": "",
+   "venue": "lincolnhall",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
+   "id": "2027-04-09-schubas-mercury",
+   "date": "2027-04-09",
+   "time": "20:00",
+   "artist": "mercury",
+   "support": "Softly",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-04-09-concordmusichall-vikkstar",
    "date": "2027-04-09",
    "time": "",
@@ -7285,6 +7572,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-04-12-schubas-the-man-the-myth-the-meatslab",
+   "date": "2027-04-12",
+   "time": "20:00",
+   "artist": "The Man The Myth The Meatslab",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-04-12-beatkitchen-rec-hall",
    "date": "2027-04-12",
    "time": "",
@@ -7366,6 +7666,19 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-04-15-schubas-felix-ames--did-the-rain-stop--",
+   "date": "2027-04-15",
+   "time": "20:00",
+   "artist": "Felix Ames (Did The Rain Stop?)",
+   "support": "Giovanna",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-04-15-emptybottle-gyasi",
    "date": "2027-04-15",
    "time": "",
@@ -7390,6 +7703,19 @@
    "source": "https://www.jambase.com/venue/subterranean",
    "added": "2026-12-05",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-04-16-lincolnhall-spencer-sutherland--l--lovesick-tour-",
+   "date": "2027-04-16",
+   "time": "20:00",
+   "artist": "Spencer Sutherland (Lé Lovesick Tour)",
+   "support": "",
+   "venue": "lincolnhall",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-04-17-lincolnhall-gus-dapperton--4-dear-life-tour-",
@@ -7498,6 +7824,19 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-04-21-schubas-knifeplay--vyva-melinkolya-",
+   "date": "2027-04-21",
+   "time": "20:00",
+   "artist": "Knifeplay (Vyva Melinkolya)",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-04-21-subterranean-point-north",
@@ -7634,6 +7973,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-04-24-schubas-marielle-kraft--the-rich-tour-",
+   "date": "2027-04-24",
+   "time": "20:00",
+   "artist": "Marielle Kraft (The RICH Tour)",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-04-25-beatkitchen-koo-koo",
    "date": "2027-04-25",
    "time": "",
@@ -7767,6 +8119,19 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-05-04-schubas-magic-giant--the-prototype-tour-",
+   "date": "2027-05-04",
+   "time": "20:00",
+   "artist": "Magic Giant (The Prototype Tour)",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-05-04-beatkitchen-meldrop",
    "date": "2027-05-04",
    "time": "",
@@ -7791,6 +8156,19 @@
    "source": "https://www.songkick.com/concerts/43507101-antony-szmierek-at-thalia-hall",
    "added": "2026-12-05",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-05-06-schubas-mike-watt-and-the-missingmen--static-tour-",
+   "date": "2027-05-06",
+   "time": "19:30",
+   "artist": "Mike Watt and The Missingmen (Static Tour)",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-05-06-lincolnhall-babes-in-canyon--whispers---echoes-tour-",
@@ -7966,6 +8344,19 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-05-14-lincolnhall-cg5-presents--the-gamer-tour",
+   "date": "2027-05-14",
+   "time": "19:00",
+   "artist": "CG5 Presents: The GAMER Tour",
+   "support": "",
+   "venue": "lincolnhall",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
+  },
+  {
    "id": "2027-05-14-schubas-dillom",
    "date": "2027-05-14",
    "time": "20:00",
@@ -8043,6 +8434,19 @@
    "source": "https://www.jambase.com/venue/avondale-music-hall",
    "added": "2026-12-05",
    "genreGuess": "Hip-Hop/Rap"
+  },
+  {
+   "id": "2027-06-01-schubas-danz-cm",
+   "date": "2027-06-01",
+   "time": "20:00",
+   "artist": "Danz CM",
+   "support": "",
+   "venue": "schubas",
+   "price": "Ticketed",
+   "tickets": "https://lh-st.com/shows/",
+   "source": "https://lh-st.com/shows/",
+   "added": "2026-12-26",
+   "ages": "18+"
   },
   {
    "id": "2027-06-04-metrochicago-she-past-away",
