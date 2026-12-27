@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-25T10:36:42.107Z",
+ "updated": "2026-12-27T09:57:58.760Z",
  "artists": {
   "37": {
    "none": true,
@@ -576,7 +576,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/colorado-ballet/1324248312",
    "checked": "2026-11-18",
-   "last": "2026-12-26",
+   "last": "2026-12-27",
    "pvNone": "2026-12-23"
   },
   "colorado symphony": {
@@ -593,7 +593,7 @@
    "link": "https://music.apple.com/us/artist/colorado-symphony/29769512",
    "checked": "2026-11-20",
    "last": "2027-04-02",
-   "pvNone": "2026-11-27"
+   "pvNone": "2026-12-27"
   },
   "comehelpglo": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/23/3b/d6/233bd696-96a3-6255-1a55-a686e216fa6f/808391380721.jpg/400x400bb.jpg",
@@ -1357,10 +1357,6 @@
     "t": "Running On Empty"
    }
   },
-  "jakarta feat isaac points": {
-   "none": true,
-   "checked": "2026-12-19"
-  },
   "jason isbell and the 400 unit and drive by truckers": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/bc/bd/75bcbd6d-02a8-251c-9548-38c3b9c5672a/886446416328.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2062,11 +2058,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "open house feat tok about it ugly sweater party": {
-   "none": true,
-   "checked": "2026-12-17",
-   "skip": "event"
-  },
   "orca": {
    "none": true,
    "checked": "2026-12-17"
@@ -2607,11 +2598,7 @@
    "link": "https://music.apple.com/us/artist/sidepiece/1479083020",
    "checked": "2026-11-20",
    "last": "2027-03-27",
-   "pvNone": "2026-11-27"
-  },
-  "sidequest": {
-   "none": true,
-   "checked": "2026-12-19"
+   "pvNone": "2026-12-27"
   },
   "silas herman and the tone unit": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/e2/e7/71e2e78f-fe67-59a7-ede9-030d7c8e2128/197368415369_cover.jpg/400x400bb.jpg",
@@ -3050,10 +3037,6 @@
     "t": "Let the Rhythm Just (feat. Mr. Lif & Ayla Nereo)"
    }
   },
-  "the powell brothers honor coltrane and miles": {
-   "none": true,
-   "checked": "2026-12-19"
-  },
   "the runaway grooms": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/38/1d/6f/381d6ff4-064d-d901-0af6-72fb16cfc249/194660835673.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3109,7 +3092,7 @@
    "link": "https://music.apple.com/us/artist/thievery-corporation/2726532",
    "checked": "2026-11-20",
    "last": "2027-04-09",
-   "pvNone": "2026-11-27"
+   "pvNone": "2026-12-27"
   },
   "third eye blind and 311": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/42/21/mzi.uiahpqeo.jpg/400x400bb.jpg",
@@ -3394,30 +3377,6 @@
   }
  },
  "shows": {
-  "2026-12-26-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-26-larimer-open-house-feat--tok-about-it-ugly-sweater-party": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "2026-12-26-littlebear-jakarta-feat--isaac-points": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1189925385%252F2163506328413%252F1%252Foriginal.20260730-004613%3Fcrop%3Dfocalpoint%26fit%3Dcrop%26w%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26fp-x%3D0.5%26fp-y%3D0.5%26s%3Da57af5bce05caa31c49b222f304165c3&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-26-nocturne-the-powell-brothers-honor-coltrane-and-miles--jonathan-powell-quintet-": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-26-ogden-sidequest": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-26-redrocks-christmas-in-color": {
-   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
-   "src": "venue"
-  },
   "2026-12-27-ellie-colorado-ballet--the-nutcracker--live-colorado-ballet-orchestra-": {
    "none": true,
    "checked": "2026-12-18"
@@ -3428,7 +3387,7 @@
   },
   "2026-12-27-larimer-hole-milk": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2026-12-27-larumba-salsa-sundays-at-la-rumba": {
    "img": "https://images.sk-static.com/images/media/img/col6/20110415-105333-492202.jpg",
@@ -3520,7 +3479,7 @@
   },
   "2027-01-01-larimer-open-house-feat--housewife": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-01-mission-pretty-lights": {
    "none": true,
@@ -3544,7 +3503,7 @@
   },
   "2027-01-02-larimer-open-house-feat--fast-break-takeover": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-02-marquis-br-ha": {
    "none": true,
@@ -3568,7 +3527,7 @@
   },
   "2027-01-03-larimer-jack-s-cabin": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-07-globehall-new-house": {
    "none": true,
@@ -3604,7 +3563,7 @@
   },
   "2027-01-08-larimer-open-house-feat--lubdub-records-takeover": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-08-ogden-the-disco-biscuits": {
    "none": true,
@@ -3628,11 +3587,11 @@
   },
   "2027-01-09-larimer-3xcharm": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-09-larimer-open-house-feat--coven-collective-takeover": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-09-marquis-broadway-rave": {
    "none": true,
@@ -3708,7 +3667,7 @@
   },
   "2027-01-15-larimer-slugg": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-15-marquis-bullet-the-blue-sky": {
    "none": true,
@@ -3744,11 +3703,11 @@
   },
   "2027-01-16-larimer-megan-glover": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-16-larimer-open-house-feat--blinkr": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-16-marquis-damien-styles": {
    "none": true,
@@ -3776,7 +3735,7 @@
   },
   "2027-01-17-larimer-heir-to-nothing": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-17-mission-ian-asher": {
    "none": true,
@@ -3796,7 +3755,7 @@
   },
   "2027-01-21-cervantes-shift-ft--adam-deitch-x-borahm-lee": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-21-globehall-terracotta": {
    "none": true,
@@ -3824,7 +3783,7 @@
   },
   "2027-01-22-larimer-austin-ashtin": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-22-marquis-madds-buckley": {
    "none": true,
@@ -3856,11 +3815,11 @@
   },
   "2027-01-23-larimer-lostnote": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-23-larimer-open-house-feat--fenik": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-23-mission-greensky-bluegrass": {
    "none": true,
@@ -3880,7 +3839,7 @@
   },
   "2027-01-24-larimer-blighted": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-24-marquis-ebk-young-joc": {
    "none": true,
@@ -3896,7 +3855,7 @@
   },
   "2027-01-28-larimer-tazu": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-28-otherside-shift-ft--black-wolf---oomah": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-black-wolf-oomah-w-wes-empress.jpeg",
@@ -3940,7 +3899,7 @@
   },
   "2027-01-30-cervantes-party-pupils--yacht-house": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-30-fillmore-dark-star-orchestra": {
    "none": true,
@@ -3952,7 +3911,7 @@
   },
   "2027-01-30-larimer-open-house-feat--riley": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-30-mission-sts9": {
    "none": true,
@@ -3972,7 +3931,7 @@
   },
   "2027-01-31-cervantes-party-pupils--yacht-house--2nd-night-": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-01-31-globehall-jon-bryant--the-harbour-tour-": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/jon-bryant-the-harbour-tour.jpeg",
@@ -3980,7 +3939,7 @@
   },
   "2027-01-31-larimer-big-sis---professional-famous-tour": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-02-otherside-babytron": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/babytron.jpeg",
@@ -4008,7 +3967,7 @@
   },
   "2027-02-04-larimer-he-h": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-04-otherside-shift-ft--gunpoint": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/shift-ft-gunpoint-w-zondo.jpeg",
@@ -4060,7 +4019,7 @@
   },
   "2027-02-06-larimer-prism-break": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-06-marquis-luh-kel": {
    "none": true,
@@ -4092,7 +4051,7 @@
   },
   "2027-02-09-otherside-ssgkobe": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-10-marquis-heal-the-hurt": {
    "none": true,
@@ -4112,11 +4071,11 @@
   },
   "2027-02-11-larimer-ryan-nevis": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-11-otherside-shift-ft--digitallovejoint": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-12-bouldertheater-little-stranger": {
    "none": true,
@@ -4192,7 +4151,7 @@
   },
   "2027-02-15-otherside-protect--ball-hog-for-life-tour-": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-16-marquis-alt-bloom": {
    "none": true,
@@ -4220,7 +4179,7 @@
   },
   "2027-02-18-larimer-sportmode": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-18-mission-dylan-scott": {
    "none": true,
@@ -4236,7 +4195,7 @@
   },
   "2027-02-19-larimer-open-house-feat--ember": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-19-marquis-cloud-nothings": {
    "none": true,
@@ -4248,7 +4207,7 @@
   },
   "2027-02-19-otherside-abstrakt-sonance---substance": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-20-bluebird-teenage-wrist": {
    "none": true,
@@ -4284,7 +4243,7 @@
   },
   "2027-02-20-otherside-backrooms-rave": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-21-boettcher-colorado-symphony--peter-and-the-wolf": {
    "img": "https://www.jambase.com/wp-content/uploads/2015/06/colorado-symphony-profile-1200x675.jpg",
@@ -4324,7 +4283,7 @@
   },
   "2027-02-25-larimer-vysar": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-25-otherside-for-the-good-times---a-tribute-to-elvis": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/12/for-the-good-times-a-tribute-to-elvis-ft-robby-peoples-neal-evans-matt-flaherty-eric-luba-more-w-special-guest-bloodkin.jpeg",
@@ -4336,7 +4295,7 @@
   },
   "2027-02-26-larimer-skiitour": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-26-mission-the-movement---collie-buddz": {
    "none": true,
@@ -4356,7 +4315,7 @@
   },
   "2027-02-27-cervantes-balkan-bump---poldoore": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-27-fillmore-grace-potter": {
    "none": true,
@@ -4364,7 +4323,7 @@
   },
   "2027-02-27-larimer-zorza": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-02-27-mission-clay-street-unit---49-winchester": {
    "none": true,
@@ -4420,7 +4379,7 @@
   },
   "2027-03-04-otherside-ben-chapman": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-04-paramount-flans": {
    "none": true,
@@ -4460,7 +4419,7 @@
   },
   "2027-03-06-otherside-hans-glader": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-09-fillmore-clutch": {
    "none": true,
@@ -4492,7 +4451,7 @@
   },
   "2027-03-11-otherside-shift-ft--kaptain---pure-colors": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-11-paramount-julieta-venegas": {
    "none": true,
@@ -4544,7 +4503,7 @@
   },
   "2027-03-13-otherside-natalie-brooke": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-14-bluebird-vincent-lima": {
    "none": true,
@@ -4584,11 +4543,11 @@
   },
   "2027-03-18-otherside-victor-jones--broken-brain-tour-": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-19-cervantes-dumpstaphunk": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-19-otherside-grieves": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/grieves-w-horrorshow-the-street-sweepers.jpeg",
@@ -4612,7 +4571,7 @@
   },
   "2027-03-21-larimer-couch-dog": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-22-ballarena-staind": {
    "none": true,
@@ -4648,7 +4607,7 @@
   },
   "2027-03-26-larimer-niko-rubio": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-26-redrocks-kai-wachi": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/09101209/kai-wachi-tickets_03-26-27_18_6af10f9c350d4.png",
@@ -4684,7 +4643,7 @@
   },
   "2027-03-30-larimer-the-backfires": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-03-30-marquis-nicole-atkins": {
    "none": true,
@@ -4760,7 +4719,7 @@
   },
   "2027-04-04-larimer-jeffrey-lewis---the-voltage": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-04-04-redrocks-hol-": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/23111307/hol-tickets_04-04-27_18_6adb91bb7b96f.png",
@@ -4772,7 +4731,7 @@
   },
   "2027-04-06-larimer-mercury": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-04-06-ogden-lambrini-girls": {
    "none": true,
@@ -4796,7 +4755,7 @@
   },
   "2027-04-07-larimer-orca": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-04-07-marquis-delta-sleep": {
    "none": true,
@@ -4871,8 +4830,8 @@
    "src": "venue"
   },
   "2027-04-14-redrocks-barry-can-t-swim": {
-   "none": true,
-   "checked": "2026-12-17"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/01125708/barry-can-t-swim-tickets_04-14-27_18_6b0e12c17e10b.png",
+   "src": "venue"
   },
   "2027-04-15-marquis-the-chats": {
    "none": true,
@@ -5043,20 +5002,20 @@
    "checked": "2026-12-19"
   },
   "2027-05-08-redrocks-wooli": {
-   "none": true,
-   "checked": "2026-12-17"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/15190513/wooli-tickets_05-08-27_18_6b21b7293b767.png",
+   "src": "venue"
   },
   "2027-05-09-larimer-meldrop": {
    "none": true,
-   "checked": "2026-12-17"
+   "checked": "2026-12-27"
   },
   "2027-05-09-marquis-kaitlin-butts": {
    "none": true,
    "checked": "2026-12-20"
   },
   "2027-05-09-redrocks-hudson-westbrook": {
-   "none": true,
-   "checked": "2026-12-17"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/15101311/hudson-westbrook-tickets_05-09-27_18_6b2053e79dcf0.png",
+   "src": "venue"
   },
   "2027-05-10-globehall-keo": {
    "img": "https://globehall.com/wp-content/uploads/2026/10/keo.jpeg",
@@ -5151,20 +5110,20 @@
    "src": "venue"
   },
   "2027-05-28-redrocks-primus---spring-2027": {
-   "none": true,
-   "checked": "2026-12-17"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/15130526/primus-tickets_05-28-27_18_6b217a82c0b8b.png",
+   "src": "venue"
   },
   "2027-06-01-redrocks-nelly---ashanti": {
-   "none": true,
-   "checked": "2026-12-17"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/02084212/nelly-ashanti-tickets_06-01-27_18_6b0f5e488c62a.png",
+   "src": "venue"
   },
   "2027-06-03-redrocks-hermanos-guti-rrez": {
    "none": true,
    "checked": "2026-12-23"
   },
   "2027-06-07-redrocks-stick-figure": {
-   "none": true,
-   "checked": "2026-12-17"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/20140512/stick-figure-tickets_06-07-27_18_6ad6bcbd03404.png",
+   "src": "venue"
   },
   "2027-06-08-redrocks-jackson-browne": {
    "none": true,

@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-26T12:58:25.458Z",
+ "updated": "2026-12-27T10:03:44.149Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -403,11 +403,6 @@
     "t": "Forever"
    }
   },
-  "bluegrass brunch": {
-   "none": true,
-   "checked": "2026-12-26",
-   "skip": "event"
-  },
   "bo staloch": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/04/18/93/04189383-12c9-8fdd-a9df-da7c0cb892f8/24UM1IM09990.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -710,18 +705,6 @@
     "t": "Memories Of Hecate County"
    }
   },
-  "conrad taylor": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/f0/d6/07f0d654-40a6-b631-e91d-5ea986364729/26SYMIM27849.rgb.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1625325260,
-   "link": "https://music.apple.com/us/artist/conrad-taylor/1625325260",
-   "checked": "2026-12-06",
-   "last": "2026-12-26",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/d9/35/32/d935323f-69f4-ebb4-54ee-9263987bc9a1/mzaf_15526678048467993052.plus.aac.p.m4a",
-    "t": "i like girls (i like boys)"
-   }
-  },
   "cornelius": {
    "none": true,
    "checked": "2026-12-07"
@@ -765,10 +748,6 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/50/2d/88/502d888f-feb6-96eb-96a4-676fb8c2ba02/mzaf_14323053133345054568.plus.aac.p.m4a",
     "t": "Cherish//Flourish"
    }
-  },
-  "dadderall": {
-   "none": true,
-   "checked": "2026-12-26"
   },
   "daft punk night": {
    "none": true,
@@ -2633,18 +2612,6 @@
    "none": true,
    "checked": "2026-12-06"
   },
-  "ric wilson": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/61/ba/d8/61bad82e-af8f-905c-4c3e-a83f41b79c26/194690149214_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 39936826,
-   "link": "https://music.apple.com/us/artist/ric-wilson/39936826",
-   "checked": "2026-12-06",
-   "last": "2026-12-26",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/dc/5f/1b/dc5f1b43-f6fd-9cb1-1906-a6c837a34364/mzaf_13684211658568714762.plus.aac.p.m4a",
-    "t": "Life's Been Good To Me"
-   }
-  },
   "ricardo arjona": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/b4/3a/10/b43a104f-cfaa-8990-239c-47f95d742dc2/dj.glpwhmzr.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3889,22 +3856,6 @@
   }
  },
  "shows": {
-  "2026-12-26-beatkitchen-bluegrass-brunch": {
-   "none": true,
-   "checked": "2026-12-26"
-  },
-  "2026-12-26-beatkitchen-dadderall--an-evening-with-dadderall-": {
-   "none": true,
-   "checked": "2026-12-26"
-  },
-  "2026-12-26-concordmusichall-conrad-taylor": {
-   "none": true,
-   "checked": "2026-12-25"
-  },
-  "2026-12-26-emptybottle-ric-wilson": {
-   "none": true,
-   "checked": "2026-12-25"
-  },
   "2026-12-28-beatkitchen-extraordinary-popular-delusions": {
    "none": true,
    "checked": "2026-12-25"

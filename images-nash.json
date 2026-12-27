@@ -1,7 +1,11 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-26T09:56:07.297Z",
+ "updated": "2026-12-27T10:07:16.416Z",
  "artists": {
+  "12 against nature": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "ashe": {
    "none": true,
    "checked": "2026-12-10"
@@ -42,6 +46,10 @@
     "t": "Dust in a Baggie"
    }
   },
+  "bob and etta britt": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "brakence": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/aa/db/1d/aadb1d21-85f1-057a-f308-6f0ac84809dc/196589611031.jpg/400x400bb.jpg",
    "src": "apple",
@@ -53,6 +61,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d9/c5/a1/d9c5a17b-7b11-3371-d577-8636446486fe/mzaf_3199487362679519565.plus.aac.p.m4a",
     "t": "Problem Child"
    }
+  },
+  "bronwyn": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "buffalo traffic jam": {
    "none": true,
@@ -110,6 +122,10 @@
    "none": true,
    "checked": "2026-12-10"
   },
+  "danielle nicole": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "david foster": {
    "none": true,
    "checked": "2026-12-10"
@@ -121,6 +137,10 @@
   "demola live": {
    "none": true,
    "checked": "2026-12-10"
+  },
+  "elvis 92nd birthday bash with dennis jale and the tcb band": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "emily ann roberts": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/36/b9/3e36b9cc-9f4f-629f-eca4-569d26012cef/196873523552.jpg/400x400bb.jpg",
@@ -174,6 +194,15 @@
     "t": "King of Possibilities"
    }
   },
+  "gordon kennedy and brady seals": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/e8/ef/0f/mzi.grodorjd.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 215345,
+   "link": "https://music.apple.com/us/artist/gordon-kennedy/215345",
+   "checked": "2026-12-27",
+   "last": "2027-01-05",
+   "pvNone": "2026-12-27"
+  },
   "grand ole opry": {
    "none": true,
    "checked": "2026-12-08"
@@ -190,9 +219,17 @@
     "t": "Time/Breathe Reprise (Live)"
    }
   },
+  "into the mystic the van morrison experience": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "intocable": {
    "none": true,
    "checked": "2026-12-10"
+  },
+  "j edwards and friends": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "j roddy walston and the business": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e7/aa/24/e7aa249d-bb1a-5ee1-bb79-7e98079ede0e/mzm.hpgtajhr.jpg/400x400bb.jpg",
@@ -206,6 +243,15 @@
     "t": "Rock & Roll The Second"
    }
   },
+  "jack ruch adam wakefield and friends": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/37/2b/fb/372bfba3-219a-9a3a-a327-e9bd5a7119c2/artwork.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1895665579,
+   "link": "https://music.apple.com/us/artist/jack-ruch/1895665579",
+   "checked": "2026-12-27",
+   "last": "2027-01-07",
+   "pvNone": "2026-12-27"
+  },
   "jamey johnson": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/9a/4f/9f/9a4f9f51-1638-7cef-35f0-66281b725096/mzi.kkclmmub.jpg/400x400bb.jpg",
    "src": "apple",
@@ -217,6 +263,22 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/d6/31/23d63159-7329-18aa-4afe-bf43fe882ff4/mzaf_7619270412941785869.plus.aac.p.m4a",
     "t": "In Color"
    }
+  },
+  "jedd hughes": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e2/7c/6d/e27c6de3-8b1b-2ad8-f59a-0298af220555/859734040277_cover.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 14145131,
+   "link": "https://music.apple.com/us/artist/jedd-hughes/14145131",
+   "checked": "2026-12-27",
+   "last": "2027-01-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/5c/a0/75/5ca075cb-82af-c329-ef53-bfae9f548c4c/mzaf_9098655948438150477.plus.aac.p.m4a",
+    "t": "High Lonesome"
+   }
+  },
+  "jimmy hall and the prisoners of love": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "joe bonamassa": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/cb/55/bacb559a-7a1b-a581-15ff-5800339dfaaa/0804879535645_Cover.jpg/400x400bb.jpg",
@@ -323,6 +385,10 @@
     "t": "Everywhere"
    }
   },
+  "nashville s best kept secret": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "nashville symphony": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/48/ef/dc/mzi.dxevwwpc.jpg/400x400bb.jpg",
    "src": "apple",
@@ -363,6 +429,10 @@
     "t": "Wagon Wheel"
    }
   },
+  "paul thorn": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "randy rogers band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2005/m08/d10/h15/mzi.mftdvpqi.tif/400x400bb.jpg",
    "src": "apple",
@@ -386,6 +456,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/ca/c4/45cac43a-42ea-6dd2-7815-a2794938f99d/mzaf_2007570927446242291.plus.aac.p.m4a",
     "t": "Transylvanian Concubine"
    }
+  },
+  "resurrection": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "rose city band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ef/5a/9d/ef5a9d04-adda-3cff-3f80-854df046f055/523_3000_300dpi.jpg/400x400bb.jpg",
@@ -415,10 +489,6 @@
     "t": "Kick It to Me"
    }
   },
-  "sarah potenza": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
   "sevendust": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/12/3e/8c/123e8c02-2bbd-55af-f99a-d7ebb437f63f/mzi.ipflswco.tif/400x400bb.jpg",
    "src": "apple",
@@ -431,25 +501,45 @@
     "t": "Denial"
    }
   },
+  "shaun murphy": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "smoking section": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "stella lefty": {
    "none": true,
    "checked": "2026-12-10"
   },
-  "steve earle": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/46/cd/cf/mzi.loasqxab.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 71239,
-   "link": "https://music.apple.com/us/artist/steve-earle/71239",
-   "checked": "2026-12-09",
-   "last": "2026-12-26",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/13/9c/7d/139c7dce-7dd1-068c-cc2c-e9f86919d4c6/mzaf_9855624097445486382.plus.aac.p.m4a",
-    "t": "Copperhead Road"
-   }
-  },
   "the babys": {
    "none": true,
    "checked": "2026-12-09"
+  },
+  "the cold stares": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/23/f7/a2/23f7a293-a379-070d-e0cc-69da18ef3445/810020507911.png/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 351452429,
+   "link": "https://music.apple.com/us/artist/the-cold-stares/351452429",
+   "checked": "2026-12-27",
+   "last": "2027-01-17",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/d3/a1/e9/d3a1e9cb-e710-e650-9622-f27a5abdfae3/mzaf_12457935437476099539.plus.aac.p.m4a",
+    "t": "Any Way the Wind Blows"
+   }
+  },
+  "the herculeons featuring john cowan and andrea zonn": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "the long players beatles weekend rubber soul": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "the petty junkies": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "the starting line": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cc/54/1f/cc541f8a-d8bd-9102-3a3b-d006390c76b1/00044006006321.rgb.jpg/400x400bb.jpg",
@@ -461,6 +551,18 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a7/1c/a6/a71ca693-baee-a833-c489-9ba5dc389175/mzaf_5504800826219992953.plus.aac.p.m4a",
     "t": "Best of Me"
+   }
+  },
+  "the time jumpers": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/2a/0b/30/mzi.wenmvafm.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 216747190,
+   "link": "https://music.apple.com/us/artist/the-time-jumpers/216747190",
+   "checked": "2026-12-27",
+   "last": "2027-01-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/15/72/cf/1572cf32-dfb6-a000-adf8-7c2ef4b8a01a/mzaf_8356958049872161084.plus.aac.p.m4a",
+    "t": "On the Outskirts of Town"
    }
   },
   "three dog night": {
@@ -519,6 +621,10 @@
     "t": "Anymore"
    }
   },
+  "we are the merle": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "windhand": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/0c/43/bb/0c43bb56-1543-74c7-9766-12df1a1dbdce/781676723621.jpg/400x400bb.jpg",
    "src": "apple",
@@ -530,6 +636,22 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/d9/a7/bdd9a75a-5f5c-bd10-a1f0-479e20962678/mzaf_8987142239855411038.plus.aac.p.m4a",
     "t": "Orchard"
    }
+  },
+  "wish upon a brightest star": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "wmot finally friday": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "writers round": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "wrockfest 2027": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "wynonna judd": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/c1/6c/d9c16c2f-1b96-caf1-348e-def342e0b93c/889211409532.png/400x400bb.jpg",
@@ -546,14 +668,6 @@
   }
  },
  "shows": {
-  "2026-12-26-citywinerynash-sarah-potenza": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-26-grandoleopry-steve-earle": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
   "2026-12-27-citywinerynash-the-babys": {
    "none": true,
    "checked": "2026-12-18"
@@ -562,29 +676,89 @@
    "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a75fd6a32ac7.jpg",
    "src": "venue"
   },
+  "2026-12-27-thirdlindsley-the-long-players-beatles-weekend--rubber-soul-": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "2026-12-28-ryman-toy-factory-project": {
    "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa050529e2e2.jpg",
    "src": "venue"
+  },
+  "2026-12-29-bluebirdcafe-writers--round--ava-paige--ryan-larkins--matt-warren--cole-taylor": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2026-12-29-bluebirdcafe-writers--round--emily-earle--kylie-morgan--caroline-watkins": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "2026-12-29-ryman-toy-factory-project": {
    "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa050529e2e2.jpg",
    "src": "venue"
   },
+  "2026-12-30-bluebirdcafe-writers--round--don-henry-s-birthday-soiree-with-annie-mosher--angela-kaset--kim-richey": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2026-12-30-bluebirdcafe-writers--round--riley-weston--steve-dean--pete-sallis": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "2026-12-30-ryman-old-crow-medicine-show": {
    "img": "https://images.discovery-prod.axs.com/2026/07/uploadedimage_6a6cbd5ecfe64.jpg",
    "src": "venue"
+  },
+  "2026-12-30-thirdlindsley-jimmy-hall---the-prisoners-of-love": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2026-12-31-bluebirdcafe-wish-upon-a-brightest-star--new-year-s-eve-with-louis-york": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "2026-12-31-ryman-old-crow-medicine-show": {
    "img": "https://images.discovery-prod.axs.com/2026/07/uploadedimage_6a6cbd5ecfe64.jpg",
    "src": "venue"
   },
+  "2026-12-31-thirdlindsley-resurrection--a-journey-tribute--new-year-s-eve-": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "2027-01-01-ryman-grand-ole-opry--opry-at-the-ryman": {
    "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
    "src": "venue"
   },
+  "2027-01-02-bluebirdcafe-writers--round--gary-harrison--rick-huckaby--michael-white--jenn-schott--benefit-for-alive-hospice-": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-02-bluebirdcafe-writers--round--jamie-floyd--jeff-trott--jeff-cohen--benefit-for-alive-hospice-": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "2027-01-02-ryman-grand-ole-opry--opry-at-the-ryman": {
    "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
    "src": "venue"
+  },
+  "2027-01-02-thirdlindsley-the-petty-junkies": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-04-thirdlindsley-j-edwards---friends": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-05-thirdlindsley-gordon-kennedy---brady-seals": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-06-thirdlindsley-into-the-mystic---the-van-morrison-experience": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-07-thirdlindsley-jack-ruch---adam-wakefield---friends": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "2027-01-08-ryman-grand-ole-opry--opry-at-the-ryman": {
    "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
@@ -594,6 +768,14 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "2027-01-08-thirdlindsley-elvis--92nd-birthday-bash-with-dennis-jale---the-tcb-band": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-08-thirdlindsley-wmot-finally-friday": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "2027-01-09-ryman-grand-ole-opry": {
    "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
    "src": "venue"
@@ -602,17 +784,97 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "2027-01-09-thirdlindsley-12-against-nature--steely-dan-tribute-": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-11-thirdlindsley-the-time-jumpers": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-12-thirdlindsley-shaun-murphy": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-13-thirdlindsley-jedd-hughes--other-frequencies--acoustic-": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-14-thirdlindsley-we-are-the-merle--merle-haggard-tribute-": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-15-grandoleopry-grand-ole-opry--opry-goes-dolly": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
+  "2027-01-15-thirdlindsley-smoking-section": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-15-thirdlindsley-wmot-finally-friday": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "2027-01-16-schermerhorn-nashville-symphony--bluebird-2": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "2027-01-16-thirdlindsley-bronwyn": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-17-thirdlindsley-the-cold-stares": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-18-thirdlindsley-the-time-jumpers": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-19-thirdlindsley-the-herculeons-featuring-john-cowan---andrea-zonn": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-20-thirdlindsley-wrockfest-2027": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-21-thirdlindsley-danielle-nicole": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "2027-01-22-ryman-chris-janson": {
    "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa8312c8b125.jpg",
    "src": "venue"
   },
+  "2027-01-22-thirdlindsley-paul-thorn": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-22-thirdlindsley-wmot-finally-friday": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
   "2027-01-23-ryman-sam-grisman-project-and-peter-rowan": {
    "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ada59d7ba4e3.jpg",
    "src": "venue"
+  },
+  "2027-01-23-thirdlindsley-paul-thorn": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-25-thirdlindsley-the-time-jumpers": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-26-thirdlindsley-nashville-s-best-kept-secret--cliffs": {
+   "none": true,
+   "checked": "2026-12-27"
+  },
+  "2027-01-27-thirdlindsley-bob---etta-britt": {
+   "none": true,
+   "checked": "2026-12-27"
   },
   "2027-01-30-marathonmw-liquid-stranger-presents--electric-helix": {
    "none": true,
@@ -630,16 +892,40 @@
    "none": true,
    "checked": "2026-12-20"
   },
+  "2027-02-05-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
+  "2027-02-06-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
   "2027-02-06-ryman-randy-rogers-band": {
    "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad8c9cdbb5b4.jpg",
+   "src": "venue"
+  },
+  "2027-02-09-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
+  "2027-02-12-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
    "src": "venue"
   },
   "2027-02-12-ryman-emily-ann-roberts": {
    "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad614f0eaddc.jpg",
    "src": "venue"
   },
+  "2027-02-13-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
   "2027-02-13-ryman-emily-ann-roberts": {
    "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ad614f0eaddc.jpg",
+   "src": "venue"
+  },
+  "2027-02-16-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
    "src": "venue"
   },
   "2027-02-17-citywinerynash-matt-nathanson": {
@@ -654,6 +940,10 @@
    "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a85c2d417a3d.jpg",
    "src": "venue"
   },
+  "2027-02-19-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
   "2027-02-19-ryman-joe-bonamassa": {
    "img": "https://images.discovery-prod.axs.com/2026/06/uploadedimage_6a3a8d3fe8b5c.jpg",
    "src": "venue"
@@ -661,6 +951,10 @@
   "2027-02-20-citywinerynash-young-dubliners": {
    "none": true,
    "checked": "2026-12-20"
+  },
+  "2027-02-20-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
   },
   "2027-02-20-ryman-joe-bonamassa": {
    "img": "https://images.discovery-prod.axs.com/2026/06/uploadedimage_6a3a8d3fe8b5c.jpg",
@@ -670,12 +964,28 @@
    "img": "https://www.ryman.com/assets/img/BillyStrings_1200x628_NoText-182d6f2159.jpg",
    "src": "venue"
   },
+  "2027-02-23-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
+  "2027-02-25-grandoleopry-grand-ole-opry--austin-city-limits-on-tour": {
+   "img": "https://www.opry.com/assets/img/678x399_Opry_AXS2x-a6643c1870.png",
+   "src": "venue"
+  },
   "2027-02-25-ryman-ashley-cooke": {
    "img": "https://images.discovery-prod.axs.com/2026/05/uploadedimage_69fe2d4f51a0a.jpg",
    "src": "venue"
   },
+  "2027-02-26-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
+   "src": "venue"
+  },
   "2027-02-26-ryman-three-dog-night": {
    "img": "https://images.discovery-prod.axs.com/2026/10/uploadedimage_6ae0ca06423a8.jpg",
+   "src": "venue"
+  },
+  "2027-02-27-grandoleopry-grand-ole-opry": {
+   "img": "https://www.opry.com/assets/img/GOO_1050350-26_OnSale_AXS_General_678x399-b4fdd9bb88.jpg",
    "src": "venue"
   },
   "2027-02-27-marathonmw-demola-live-": {
