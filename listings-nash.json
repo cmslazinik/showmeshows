@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T09:53:57Z",
+ "updated": "2026-12-27T09:55:20Z",
  "note": "Nashville listings. Refreshed by the Nashville scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -1488,6 +1488,19 @@
    "genreGuess": "Blues"
   },
   {
+   "id": "2026-12-27-thirdlindsley-the-long-players-beatles-weekend--rubber-soul-",
+   "date": "2026-12-27",
+   "time": "19:00",
+   "artist": "The Long Players Beatles Weekend \"Rubber Soul\"",
+   "support": "Steve Earle, John Cowan",
+   "venue": "thirdlindsley",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-long-players-steve-earle-3rd-and-lindsley-tickets/15060623",
+   "source": "https://www.ticketweb.com/event/the-long-players-steve-earle-3rd-and-lindsley-tickets/15060623",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2026-12-27-ryman-john-oliver-live",
    "date": "2026-12-27",
    "time": "20:00",
@@ -1527,6 +1540,19 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2026-12-29-bluebirdcafe-writers--round--ava-paige--ryan-larkins--matt-warren--cole-taylor",
+   "date": "2026-12-29",
+   "time": "18:00",
+   "artist": "Writers' round: Ava Paige, Ryan Larkins, Matt Warren, Cole Taylor",
+   "support": "",
+   "venue": "bluebirdcafe",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/in-the-round-with-ava-the-bluebird-cafe-tickets/14444654",
+   "source": "https://www.ticketweb.com/event/in-the-round-with-ava-the-bluebird-cafe-tickets/14444654",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2026-12-29-ryman-toy-factory-project",
    "date": "2026-12-29",
    "time": "19:30",
@@ -1540,6 +1566,44 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2026-12-29-bluebirdcafe-writers--round--emily-earle--kylie-morgan--caroline-watkins",
+   "date": "2026-12-29",
+   "time": "21:00",
+   "artist": "Writers' round: Emily Earle, Kylie Morgan, Caroline Watkins",
+   "support": "",
+   "venue": "bluebirdcafe",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/in-the-round-with-emily-the-bluebird-cafe-tickets/14444674",
+   "source": "https://www.ticketweb.com/event/in-the-round-with-emily-the-bluebird-cafe-tickets/14444674",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2026-12-30-bluebirdcafe-writers--round--riley-weston--steve-dean--pete-sallis",
+   "date": "2026-12-30",
+   "time": "18:00",
+   "artist": "Writers' round: Riley Weston, Steve Dean, Pete Sallis",
+   "support": "",
+   "venue": "bluebirdcafe",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/in-the-round-with-riley-the-bluebird-cafe-tickets/14444684",
+   "source": "https://www.ticketweb.com/event/in-the-round-with-riley-the-bluebird-cafe-tickets/14444684",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2026-12-30-thirdlindsley-jimmy-hall---the-prisoners-of-love",
+   "date": "2026-12-30",
+   "time": "19:30",
+   "artist": "Jimmy Hall & The Prisoners of Love",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/jimmy-hall-the-prisoners-3rd-and-lindsley-tickets/14391794",
+   "source": "https://www.ticketweb.com/event/jimmy-hall-the-prisoners-3rd-and-lindsley-tickets/14391794",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2026-12-30-ryman-old-crow-medicine-show",
    "date": "2026-12-30",
    "time": "20:00",
@@ -1551,6 +1615,44 @@
    "source": "https://www.ryman.com/event/old-crow-medicine-show-new-years-eve",
    "added": "2026-12-08",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2026-12-30-bluebirdcafe-writers--round--don-henry-s-birthday-soiree-with-annie-mosher--angela-kaset--kim-richey",
+   "date": "2026-12-30",
+   "time": "21:00",
+   "artist": "Writers' round: Don Henry's Birthday Soiree with Annie Mosher, Angela Kaset, Kim Richey",
+   "support": "",
+   "venue": "bluebirdcafe",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/don-henrys-birthday-soiree-with-the-bluebird-cafe-tickets/14444704",
+   "source": "https://www.ticketweb.com/event/don-henrys-birthday-soiree-with-the-bluebird-cafe-tickets/14444704",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2026-12-31-bluebirdcafe-wish-upon-a-brightest-star--new-year-s-eve-with-louis-york",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "artist": "Wish Upon A Brightest Star: New Year's Eve with Louis York",
+   "support": "",
+   "venue": "bluebirdcafe",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/pre-sale-wish-upon-a-the-bluebird-cafe-tickets/14438034",
+   "source": "https://www.ticketweb.com/event/pre-sale-wish-upon-a-the-bluebird-cafe-tickets/14438034",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2026-12-31-thirdlindsley-resurrection--a-journey-tribute--new-year-s-eve-",
+   "date": "2026-12-31",
+   "time": "20:00",
+   "artist": "Resurrection: A Journey Tribute (New Year's Eve)",
+   "support": "",
+   "venue": "thirdlindsley",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/resurrection-a-journey-tribute-new-3rd-and-lindsley-tickets/14391724",
+   "source": "https://www.ticketweb.com/event/resurrection-a-journey-tribute-new-3rd-and-lindsley-tickets/14391724",
+   "added": "2026-12-27"
   },
   {
    "id": "2026-12-31-ryman-old-crow-medicine-show",
@@ -1579,6 +1681,20 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-01-02-bluebirdcafe-writers--round--gary-harrison--rick-huckaby--michael-white--jenn-schott--benefit-for-alive-hospice-",
+   "date": "2027-01-02",
+   "time": "18:00",
+   "artist": "Writers' round: Gary Harrison, Rick Huckaby, Michael White, Jenn Schott (benefit for Alive Hospice)",
+   "support": "",
+   "venue": "bluebirdcafe",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/in-the-round-with-gary-the-bluebird-cafe-tickets/15125253",
+   "source": "https://www.ticketweb.com/event/in-the-round-with-gary-the-bluebird-cafe-tickets/15125253",
+   "added": "2026-12-27",
+   "onSale": "2026-12-28"
+  },
+  {
    "id": "2027-01-02-ryman-grand-ole-opry--opry-at-the-ryman",
    "date": "2027-01-02",
    "time": "19:00",
@@ -1592,6 +1708,94 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-01-02-thirdlindsley-the-petty-junkies",
+   "date": "2027-01-02",
+   "time": "20:00",
+   "artist": "The Petty Junkies",
+   "support": "Harper O'Neill",
+   "venue": "thirdlindsley",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-petty-junkies-harper-oneill-3rd-and-lindsley-tickets/14386164",
+   "source": "https://www.ticketweb.com/event/the-petty-junkies-harper-oneill-3rd-and-lindsley-tickets/14386164",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-02-bluebirdcafe-writers--round--jamie-floyd--jeff-trott--jeff-cohen--benefit-for-alive-hospice-",
+   "date": "2027-01-02",
+   "time": "21:00",
+   "artist": "Writers' round: Jamie Floyd, Jeff Trott, Jeff Cohen (benefit for Alive Hospice)",
+   "support": "",
+   "venue": "bluebirdcafe",
+   "genre": "Singer-Songwriter",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/in-the-round-with-jamie-the-bluebird-cafe-tickets/15125263",
+   "source": "https://www.ticketweb.com/event/in-the-round-with-jamie-the-bluebird-cafe-tickets/15125263",
+   "added": "2026-12-27",
+   "onSale": "2026-12-28"
+  },
+  {
+   "id": "2027-01-04-thirdlindsley-j-edwards---friends",
+   "date": "2027-01-04",
+   "time": "19:00",
+   "artist": "J Edwards & Friends",
+   "support": "Shelby Raye, Charlie Argo, Cricket Davis",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/j-edwards-friends-featuring-3rd-and-lindsley-tickets/15099283",
+   "source": "https://www.ticketweb.com/event/j-edwards-friends-featuring-3rd-and-lindsley-tickets/15099283",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-05-thirdlindsley-gordon-kennedy---brady-seals",
+   "date": "2027-01-05",
+   "time": "19:30",
+   "artist": "Gordon Kennedy & Brady Seals",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/gordon-kennedy-brady-seals-3rd-and-lindsley-tickets/15099213",
+   "source": "https://www.ticketweb.com/event/gordon-kennedy-brady-seals-3rd-and-lindsley-tickets/15099213",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-06-thirdlindsley-into-the-mystic---the-van-morrison-experience",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "artist": "Into The Mystic – The Van Morrison Experience",
+   "support": "",
+   "venue": "thirdlindsley",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/into-the-mystic-3rd-and-lindsley-tickets/15086453",
+   "source": "https://www.ticketweb.com/event/into-the-mystic-3rd-and-lindsley-tickets/15086453",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-07-thirdlindsley-jack-ruch---adam-wakefield---friends",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "artist": "Jack Ruch + Adam Wakefield & Friends",
+   "support": "JB Strauss",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/jack-ruch-adam-wakefield-3rd-and-lindsley-tickets/15097233",
+   "source": "https://www.ticketweb.com/event/jack-ruch-adam-wakefield-3rd-and-lindsley-tickets/15097233",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-08-thirdlindsley-wmot-finally-friday",
+   "date": "2027-01-08",
+   "time": "12:00",
+   "artist": "WMOT Finally Friday",
+   "support": "Helena Hallberg, Charissa Hoffman, Elijah Ocean",
+   "venue": "thirdlindsley",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/wmot-finally-friday-helena-hallberg-3rd-and-lindsley-tickets/15112773",
+   "source": "https://www.ticketweb.com/event/wmot-finally-friday-helena-hallberg-3rd-and-lindsley-tickets/15112773",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-01-08-ryman-grand-ole-opry--opry-at-the-ryman",
    "date": "2027-01-08",
    "time": "19:00",
@@ -1603,6 +1807,19 @@
    "source": "https://www.opry.com/show/2027-01-08-grand-ole-opry-opry-at-the-ryman-at-7-pm",
    "added": "2026-12-08",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-01-08-thirdlindsley-elvis--92nd-birthday-bash-with-dennis-jale---the-tcb-band",
+   "date": "2027-01-08",
+   "time": "19:30",
+   "artist": "Elvis' 92nd Birthday Bash with Dennis Jale & The TCB Band",
+   "support": "",
+   "venue": "thirdlindsley",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/elvis-92nd-birthday-bash-dennis-3rd-and-lindsley-tickets/15038603",
+   "source": "https://www.ticketweb.com/event/elvis-92nd-birthday-bash-dennis-3rd-and-lindsley-tickets/15038603",
+   "added": "2026-12-27"
   },
   {
    "id": "2027-01-08-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates",
@@ -1631,6 +1848,19 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-01-09-thirdlindsley-12-against-nature--steely-dan-tribute-",
+   "date": "2027-01-09",
+   "time": "20:00",
+   "artist": "12 Against Nature (Steely Dan tribute)",
+   "support": "Make Me Smile (Chicago tribute)",
+   "venue": "thirdlindsley",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/12-against-nature-a-3rd-and-lindsley-tickets/14386174",
+   "source": "https://www.ticketweb.com/event/12-against-nature-a-3rd-and-lindsley-tickets/14386174",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-01-09-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates",
    "date": "2027-01-09",
    "time": "",
@@ -1642,6 +1872,104 @@
    "source": "https://www.nashvillesymphony.org/events",
    "added": "2026-12-08",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-01-11-thirdlindsley-the-time-jumpers",
+   "date": "2027-01-11",
+   "time": "20:00",
+   "artist": "The Time Jumpers",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-time-jumpers-3rd-and-lindsley-tickets/14394454",
+   "source": "https://www.ticketweb.com/event/the-time-jumpers-3rd-and-lindsley-tickets/14394454",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-12-thirdlindsley-shaun-murphy",
+   "date": "2027-01-12",
+   "time": "19:30",
+   "artist": "Shaun Murphy",
+   "support": "Jim Gustin, Truth Jones",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/shaun-murphy-jim-gustin-truth-3rd-and-lindsley-tickets/15080713",
+   "source": "https://www.ticketweb.com/event/shaun-murphy-jim-gustin-truth-3rd-and-lindsley-tickets/15080713",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-13-thirdlindsley-jedd-hughes--other-frequencies--acoustic-",
+   "date": "2027-01-13",
+   "time": "19:30",
+   "artist": "Jedd Hughes: Other Frequencies (acoustic)",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/jedd-hughes-other-frequencies-3rd-and-lindsley-tickets/15067053",
+   "source": "https://www.ticketweb.com/event/jedd-hughes-other-frequencies-3rd-and-lindsley-tickets/15067053",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-14-thirdlindsley-we-are-the-merle--merle-haggard-tribute-",
+   "date": "2027-01-14",
+   "time": "19:30",
+   "artist": "We Are The Merle (Merle Haggard tribute)",
+   "support": "Suzy Bogguss, Scarlett Egan",
+   "venue": "thirdlindsley",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/we-are-the-merle-celebrating-3rd-and-lindsley-tickets/15066943",
+   "source": "https://www.ticketweb.com/event/we-are-the-merle-celebrating-3rd-and-lindsley-tickets/15066943",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-15-thirdlindsley-wmot-finally-friday",
+   "date": "2027-01-15",
+   "time": "12:00",
+   "artist": "WMOT Finally Friday",
+   "support": "Ella Hooper, Wyatt McCubbin, Ned Hill",
+   "venue": "thirdlindsley",
+   "price": "Free",
+   "tickets": "https://www.ticketweb.com/event/wmot-finally-friday-ella-hooper-3rd-and-lindsley-tickets/15112783",
+   "source": "https://www.ticketweb.com/event/wmot-finally-friday-ella-hooper-3rd-and-lindsley-tickets/15112783",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-15-grandoleopry-grand-ole-opry--opry-goes-dolly",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "artist": "Grand Ole Opry: Opry Goes Dolly",
+   "support": "Carrie Underwood, Linda Perry, Richie Owens, Carly Pearce, Sara Evans",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-01-15-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-01-15-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-15-thirdlindsley-smoking-section",
+   "date": "2027-01-15",
+   "time": "20:00",
+   "artist": "Smoking Section",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/smoking-section-3rd-and-lindsley-tickets/14396094",
+   "source": "https://www.ticketweb.com/event/smoking-section-3rd-and-lindsley-tickets/14396094",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-16-thirdlindsley-bronwyn",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "artist": "Bronwyn",
+   "support": "Brenna MacMillan, Kyser George, Sarah Jarosz",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/bronwyn-brenna-macmillan-kyser-george-3rd-and-lindsley-tickets/14829563",
+   "source": "https://www.ticketweb.com/event/bronwyn-brenna-macmillan-kyser-george-3rd-and-lindsley-tickets/14829563",
+   "added": "2026-12-27"
   },
   {
    "id": "2027-01-16-schermerhorn-nashville-symphony--bluebird-2",
@@ -1657,6 +1985,78 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
+   "id": "2027-01-17-thirdlindsley-the-cold-stares",
+   "date": "2027-01-17",
+   "time": "19:00",
+   "artist": "The Cold Stares",
+   "support": "Henry Cruz",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-cold-stares-with-henry-3rd-and-lindsley-tickets/14304704",
+   "source": "https://www.ticketweb.com/event/the-cold-stares-with-henry-3rd-and-lindsley-tickets/14304704",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-18-thirdlindsley-the-time-jumpers",
+   "date": "2027-01-18",
+   "time": "20:00",
+   "artist": "The Time Jumpers",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-time-jumpers-3rd-and-lindsley-tickets/14394494",
+   "source": "https://www.ticketweb.com/event/the-time-jumpers-3rd-and-lindsley-tickets/14394494",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-19-thirdlindsley-the-herculeons-featuring-john-cowan---andrea-zonn",
+   "date": "2027-01-19",
+   "time": "19:30",
+   "artist": "The Herculeons featuring John Cowan & Andrea Zonn",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/a-very-special-evening-with-3rd-and-lindsley-tickets/15095663",
+   "source": "https://www.ticketweb.com/event/a-very-special-evening-with-3rd-and-lindsley-tickets/15095663",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-20-thirdlindsley-wrockfest-2027",
+   "date": "2027-01-20",
+   "time": "17:00",
+   "artist": "Wrockfest 2027",
+   "support": "Jeffrey Steele, Joybeth Taylor, Danny Myrick",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/wrockfest-2027-jeffrey-steele-joybeth-3rd-and-lindsley-tickets/15086273",
+   "source": "https://www.ticketweb.com/event/wrockfest-2027-jeffrey-steele-joybeth-3rd-and-lindsley-tickets/15086273",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-21-thirdlindsley-danielle-nicole",
+   "date": "2027-01-21",
+   "time": "19:30",
+   "artist": "Danielle Nicole",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/danielle-nicole-3rd-and-lindsley-tickets/15030933",
+   "source": "https://www.ticketweb.com/event/danielle-nicole-3rd-and-lindsley-tickets/15030933",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-22-thirdlindsley-wmot-finally-friday",
+   "date": "2027-01-22",
+   "time": "12:00",
+   "artist": "WMOT Finally Friday",
+   "support": "Lil Ed & the Blues Imperials, Big Guy & The Very Large Men",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/wmot-finally-friday-lil-ed-3rd-and-lindsley-tickets/15112803",
+   "source": "https://www.ticketweb.com/event/wmot-finally-friday-lil-ed-3rd-and-lindsley-tickets/15112803",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-01-22-ryman-chris-janson",
    "date": "2027-01-22",
    "time": "20:00",
@@ -1670,6 +2070,18 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-01-22-thirdlindsley-paul-thorn",
+   "date": "2027-01-22",
+   "time": "20:00",
+   "artist": "Paul Thorn",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/paul-thorn-3rd-and-lindsley-tickets/14832073",
+   "source": "https://www.ticketweb.com/event/paul-thorn-3rd-and-lindsley-tickets/14832073",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-01-23-ryman-sam-grisman-project-and-peter-rowan",
    "date": "2027-01-23",
    "time": "20:00",
@@ -1681,6 +2093,54 @@
    "source": "https://www.ryman.com/events",
    "added": "2026-12-10",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2027-01-23-thirdlindsley-paul-thorn",
+   "date": "2027-01-23",
+   "time": "20:00",
+   "artist": "Paul Thorn",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/paul-thorn-3rd-and-lindsley-tickets/14832063",
+   "source": "https://www.ticketweb.com/event/paul-thorn-3rd-and-lindsley-tickets/14832063",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-25-thirdlindsley-the-time-jumpers",
+   "date": "2027-01-25",
+   "time": "20:00",
+   "artist": "The Time Jumpers",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/the-time-jumpers-3rd-and-lindsley-tickets/14394534",
+   "source": "https://www.ticketweb.com/event/the-time-jumpers-3rd-and-lindsley-tickets/14394534",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-26-thirdlindsley-nashville-s-best-kept-secret--cliffs",
+   "date": "2027-01-26",
+   "time": "19:00",
+   "artist": "Nashville's Best Kept Secret: Cliffs",
+   "support": "special guests",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/nashvilles-best-kept-secret-cliffs-3rd-and-lindsley-tickets/15139093",
+   "source": "https://www.ticketweb.com/event/nashvilles-best-kept-secret-cliffs-3rd-and-lindsley-tickets/15139093",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-01-27-thirdlindsley-bob---etta-britt",
+   "date": "2027-01-27",
+   "time": "19:30",
+   "artist": "Bob & Etta Britt",
+   "support": "",
+   "venue": "thirdlindsley",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/bob-etta-britt-3rd-and-lindsley-tickets/15086323",
+   "source": "https://www.ticketweb.com/event/bob-etta-britt-3rd-and-lindsley-tickets/15086323",
+   "added": "2026-12-27"
   },
   {
    "id": "2027-01-30-ryman-grand-ole-opry",
@@ -1719,6 +2179,19 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2027-02-05-grandoleopry-grand-ole-opry",
+   "date": "2027-02-05",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "McCoy Moore, The Oak Ridge Boys",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-05-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-05-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-02-05-eastsidebowl-knoll",
    "date": "2027-02-05",
    "time": "",
@@ -1729,6 +2202,19 @@
    "tickets": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "source": "https://www.songkick.com/metro-areas/11104-us-nashville",
    "genreGuess": "Punk/Emo"
+  },
+  {
+   "id": "2027-02-06-grandoleopry-grand-ole-opry",
+   "date": "2027-02-06",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "Steve Earle, The Oak Ridge Boys, Avery Anna",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-06-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-06-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
   },
   {
    "id": "2027-02-06-ryman-randy-rogers-band",
@@ -1743,6 +2229,32 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-09-grandoleopry-grand-ole-opry",
+   "date": "2027-02-09",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-09-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-09-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-02-12-grandoleopry-grand-ole-opry",
+   "date": "2027-02-12",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "Lauren Alaina, Frank Ray, Kathy Mattea, Trey Pendley",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-12-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-12-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-02-12-ryman-emily-ann-roberts",
    "date": "2027-02-12",
    "time": "",
@@ -1755,6 +2267,19 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-13-grandoleopry-grand-ole-opry",
+   "date": "2027-02-13",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "The War And Treaty, John Carter & Ana Cristina Cash, Thelma & James",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-13-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-13-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-02-13-ryman-emily-ann-roberts",
    "date": "2027-02-13",
    "time": "",
@@ -1765,6 +2290,19 @@
    "tickets": "https://www.ryman.com/event/2027-emily-ann-roberts",
    "source": "https://www.ryman.com/events",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-02-16-grandoleopry-grand-ole-opry",
+   "date": "2027-02-16",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-16-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-16-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
   },
   {
    "id": "2027-02-17-ryman-stella-lefty",
@@ -1803,6 +2341,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-02-19-grandoleopry-grand-ole-opry",
+   "date": "2027-02-19",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "Riders In The Sky, The Oak Ridge Boys",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-19-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-19-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-02-19-ryman-joe-bonamassa",
    "date": "2027-02-19",
    "time": "",
@@ -1813,6 +2364,19 @@
    "tickets": "https://www.ryman.com/event/2027-joe-bonamassa",
    "source": "https://www.ryman.com/events",
    "genreGuess": "Blues"
+  },
+  {
+   "id": "2027-02-20-grandoleopry-grand-ole-opry",
+   "date": "2027-02-20",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "JoyBeth Taylor, The Oak Ridge Boys",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-20-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-20-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
   },
   {
    "id": "2027-02-20-ryman-joe-bonamassa",
@@ -1851,6 +2415,32 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-02-23-grandoleopry-grand-ole-opry",
+   "date": "2027-02-23",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "Henry Cho, The Isaacs",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-23-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-23-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
+   "id": "2027-02-25-grandoleopry-grand-ole-opry--austin-city-limits-on-tour",
+   "date": "2027-02-25",
+   "time": "19:00",
+   "artist": "Grand Ole Opry: Austin City Limits on Tour",
+   "support": "Sheryl Crow, Vince Gill, Lukas Nelson, Lyle Lovett, Chris Isaak",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-25-grand-ole-opry-austin-city-limits-on-tour-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-25-grand-ole-opry-austin-city-limits-on-tour-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-02-25-ryman-ashley-cooke",
    "date": "2027-02-25",
    "time": "19:30",
@@ -1863,6 +2453,19 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-26-grandoleopry-grand-ole-opry",
+   "date": "2027-02-26",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "Bill Anderson",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-26-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-26-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
+  },
+  {
    "id": "2027-02-26-ryman-three-dog-night",
    "date": "2027-02-26",
    "time": "20:00",
@@ -1873,6 +2476,19 @@
    "tickets": "https://www.ryman.com/event/2027-02-26-three-dog-night-at-8-pm",
    "source": "https://www.ryman.com/events",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-02-27-grandoleopry-grand-ole-opry",
+   "date": "2027-02-27",
+   "time": "19:00",
+   "artist": "Grand Ole Opry",
+   "support": "Bill Anderson",
+   "venue": "grandoleopry",
+   "genre": "Country",
+   "price": "Ticketed",
+   "tickets": "https://www.opry.com/show/2027-02-27-grand-ole-opry-at-7-pm",
+   "source": "https://www.opry.com/show/2027-02-27-grand-ole-opry-at-7-pm",
+   "added": "2026-12-27"
   },
   {
    "id": "2027-02-27-ryman-michelle-branch",
