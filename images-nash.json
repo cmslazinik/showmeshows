@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-27T10:07:16.416Z",
+ "updated": "2026-12-28T10:52:42.094Z",
  "artists": {
   "12 against nature": {
    "none": true,
@@ -292,10 +292,6 @@
     "t": "Drive"
    }
   },
-  "john oliver live": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
   "josh ross": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/45/9e/15/459e1598-4eab-b095-4b20-e12b4ed82079/25UMGIM84498.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -513,10 +509,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "the babys": {
-   "none": true,
-   "checked": "2026-12-09"
-  },
   "the cold stares": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/23/f7/a2/23f7a293-a379-070d-e0cc-69da18ef3445/810020507911.png/400x400bb.jpg",
    "src": "apple",
@@ -530,10 +522,6 @@
    }
   },
   "the herculeons featuring john cowan and andrea zonn": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "the long players beatles weekend rubber soul": {
    "none": true,
    "checked": "2026-12-27"
   },
@@ -668,18 +656,6 @@
   }
  },
  "shows": {
-  "2026-12-27-citywinerynash-the-babys": {
-   "none": true,
-   "checked": "2026-12-18"
-  },
-  "2026-12-27-ryman-john-oliver-live": {
-   "img": "https://images.discovery-prod.axs.com/2026/08/uploadedimage_6a75fd6a32ac7.jpg",
-   "src": "venue"
-  },
-  "2026-12-27-thirdlindsley-the-long-players-beatles-weekend--rubber-soul-": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "2026-12-28-ryman-toy-factory-project": {
    "img": "https://images.discovery-prod.axs.com/2026/09/uploadedimage_6aa050529e2e2.jpg",
    "src": "venue"
@@ -766,7 +742,7 @@
   },
   "2027-01-08-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates": {
    "none": true,
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   "2027-01-08-thirdlindsley-elvis--92nd-birthday-bash-with-dennis-jale---the-tcb-band": {
    "none": true,
@@ -782,7 +758,7 @@
   },
   "2027-01-09-schermerhorn-nashville-symphony--magical-menagerie--teller-narrates": {
    "none": true,
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   "2027-01-09-thirdlindsley-12-against-nature--steely-dan-tribute-": {
    "none": true,
@@ -818,7 +794,7 @@
   },
   "2027-01-16-schermerhorn-nashville-symphony--bluebird-2": {
    "none": true,
-   "checked": "2026-12-18"
+   "checked": "2026-12-28"
   },
   "2027-01-16-thirdlindsley-bronwyn": {
    "none": true,

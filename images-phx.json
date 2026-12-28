@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-27T12:32:51.068Z",
+ "updated": "2026-12-28T10:52:35.743Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -1234,10 +1234,6 @@
     "t": "Caffeine"
    }
   },
-  "jacob eary quintet plays the american songbook": {
-   "none": true,
-   "checked": "2026-12-20"
-  },
   "james marriott": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c7/78/d4/c778d4a1-9ab3-2c18-2555-4a90b5046345/199350410109.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1437,18 +1433,6 @@
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/75/fc/41/75fc41cf-b22c-c503-fc2d-26ce3f6980bd/mzaf_17419461686366392936.plus.aac.p.m4a",
     "t": "Dissolve"
-   }
-  },
-  "live from laurel canyon": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/1f/b3/8e/1fb38e6a-a1ab-2b4c-ad2e-6ef4497af8c2/198500092479.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1728486085,
-   "link": "https://music.apple.com/us/artist/live-from-laurel-canyon/1728486085",
-   "checked": "2026-12-27",
-   "last": "2026-12-27",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview116/v4/32/cd/41/32cd415a-a777-4a04-0f9f-041f2497b95c/mzaf_4822893742402931261.plus.aac.p.m4a",
-    "t": "Old Man (Live)"
    }
   },
   "loomer": {
@@ -2758,32 +2742,9 @@
   "zeppelin usa": {
    "none": true,
    "checked": "2026-12-17"
-  },
-  "znora": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/fa/8b/fdfa8bef-8ae2-3d53-cbaa-1e4427d94d55/198999745566.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/znora/1706380072",
-   "checked": "2026-11-17",
-   "last": "2026-12-27",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0d/1b/75/0d1b75ff-d5a5-b91a-cc33-f9aea8cdf3aa/mzaf_9642039281132994315.plus.aac.p.m4a",
-    "t": "Only One Sun"
-   }
   }
  },
  "shows": {
-  "2026-12-05-rebellounge-znora": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-27-mimtheater-live-from-laurel-canyon--songs-and-stories-of-american-folk-rock": {
-   "img": "https://mim.org/wp-content/uploads/2026/08/concerts-live-from-laurel-canyon-1930x1080-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-27-valleybar-jacob-eary-quintet-plays-the-american-songbook": {
-   "img": "https://i.ticketweb.com/i/00/13/71/12/73_Edp.jpg?v=6",
-   "src": "venue"
-  },
   "2026-12-28-mimtheater-the-dirty-dozen-brass-band": {
    "img": "https://mim.org/wp-content/uploads/2026/08/concers-Dirty-Dozen-Brass-Band-1930x1080-1.jpg",
    "src": "venue"
