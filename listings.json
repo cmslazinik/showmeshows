@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:34:29Z",
+ "updated": "2026-12-28T10:40:23Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -4879,6 +4879,43 @@
    "genreGuess": "Cover/Tribute"
   },
   {
+   "id": "2026-12-28-duck-eighty-one",
+   "date": "2026-12-28",
+   "time": "20:00",
+   "artist": "EIGHTY-ONE",
+   "support": "",
+   "venue": "duck",
+   "price": "Ticketed",
+   "tickets": "https://blueberryhill.com/event/eighty-one-2/",
+   "source": "https://blueberryhill.com/event/eighty-one-2/",
+   "priceRange": "$15 at the door",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2026-12-30-evangelines-rinn-netherton-duo",
+   "date": "2026-12-30",
+   "time": "19:00",
+   "artist": "Rinn Netherton Duo",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2026-12-30-atomic-voodoo-grateful-dead-night-1",
+   "date": "2026-12-30",
+   "time": "20:30",
+   "artist": "Voodoo Grateful Dead Night 1",
+   "support": "",
+   "venue": "atomic",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/voodoo-grateful-dead-night-1-atomic-garage-tickets/15054543",
+   "source": "https://www.jamopresents.com/atomicstl/",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2026-12-30-enterprise-trans-siberian-orchestra",
    "date": "2026-12-30",
    "time": "",
@@ -4915,9 +4952,22 @@
    "venue": "citywinery",
    "price": "Ticketed",
    "tickets": "https://citywinery.com/pages/events/st-louis",
-   "source": "https://www.songkick.com/concerts/43486123-fred-hammond-at-city-winery-st-louis",
+   "source": "https://citywinery.com/pages/events/st-louis",
    "added": "2026-11-11",
    "genreGuess": "Gospel/Christian"
+  },
+  {
+   "id": "2026-12-31-evangelines-new-year-s-eve-dinner-and-jazz-show-with-ptah-williams",
+   "date": "2026-12-31",
+   "time": "19:00",
+   "artist": "New Year's Eve Dinner and Jazz Show with Ptah Williams",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "priceRange": "$10 cover",
+   "added": "2026-12-28"
   },
   {
    "id": "2026-12-31-powell-slso-new-year-s-eve-celebration-with-aubrey-logan",
@@ -4930,6 +4980,18 @@
    "tickets": "https://slso.org/get-tickets/event-calendar/",
    "source": "https://slso.org/press-261110-holiday-concerts-26/",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2026-12-31-atomic-voodoo-grateful-dead-night-2",
+   "date": "2026-12-31",
+   "time": "20:30",
+   "artist": "Voodoo Grateful Dead Night 2",
+   "support": "",
+   "venue": "atomic",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/event/voodoo-grateful-dead-night-2-atomic-garage-tickets/15054633",
+   "source": "https://www.jamopresents.com/atomicstl/",
+   "added": "2026-12-28"
   },
   {
    "id": "2026-12-31-orh-mike-zito",
@@ -4971,6 +5033,91 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-01-01-evangelines-new-year-s-day-hot-swing-jazz-brunch-with-miss-jubilee",
+   "date": "2027-01-01",
+   "time": "10:30",
+   "artist": "New Year's Day Hot Swing Jazz Brunch with Miss Jubilee",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-01-evangelines-boogiefoot",
+   "date": "2027-01-01",
+   "time": "19:00",
+   "artist": "Boogiefoot",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "priceRange": "$5 cover",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-01-redflag-not-a-robot",
+   "date": "2027-01-01",
+   "time": "19:30",
+   "artist": "Not A Robot",
+   "support": "Closed Casket Funural, The New Age, Phonic Pressure, Hot Saucer",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/not-a-robot-01-jan",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-02-evangelines-first-saturday-brunch-with-west-end-junction",
+   "date": "2027-01-02",
+   "time": "10:30",
+   "artist": "First Saturday Brunch with West End Junction",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-02-evangelines-michael-puglisi-jazz-trio",
+   "date": "2027-01-02",
+   "time": "19:00",
+   "artist": "Michael Puglisi Jazz Trio",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-03-evangelines-hot-swing-brunch-with-miss-jubilee---the-yas-yas-boys",
+   "date": "2027-01-03",
+   "time": "10:30",
+   "artist": "Hot Swing Brunch with Miss Jubilee & the Yas Yas Boys",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-06-evangelines-the-st--louis-rhythm-makers-with-tj-m-ller",
+   "date": "2027-01-06",
+   "time": "19:00",
+   "artist": "The St. Louis Rhythm Makers with TJ Müller",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-06-jazzstl-yellowjackets",
    "date": "2027-01-06",
    "time": "19:30",
@@ -4995,6 +5142,18 @@
    "genreGuess": "Funk/Jam"
   },
   {
+   "id": "2027-01-07-evangelines-of-monarchs",
+   "date": "2027-01-07",
+   "time": "19:00",
+   "artist": "Of Monarchs",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-07-jazzstl-yellowjackets",
    "date": "2027-01-07",
    "time": "19:30",
@@ -5005,6 +5164,31 @@
    "tickets": "https://www.metrotix.com/events/detail/jsl-yellowjackets",
    "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2027-01-08-powell-brahms--third--fierce-longing",
+   "date": "2027-01-08",
+   "time": "10:30",
+   "artist": "Brahms' Third: Fierce Longing",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/brahms-third-fierce-longing/",
+   "source": "https://slso.org/event/brahms-third-fierce-longing/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-08-evangelines-the-kordale-hill-jazz-band",
+   "date": "2027-01-08",
+   "time": "19:00",
+   "artist": "The Kordale Hill Jazz Band",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-08-jazzstl-yellowjackets",
@@ -5068,6 +5252,54 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-01-09-evangelines-saint-louis-banjo-club-saturday-brunch",
+   "date": "2027-01-09",
+   "time": "10:30",
+   "artist": "Saint Louis Banjo Club Saturday Brunch",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-09-evangelines-david-maginity-duo",
+   "date": "2027-01-09",
+   "time": "17:30",
+   "artist": "David Maginity Duo",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-09-redflag-omissions",
+   "date": "2027-01-09",
+   "time": "18:30",
+   "artist": "Omissions",
+   "support": "Heroes For Ghosts, Shatterfall, Sonny_B, Almost Local",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/omissions-09-jan",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-09-evangelines-bob-case-and-the-st--louis-tickle",
+   "date": "2027-01-09",
+   "time": "19:00",
+   "artist": "Bob Case and the St. Louis Tickle",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-09-jazzstl-yellowjackets",
    "date": "2027-01-09",
    "time": "19:30",
@@ -5078,6 +5310,19 @@
    "tickets": "https://www.metrotix.com/events/detail/jsl-yellowjackets",
    "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
    "genreGuess": "Jazz"
+  },
+  {
+   "id": "2027-01-09-powell-brahms--third--fierce-longing",
+   "date": "2027-01-09",
+   "time": "19:30",
+   "artist": "Brahms' Third: Fierce Longing",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/brahms-third-fierce-longing/",
+   "source": "https://slso.org/event/brahms-third-fierce-longing/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-09-wildey-mr--blue-sky",
@@ -5131,6 +5376,31 @@
    "genreGuess": "R&B/Soul"
   },
   {
+   "id": "2027-01-10-evangelines-hot-swing-jazz-brunch-with-miss-jubilee",
+   "date": "2027-01-10",
+   "time": "10:30",
+   "artist": "Hot Swing Jazz Brunch with Miss Jubilee",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-10-powell-brahms--third--fierce-longing",
+   "date": "2027-01-10",
+   "time": "15:00",
+   "artist": "Brahms' Third: Fierce Longing",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/brahms-third-fierce-longing/",
+   "source": "https://slso.org/event/brahms-third-fierce-longing/",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-10-orh-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase",
    "date": "2027-01-10",
    "time": "16:00",
@@ -5155,6 +5425,54 @@
    "tickets": "https://blueberryhill.com/event/the-retrograde/",
    "source": "https://blueberryhill.com/shows/list/?tribe-bar-date=2026-12-26",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-01-13-evangelines-tim-albert-and-lisa-campbell",
+   "date": "2027-01-13",
+   "time": "19:00",
+   "artist": "Tim Albert and Lisa Campbell",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-13-powell-taylor-swift--the-symphony-era--vol--i-",
+   "date": "2027-01-13",
+   "time": "19:30",
+   "artist": "Taylor Swift: The Symphony Era (Vol. I)",
+   "support": "",
+   "venue": "powell",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/steve-hackman-conducts-his-taylor-swift-the-symphony-era/",
+   "source": "https://slso.org/event/steve-hackman-conducts-his-taylor-swift-the-symphony-era/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-14-evangelines-the-ronny-cash-experience",
+   "date": "2027-01-14",
+   "time": "19:00",
+   "artist": "The Ronny Cash Experience",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-15-evangelines-bob-matheny-jazz-trio",
+   "date": "2027-01-15",
+   "time": "19:00",
+   "artist": "Bob Matheny Jazz Trio",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-15-orh-bootygroove-ft--hazard-to-ya-booty---the-grooveliner",
@@ -5225,6 +5543,30 @@
    "priceRange": "$23.95 adv / $27.55 door"
   },
   {
+   "id": "2027-01-15-hawthorn-nardo-wick",
+   "date": "2027-01-15",
+   "time": "",
+   "artist": "Nardo Wick",
+   "support": "JDot Breezy, Skyy",
+   "venue": "hawthorn",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1716618/nardo-wick-tickets",
+   "source": "https://www.thehawthornstl.com/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-16-evangelines-saturday-brunch-with-the-sidemen",
+   "date": "2027-01-16",
+   "time": "10:30",
+   "artist": "Saturday Brunch with The Sidemen",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-16-redflag-metalfest-10",
    "date": "2027-01-16",
    "time": "12:00",
@@ -5235,6 +5577,32 @@
    "tickets": "https://www.redflagstl.com/shows/metalfest-10-16-jan",
    "source": "https://www.redflagstl.com/shows",
    "genreGuess": "Metal/Hardcore"
+  },
+  {
+   "id": "2027-01-16-evangelines-jim-manley-jazz-band",
+   "date": "2027-01-16",
+   "time": "19:00",
+   "artist": "Jim Manley Jazz Band",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "priceRange": "$5 cover",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-16-powell-rachmaninoff-s-symphonic-dances--living-portraits",
+   "date": "2027-01-16",
+   "time": "19:30",
+   "artist": "Rachmaninoff's Symphonic Dances: Living Portraits",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/rachmaninoffs-symphonic-dances-living-portraits/",
+   "source": "https://slso.org/event/rachmaninoffs-symphonic-dances-living-portraits/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-16-orh-taylor-steele---the-love-preachers",
@@ -5278,6 +5646,19 @@
    "priceRange": "$23.95 adv / $27.55 door"
   },
   {
+   "id": "2027-01-16-wildey-billy-the-kid--billy-joel-tribute-",
+   "date": "2027-01-16",
+   "time": "20:00",
+   "artist": "Billy the Kid (Billy Joel tribute)",
+   "support": "",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=926",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-16-offbroadway-1--productions-presents--emo-nite",
    "date": "2027-01-16",
    "time": "21:30",
@@ -5315,6 +5696,116 @@
    "genreGuess": "Hip-Hop/Rap"
   },
   {
+   "id": "2027-01-16-hawthorn-the-emo-night-tour",
+   "date": "2027-01-16",
+   "time": "",
+   "artist": "The Emo Night Tour",
+   "support": "",
+   "venue": "hawthorn",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1735984/the-emo-night-tour-tickets",
+   "source": "https://www.thehawthornstl.com/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-17-evangelines-hot-swing-jazz-brunch-with-miss-jubilee",
+   "date": "2027-01-17",
+   "time": "10:30",
+   "artist": "Hot Swing Jazz Brunch with Miss Jubilee",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-17-powell-rachmaninoff-s-symphonic-dances--living-portraits",
+   "date": "2027-01-17",
+   "time": "15:00",
+   "artist": "Rachmaninoff's Symphonic Dances: Living Portraits",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/rachmaninoffs-symphonic-dances-living-portraits/",
+   "source": "https://slso.org/event/rachmaninoffs-symphonic-dances-living-portraits/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-20-powell-playlist--symphony-happy-hour--pictures-at-an-exhibition-",
+   "date": "2027-01-20",
+   "time": "18:30",
+   "artist": "Playlist: Symphony Happy Hour (Pictures at an Exhibition)",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/playlist-pictures-at-an-exhibition/",
+   "source": "https://slso.org/event/playlist-pictures-at-an-exhibition/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-20-evangelines-tiffany-ann",
+   "date": "2027-01-20",
+   "time": "19:00",
+   "artist": "Tiffany Ann",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-20-jazzstl-pat-bianchi-organ-trio",
+   "date": "2027-01-20",
+   "time": "19:30",
+   "artist": "Pat Bianchi Organ Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-pat-bianchi",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-21-evangelines-benbow-city-shuffle",
+   "date": "2027-01-21",
+   "time": "19:00",
+   "artist": "Benbow City Shuffle",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-21-jazzstl-pat-bianchi-organ-trio",
+   "date": "2027-01-21",
+   "time": "19:30",
+   "artist": "Pat Bianchi Organ Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-pat-bianchi",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-21-wildey-lil--ed-and-the-blues-imperials",
+   "date": "2027-01-21",
+   "time": "19:30",
+   "artist": "Lil' Ed and The Blues Imperials",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=927",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-21-sheldon-tommy-emmanuel--cgp",
    "date": "2027-01-21",
    "time": "",
@@ -5325,6 +5816,43 @@
    "tickets": "https://www.metrotix.com/events/detail/tommy-emmanuel-cgp",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-01-22-powell-hook-in-concert",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "artist": "Hook in Concert",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/hook-in-concert/",
+   "source": "https://slso.org/event/hook-in-concert/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-22-wildey-the-hard-promises--tom-petty-songbook-",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "artist": "The Hard Promises (Tom Petty songbook)",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=932",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-22-evangelines-jazz-troubadours",
+   "date": "2027-01-22",
+   "time": "19:00",
+   "artist": "Jazz Troubadours",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-22-orh-ballyhoo-",
@@ -5338,6 +5866,18 @@
    "source": "https://oldrockhouse.com/concert-calendar/",
    "ages": "All ages",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-01-22-jazzstl-pat-bianchi-organ-trio",
+   "date": "2027-01-22",
+   "time": "19:30",
+   "artist": "Pat Bianchi Organ Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-pat-bianchi",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-22-offbroadway-hard-rock-v--hardcore",
@@ -5362,6 +5902,67 @@
    "tickets": "https://www.metrotix.com/events/detail/tommy-emmanuel-cgp",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-01-23-evangelines-saturday-brunch-with-ahna",
+   "date": "2027-01-23",
+   "time": "10:30",
+   "artist": "Saturday Brunch with Ahna",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-23-powell-hook-in-concert",
+   "date": "2027-01-23",
+   "time": "14:00",
+   "artist": "Hook in Concert",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/hook-in-concert/",
+   "source": "https://slso.org/event/hook-in-concert/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-23-jazzstl-pat-bianchi-organ-trio",
+   "date": "2027-01-23",
+   "time": "15:30",
+   "artist": "Pat Bianchi Organ Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-pat-bianchi",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-23-wildey-the-hard-promises--tom-petty-songbook-",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "artist": "The Hard Promises (Tom Petty songbook)",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=933",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-23-evangelines-jeff-pinkel-jazz-quartet",
+   "date": "2027-01-23",
+   "time": "19:00",
+   "artist": "Jeff Pinkel Jazz Quartet",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-23-orh-ghost-kitchen",
@@ -5390,6 +5991,31 @@
    "source": "https://www.offbroadwaystl.com/shows/william-elliot-whitmore-23-jan",
    "added": "2026-12-11",
    "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
+   "id": "2027-01-24-evangelines-jim-manley-jazz-brunch",
+   "date": "2027-01-24",
+   "time": "10:30",
+   "artist": "Jim Manley Jazz Brunch",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-24-powell-hook-in-concert",
+   "date": "2027-01-24",
+   "time": "14:00",
+   "artist": "Hook in Concert",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/hook-in-concert/",
+   "source": "https://slso.org/event/hook-in-concert/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-24-offbroadway-jon-spencer",
@@ -5440,6 +6066,30 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-01-27-evangelines-duo-classico-featuring-carol-eder-and-tom-byrne",
+   "date": "2027-01-27",
+   "time": "19:00",
+   "artist": "Duo Classico featuring Carol Eder and Tom Byrne",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-28-evangelines-oliver-mars",
+   "date": "2027-01-28",
+   "time": "19:00",
+   "artist": "Oliver Mars",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-28-sovereign-aj-mclean-presents-alexander-james--the-better-man-tour",
    "date": "2027-01-28",
    "time": "20:00",
@@ -5451,6 +6101,31 @@
    "source": "https://oldrockhouse.com/concert-calendar/",
    "ages": "All ages",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-01-29-powell-salom--and-elektra--legendary-women",
+   "date": "2027-01-29",
+   "time": "10:30",
+   "artist": "Salomé and Elektra: Legendary Women",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/salome-and-elektra-legendary-women/",
+   "source": "https://slso.org/event/salome-and-elektra-legendary-women/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-29-evangelines-philip-watt-jazz",
+   "date": "2027-01-29",
+   "time": "19:00",
+   "artist": "Philip Watt Jazz",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-29-orh-kpop-night--k-winterland",
@@ -5494,6 +6169,42 @@
    "priceRange": "$23.95 adv / $27.55 door"
   },
   {
+   "id": "2027-01-29-enterprise-the-red-clay-strays",
+   "date": "2027-01-29",
+   "time": "",
+   "artist": "The Red Clay Strays",
+   "support": "",
+   "venue": "enterprise",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600652FA9BB9222",
+   "source": "https://www.enterprisecenter.com/events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-29-jazzstl-eric-slaughter",
+   "date": "2027-01-29",
+   "time": "",
+   "artist": "Eric Slaughter",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-eric-slaughter",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-30-evangelines-saturday-brunch-with-richard-tralles---carl-pandolfi-of-the-sidemen",
+   "date": "2027-01-30",
+   "time": "10:30",
+   "artist": "Saturday Brunch with Richard Tralles & Carl Pandolfi of The Sidemen",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-30-redflag-jurassic-party---raze-the-dead",
    "date": "2027-01-30",
    "time": "18:30",
@@ -5504,6 +6215,18 @@
    "tickets": "https://www.redflagstl.com/shows/jurassic-party-raze-the-dead-30-jan",
    "source": "https://www.redflagstl.com/shows",
    "genreGuess": "Metal/Hardcore"
+  },
+  {
+   "id": "2027-01-30-evangelines-funks-grove-featuring-don-walker",
+   "date": "2027-01-30",
+   "time": "19:00",
+   "artist": "Funks Grove featuring Don Walker",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-30-delmar-20-years-gone--mississippi-nights-feat--sean-canan-s-voodoo-players",
@@ -5519,6 +6242,19 @@
    "added": "2026-11-11",
    "onSale": "2026-11-13T10:00",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-01-30-powell-salom--and-elektra--legendary-women",
+   "date": "2027-01-30",
+   "time": "19:30",
+   "artist": "Salomé and Elektra: Legendary Women",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/salome-and-elektra-legendary-women/",
+   "source": "https://slso.org/event/salome-and-elektra-legendary-women/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-01-30-orh-hard-bop-messengers",
@@ -5572,6 +6308,43 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-01-30-jazzstl-dawn-weber---good-company",
+   "date": "2027-01-30",
+   "time": "",
+   "artist": "Dawn Weber & Good Company",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-dawn-weber-good-company",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-31-evangelines-hot-swing-jazz-brunch-with-miss-jubilee",
+   "date": "2027-01-31",
+   "time": "10:30",
+   "artist": "Hot Swing Jazz Brunch with Miss Jubilee",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-01-31-powell-concerts-for-teens--philharmonia-fantastique",
+   "date": "2027-01-31",
+   "time": "15:00",
+   "artist": "Concerts for Teens: Philharmonia Fantastique",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/concerts-for-teens-philharmonia-fantastique/",
+   "source": "https://slso.org/event/concerts-for-teens-philharmonia-fantastique/",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-01-31-orh-the-seven-wonders--a-tribute-to-fleetwood-mac",
    "date": "2027-01-31",
    "time": "19:00",
@@ -5598,9 +6371,94 @@
    "genreGuess": "Classical/Orchestra"
   },
   {
-   "id": "2027-02-04-sheldon-michael-cavanaugh-trio",
+   "id": "2027-02-02-powell-michael-jackson-s-thriller--black-jacket-symphony-",
+   "date": "2027-02-02",
+   "time": "19:30",
+   "artist": "Michael Jackson's Thriller (Black Jacket Symphony)",
+   "support": "",
+   "venue": "powell",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/black-jacket-symphony-presents-michael-jacksons-thriller/",
+   "source": "https://slso.org/event/black-jacket-symphony-presents-michael-jacksons-thriller/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-02-duck-crystal-lady",
+   "date": "2027-02-02",
+   "time": "20:00",
+   "artist": "Crystal Lady",
+   "support": "",
+   "venue": "duck",
+   "price": "Ticketed",
+   "tickets": "https://blueberryhill.com/event/crystal-lady-2/",
+   "source": "https://blueberryhill.com/event/crystal-lady-2/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-03-evangelines-the-st--louis-rhythm-makers-with-tj-m-ller",
+   "date": "2027-02-03",
+   "time": "19:00",
+   "artist": "The St. Louis Rhythm Makers with TJ Müller",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-03-jazzstl-ekep-nkwelle",
+   "date": "2027-02-03",
+   "time": "19:30",
+   "artist": "Ekep Nkwelle",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-ekep-nkwelle",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-04-evangelines-rich-tralles---the-sidemen-featuring-carl-pandolfi",
    "date": "2027-02-04",
    "time": "19:00",
+   "artist": "Rich Tralles & The Sidemen featuring Carl Pandolfi",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-04-powell-janice-carissa-in-recital",
+   "date": "2027-02-04",
+   "time": "19:30",
+   "artist": "Janice Carissa in Recital",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/janice-carissa-in-recital/",
+   "source": "https://slso.org/event/janice-carissa-in-recital/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-04-jazzstl-ekep-nkwelle",
+   "date": "2027-02-04",
+   "time": "19:30",
+   "artist": "Ekep Nkwelle",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-ekep-nkwelle",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-04-sheldon-michael-cavanaugh-trio",
+   "date": "2027-02-04",
+   "time": "20:00",
    "timeNote": "doors",
    "artist": "Michael Cavanaugh Trio",
    "support": "",
@@ -5619,8 +6477,8 @@
    "support": "Pokey LaFarge",
    "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.thepageant.com/event/grace-potter-the-trespassers-020427/",
-   "source": "https://www.songkick.com/concerts/43510584-grace-potter-at-pageant",
+   "tickets": "https://www.ticketmaster.com/grace-potter-the-trespassers-saint-louis-missouri-02-04-2027/event/0600656697EEA023?preferredOfferProvider=LN",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
    "added": "2026-11-11",
    "onSale": "2026-11-13",
    "genreGuess": "Rock"
@@ -5638,6 +6496,18 @@
    "source": "https://www.songkick.com/concerts/43462148-niko-moon-at-ballpark-village",
    "added": "2026-11-11",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-02-05-jazzstl-ekep-nkwelle",
+   "date": "2027-02-05",
+   "time": "19:30",
+   "artist": "Ekep Nkwelle",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-ekep-nkwelle",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-05-offbroadway-youth-fountain",
@@ -5692,6 +6562,30 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-06-wildey-the-mersey-beatles---sgt-pepper-s---matinee-",
+   "date": "2027-02-06",
+   "time": "15:00",
+   "artist": "The Mersey Beatles, \"Sgt Pepper's\" (matinee)",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=912",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-06-jazzstl-ekep-nkwelle",
+   "date": "2027-02-06",
+   "time": "15:30",
+   "artist": "Ekep Nkwelle",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-ekep-nkwelle",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-02-06-wildey-the-mersey-beatles",
    "date": "2027-02-06",
    "time": "19:30",
@@ -5702,6 +6596,19 @@
    "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=911",
    "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre",
    "genreGuess": "Cover/Tribute"
+  },
+  {
+   "id": "2027-02-06-powell-prokofiev-and-connesson--myth-and-mischief",
+   "date": "2027-02-06",
+   "time": "19:30",
+   "artist": "Prokofiev and Connesson: Myth and Mischief",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/prokofiev-and-connesson-myth-and-mischief/",
+   "source": "https://slso.org/event/prokofiev-and-connesson-myth-and-mischief/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-06-factory-taylorville---a-tribute-to-taylor-swift",
@@ -5742,6 +6649,19 @@
    "genreGuess": "Electronic/DJ"
   },
   {
+   "id": "2027-02-07-powell-prokofiev-and-connesson--myth-and-mischief",
+   "date": "2027-02-07",
+   "time": "15:00",
+   "artist": "Prokofiev and Connesson: Myth and Mischief",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/prokofiev-and-connesson-myth-and-mischief/",
+   "source": "https://slso.org/event/prokofiev-and-connesson-myth-and-mischief/",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-02-07-orh-tophouse",
    "date": "2027-02-07",
    "time": "20:00",
@@ -5755,17 +6675,28 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
-   "id": "2027-02-11-sheldon-julie-fowlis",
-   "date": "2027-02-11",
+   "id": "2027-02-10-evangelines-jack-ryan",
+   "date": "2027-02-10",
    "time": "19:00",
-   "timeNote": "doors",
-   "artist": "Julie Fowlis",
+   "artist": "Jack Ryan",
    "support": "",
-   "venue": "sheldon",
+   "venue": "evangelines",
    "price": "Ticketed",
-   "tickets": "https://www.metrotix.com/events/detail/julie-fowlis",
-   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "genreGuess": "Singer-Songwriter"
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-10-jazzstl-whitaker-jazz-speaks--sacred-sound--john-coltrane",
+   "date": "2027-02-10",
+   "time": "",
+   "artist": "Whitaker Jazz Speaks: Sacred Sound: John Coltrane",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-whitaker-coltrane",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-11-orh-ward-davis",
@@ -5782,6 +6713,43 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-11-evangelines-mississippi-crossing",
+   "date": "2027-02-11",
+   "time": "19:00",
+   "artist": "Mississippi Crossing",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-11-sheldon-julie-fowlis",
+   "date": "2027-02-11",
+   "time": "20:00",
+   "timeNote": "doors",
+   "artist": "Julie Fowlis",
+   "support": "",
+   "venue": "sheldon",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/julie-fowlis",
+   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
+   "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-02-11-pageant-houndmouth",
+   "date": "2027-02-11",
+   "time": "20:00",
+   "artist": "Houndmouth",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006581C651B174",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-02-11-factory-vincent-mason",
    "date": "2027-02-11",
    "time": "",
@@ -5792,6 +6760,43 @@
    "tickets": "https://www.ticketmaster.com/vincent-mason-when-youre-not-around-saint-louis-missouri-02-11-2027/event/2100655D443324D7",
    "source": "https://www.thefactorystl.com/events",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-02-12-evangelines-ptah-williams-jazz",
+   "date": "2027-02-12",
+   "time": "19:00",
+   "artist": "Ptah Williams Jazz",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-12-powell-ravel-and-poulenc--charm-and-wonder",
+   "date": "2027-02-12",
+   "time": "19:30",
+   "artist": "Ravel and Poulenc: Charm and Wonder",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/ravel-and-poulenc-charm-and-wonder/",
+   "source": "https://slso.org/event/ravel-and-poulenc-charm-and-wonder/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-12-jazzstl-denise-thimes--celebrating-the-season-of-love",
+   "date": "2027-02-12",
+   "time": "19:30",
+   "artist": "Denise Thimes: Celebrating the Season of Love",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-denise-thimes",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-12-orh-pop-punk-night-by-van-full-of-nuns",
@@ -5809,7 +6814,7 @@
   {
    "id": "2027-02-12-pageant-badfish---a-tribute-to-sublime",
    "date": "2027-02-12",
-   "time": "",
+   "time": "20:00",
    "artist": "Badfish - A Tribute to Sublime",
    "support": "KASH'D OUT",
    "venue": "pageant",
@@ -5829,6 +6834,43 @@
    "tickets": "https://www.ticketmaster.com/event/0600655EE1F1FC9F",
    "source": "https://www.stifeltheatre.com/events",
    "genreGuess": "Blues"
+  },
+  {
+   "id": "2027-02-13-pageant-daughtry",
+   "date": "2027-02-13",
+   "time": "19:00",
+   "artist": "Daughtry",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/060065329993AFA3?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-02-13-powell-ravel-and-poulenc--charm-and-wonder",
+   "date": "2027-02-13",
+   "time": "19:30",
+   "artist": "Ravel and Poulenc: Charm and Wonder",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/ravel-and-poulenc-charm-and-wonder/",
+   "source": "https://slso.org/event/ravel-and-poulenc-charm-and-wonder/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-13-jazzstl-denise-thimes--celebrating-the-season-of-love",
+   "date": "2027-02-13",
+   "time": "19:30",
+   "artist": "Denise Thimes: Celebrating the Season of Love",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-denise-thimes",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-13-orh-winona-fighter",
@@ -5856,16 +6898,40 @@
    "genreGuess": "Other"
   },
   {
-   "id": "2027-02-13-pageant-daughtry",
+   "id": "2027-02-13-fox-a-valentine-s-celebration-featuring-jeffrey-osborne--will-downing-and-special-guest-regina-belle",
    "date": "2027-02-13",
    "time": "",
-   "artist": "Daughtry",
+   "artist": "A Valentine's Celebration featuring Jeffrey Osborne, Will Downing and special guest Regina Belle",
+   "support": "",
+   "venue": "fox",
+   "price": "Ticketed",
+   "tickets": "https://fabulousfox.evenue.net/events/FOX13FEB27",
+   "source": "https://www.fabulousfox.com/events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-13-hawthorn-frankie-beverly-vs-the-isley-brothers",
+   "date": "2027-02-13",
+   "time": "",
+   "artist": "Frankie Beverly vs The Isley Brothers",
+   "support": "",
+   "venue": "hawthorn",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1754483/frankie-beverly-vs-the-isley-brothers-tickets",
+   "source": "https://www.thehawthornstl.com/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-15-pageant-tpr--presents-blameless--with-jackie-hill-perry-",
+   "date": "2027-02-15",
+   "time": "19:00",
+   "artist": "TPR. Presents Blameless (with Jackie Hill Perry)",
    "support": "",
    "venue": "pageant",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/060065329993AFA3?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=6",
-   "genreGuess": "Rock"
+   "tickets": "https://www.ticketmaster.com/event/0600656BB1D597E5",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-16-duck-riley-",
@@ -5894,6 +6960,18 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2027-02-17-jazzstl-sullivan-fortner-trio",
+   "date": "2027-02-17",
+   "time": "19:30",
+   "artist": "Sullivan Fortner Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-sullivan-fortner",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-02-17-duck-the-back-alley",
    "date": "2027-02-17",
    "time": "20:00",
@@ -5906,6 +6984,18 @@
    "source": "https://www.thepageant.com/calendar/?sf_paged=6",
    "added": "2026-11-11",
    "genreGuess": "Other"
+  },
+  {
+   "id": "2027-02-18-jazzstl-sullivan-fortner-trio",
+   "date": "2027-02-18",
+   "time": "19:30",
+   "artist": "Sullivan Fortner Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-sullivan-fortner",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-18-offbroadway-hans-williams",
@@ -5922,7 +7012,7 @@
   {
    "id": "2027-02-18-pageant-trombone-shorty---orleans-avenue",
    "date": "2027-02-18",
-   "time": "",
+   "time": "20:00",
    "artist": "Trombone Shorty & Orleans Avenue",
    "support": "DJ Logic",
    "venue": "pageant",
@@ -5930,6 +7020,18 @@
    "tickets": "https://www.ticketmaster.com/event/060065468FA264A0?brand=thepageant&camefrom=cfc_pageant_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=6",
    "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2027-02-19-evangelines-big-notes",
+   "date": "2027-02-19",
+   "time": "19:00",
+   "artist": "Big Notes",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-19-orh-saint-chuck--the-finale",
@@ -5943,6 +7045,43 @@
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-12-11",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-02-19-powell-lift-every-voice--black-history-month-celebration-",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "artist": "Lift Every Voice (Black History Month Celebration)",
+   "support": "",
+   "venue": "powell",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/lift-every-voice/",
+   "source": "https://slso.org/event/lift-every-voice/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-19-jazzstl-sullivan-fortner-trio",
+   "date": "2027-02-19",
+   "time": "19:30",
+   "artist": "Sullivan Fortner Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-sullivan-fortner",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-19-pageant-celebration-day---a-tribute-to-led-zeppelin",
+   "date": "2027-02-19",
+   "time": "20:00",
+   "artist": "Celebration Day - A Tribute To Led Zeppelin",
+   "support": "",
+   "venue": "pageant",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600658AC064465A",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-19-ryse-bryce-alakai",
@@ -5959,17 +7098,28 @@
    "genreGuess": "Electronic/DJ"
   },
   {
-   "id": "2027-02-20-sheldon-paul-brown---the-killing-devils",
+   "id": "2027-02-20-jazzstl-sullivan-fortner-trio",
+   "date": "2027-02-20",
+   "time": "15:30",
+   "artist": "Sullivan Fortner Trio",
+   "support": "",
+   "venue": "jazzstl",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/jsl-sullivan-fortner",
+   "source": "https://www.metrotix.com/events/venue/jazz-st-louis",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-20-familyarena-winter-jam--27",
    "date": "2027-02-20",
    "time": "18:00",
-   "timeNote": "doors",
-   "artist": "Paul Brown & The Killing Devils",
-   "support": "",
-   "venue": "sheldon",
+   "artist": "Winter Jam '27",
+   "support": "Crowder, Anne Wilson, Andy Mineo ft. Magic & Bird, Strings & Heart, Terrian, Red, NewSong",
+   "venue": "familyarena",
    "price": "Ticketed",
-   "tickets": "https://www.metrotix.com/events/detail/paul-brown-the-killing-devils",
-   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "genreGuess": "Other"
+   "tickets": "https://familyarena.com/event/winter-jam-27/",
+   "source": "https://familyarena.com/event/winter-jam-27/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-20-enterprise-nickelback",
@@ -5982,6 +7132,31 @@
    "tickets": "https://www.ticketmaster.com/event/06006546E8CA5350",
    "source": "https://www.enterprisecenter.com/events/detail/nickelback",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-02-20-sheldon-paul-brown---the-killing-devils",
+   "date": "2027-02-20",
+   "time": "19:00",
+   "timeNote": "doors",
+   "artist": "Paul Brown & The Killing Devils",
+   "support": "",
+   "venue": "sheldon",
+   "price": "Ticketed",
+   "tickets": "https://www.metrotix.com/events/detail/paul-brown-the-killing-devils",
+   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
+   "genreGuess": "Other"
+  },
+  {
+   "id": "2027-02-20-redflag-maylene-and-the-sons-of-disaster--he-is-legend",
+   "date": "2027-02-20",
+   "time": "19:00",
+   "artist": "Maylene and the Sons of Disaster, He Is Legend",
+   "support": "Rickshaw Billies Burger Patrol, Idle Threat",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/maylene-and-the-sons-of-disaster-he-is-legend-20-feb",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-20-powell-andrew-mcmahon",
@@ -6021,6 +7196,32 @@
    "tickets": "https://www.etix.com/ticket/p/75197113/bury-the-hatcheta-tribute-to-the-cranberries-stlouis-old-rock-house?partner_id=100",
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-12-11"
+  },
+  {
+   "id": "2027-02-20-pageant-celebration-day---a-tribute-to-led-zeppelin",
+   "date": "2027-02-20",
+   "time": "20:00",
+   "artist": "Celebration Day - A Tribute To Led Zeppelin",
+   "support": "",
+   "venue": "pageant",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600658AC0694668",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-21-powell-concerts-for-kids--peter-and-the-wolf",
+   "date": "2027-02-21",
+   "time": "15:00",
+   "artist": "Concerts for Kids: Peter and the Wolf",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/concerts-for-kids-peter-and-the-wolf/",
+   "source": "https://slso.org/event/concerts-for-kids-peter-and-the-wolf/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-21-orh-that-1-guy",
@@ -6100,9 +7301,34 @@
    "genreGuess": "Indie/Alt"
   },
   {
-   "id": "2027-02-25-sheldon-masters-of-hawaiian-music",
+   "id": "2027-02-25-evangelines-kent-on-the-keys",
    "date": "2027-02-25",
    "time": "19:00",
+   "artist": "Kent on the Keys",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-25-wildey-infatuation--rod-stewart-tribute-",
+   "date": "2027-02-25",
+   "time": "19:30",
+   "artist": "Infatuation (Rod Stewart tribute)",
+   "support": "",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=939",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-02-25-sheldon-masters-of-hawaiian-music",
+   "date": "2027-02-25",
+   "time": "20:00",
    "timeNote": "doors",
    "artist": "Masters of Hawaiian Music",
    "support": "George Kahumoku Jr., Sonny Lim, Herb Ohta Jr.",
@@ -6150,6 +7376,19 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-02-26-powell-bruckner-s-fourth--the-romantic",
+   "date": "2027-02-26",
+   "time": "10:30",
+   "artist": "Bruckner's Fourth: The Romantic",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/bruckners-fourth-the-romantic/",
+   "source": "https://slso.org/event/bruckners-fourth-the-romantic/",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-02-26-orh-kaitlin-butts",
    "date": "2027-02-26",
    "time": "19:00",
@@ -6177,6 +7416,19 @@
    "genreGuess": "Cover/Tribute"
   },
   {
+   "id": "2027-02-27-pageant-big-love---a-tribute-to-fleetwood-mac",
+   "date": "2027-02-27",
+   "time": "19:00",
+   "artist": "Big Love - A Tribute To Fleetwood Mac",
+   "support": "",
+   "venue": "pageant",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656C84534228",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-02-27-redflag-the-queers",
    "date": "2027-02-27",
    "time": "19:30",
@@ -6187,6 +7439,19 @@
    "tickets": "https://www.redflagstl.com/shows/the-queers-toxic-energy-27-feb",
    "source": "https://www.redflagstl.com/shows",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-02-27-powell-bruckner-s-fourth--the-romantic",
+   "date": "2027-02-27",
+   "time": "19:30",
+   "artist": "Bruckner's Fourth: The Romantic",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/bruckners-fourth-the-romantic/",
+   "source": "https://slso.org/event/bruckners-fourth-the-romantic/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-02-27-pops-corey-smith",
@@ -6241,6 +7506,18 @@
    "added": "2026-12-23"
   },
   {
+   "id": "2027-02-28-redflag-jeffrey-nothing",
+   "date": "2027-02-28",
+   "time": "18:30",
+   "artist": "Jeffrey Nothing",
+   "support": "Sister Kill Cycle, Murder Machine, Pulse Hex",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/jeffrey-nothing-28-feb",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-02-28-factory-lake-street-dive",
    "date": "2027-02-28",
    "time": "",
@@ -6292,9 +7569,21 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-03-03-evangelines-the-st--louis-rhythm-makers-with-tj-m-ller",
+   "date": "2027-03-03",
+   "time": "19:00",
+   "artist": "The St. Louis Rhythm Makers with TJ Müller",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-03-04-sheldon-st--louis-symphony-live-at-the-sheldon--string-quartet",
    "date": "2027-03-04",
-   "time": "18:30",
+   "time": "19:30",
    "timeNote": "doors",
    "artist": "St. Louis Symphony Live at The Sheldon: String Quartet",
    "support": "",
@@ -6303,6 +7592,18 @@
    "tickets": "https://www.metrotix.com/events/detail/slso-live-2",
    "source": "https://www.metrotix.com/venues/detail/sheldon-the",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-03-04-wildey-the-hillbenders-presents-beatlegrass",
+   "date": "2027-03-04",
+   "time": "19:30",
+   "artist": "The Hillbenders presents Beatlegrass",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=940",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-03-04-offbroadway-amira-elfeky",
@@ -6332,22 +7633,120 @@
    "genreGuess": "Funk/Jam"
   },
   {
-   "id": "2027-03-06-sheldon-emmet-cohen-trio",
+   "id": "2027-03-05-sovereign-pigeons-playing-ping-pong---2027-tour",
+   "date": "2027-03-05",
+   "time": "19:00",
+   "artist": "Pigeons Playing Ping Pong – 2027 Tour",
+   "support": "Hot Like Mars",
+   "venue": "sovereign",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/94425333?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-05-powell-star-wars--a-new-hope-in-concert",
+   "date": "2027-03-05",
+   "time": "19:00",
+   "artist": "Star Wars: A New Hope in Concert",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/star-wars-a-new-hope/",
+   "source": "https://slso.org/event/star-wars-a-new-hope/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-05-redflag-anthony-beastmode",
+   "date": "2027-03-05",
+   "time": "20:00",
+   "artist": "Anthony Beastmode",
+   "support": "Hollywook",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/anthony-beastmode-05-mar",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-05-wildey-pink-houses-usa--john-cougar-mellencamp-tribute-",
+   "date": "2027-03-05",
+   "time": "20:00",
+   "artist": "Pink Houses USA (John Cougar Mellencamp tribute)",
+   "support": "",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=941",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-05-hawthorn-twista---bizzy-bone",
+   "date": "2027-03-05",
+   "time": "",
+   "artist": "Twista & Bizzy Bone",
+   "support": "",
+   "venue": "hawthorn",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1730992/twista-bizzy-bone-tickets",
+   "source": "https://www.thehawthornstl.com/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-06-powell-star-wars--a-new-hope-in-concert",
    "date": "2027-03-06",
    "time": "19:00",
-   "timeNote": "doors",
-   "artist": "Emmet Cohen Trio",
+   "artist": "Star Wars: A New Hope in Concert",
    "support": "",
-   "venue": "sheldon",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
    "price": "Ticketed",
-   "tickets": "https://www.metrotix.com/events/detail/emmet-cohen-trio",
-   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
-   "genreGuess": "Jazz"
+   "tickets": "https://slso.org/event/star-wars-a-new-hope/",
+   "source": "https://slso.org/event/star-wars-a-new-hope/",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-06-familyarena-blue--yster-cult",
+   "date": "2027-03-06",
+   "time": "19:00",
+   "artist": "Blue Öyster Cult",
+   "support": "Uriah Heep, Brother Cane",
+   "venue": "familyarena",
+   "price": "Ticketed",
+   "tickets": "",
+   "source": "https://www.songkick.com/metro-areas/6853-us-st-louis/2027",
+   "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-03-06-evangelines-sarah-politte-jazz-quartet",
+   "date": "2027-03-06",
+   "time": "19:00",
+   "artist": "Sarah Politte Jazz Quartet",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-06-redflag-psychostick",
+   "date": "2027-03-06",
+   "time": "19:30",
+   "artist": "Psychostick",
+   "support": "texas toast chainsaw massacre, Superfun Yeah Yeah Rocketship",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/psychostick-06-mar",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-03-06-pageant-cory-wong",
    "date": "2027-03-06",
-   "time": "",
+   "time": "19:30",
    "artist": "Cory Wong",
    "support": "dodie, PREP",
    "venue": "pageant",
@@ -6357,16 +7756,17 @@
    "genreGuess": "Funk/Jam"
   },
   {
-   "id": "2027-03-06-familyarena-blue--yster-cult",
+   "id": "2027-03-06-sheldon-emmet-cohen-trio",
    "date": "2027-03-06",
-   "time": "",
-   "artist": "Blue Öyster Cult",
-   "support": "Uriah Heep, Brother Cane",
-   "venue": "familyarena",
+   "time": "20:00",
+   "timeNote": "doors",
+   "artist": "Emmet Cohen Trio",
+   "support": "",
+   "venue": "sheldon",
    "price": "Ticketed",
-   "tickets": "",
-   "source": "https://www.songkick.com/metro-areas/6853-us-st-louis/2027",
-   "genreGuess": "Rock"
+   "tickets": "https://www.metrotix.com/events/detail/emmet-cohen-trio",
+   "source": "https://www.metrotix.com/venues/detail/sheldon-the",
+   "genreGuess": "Jazz"
   },
   {
    "id": "2027-03-06-citywinery-nick-heyward",
@@ -6380,6 +7780,19 @@
    "source": "https://www.songkick.com/concerts/43473760-nick-heyward-at-city-winery-st-louis",
    "added": "2026-11-11",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-03-07-powell-star-wars--a-new-hope-in-concert",
+   "date": "2027-03-07",
+   "time": "14:00",
+   "artist": "Star Wars: A New Hope in Concert",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/star-wars-a-new-hope/",
+   "source": "https://slso.org/event/star-wars-a-new-hope/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-03-07-duck-deathbyromy",
@@ -6571,6 +7984,43 @@
    "genreGuess": "Metal/Hardcore"
   },
   {
+   "id": "2027-03-13-evangelines-saint-louis-banjo-club-saturday-brunch",
+   "date": "2027-03-13",
+   "time": "10:30",
+   "artist": "Saint Louis Banjo Club Saturday Brunch",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-13-wildey-brooklyn-charmers--steely-dan-tribute--matinee-",
+   "date": "2027-03-13",
+   "time": "15:00",
+   "artist": "Brooklyn Charmers (Steely Dan tribute, matinee)",
+   "support": "",
+   "venue": "wildey",
+   "genre": "Cover/Tribute",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=916",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-13-evangelines-midwest-jazztette",
+   "date": "2027-03-13",
+   "time": "19:00",
+   "artist": "Midwest Jazztette",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-03-13-wildey-brooklyn-charmers--steely-dan-tribute-",
    "date": "2027-03-13",
    "time": "20:00",
@@ -6637,6 +8087,30 @@
    "genreGuess": "Cover/Tribute"
   },
   {
+   "id": "2027-03-14-orh-pink-talking-fish---animals-50",
+   "date": "2027-03-14",
+   "time": "20:00",
+   "artist": "Pink Talking Fish – Animals 50",
+   "support": "",
+   "venue": "orh",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/70408414?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-14-pageant-underscores---galleria-north-american-redemption",
+   "date": "2027-03-14",
+   "time": "20:00",
+   "artist": "underscores - GALLERIA North American Redemption",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656CB99FC1A3",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-03-14-powell-wynton-marsalis",
    "date": "2027-03-14",
    "time": "",
@@ -6686,6 +8160,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-03-18-pageant-greensky-bluegrass",
+   "date": "2027-03-18",
+   "time": "19:30",
+   "artist": "Greensky Bluegrass",
+   "support": "Miles Miller",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006557961478DA?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
+   "genreGuess": "Americana/Folk/Bluegrass"
+  },
+  {
    "id": "2027-03-18-orh-death-from-above-1979",
    "date": "2027-03-18",
    "time": "20:00",
@@ -6712,18 +8198,6 @@
    "added": "2026-11-12",
    "onSale": "2026-11-13",
    "genreGuess": "Indie/Alt"
-  },
-  {
-   "id": "2027-03-18-pageant-greensky-bluegrass",
-   "date": "2027-03-18",
-   "time": "",
-   "artist": "Greensky Bluegrass",
-   "support": "Miles Miller",
-   "venue": "pageant",
-   "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006557961478DA?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=7",
-   "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
    "id": "2027-03-18-delmar-dylan-marlowe",
@@ -6767,7 +8241,7 @@
   {
    "id": "2027-03-19-pageant-michelle-branch",
    "date": "2027-03-19",
-   "time": "",
+   "time": "20:00",
    "artist": "Michelle Branch",
    "support": "",
    "venue": "pageant",
@@ -6787,6 +8261,19 @@
    "tickets": "https://www.ticketmaster.com/event/060064BDC687C82C?brand=delmarhall&camefrom=cfc_delmarhall_webcc",
    "source": "https://www.thepageant.com/calendar/?sf_paged=7",
    "genreGuess": "R&B/Soul"
+  },
+  {
+   "id": "2027-03-20-powell-haydn-and-ortiz--resistance-and-revolution",
+   "date": "2027-03-20",
+   "time": "19:30",
+   "artist": "Haydn and Ortiz: Resistance and Revolution",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/haydn-and-ortiz-resistance-and-revolution/",
+   "source": "https://slso.org/event/haydn-and-ortiz-resistance-and-revolution/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-03-20-sovereign-red-not-chili-peppers",
@@ -6816,6 +8303,18 @@
    "genreGuess": "Rock"
   },
   {
+   "id": "2027-03-20-wildey-wishbone-ash---time-was--tour-2027",
+   "date": "2027-03-20",
+   "time": "20:00",
+   "artist": "Wishbone Ash, \"Time Was\" Tour 2027",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=942",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-03-20-chaifetz-tobymac",
    "date": "2027-03-20",
    "time": "",
@@ -6838,6 +8337,19 @@
    "tickets": "https://www.ticketmaster.com/one-night-of-queen-saint-louis-missouri-03-20-2027/event/21006589E19425BC",
    "source": "https://thefactorystl.com/",
    "added": "2026-12-19"
+  },
+  {
+   "id": "2027-03-21-powell-haydn-and-ortiz--resistance-and-revolution",
+   "date": "2027-03-21",
+   "time": "15:00",
+   "artist": "Haydn and Ortiz: Resistance and Revolution",
+   "support": "",
+   "venue": "powell",
+   "genre": "Classical/Orchestra",
+   "price": "Ticketed",
+   "tickets": "https://slso.org/event/haydn-and-ortiz-resistance-and-revolution/",
+   "source": "https://slso.org/event/haydn-and-ortiz-resistance-and-revolution/",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-03-21-pageant-nails",
@@ -6880,6 +8392,18 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
+   "id": "2027-03-23-orh-ruby-waters---suppre--ions-north-america-tour",
+   "date": "2027-03-23",
+   "time": "20:00",
+   "artist": "RUBY WATERS – SUPPRE$$IONS NORTH AMERICA TOUR",
+   "support": "Mato Wayuhi",
+   "venue": "orh",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/98016254?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-03-24-sheldon-denise-thimes",
    "date": "2027-03-24",
    "time": "09:00",
@@ -6905,6 +8429,30 @@
    "timeNote": "doors",
    "added": "2026-12-07",
    "genreGuess": "Punk/Emo"
+  },
+  {
+   "id": "2027-03-24-evangelines-duo-classico-featuring-carol-eder-and-tom-byrne",
+   "date": "2027-03-24",
+   "time": "19:00",
+   "artist": "Duo Classico featuring Carol Eder and Tom Byrne",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-24-wildey-l-a--guns---lucky--2027-tour",
+   "date": "2027-03-24",
+   "time": "19:30",
+   "artist": "L.A. Guns, \"Lucky\" 2027 Tour",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=944",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-03-24-offbroadway-the-dollyrots",
@@ -6998,6 +8546,30 @@
    "genreGuess": "Pop"
   },
   {
+   "id": "2027-03-27-evangelines-todd-mosby---the-stingrays",
+   "date": "2027-03-27",
+   "time": "19:00",
+   "artist": "Todd Mosby & The Stingrays",
+   "support": "",
+   "venue": "evangelines",
+   "price": "Ticketed",
+   "tickets": "https://www.evangelinesstl.com/live-music-events",
+   "source": "https://www.evangelinesstl.com/live-music-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-03-29-pageant-chvrches---live-2027",
+   "date": "2027-03-29",
+   "time": "20:00",
+   "artist": "CHVRCHES - LIVE 2027",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656BC327B71C",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-03-30-orh-vincent-lima",
    "date": "2027-03-30",
    "time": "19:30",
@@ -7013,7 +8585,7 @@
   {
    "id": "2027-03-30-pageant-lucky-daye",
    "date": "2027-03-30",
-   "time": "",
+   "time": "20:00",
    "artist": "Lucky Daye",
    "support": "",
    "venue": "pageant",
@@ -7033,6 +8605,18 @@
    "tickets": "https://www.ticketmaster.com/event/2100652BBD4D3A24",
    "source": "https://www.thepageant.com/calendar/?sf_paged=7",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-03-31-redflag-carnifex",
+   "date": "2027-03-31",
+   "time": "18:30",
+   "artist": "Carnifex",
+   "support": "Left to Suffer, Crown Magnetar, Pathology, The Crimson Armada",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/carnifex-31-mar",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-03-31-stifel-nathaniel-rateliff---the-night-sweats---endless-horizon-tour",
@@ -7315,6 +8899,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-04-10-pageant-dj-shadow-celebrates-30-years-of-endtroducing",
+   "date": "2027-04-10",
+   "time": "20:00",
+   "artist": "DJ Shadow Celebrates 30 Years of Endtroducing",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656CAF6698AC",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-04-11-sinkhole-oscar-lindsey",
    "date": "2027-04-11",
    "time": "20:00",
@@ -7330,6 +8926,18 @@
    "genreGuess": "Other"
   },
   {
+   "id": "2027-04-11-pageant-reel-big-fish---turn-the-radio-off-30th-anniversary-celebration",
+   "date": "2027-04-11",
+   "time": "20:00",
+   "artist": "Reel Big Fish - Turn The Radio Off 30th Anniversary Celebration",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600658AB94D31AC",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-04-11-offbroadway-melrose-avenue---the-50-shades-of-g-day-tour",
    "date": "2027-04-11",
    "time": "",
@@ -7341,6 +8949,18 @@
    "source": "https://www.offbroadwaystl.com/",
    "added": "2026-12-07",
    "genreGuess": "Pop"
+  },
+  {
+   "id": "2027-04-13-pageant-flyleaf-with-lacey-sturm---20th-anniv--tour",
+   "date": "2027-04-13",
+   "time": "19:00",
+   "artist": "Flyleaf with Lacey Sturm - 20th Anniv. Tour",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006581BCD6A031",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-04-13-factory-the-simon---garfunkel-story",
@@ -7405,6 +9025,18 @@
    "genreGuess": "Jazz"
   },
   {
+   "id": "2027-04-17-wildey-blood-brothers--mike-zito---albert-castiglia-",
+   "date": "2027-04-17",
+   "time": "20:00",
+   "artist": "Blood Brothers (Mike Zito & Albert Castiglia)",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=943",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-04-17-sovereign-ravenscoon--sanctuary-tour",
    "date": "2027-04-17",
    "time": "21:00",
@@ -7416,6 +9048,19 @@
    "source": "https://oldrockhouse.com/concert-calendar/",
    "added": "2026-12-16",
    "ages": "18+"
+  },
+  {
+   "id": "2027-04-17-sovereign-ravenscoon-sanctuary-tour",
+   "date": "2027-04-17",
+   "time": "21:00",
+   "artist": "RAVENSCOON SANCTUARY TOUR",
+   "support": "",
+   "venue": "sovereign",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/98724778?partner_id=100",
+   "source": "https://www.oldrockhouse.com/concert-calendar",
+   "ages": "18+",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-04-17-offbroadway-tim-barry",
@@ -7433,7 +9078,7 @@
   {
    "id": "2027-04-18-pageant-the-interrupters",
    "date": "2027-04-18",
-   "time": "",
+   "time": "19:00",
    "artist": "The Interrupters",
    "support": "Doom Regulator, Rat Boy",
    "venue": "pageant",
@@ -7471,6 +9116,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-04-22-pageant-starset---t-h-e--r-e-v-e-l-a-t-1-0-n-s--t-0-u-r",
+   "date": "2027-04-22",
+   "time": "18:15",
+   "artist": "STARSET - t h e [r e v e l a t 1 0 n s] t 0 u r",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006587A27C564E",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-04-22-sheldon-st--louis-symphony-live-at-the-sheldon--wind-quintet",
    "date": "2027-04-22",
    "time": "18:30",
@@ -7497,6 +9154,30 @@
    "genreGuess": "Punk/Emo"
   },
   {
+   "id": "2027-04-23-pageant-movements--happier-now-usa-tour--2027-",
+   "date": "2027-04-23",
+   "time": "19:30",
+   "artist": "MOVEMENTS: HAPPIER NOW USA TOUR [2027]",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006583B836C5FD",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-04-24-wildey-head-east",
+   "date": "2027-04-24",
+   "time": "19:00",
+   "artist": "Head East",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=945",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-04-24-offbroadway-john-hollier---the-r-verie",
    "date": "2027-04-24",
    "time": "20:00",
@@ -7507,6 +9188,18 @@
    "tickets": "https://www.offbroadwaystl.com/shows/john-hollier-the-reverie-24-apr",
    "source": "https://www.offbroadwaystl.com/shows",
    "genreGuess": "Country"
+  },
+  {
+   "id": "2027-04-25-pageant-old-gods-of-appalachia",
+   "date": "2027-04-25",
+   "time": "20:00",
+   "artist": "Old Gods of Appalachia",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006581D058BE84",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-04-29-orh-bryan-andrews",
@@ -7522,6 +9215,18 @@
    "genreGuess": "Country"
   },
   {
+   "id": "2027-05-02-pageant-brian-culbertson",
+   "date": "2027-05-02",
+   "time": "19:00",
+   "artist": "Brian Culbertson",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/06006549C278CDDF?brand=thepageant&camefrom=cfc_pageant_webcc",
+   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
+   "genreGuess": "Jazz"
+  },
+  {
    "id": "2027-05-02-orh-chris-knight",
    "date": "2027-05-02",
    "time": "20:00",
@@ -7535,16 +9240,16 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
-   "id": "2027-05-02-pageant-brian-culbertson",
-   "date": "2027-05-02",
-   "time": "",
-   "artist": "Brian Culbertson",
+   "id": "2027-05-03-wildey-nazareth--right--left---centre-tour",
+   "date": "2027-05-03",
+   "time": "19:30",
+   "artist": "Nazareth, Right, Left & Centre Tour",
    "support": "",
-   "venue": "pageant",
+   "venue": "wildey",
    "price": "Ticketed",
-   "tickets": "https://www.ticketmaster.com/event/06006549C278CDDF?brand=thepageant&camefrom=cfc_pageant_webcc",
-   "source": "https://www.thepageant.com/calendar/?sf_paged=8",
-   "genreGuess": "Jazz"
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=946",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-05-04-sheldon-mark-stoffel-trio",
@@ -7570,6 +9275,18 @@
    "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=914",
    "source": "https://www.cityofedwardsville.com/769/Wildey-Theatre",
    "genreGuess": "Rock"
+  },
+  {
+   "id": "2027-05-04-pageant-tori-kelly---god-must-really-love-me-world-tour",
+   "date": "2027-05-04",
+   "time": "20:00",
+   "artist": "TORI KELLY - GOD MUST REALLY LOVE ME WORLD TOUR",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600656B98336929",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-05-05-sheldon-mark-stoffel-trio",
@@ -7612,7 +9329,7 @@
   {
    "id": "2027-05-06-pageant-emily-ann-roberts",
    "date": "2027-05-06",
-   "time": "",
+   "time": "20:00",
    "artist": "Emily Ann Roberts",
    "support": "Kenny Whitmire",
    "venue": "pageant",
@@ -7635,6 +9352,18 @@
    "genreGuess": "Jazz"
   },
   {
+   "id": "2027-05-11-pageant-mayday-parade--a-lesson-in-romantics---20-year-anniversary-tour",
+   "date": "2027-05-11",
+   "time": "19:00",
+   "artist": "Mayday Parade: A Lesson In Romantics - 20 Year Anniversary Tour",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600658895474E4D",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-05-14-offbroadway-cursive---happy-hollow-20th-anniversary",
    "date": "2027-05-14",
    "time": "20:00",
@@ -7646,6 +9375,30 @@
    "source": "https://www.offbroadwaystl.com/shows/cursive-happy-hollow-20th-anniversary-14-may",
    "added": "2026-12-11",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-05-16-pageant-carpenter-brut---the-end-complete-tour---drab-majesty---sacred-skin",
+   "date": "2027-05-16",
+   "time": "19:00",
+   "artist": "Carpenter Brut - The End Complete Tour + Drab Majesty & Sacred Skin",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/0600657E9B5C631D",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-05-18-redflag--max-imum-cavalera-dynasty-tour-",
+   "date": "2027-05-18",
+   "time": "18:45",
+   "artist": "\"MAX-IMUM CAVALERA DYNASTY TOUR\"",
+   "support": "Soulfly, Nailbomb, Incite",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/max-imum-cavalera-dynasty-tour-18-may",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
   },
   {
    "id": "2027-05-18-offbroadway-racing-mount-pleasant",
@@ -7661,6 +9414,42 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-05-19-redflag-otep",
+   "date": "2027-05-19",
+   "time": "18:30",
+   "artist": "OTEP",
+   "support": "",
+   "venue": "redflag",
+   "price": "Ticketed",
+   "tickets": "https://www.redflagstl.com/shows/otep-19-may",
+   "source": "https://www.redflagstl.com/shows",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-05-20-wildey-gary-hoey",
+   "date": "2027-05-20",
+   "time": "19:30",
+   "artist": "Gary Hoey",
+   "support": "",
+   "venue": "wildey",
+   "price": "Ticketed",
+   "tickets": "https://www.cityofedwardsville.com/CivicAlerts.aspx?AID=938",
+   "source": "https://www.cityofedwardsville.com/331/Wildey-Theatre",
+   "added": "2026-12-28"
+  },
+  {
+   "id": "2027-05-21-pageant-the-menzingers--everything-i-ever-saw-north-american-tour",
+   "date": "2027-05-21",
+   "time": "19:00",
+   "artist": "The Menzingers: Everything I Ever Saw North American Tour",
+   "support": "",
+   "venue": "pageant",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketmaster.com/event/060065628DEC4A2D",
+   "source": "https://www.livenation.com/venue/KovZpZA6AJ7A/the-pageant-events",
+   "added": "2026-12-28"
+  },
+  {
    "id": "2027-05-23-orh-pete-yorn---you-and-me-solo-acoustic",
    "date": "2027-05-23",
    "time": "20:00",
@@ -7673,5 +9462,5 @@
    "added": "2026-12-16"
   }
  ],
- "lastDeep": "2026-12-07"
+ "lastDeep": "2026-12-28"
 }
