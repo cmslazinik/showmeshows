@@ -295,12 +295,33 @@ export async function main() {
           for (const n of nameTries(s.artist)) { const a = await appleArtist(n, norm(n), s.genre); if (a) { id = a.artistId; name = n; break; } await sleep(3100); }
           if (id) await sleep(3100);
         }
+        if (id && !e.appleId) e.appleId = Number(id);
         const pv = id ? await applePreview(id, name) : null;
         if (pv) { e.pv = pv; delete e.pvNone; } else e.pvNone = TODAY;
       } catch (err) { if (err instanceof Retry) { await sleep(3100); continue; } throw err; }
       await sleep(3100);
     }
     console.log(`${c.name}: looked for ${previews} sound-check clips.`);
+    // 4) Genre: the genre Apple Music lists for each band we matched with confidence (stated by Apple, not guessed).
+    //    Up to 150 Apple ids per request; re-checked every 60 days.
+    const needGenre = [];
+    for (const k of seen) {
+      const e = cache.artists[k]; if (!e || e.blocked || e.skip) continue;
+      const id = e.appleId || (String(e.link || "").match(/music\.apple\.com\/[a-z]{2}\/artist\/[^/]+\/(\d+)/) || [])[1];
+      if (!id) continue;
+      if (e.agChecked && addDays(e.agChecked, 60) > TODAY) continue;
+      needGenre.push([e, String(id)]);
+    }
+    let genres = 0;
+    for (let i = 0; i < needGenre.length; i += 150) {
+      const part = needGenre.slice(i, i + 150);
+      const j = await getJSON("https://itunes.apple.com/lookup?id=" + part.map(x => x[1]).join(","));
+      if (!j) break;                                   // Apple busy: try again next run
+      const byId = new Map((j.results || []).map(r => [String(r.artistId), r.primaryGenreName || ""]));
+      for (const [e, id] of part) { const g = byId.get(id); if (g) { e.ag = g; genres++; } else delete e.ag; e.agChecked = TODAY; }
+      await sleep(3100);
+    }
+    console.log(`${c.name}: checked Apple Music genres for ${needGenre.length} bands (${genres} listed).`);
     // Forget bands with no show in the next 6 months (keeps the file small).
     for (const [k, v] of Object.entries(cache.artists)) if (!seen.has(k) && !v.blocked && (!v.last || v.last < TODAY)) delete cache.artists[k];
 

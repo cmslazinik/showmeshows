@@ -962,6 +962,15 @@ function slug(s){ return String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").repl
 
 $("#today-line").textContent = parseISO(TODAY).toLocaleDateString("en-US",{weekday:"long",month:"short",day:"numeric"});
 
+// Genre Apple Music lists for the band (filled in by the band-pictures job), mapped to our genre list.
+const APPLE_GENRES=[[/christian|gospel|inspirational|worship/,"Gospel/Christian"],[/hip[- ]?hop|rap/,"Hip-Hop/Rap"],[/r&b|soul/,"R&B/Soul"],
+  [/latin|m[uú]sica mexicana|regional mexican|mexicano|urbano|salsa|tropical|cumbia|bachata|reggaeton/,"Latin"],[/reggae|ska/,"Reggae/Ska"],
+  [/metal|hardcore/,"Metal/Hardcore"],[/punk|emo/,"Punk/Emo"],[/alternative|indie/,"Indie/Alt"],[/americana|folk|bluegrass/,"Americana/Folk/Bluegrass"],
+  [/singer\/songwriter|singer-songwriter/,"Singer-Songwriter"],[/country/,"Country"],[/blues/,"Blues"],[/jazz/,"Jazz"],[/funk|jam band/,"Funk/Jam"],
+  [/electronic|dance|house|techno|edm|dubstep|drum ?& ?bass|trance/,"Electronic/DJ"],[/classical|orchestra|opera/,"Classical/Orchestra"],
+  [/rock/,"Rock"],[/pop/,"Pop"]];
+function appleGenre(s){ try{ const a=IMAGES.artists[picKey(s)]; const g=a&&!a.blocked&&String(a.ag||"").toLowerCase(); if(!g) return "";
+  for (const [re,out] of APPLE_GENRES) if (re.test(g)) return out; }catch(e){} return ""; }
 // Normalize a show from either source into one shape.
 function venueOf(s){
   if (s.venue && VENUES[s.venue]) return Object.assign({key:s.venue}, VENUES[s.venue]);
@@ -970,7 +979,8 @@ function venueOf(s){
 function allShows(includePast){
   const list = CURATED.map(s => Object.assign({featured:false}, s, {origin:"listings"}));
   for (const a of state.approved) if ((CITY_OF_AREA[a.area]||"stl")===state.city) list.push(Object.assign({}, a, {origin:"submitted", tickets:a.tickets||a.url||""}));
-  return list.map(s => Object.assign(s,{v:venueOf(s), genre: !s.genre ? "" : (OLD_GENRES[s.genre] || (GENRES.includes(s.genre)?s.genre:""))}))
+  return list.map(s => { const g = !s.genre ? "" : (OLD_GENRES[s.genre] || (GENRES.includes(s.genre)?s.genre:""));
+      return Object.assign(s,{v:venueOf(s), genre: g || appleGenre(s)}); })
     .filter(s => includePast ? true : s.date >= TODAY)
     .sort((a,b) => (b.featured?1:0)-(a.featured?1:0) || a.date.localeCompare(b.date) || (a.time||"99").localeCompare(b.time||"99"));
 }
@@ -1613,6 +1623,12 @@ function renderList(){
   $("#count").textContent = shows.length + (shows.length===1?" show ":" shows ") + label;
   const box = $("#list"); box.replaceChildren();
   syncFilterUI(); updateSearchUrl();
+  if (!shows.length && state.genres.size && range!=="all" && range!=="saved"){
+    const gl=[...state.genres].join(" or "), n=allShows(false).filter(x=>state.genres.has(x.genre)).length;
+    box.append(el("div",{class:"empty"}, el("strong",{text:"No "+gl+" shows "+(range==="tonight"?"tonight":range==="week"?"this week":"in this view")}),
+      n ? el("a",{href:"#all",text:"See all "+n+" upcoming "+gl+(n===1?" show":" shows")+" →"}) : "Nothing coming up in this genre yet. Try another genre."));
+    return;
+  }
   if (!shows.length){
     const msg = range==="tonight"
       ? ["Nothing listed tonight yet", "Try This Week, or loosen the filters. Playing tonight? Submit your show."]
