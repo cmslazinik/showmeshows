@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-28T10:49:27.053Z",
+ "updated": "2026-12-28T11:24:29.401Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -194,6 +194,10 @@
    "none": true,
    "checked": "2026-12-28"
   },
+  "blood brothers": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
   "blue october": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/75/b6/0c/75b60ca7-62d7-4e2f-eb07-46e973bdfb31/886443099111.jpg/400x400bb.jpg",
    "src": "apple",
@@ -296,6 +300,14 @@
     "t": "Ignorant Piece of Shit"
    }
   },
+  "carnifex": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
+  "carpenter brut the end complete tour drab majesty and sacred skin": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
   "celebration day a tribute to led zeppelin": {
    "none": true,
    "checked": "2026-12-28",
@@ -335,6 +347,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/64/d2/f1/64d2f101-2faa-c038-8603-455049b011ac/mzaf_3085781785125864055.plus.aac.p.m4a",
     "t": "Down the River"
    }
+  },
+  "chvrches live 2027": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "cloud nothings": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/54/be/f5/54bef559-3ae8-980b-a4c3-d2341e356803/642610484476.jpg/400x400bb.jpg",
@@ -479,6 +495,10 @@
    "none": true,
    "checked": "2026-12-04"
   },
+  "dj shadow celebrates 30 years of endtroducing": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
   "dogpark": {
    "none": true,
    "checked": "2026-12-19"
@@ -569,6 +589,15 @@
    "checked": "2026-12-28",
    "skip": "event"
   },
+  "flyleaf with lacey sturm 20th anniv tour": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/88/de/16/88de1639-e09e-c46a-cdad-1f576eef9aa6/07UMGIM06442.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 27653104,
+   "link": "https://music.apple.com/us/artist/flyleaf/27653104",
+   "checked": "2026-12-28",
+   "last": "2027-04-13",
+   "pvNone": "2026-12-28"
+  },
   "fonseca antes que el tiempo se vaya tour": {
    "none": true,
    "checked": "2026-12-25"
@@ -608,6 +637,18 @@
   "g love and special sauce": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "gary hoey": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/bd/ae/00/bdae0056-99ee-4293-1bea-341d65c70eba/884501830379_cover.tif/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 3541448,
+   "link": "https://music.apple.com/us/artist/gary-hoey/3541448",
+   "checked": "2026-12-28",
+   "last": "2027-05-20",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/83/43/5b/83435b93-023e-3734-11e5-10e371431503/mzaf_9146670501565425770.plus.aac.p.m4a",
+    "t": "You're A Mean One, Mr. Grinch"
+   }
   },
   "gavin adcock": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7e/c3/27/7ec3273d-ca19-46b0-01e6-0ba13c4ddd81/093624829638.jpg/400x400bb.jpg",
@@ -697,6 +738,22 @@
   "hard rock v hardcore": {
    "none": true,
    "checked": "2026-12-23"
+  },
+  "haydn and ortiz": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
+  "head east": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/14/05/cb/1405cb9e-bea7-b8a4-9e6b-30a77cf87dc8/00075021319622.rgb.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 108848,
+   "link": "https://music.apple.com/us/artist/head-east/108848",
+   "checked": "2026-12-28",
+   "last": "2027-04-24",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/82/01/b4/8201b46b-5f45-5a37-1fca-4336a6d2619e/mzaf_8540596792075934007.plus.aac.p.m4a",
+    "t": "Never Been Any Reason"
+   }
   },
   "hip hop orchestra": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d1/ed/80/d1ed8001-05fb-6596-aeba-032367bf26e2/7300348766440.jpg/400x400bb.jpg",
@@ -971,6 +1028,18 @@
    "none": true,
    "checked": "2026-12-17"
   },
+  "l a guns lucky 2027 tour": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/b9/eb/91/mzi.cdpcegeu.tif/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 85679,
+   "link": "https://music.apple.com/us/artist/l-a-guns/85679",
+   "checked": "2026-12-28",
+   "last": "2027-03-24",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/46/6a/e0/466ae02b-01b6-93fa-ef45-54a3c8961c1c/mzaf_10040309631292189639.plus.aac.p.m4a",
+    "t": "I Wanna Be Your Man"
+   }
+  },
   "lake street dive": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e8/09/e4/e809e4a7-aa3e-2c00-27a0-ad3bfed1eb9c/mzm.eprdrqim.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1112,6 +1181,22 @@
     "t": "Come On Get Higher"
    }
   },
+  "max imum cavalera dynasty tour": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
+  "mayday parade": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/de/80/f5/de80f5b2-004c-69a5-dd1f-c153da756731/mzi.lttzwggs.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 192466619,
+   "link": "https://music.apple.com/us/artist/mayday-parade/192466619",
+   "checked": "2026-12-28",
+   "last": "2027-05-11",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/e5/46/bf/e546bfaa-1238-70fd-0aef-22b046f51b37/mzaf_580432138803014951.plus.aac.p.m4a",
+    "t": "Jamie All Over"
+   }
+  },
   "maylene and the sons of disaster he is legend": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/01/ec/3401ec3f-0836-2cfa-cdfa-e946a50093f6/mzi.zjkogjbu.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1181,6 +1266,10 @@
    "none": true,
    "checked": "2026-12-18"
   },
+  "midwest jazztette": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
   "miilk": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/8d/9a/348d9a4d-75f2-1324-5ac7-118db4160b20/859741569846_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1211,6 +1300,10 @@
   "morgan garrett": {
    "none": true,
    "checked": "2026-12-18"
+  },
+  "movements": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "mr blue sky": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/7b/4c/e4/7b4ce45c-ec70-ef3d-aeba-6c100b9a16c8/3610152398275_cover.jpg/400x400bb.jpg",
@@ -1244,6 +1337,10 @@
    "checked": "2026-12-07",
    "last": "2027-03-31",
    "pvNone": "2026-12-07"
+  },
+  "nazareth right left and centre tour": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "neil forever": {
    "none": true,
@@ -1356,6 +1453,10 @@
     "t": "Firelight"
    }
   },
+  "old gods of appalachia": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
   "oliver mars": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/a7/df/27a7df81-fe0f-4288-fb55-8202aa07dfb0/36f48af6-19ab-49e2-94d1-36f36cd3e48a.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1395,6 +1496,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/e8/9a/71e89a5d-4125-7810-f0ff-74624065a334/mzaf_5559734890340289444.plus.aac.p.m4a",
     "t": "Flip A Coin"
    }
+  },
+  "otep": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "pat bianchi organ trio": {
    "none": true,
@@ -1464,6 +1569,10 @@
    "none": true,
    "checked": "2026-12-19"
   },
+  "pink talking fish animals 50": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
   "playlist": {
    "none": true,
    "checked": "2026-12-28",
@@ -1476,6 +1585,18 @@
   "prokofiev and connesson": {
    "none": true,
    "checked": "2026-12-28"
+  },
+  "psychostick": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/df/15/68/df15687f-097b-f37b-4775-c061af87d3c1/5080.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 167048229,
+   "link": "https://music.apple.com/us/artist/psychostick/167048229",
+   "checked": "2026-12-28",
+   "last": "2027-03-06",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8a/58/d2/8a58d25b-729e-2e6b-dffa-f2700c0ba93e/mzaf_7491032844401147480.plus.aac.p.m4a",
+    "t": "BEER!!!1"
+   }
   },
   "ptah williams jazz": {
    "none": true,
@@ -1528,6 +1649,10 @@
    "none": true,
    "checked": "2026-12-16"
   },
+  "ravenscoon sanctuary tour": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
   "red not chili peppers": {
    "none": true,
    "checked": "2026-12-19"
@@ -1570,6 +1695,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/54/e2/03/54e20340-1417-9396-7961-6d4ff2436446/mzaf_14042039010010705965.plus.aac.p.m4a",
     "t": "WET T-SHIRT"
    }
+  },
+  "ruby waters suppre ions north america tour": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "s g goodman": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/32/0f/e4/320fe493-8377-8cc0-5b69-26545bfd498a/20UMGIM03324.rgb.jpg/400x400bb.jpg",
@@ -1672,6 +1801,10 @@
    "checked": "2026-12-18"
   },
   "star wars": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
+  "starset t h e": {
    "none": true,
    "checked": "2026-12-28"
   },
@@ -1850,6 +1983,18 @@
    "none": true,
    "checked": "2026-12-11"
   },
+  "the menzingers": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/34/03/8b/mzi.alycnfph.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 259772848,
+   "link": "https://music.apple.com/us/artist/the-menzingers/259772848",
+   "checked": "2026-12-28",
+   "last": "2027-05-21",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f3/73/3a/f3733a4b-16b1-b65c-151c-4bde8feb6ef6/mzaf_9511779464181794694.plus.aac.p.m4a",
+    "t": "After the Party"
+   }
+  },
   "the mersey beatles": {
    "none": true,
    "checked": "2026-12-18"
@@ -1987,6 +2132,15 @@
     "t": "Heaven On My Mind"
    }
   },
+  "todd mosby and the stingrays": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/aa/7a/0a/aa7a0a06-4b43-6e88-32be-453bc30d2cc2/085218000202.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 1096234351,
+   "link": "https://music.apple.com/us/artist/todd-mosby/1096234351",
+   "checked": "2026-12-28",
+   "last": "2027-03-27",
+   "pvNone": "2026-12-28"
+  },
   "tommy emmanuel cgp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/49/87/9d/49879dc4-d716-1c48-ef70-f519f85d4330/mzi.gggcjqml.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2008,6 +2162,10 @@
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4a/44/88/4a44887d-1be7-3eae-1216-f6d7bc7a88c1/mzaf_5312094420631898373.plus.aac.p.m4a",
     "t": "The Mountain Song"
    }
+  },
+  "tori kelly god must really love me world tour": {
+   "none": true,
+   "checked": "2026-12-28"
   },
   "touche amore": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/59/3d/da/593dda48-3593-9273-1ef1-9e3b9ac5b70d/888002935816.jpg/400x400bb.jpg",
@@ -2078,6 +2236,10 @@
    "checked": "2026-12-07"
   },
   "twista and bizzy bone": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
+  "underscores galleria north american redemption": {
    "none": true,
    "checked": "2026-12-28"
   },
@@ -2186,6 +2348,10 @@
    }
   },
   "winter jam 27": {
+   "none": true,
+   "checked": "2026-12-28"
+  },
+  "wishbone ash time was tour 2027": {
    "none": true,
    "checked": "2026-12-28"
   },
