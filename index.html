@@ -966,9 +966,9 @@ $("#today-line").textContent = parseISO(TODAY).toLocaleDateString("en-US",{weekd
 const APPLE_GENRES=[[/christian|gospel|inspirational|worship/,"Gospel/Christian"],[/hip[- ]?hop|rap/,"Hip-Hop/Rap"],[/r&b|soul/,"R&B/Soul"],
   [/latin|m[uú]sica mexicana|regional mexican|mexicano|urbano|salsa|tropical|cumbia|bachata|reggaeton/,"Latin"],[/reggae|ska/,"Reggae/Ska"],
   [/metal|hardcore/,"Metal/Hardcore"],[/punk|emo/,"Punk/Emo"],[/alternative|indie/,"Indie/Alt"],[/americana|folk|bluegrass/,"Americana/Folk/Bluegrass"],
-  [/singer\/songwriter|singer-songwriter/,"Singer-Songwriter"],[/country/,"Country"],[/blues/,"Blues"],[/jazz/,"Jazz"],[/funk|jam band/,"Funk/Jam"],
-  [/electronic|dance|house|techno|edm|dubstep|drum ?& ?bass|trance/,"Electronic/DJ"],[/classical|orchestra|opera/,"Classical/Orchestra"],
-  [/rock/,"Rock"],[/pop/,"Pop"]];
+  [/singer\/songwriter|singer-songwriter/,"Singer-Songwriter"],[/country/,"Country"],[/blues/,"Blues"],[/jazz|big band|swing/,"Jazz"],[/funk|jam band/,"Funk/Jam"],
+  [/electronic|dance|house|techno|edm|dubstep|drum ?& ?bass|trance|^bass$/,"Electronic/DJ"],[/classical|orchestra|opera/,"Classical/Orchestra"],
+  [/rock|grunge/,"Rock"],[/pop/,"Pop"]];
 function appleGenre(s){ try{ const a=IMAGES.artists[picKey(s)]; const g=a&&!a.blocked&&String(a.ag||"").toLowerCase(); if(!g) return "";
   for (const [re,out] of APPLE_GENRES) if (re.test(g)) return out; }catch(e){} return ""; }
 // Normalize a show from either source into one shape.
