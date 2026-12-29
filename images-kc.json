@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-28T17:27:00.457Z",
+ "updated": "2026-12-29T10:34:57.070Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -406,10 +406,6 @@
    },
    "ag": "Rock",
    "agChecked": "2026-12-28"
-  },
-  "guilt trip": {
-   "none": true,
-   "checked": "2026-12-11"
   },
   "hans zimmer": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fa/ca/e9/facae98b-9cf4-4c8e-be22-f47225eb8316/mzi.wevryeas.jpg/400x400bb.jpg",
@@ -857,11 +853,6 @@
    "pvNone": "2026-12-17",
    "ag": "Electronic",
    "agChecked": "2026-12-28"
-  },
-  "monday night jam session": {
-   "none": true,
-   "checked": "2026-12-17",
-   "skip": "event"
   },
   "monteverdi choir and english baroque soloists": {
    "none": true,
@@ -1524,14 +1515,6 @@
   }
  },
  "shows": {
-  "2026-12-28-blueroomkc-monday-night-jam-session--nomad": {
-   "img": "https://www.eventbrite.com/_next/image?url=https%3A%2F%2Fimg.evbuc.com%2Fhttps%253A%252F%252Fcdn.evbuc.com%252Fimages%252F1196304916%252F2197883838193%252F1%252Foriginal.20261021-190227%3Fw%3D940%26auto%3Dformat%252Ccompress%26q%3D75%26sharp%3D10%26rect%3D0%252C0%252C2160%252C1080%26s%3D00635bb90672314a908f47b5b0e24a04&w=940&q=75",
-   "src": "venue"
-  },
-  "2026-12-28-bottleneck-guilt-trip": {
-   "none": true,
-   "checked": "2026-12-21"
-  },
   "2026-12-29-tmobilecenter-trans-siberian-orchestra": {
    "none": true,
    "checked": "2026-12-27"

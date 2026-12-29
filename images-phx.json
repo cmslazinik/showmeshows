@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-28T17:27:06.961Z",
+ "updated": "2026-12-29T10:35:06.720Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -1995,7 +1995,7 @@
   },
   "new year s eve 2027 with playboy manbaby and friends": {
    "none": true,
-   "checked": "2026-11-29"
+   "checked": "2026-12-29"
   },
   "nickelback": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/e4/40/bae44075-8cd6-ca2e-7f90-845983f30a70/mzi.tprsucpv.jpg/400x400bb.jpg",
@@ -2619,20 +2619,6 @@
    "ag": "Hard Rock",
    "agChecked": "2026-12-28"
   },
-  "the dirty dozen brass band": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/7a/50/c5/7a50c57d-fee3-6d2d-148d-c272a5109a66/dj.inselwtx.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 158578569,
-   "link": "https://music.apple.com/us/artist/the-dirty-dozen-brass-band/158578569",
-   "checked": "2026-12-27",
-   "last": "2026-12-28",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1c/4a/8e/1c4a8e62-bd49-bb7b-3e2a-c4ffa56acfea/mzaf_11041064146552358303.plus.aac.p.m4a",
-    "t": "Jungle Blues"
-   },
-   "ag": "Jazz",
-   "agChecked": "2026-12-28"
-  },
   "the drowns": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fc/6b/74/fc6b746f-1c02-03c0-8ebd-141497d0e5e2/617513837124_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3160,10 +3146,6 @@
   }
  },
  "shows": {
-  "2026-12-28-mimtheater-the-dirty-dozen-brass-band": {
-   "img": "https://mim.org/wp-content/uploads/2026/08/concers-Dirty-Dozen-Brass-Band-1930x1080-1.jpg",
-   "src": "venue"
-  },
   "2026-12-29-mimtheater-jim-brickman": {
    "img": "https://mim.org/wp-content/uploads/2026/08/concerts-jim-brickman-1800x1350-1.jpg",
    "src": "venue"

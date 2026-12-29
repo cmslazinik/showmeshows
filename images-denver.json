@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-28T17:26:57.193Z",
+ "updated": "2026-12-29T10:34:57.063Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -57,7 +57,7 @@
    "link": "https://music.apple.com/us/artist/a-perfect-circle/652503",
    "checked": "2026-11-29",
    "last": "2027-05-27",
-   "pvNone": "2026-11-29",
+   "pvNone": "2026-12-29",
    "ag": "Hard Rock",
    "agChecked": "2026-12-28"
   },
@@ -3851,10 +3851,6 @@
   }
  },
  "shows": {
-  "2026-12-28-redrocks-christmas-in-color": {
-   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
-   "src": "venue"
-  },
   "2026-12-29-redrocks-christmas-in-color": {
    "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
    "src": "venue"
@@ -5141,7 +5137,7 @@
   },
   "2027-04-03-bluebird-susannah-joffe": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-03-fillmore-crystal-methyd-and-the-enchanted-forest": {
    "none": true,
@@ -5165,7 +5161,7 @@
   },
   "2027-04-04-fillmore-jay-wheeler": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-04-larimer-jeffrey-lewis---the-voltage": {
    "none": true,
@@ -5185,15 +5181,15 @@
   },
   "2027-04-06-ogden-lambrini-girls": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-07-bluebird-hudson-freeman": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-07-fillmore-poison-the-well": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-07-globehall-surfing-for-daisy": {
    "none": true,
@@ -5201,7 +5197,7 @@
   },
   "2027-04-07-gothic-shygirl": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-07-larimer-orca": {
    "none": true,
@@ -5213,11 +5209,11 @@
   },
   "2027-04-09-bellco-jesse---joy": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-09-boettcher-thievery-corporation---colorado-symphony": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-09-globehall-earth-to-eve": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/earth-to-eve.jpeg",
@@ -5237,7 +5233,7 @@
   },
   "2027-04-10-boettcher-thievery-corporation---colorado-symphony": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-10-cervantes-tauk": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/tauk.jpeg",
@@ -5249,15 +5245,15 @@
   },
   "2027-04-10-gothic-marc-broussard": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-10-ogden-boy-throb": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-10-paramount-el-as-medina": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-10-redrocks-prof": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/10090513/prof-tickets_04-10-27_18_6af2b916e28ab.png",
@@ -5265,7 +5261,7 @@
   },
   "2027-04-11-bluebird-alex-sampson": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-11-cervantes-isaiah-collier--joy----brandee-younger--denver-jazz-fest-presents-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/isaiah-collier-joy-brandee-younger-1.jpeg",
@@ -5273,7 +5269,7 @@
   },
   "2027-04-12-ogden-brakence": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-14-globehall-charley-crockett": {
    "img": "https://globehall.com/wp-content/uploads/2026/11/charley-crockett.jpeg",
@@ -5345,7 +5341,7 @@
   },
   "2027-04-23-mission-the-interrupters": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-23-redrocks-bunt-": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/26100510/bunt-tickets_04-23-27_18_6adf777ae0d99.jpg",
@@ -5353,11 +5349,11 @@
   },
   "2027-04-24-ballarena-nickelback": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-25-fillmore-lola-young": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-25-otherside-magenta-wave": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/magenta-wave.jpeg",
@@ -5365,7 +5361,7 @@
   },
   "2027-04-25-paramount-ha-ash": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-25-redrocks-carly-rae-jepsen--day-and-night-tour": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/01080516/uploadedimage_6abd63e5efb55.jpg",
@@ -5373,19 +5369,19 @@
   },
   "2027-04-27-bouldertheater-twrp": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-28-fillmore-the-warning": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-28-gothic-french-79": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-29-mission-fkj": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-29-redrocks-sam-fender--north-america-tour--27": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/12102310/uploadedimage_6af511bbc842c.jpg",
@@ -5397,7 +5393,7 @@
   },
   "2027-04-30-ogden-ricky-montgomery": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-04-30-redrocks-two-friends--big-bootie-world": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/13100513/uploadedimage_6acd322cb3be7.jpg",
@@ -5421,7 +5417,7 @@
   },
   "2027-05-02-fillmore-slash-featuring-myles-kennedy-and-the-conspirators": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-05-02-larimer-yellow-house": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/yellow-house.jpeg",
@@ -5429,7 +5425,7 @@
   },
   "2027-05-04-fillmore-panchiko": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-05-05-fillmore-angus---julia-stone": {
    "none": true,
@@ -5449,7 +5445,7 @@
   },
   "2027-05-08-gothic-haiden-henderson": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-05-08-redrocks-wooli": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/15190513/wooli-tickets_05-08-27_18_6b21b7293b767.png",
@@ -5489,7 +5485,7 @@
   },
   "2027-05-13-ballarena-marc-anthony": {
    "none": true,
-   "checked": "2026-12-19"
+   "checked": "2026-12-29"
   },
   "2027-05-13-redrocks-turnpike-troubadours": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/19092009/turnpike-troubadours-tickets_05-13-27_18_6ad5a29f7b8ec.png",
