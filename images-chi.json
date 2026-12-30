@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-29T10:35:08.846Z",
+ "updated": "2026-12-30T10:36:31.649Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -2493,20 +2493,6 @@
    "none": true,
    "checked": "2026-12-06"
   },
-  "neptune s core": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/5e/ed/3a/5eed3ac3-71e1-d559-5ecd-586836e5f95d/197189108464.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1485176583,
-   "link": "https://music.apple.com/us/artist/neptunes-core/1485176583",
-   "checked": "2026-12-06",
-   "last": "2026-12-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/f6/bc/5a/f6bc5aa7-698d-90e6-c466-9cc82ac1a7e0/mzaf_12542183189085377544.plus.aac.p.m4a",
-    "t": "Bent Down, Loving More"
-   },
-   "ag": "Rock",
-   "agChecked": "2026-12-28"
-  },
   "new jazz underground": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cb/09/75/cb097586-7688-9b9d-e5da-caf22b2206ab/199041782379-copy-27d34728.png/400x400bb.jpg",
    "src": "apple",
@@ -3471,10 +3457,6 @@
    "none": true,
    "checked": "2026-12-06"
   },
-  "steve gunn": {
-   "none": true,
-   "checked": "2026-12-06"
-  },
   "stomach book": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/a6/4b/dea64b9a-a8d9-409d-9a58-b1876a3df629/cover_4062851148870.jpg/400x400bb.jpg",
    "src": "apple",
@@ -4400,14 +4382,6 @@
   }
  },
  "shows": {
-  "2026-12-29-evanstonspace-steve-gunn": {
-   "none": true,
-   "checked": "2026-12-25"
-  },
-  "2026-12-29-lincolnhall-neptune-s-core": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/08/12-29-2026-neptunes-core.png",
-   "src": "venue"
-  },
   "2026-12-30-evanstonspace-ben-kweller": {
    "none": true,
    "checked": "2026-12-25"

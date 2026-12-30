@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-29T10:34:57.070Z",
+ "updated": "2026-12-30T10:36:31.628Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -1390,19 +1390,6 @@
    "ag": "Pop",
    "agChecked": "2026-12-28"
   },
-  "trans siberian orchestra": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/7c/f4/e07cf4d8-8fbf-96df-ae7a-6a25c8583256/mzi.sxqwkjew.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/trans-siberian-orchestra/165340",
-   "checked": "2026-11-18",
-   "last": "2026-12-29",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/70/c4/cd70c456-dacc-58a9-f389-5b7ceb18ae91/mzaf_7116838988915665212.plus.aac.p.m4a",
-    "t": "Christmas / Sarajevo 12/24 (Instrumental)"
-   },
-   "ag": "Holiday",
-   "agChecked": "2026-12-28"
-  },
   "trombone shorty and orleans avenue": {
    "none": true,
    "checked": "2026-12-18"
@@ -1515,17 +1502,13 @@
   }
  },
  "shows": {
-  "2026-12-29-tmobilecenter-trans-siberian-orchestra": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "2026-12-30-bottleneck-hole--an-open-show": {
    "none": true,
    "checked": "2026-12-28"
   },
   "2026-12-31-bottleneck-new-year-s-eve-with-neon-dance-party": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2026-12-31-granadalawrence-split-lip-rayfield": {
    "none": true,
@@ -1537,7 +1520,7 @@
   },
   "2026-12-31-kctruman-united-we-dance--nye-rave": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2026-12-31-kcuptown-the-elders": {
    "none": true,
@@ -1569,7 +1552,7 @@
   },
   "2027-01-14-kauffman-kansas-city-symphony--on-stage-with-blake-pouliot": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-01-14-kctruman-nardo-wick": {
    "none": true,
@@ -1597,7 +1580,7 @@
   },
   "2027-01-16-kctruman-the-taylor-party--taylor-swift-night": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-01-17-bottleneck-jacki-becker--fuck-cancer-benefit-show---night-2": {
    "none": true,
@@ -1617,11 +1600,11 @@
   },
   "2027-01-21-bottleneck-lotus": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-01-22-bottleneck-william-elliott-whitmore---will-hoge": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-01-22-kauffman-kansas-city-symphony--classical-celebration--mozart---haydn": {
    "none": true,
@@ -1629,11 +1612,11 @@
   },
   "2027-01-22-kctruman-the-emo-night-tour": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-01-23-bottleneck-jon-spencer": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-01-23-granadalawrence-i-heart-r-b": {
    "none": true,
@@ -1677,7 +1660,7 @@
   },
   "2027-01-30-bottleneck-crimewave--a-darkwave-party": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-01-30-kauffman-kansas-city-symphony--harry-potter-and-the-prisoner-of-azkaban-in-concert": {
    "none": true,
@@ -1769,7 +1752,7 @@
   },
   "2027-02-10-kauffman-kansas-city-symphony--baroque-at-7-00---bach-and-vivaldi": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-02-11-kclied-ku-symphony-orchestra-with-liberty-north-high-school": {
    "none": true,
@@ -1825,7 +1808,7 @@
   },
   "2027-02-18-kauffman-monteverdi-choir-and-english-baroque-soloists": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-02-18-kcuptown-wynonna": {
    "none": true,
@@ -1853,7 +1836,7 @@
   },
   "2027-02-20-kctruman-rumours-atl--a-fleetwood-mac-tribute": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-02-20-voodookc-elton-dan---the-rocket-band": {
    "none": true,
@@ -1873,7 +1856,7 @@
   },
   "2027-02-25-kauffman-kansas-city-symphony--happy-hour---the-end-of-romanticism": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-02-25-kctruman-grace-potter": {
    "none": true,
@@ -1973,7 +1956,7 @@
   },
   "2027-03-09-kauffman-jazz-at-lincoln-center-orchestra-with-wynton-marsalis": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-03-09-kcmadrid-pepper": {
    "none": true,
@@ -1985,7 +1968,7 @@
   },
   "2027-03-10-kauffman-pink-martini": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-03-12-granadalawrence-zoso": {
    "none": true,
@@ -2025,7 +2008,7 @@
   },
   "2027-03-17-kauffman-an-irish-celebration": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-03-18-kcmadrid-effin": {
    "none": true,
@@ -2077,7 +2060,7 @@
   },
   "2027-03-26-kauffman-kansas-city-jazz-orchestra--songs-in-the-key-of-life---a-tribute-to-stevie-wonder": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-03-26-kcmidland-sonic-live-in-concert": {
    "none": true,
@@ -2161,7 +2144,7 @@
   },
   "2027-04-08-kauffman-celebrating-meat-loaf--bat-50": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-04-09-kauffman-kansas-city-symphony--wagner-s-valkyrie": {
    "none": true,
@@ -2201,7 +2184,7 @@
   },
   "2027-04-13-kauffman-lang-lang": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-04-14-kcmidland-todd-rundgren": {
    "none": true,
@@ -2249,11 +2232,11 @@
   },
   "2027-04-23-kauffman-national-symphony-orchestra-with-gianandrea-noseda-and-ray-chen": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-04-24-kauffman-natalie-macmaster---donnell-leahy--four-on-the-floor": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-04-24-kcmidland-hum": {
    "none": true,
@@ -2265,7 +2248,7 @@
   },
   "2027-04-29-kauffman-kansas-city-symphony--happy-hour---steampunk": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-04-29-kcmadrid-twrp": {
    "none": true,
@@ -2277,7 +2260,7 @@
   },
   "2027-05-01-kauffman-kansas-city-symphony--steve-hackman-s-beethoven-x-beyonc-": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-05-02-kcuptown-scott-bradlee-s-postmodern-jukebox": {
    "none": true,
@@ -2353,7 +2336,7 @@
   },
   "2027-05-19-kauffman-kansas-city-symphony--baroque-at-7-00---brandenburg-finale": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-05-19-kctruman-carpenter-brut": {
    "none": true,
@@ -2361,7 +2344,7 @@
   },
   "2027-05-21-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony": {
    "none": true,
-   "checked": "2026-12-20"
+   "checked": "2026-12-30"
   },
   "2027-05-22-kauffman-kansas-city-symphony--bugs-bunny-at-the-symphony": {
    "none": true,

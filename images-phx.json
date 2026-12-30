@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-29T10:35:06.720Z",
+ "updated": "2026-12-30T10:36:31.637Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -1451,7 +1451,7 @@
    "appleId": 11955,
    "link": "https://music.apple.com/us/artist/jim-brickman/11955",
    "checked": "2026-12-27",
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/a5/27/40a52783-5438-7a8e-795f-0313ea5e7994/mzaf_9075130797275104693.plus.aac.p.m4a",
     "t": "Beautiful"
@@ -1915,10 +1915,6 @@
    },
    "ag": "Dance",
    "agChecked": "2026-12-28"
-  },
-  "mingle": {
-   "none": true,
-   "checked": "2026-12-17"
   },
   "mitch freedom lo fi beats instrumental hip hop": {
    "none": true,
@@ -3146,14 +3142,6 @@
   }
  },
  "shows": {
-  "2026-12-29-mimtheater-jim-brickman": {
-   "img": "https://mim.org/wp-content/uploads/2026/08/concerts-jim-brickman-1800x1350-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-29-valleybar-mingle": {
-   "img": "https://i.ticketweb.com/i/00/13/64/46/83_Original.jpg?v=3",
-   "src": "venue"
-  },
   "2026-12-30-mimtheater-jim-brickman": {
    "img": "https://mim.org/wp-content/uploads/2026/08/concerts-jim-brickman-1800x1350-1.jpg",
    "src": "venue"
