@@ -969,7 +969,10 @@ const APPLE_GENRES=[[/christian|gospel|inspirational|worship/,"Gospel/Christian"
   [/singer\/songwriter|singer-songwriter/,"Singer-Songwriter"],[/country/,"Country"],[/blues/,"Blues"],[/jazz|big band|swing/,"Jazz"],[/funk|jam band/,"Funk/Jam"],
   [/electronic|dance|house|techno|edm|dubstep|drum ?& ?bass|trance|^bass$/,"Electronic/DJ"],[/classical|orchestra|opera/,"Classical/Orchestra"],
   [/rock|grunge/,"Rock"],[/pop/,"Pop"]];
-function appleGenre(s){ try{ const a=IMAGES.artists[picKey(s)]; const g=a&&!a.blocked&&String(a.ag||"").toLowerCase(); if(!g) return "";
+const NAME_GENRES=[[/\bbluegrass\b/i,"Americana/Folk/Bluegrass"],[/\b(symphony|orchestra|philharmonic|chamber|quartet|opera)\b/i,"Classical/Orchestra"],
+  [/\b(jazz|big band)\b/i,"Jazz"],[/\bblues\b/i,"Blues"],[/\bbrass band\b/i,"Funk/Jam"],[/\b(gospel|choir|worship)\b/i,"Gospel/Christian"],[/\b(mariachi|banda)\b/i,"Latin"]];
+function appleGenre(s){ for (const [re,out] of NAME_GENRES) if (re.test(s.artist||"")) return out;
+  try{ const a=IMAGES.artists[picKey(s)]; const g=a&&!a.blocked&&String(a.ag||"").toLowerCase(); if(!g) return "";
   for (const [re,out] of APPLE_GENRES) if (re.test(g)) return out; }catch(e){} return ""; }
 // Normalize a show from either source into one shape.
 function venueOf(s){
