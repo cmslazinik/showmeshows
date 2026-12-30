@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:20:31Z",
+ "updated": "2026-12-30T12:21:20Z",
  "note": "Phoenix listings. Refreshed by the Phoenix scheduled update (see updates/RULES.md).",
  "lastDeep": "2026-11-15",
  "shows": [
@@ -3135,7 +3135,7 @@
    "artist": "EarthSurfaceOpen // Soul / Reggae / House / Amapiano / Dancehall",
    "support": "",
    "venue": "valleybar",
-   "price": "Ticketed",
+   "price": "Free",
    "tickets": "https://www.ticketweb.com/event/earthsurfaceopen-soul-reggae-valley-bar-tickets/15112643?pl=valleybar",
    "source": "https://www.ticketweb.com/event/earthsurfaceopen-soul-reggae-valley-bar-tickets/15112643?pl=valleybar",
    "added": "2026-12-20"
@@ -3532,6 +3532,19 @@
    "priceRange": "$10"
   },
   {
+   "id": "2027-01-10-valleybar-popular-underdog----post-suns-game-in-the-rose-room",
+   "date": "2027-01-10",
+   "time": "19:00",
+   "artist": "Popular Underdog // Post Suns Game in the Rose Room",
+   "support": "",
+   "venue": "valleybar",
+   "price": "Free",
+   "tickets": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-2/",
+   "source": "https://www.valleybarphx.com/tm-event/popular-underdog-post-suns-game-in-the-rose-room-2/",
+   "added": "2026-12-30",
+   "ages": "21+"
+  },
+  {
    "id": "2027-01-12-mimtheater-diego-figueiredo",
    "date": "2027-01-12",
    "time": "",
@@ -3766,7 +3779,8 @@
    "tickets": "https://www.eventbrite.com/e/all-the-better-the-reckless-plum-junk-drawer-tickets-2005172963311",
    "source": "https://www.eventbrite.com/e/all-the-better-the-reckless-plum-junk-drawer-tickets-2005172963311",
    "added": "2026-12-27",
-   "priceRange": "$10"
+   "priceRange": "$10",
+   "ages": "All ages"
   },
   {
    "id": "2027-01-16-vanburen-zeppelin-usa",
