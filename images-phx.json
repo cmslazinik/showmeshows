@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-30T12:21:43.987Z",
+ "updated": "2026-12-31T09:55:44.692Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -804,10 +804,6 @@
    "ag": "Rock",
    "agChecked": "2026-12-28"
   },
-  "doknow": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "doublecamp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/69/7c/5a/697c5a49-8641-0a00-c5ea-91244d39d685/artwork.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1451,7 +1447,7 @@
    "appleId": 11955,
    "link": "https://music.apple.com/us/artist/jim-brickman/11955",
    "checked": "2026-12-27",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/a5/27/40a52783-5438-7a8e-795f-0313ea5e7994/mzaf_9075130797275104693.plus.aac.p.m4a",
     "t": "Beautiful"
@@ -2175,7 +2171,7 @@
    "appleId": 1879138072,
    "link": "https://music.apple.com/us/artist/popular-underdog/1879138072",
    "checked": "2026-12-13",
-   "last": "2026-12-30",
+   "last": "2027-01-10",
    "pvNone": "2026-12-13",
    "ag": "Dance",
    "agChecked": "2026-12-28"
@@ -3142,18 +3138,6 @@
   }
  },
  "shows": {
-  "2026-12-30-mimtheater-jim-brickman": {
-   "img": "https://mim.org/wp-content/uploads/2026/08/concerts-jim-brickman-1800x1350-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-30-valleybar-popular-underdog----post-suns-game-in-the-rose-room": {
-   "none": true,
-   "checked": "2026-12-23"
-  },
-  "2026-12-30-vanburen-doknow": {
-   "img": "https://s1.ticketm.net/dam/a/c4d/5bb3a3a2-34d9-4751-9923-60a605f7dc4d_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "src": "venue"
-  },
   "2026-12-31-classico-los-caimanes-de-sinaloa": {
    "none": true,
    "checked": "2026-12-27"

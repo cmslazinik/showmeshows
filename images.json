@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-30T10:35:12.736Z",
+ "updated": "2026-12-31T09:54:41.514Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -1891,10 +1891,6 @@
    "none": true,
    "checked": "2026-12-18"
   },
-  "rinn netherton duo": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
   "ruby waters": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e3/c9/53/e3c953f6-740f-9280-2c4d-4786ff51e006/276059.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2456,20 +2452,6 @@
    "checked": "2026-12-28",
    "skip": "event"
   },
-  "trans siberian orchestra": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e0/7c/f4/e07cf4d8-8fbf-96df-ae7a-6a25c8583256/mzi.sxqwkjew.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 165340,
-   "link": "https://music.apple.com/us/artist/trans-siberian-orchestra/165340",
-   "checked": "2026-12-07",
-   "last": "2026-12-30",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cd/70/c4/cd70c456-dacc-58a9-f389-5b7ceb18ae91/mzaf_7116838988915665212.plus.aac.p.m4a",
-    "t": "Christmas / Sarajevo 12/24 (Instrumental)"
-   },
-   "ag": "Holiday",
-   "agChecked": "2026-12-28"
-  },
   "trapt": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2a/14/e2/2a14e266-9d56-46be-f075-47928683da71/mzi.ybhdvgex.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2565,10 +2547,6 @@
    },
    "ag": "Country",
    "agChecked": "2026-12-28"
-  },
-  "voodoo grateful dead night 1": {
-   "none": true,
-   "checked": "2026-12-28"
   },
   "voodoo grateful dead night 2": {
    "none": true,
@@ -2721,18 +2699,6 @@
   }
  },
  "shows": {
-  "2026-12-30-atomic-voodoo-grateful-dead-night-1": {
-   "img": "https://www.jamopresents.com/wp-content/uploads/2025/06/aerial.png",
-   "src": "venue"
-  },
-  "2026-12-30-enterprise-trans-siberian-orchestra": {
-   "img": "https://www.enterprisecenter.com/assets/img/default_thumb_enterprise-center-d82222d6d0.jpg",
-   "src": "venue"
-  },
-  "2026-12-30-evangelines-rinn-netherton-duo": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
   "2026-12-31-atomic-voodoo-grateful-dead-night-2": {
    "img": "https://www.jamopresents.com/wp-content/uploads/2025/06/aerial.png",
    "src": "venue"
@@ -3411,7 +3377,7 @@
   },
   "2027-02-19-orh-saint-chuck--the-finale": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-02-19-pageant-celebration-day---a-tribute-to-led-zeppelin": {
    "none": true,
@@ -3443,7 +3409,7 @@
   },
   "2027-02-20-orh-bury-the-hatchet--a-tribute-to-the-cranberries": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-02-20-pageant-celebration-day---a-tribute-to-led-zeppelin": {
    "none": true,
@@ -3531,7 +3497,7 @@
   },
   "2027-02-27-orh-sons-of-seattle": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-02-27-pageant-big-love---a-tribute-to-fleetwood-mac": {
    "none": true,
@@ -3687,7 +3653,7 @@
   },
   "2027-03-11-orh-aaron-watson": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-03-12-delmar-beast-in-black": {
    "none": true,
@@ -4131,7 +4097,7 @@
   },
   "2027-05-06-sovereign-the-ultimate-doors": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-07-sheldon-lizz-wright": {
    "none": true,

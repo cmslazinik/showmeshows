@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Chicago. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-30T10:36:31.649Z",
+ "updated": "2026-12-31T09:55:44.700Z",
  "artists": {
   "2hollis and lucy bedroque": {
    "none": true,
@@ -362,7 +362,7 @@
    "appleId": 1113822,
    "link": "https://music.apple.com/us/artist/ben-kweller/1113822",
    "checked": "2026-12-06",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/dd/68/40/dd6840a3-b2b1-58f5-2013-d1b906902874/mzaf_6112857718630493013.plus.aac.p.m4a",
     "t": "Wasted & Ready"
@@ -545,20 +545,6 @@
     "t": "Feel So Close (Radio Edit)"
    },
    "ag": "Dance",
-   "agChecked": "2026-12-28"
-  },
-  "camp edwards": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/19/9c/fc/199cfc94-7e78-4072-71d3-23dd496f8a47/artwork.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1481657585,
-   "link": "https://music.apple.com/us/artist/camp-edwards/1481657585",
-   "checked": "2026-12-22",
-   "last": "2026-12-30",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview113/v4/9d/47/fc/9d47fca9-282f-c105-9d71-e3062e94403f/mzaf_13001436268972345987.plus.aac.p.m4a",
-    "t": "Beloit"
-   },
-   "ag": "Rock",
    "agChecked": "2026-12-28"
   },
   "can t feel my face": {
@@ -1438,7 +1424,7 @@
    "appleId": 187258500,
    "link": "https://music.apple.com/us/artist/greensky-bluegrass/187258500",
    "checked": "2026-12-06",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/9c/76/109c76df-2514-d772-6810-740f386c3abc/mzaf_14197417869557641952.plus.aac.p.m4a",
     "t": "Time/Breathe Reprise (Live)"
@@ -4382,18 +4368,6 @@
   }
  },
  "shows": {
-  "2026-12-30-evanstonspace-ben-kweller": {
-   "none": true,
-   "checked": "2026-12-25"
-  },
-  "2026-12-30-saltshed-greensky-bluegrass": {
-   "none": true,
-   "checked": "2026-12-25"
-  },
-  "2026-12-30-schubas-camp-edwards": {
-   "img": "https://lh-st.com/wp-content/uploads/2026/12/12-30-2026-camp-edwards.png",
-   "src": "venue"
-  },
   "2026-12-31-avondalemusichall-dj-slugo": {
    "none": true,
    "checked": "2026-12-25"

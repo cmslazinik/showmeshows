@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-30T10:36:05.801Z",
+ "updated": "2026-12-31T09:55:32.224Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -2347,19 +2347,6 @@
    "none": true,
    "checked": "2026-12-21"
   },
-  "otis taylor": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/29/69/d0/mzi.hprlacob.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/otis-taylor/49487087",
-   "checked": "2026-11-19",
-   "last": "2026-12-30",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/14/35/44/1435441d-8312-8ac4-fee8-5602554ef386/mzaf_133029093290664241.plus.aac.p.m4a",
-    "t": "Ten Million Slaves"
-   },
-   "ag": "Blues",
-   "agChecked": "2026-12-28"
-  },
   "our last night": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/33/b1/00/33b10074-ff6b-c710-119c-171cec75bce9/0045778706464.png/400x400bb.jpg",
    "src": "apple",
@@ -3335,7 +3322,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/the-infamous-stringdusters/209591048",
    "checked": "2026-11-19",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/bf/d5/45bfd5f2-6b59-179d-8f87-66b5725dbed7/mzaf_7451179217514217185.plus.aac.p.m4a",
     "t": "Just Like Heaven"
@@ -3677,7 +3664,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/umphreys-mcgee/22134818",
    "checked": "2026-11-19",
-   "last": "2026-12-30",
+   "last": "2026-12-31",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/d7/5b/a8d75b0d-8726-0bad-2a51-e878d4fef5c2/mzaf_5786305331747359039.plus.aac.p.m4a",
     "t": "Bittersweet Haj"
@@ -3851,26 +3838,6 @@
   }
  },
  "shows": {
-  "2026-12-30-bouldertheater-the-infamous-stringdusters": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
-  "2026-12-30-dazzle-otis-taylor": {
-   "img": "https://s3.amazonaws.com/files.venuepilot.com/attachments/cover_small_8eb7cf8eb29590919d5e7b536788852299aaf249e75ec7dbae9b76da7fae9875.jpg",
-   "src": "venue"
-  },
-  "2026-12-30-ogden-umphrey-s-mcgee": {
-   "img": "https://umphreys.com/img/og-default.jpg",
-   "src": "venue"
-  },
-  "2026-12-30-otherside-deadphish-orchestra": {
-   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/deadphish-orchestra-w-rado-wednesday-12-30.jpeg",
-   "src": "venue"
-  },
-  "2026-12-30-redrocks-christmas-in-color": {
-   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
-   "src": "venue"
-  },
   "2026-12-31-boettcher-a-night-in-vienna---colorado-symphony": {
    "img": "https://coloradosymphony.org/app/uploads/2022/10/FY26-Night-in-Vienna-720x400-1.jpg",
    "src": "venue"
@@ -3917,7 +3884,7 @@
   },
   "2027-01-01-globehall-michael-morrow---the-culprits": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-01-larimer-open-house-feat--housewife": {
    "none": true,
@@ -3965,7 +3932,7 @@
   },
   "2027-01-03-globehall-the-165": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-03-larimer-jack-s-cabin": {
    "none": true,
@@ -3973,7 +3940,7 @@
   },
   "2027-01-07-globehall-new-house": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-07-larimer-westwood": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/westwood-w-lugh-britehop-b2b-goodtrp-killowatt.jpeg",
@@ -4001,7 +3968,7 @@
   },
   "2027-01-08-globehall-o-connor-brothers-band": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-08-larimer-open-house-feat--lubdub-records-takeover": {
    "none": true,
@@ -4025,7 +3992,7 @@
   },
   "2027-01-09-globehall-the-runaway-grooms": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-09-larimer-3xcharm": {
    "none": true,
@@ -4057,7 +4024,7 @@
   },
   "2027-01-10-globehall-harvey-shark": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-10-larimer-bj-barham--of-american-aquarium-": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/10/bj-barham-of-american-aquarium.jpeg",
@@ -4077,7 +4044,7 @@
   },
   "2027-01-14-globehall-rosewood-bitters": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-14-larimer-ian-snow-x-emurse": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/10/ian-snow-x-emurse.jpeg",
@@ -4105,7 +4072,7 @@
   },
   "2027-01-15-globehall-road-to-winterwondergrass---battle-of-the-bands": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-15-larimer-slugg": {
    "none": true,
@@ -4173,7 +4140,7 @@
   },
   "2027-01-17-globehall-global-sound-studios-advanced-bands": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-17-larimer-heir-to-nothing": {
    "none": true,
@@ -4201,7 +4168,7 @@
   },
   "2027-01-21-globehall-terracotta": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-21-larimer-dev": {
    "img": "https://larimerlounge.com/wp-content/uploads/2026/11/dev.jpeg",
@@ -4221,7 +4188,7 @@
   },
   "2027-01-22-globehall-kade-hoffman": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-22-larimer-austin-ashtin": {
    "none": true,
@@ -4293,7 +4260,7 @@
   },
   "2027-01-28-globehall-rogue-island": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-28-larimer-tazu": {
    "none": true,
@@ -4349,7 +4316,7 @@
   },
   "2027-01-30-globehall-five-minutes-out": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-01-30-larimer-open-house-feat--riley": {
    "none": true,
@@ -4393,7 +4360,7 @@
   },
   "2027-02-03-globehall-nat---alex-wolff": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-02-03-paramount-jesse-cook": {
    "none": true,
@@ -4405,7 +4372,7 @@
   },
   "2027-02-04-globehall-hot-like-mars": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-02-04-larimer-he-h": {
    "none": true,
@@ -4457,7 +4424,7 @@
   },
   "2027-02-06-globehall-heavy-diamond-ring-x-madeline-hawthorne": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-02-06-larimer-prism-break": {
    "none": true,
@@ -4613,7 +4580,7 @@
   },
   "2027-02-18-globehall-the-bright-light-social-hour": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-02-18-gothic-public-image-ltd--pil-": {
    "none": true,
@@ -4917,7 +4884,7 @@
   },
   "2027-03-12-globehall-wild-horses": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-03-12-mission-hamdi": {
    "none": true,
@@ -5045,7 +5012,7 @@
   },
   "2027-03-26-globehall-gwenifer-raymond": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-03-26-larimer-niko-rubio": {
    "none": true,
@@ -5109,7 +5076,7 @@
   },
   "2027-04-01-globehall-bay-ledges": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-04-01-otherside-almost-a-m-": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/almost-a-m-w-moony.jpeg",
@@ -5121,7 +5088,7 @@
   },
   "2027-04-02-globehall-benjamin-tod---live---alone-tour--night-1-": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-04-02-ogden-saxsquatch---bridge-band": {
    "none": true,
@@ -5137,11 +5104,11 @@
   },
   "2027-04-03-fillmore-crystal-methyd-and-the-enchanted-forest": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-04-03-globehall-benjamin-tod---live---alone-tour--night-2-": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-04-03-gothic-jersey": {
    "none": true,
@@ -5189,7 +5156,7 @@
   },
   "2027-04-07-globehall-surfing-for-daisy": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-04-07-gothic-shygirl": {
    "none": true,
@@ -5237,7 +5204,7 @@
   },
   "2027-04-10-globehall-frail-talk": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-04-10-gothic-marc-broussard": {
    "none": true,
@@ -5385,7 +5352,7 @@
   },
   "2027-04-30-globehall-adam-doleac": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-04-30-ogden-ricky-montgomery": {
    "none": true,
@@ -5397,11 +5364,11 @@
   },
   "2027-05-01-fillmore-bigxthaplug": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-01-globehall-forager": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-01-otherside-maaps": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/maaps.jpeg",
@@ -5425,7 +5392,7 @@
   },
   "2027-05-05-fillmore-angus---julia-stone": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-05-redrocks-jack-white": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/07100610/jack-white-tickets_05-05-27_18_6b1620567f408.png",
@@ -5493,7 +5460,7 @@
   },
   "2027-05-14-fillmore-our-last-night": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-14-redrocks-turnpike-troubadours": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/19092022/turnpike-troubadours-tickets_05-14-27_18_6ad5a2ee4646d.png",
@@ -5513,7 +5480,7 @@
   },
   "2027-05-17-fillmore-till-lindemann": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-17-redrocks-remi-wolf": {
    "none": true,
@@ -5525,15 +5492,15 @@
   },
   "2027-05-22-redrocks-matchbox-twenty---30": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-23-fillmore-angus---julia-stone": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-23-redrocks-matchbox-twenty---30": {
    "none": true,
-   "checked": "2026-12-21"
+   "checked": "2026-12-31"
   },
   "2027-05-24-redrocks-chris-tomlin-worship-under-the-stars": {
    "none": true,
@@ -5592,16 +5559,16 @@
    "src": "venue"
   },
   "2027-06-19-redrocks-o-a-r--s-colorado-road-trip-2027": {
-   "none": true,
-   "checked": "2026-12-21"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/08083013/o-a-r-tickets_06-19-27_18_6b17824e9bda0.png",
+   "src": "venue"
   },
   "2027-06-20-redrocks-stephen-wilson-jr----impression-of-a-human-tour": {
-   "none": true,
-   "checked": "2026-12-21"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/16080413/uploadedimage_6af8ca9d26c07.jpg",
+   "src": "venue"
   },
   "2027-06-21-redrocks-papa-roach--rise-of-the-roach-tour": {
-   "none": true,
-   "checked": "2026-12-21"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/19080513/uploadedimage_6ad290b787941.jpg",
+   "src": "venue"
   },
   "2027-06-24-redrocks-third-eye-blind---311": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/07083531/third-eye-blind-311-tickets_06-24-27_18_6b11fdc662c45.jpg",
