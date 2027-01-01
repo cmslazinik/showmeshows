@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T11:52:44Z",
+ "updated": "2027-01-01T11:52:23Z",
  "note": "Kansas City listings. Refreshed by the Kansas City scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -3738,6 +3738,19 @@
    "tickets": "https://kcsymphony.org/season",
    "source": "https://www.kcsymphony.org/pops-series-2026-27/",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-02-13-kcmidland-keyshia-cole",
+   "date": "2027-02-13",
+   "time": "20:00",
+   "artist": "Keyshia Cole",
+   "support": "",
+   "venue": "kcmidland",
+   "genre": "R&B/Soul",
+   "price": "Ticketed",
+   "tickets": "https://www.axs.com/events/1732885/keyshia-cole-tickets?skin=midland&src=AEGLIVE_EMIDTMCI030115VEN001",
+   "source": "https://www.midlandkc.com/events",
+   "added": "2027-01-01"
   },
   {
    "id": "2027-02-13-granadalawrence-dumb-nathan-fielder-rave",
