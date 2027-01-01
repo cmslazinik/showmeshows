@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2027-01-01T10:35:08.245Z",
+ "updated": "2027-01-01T11:52:49.024Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -663,6 +663,20 @@
    },
    "ag": "Jazz",
    "agChecked": "2026-12-28"
+  },
+  "keyshia cole": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/31/ba/0a/31ba0a49-814b-08d2-25af-7c3710965869/886446751252.jpg/400x400bb.jpg",
+   "src": "apple",
+   "appleId": 5305761,
+   "link": "https://music.apple.com/us/artist/keyshia-cole/5305761",
+   "checked": "2027-01-01",
+   "last": "2027-02-13",
+   "pv": {
+    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4a/ea/73/4aea7383-6b05-4a03-526f-f6555a270075/mzaf_4042681555460665550.plus.aac.p.m4a",
+    "t": "Love"
+   },
+   "ag": "R&B/Soul",
+   "agChecked": "2027-01-01"
   },
   "ku symphony orchestra with liberty north high school": {
    "none": true,
@@ -1718,6 +1732,10 @@
   "2027-02-13-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
    "checked": "2026-12-27"
+  },
+  "2027-02-13-kcmidland-keyshia-cole": {
+   "none": true,
+   "checked": "2027-01-01"
   },
   "2027-02-14-kauffman-kansas-city-symphony--clouds-in-my-coffee--the-music-of-joni-mitchell--carole-king-and-carly-simon": {
    "none": true,
