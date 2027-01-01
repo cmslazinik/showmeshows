@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Nashville. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-31T09:55:44.703Z",
+ "updated": "2027-01-01T10:35:34.546Z",
  "artists": {
   "12 against nature": {
    "none": true,
@@ -460,20 +460,6 @@
    "none": true,
    "checked": "2026-12-10"
   },
-  "old crow medicine show": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/9f/ee/13/mzi.upwwipyn.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 5253595,
-   "link": "https://music.apple.com/us/artist/old-crow-medicine-show/5253595",
-   "checked": "2026-12-09",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/97/32/03/9732034d-bc5e-b1e1-a608-5f7f607fc53d/mzaf_11009104696925653725.plus.aac.p.m4a",
-    "t": "Wagon Wheel"
-   },
-   "ag": "Country",
-   "agChecked": "2026-12-28"
-  },
   "paul thorn": {
    "none": true,
    "checked": "2026-12-27"
@@ -505,10 +491,6 @@
    },
    "ag": "Alternative",
    "agChecked": "2026-12-28"
-  },
-  "resurrection": {
-   "none": true,
-   "checked": "2026-12-27"
   },
   "rose city band": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ef/5a/9d/ef5a9d04-adda-3cff-3f80-854df046f055/523_3000_300dpi.jpg/400x400bb.jpg",
@@ -696,10 +678,6 @@
    "ag": "Metal",
    "agChecked": "2026-12-28"
   },
-  "wish upon a brightest star": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "wmot finally friday": {
    "none": true,
    "checked": "2026-12-27"
@@ -728,18 +706,6 @@
   }
  },
  "shows": {
-  "2026-12-31-bluebirdcafe-wish-upon-a-brightest-star--new-year-s-eve-with-louis-york": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-ryman-old-crow-medicine-show": {
-   "img": "https://images.discovery-prod.axs.com/2026/07/uploadedimage_6a6cbd5ecfe64.jpg",
-   "src": "venue"
-  },
-  "2026-12-31-thirdlindsley-resurrection--a-journey-tribute--new-year-s-eve-": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "2027-01-01-ryman-grand-ole-opry--opry-at-the-ryman": {
    "img": "https://www.ryman.com/assets/img/GOO_1050350-26_OnSale_AXS_OATR_1200x630-ec57da6201.jpg",
    "src": "venue"

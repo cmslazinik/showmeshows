@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-31T09:55:44.692Z",
+ "updated": "2027-01-01T10:35:28.232Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -144,7 +144,7 @@
   },
   "andrea bejar": {
    "none": true,
-   "checked": "2026-12-02"
+   "checked": "2027-01-01"
   },
   "anna shoemaker": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/62/ae/dc/62aedcb1-16f5-0c85-e306-66bb3dd3ef3c/896710998702.jpg/400x400bb.jpg",
@@ -725,7 +725,7 @@
   },
   "destroy all humans": {
    "none": true,
-   "checked": "2026-12-02"
+   "checked": "2027-01-01"
   },
   "destroy boys": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/71/28/60/712860a4-c2d2-2bce-b23d-bb18dfccddd5/1213.jpg/400x400bb.jpg",
@@ -963,7 +963,7 @@
   },
   "elias": {
    "none": true,
-   "checked": "2026-12-02"
+   "checked": "2027-01-01"
   },
   "elijah scott": {
    "none": true,
@@ -985,19 +985,6 @@
     "t": "Jack & Jill Daniel's"
    },
    "ag": "Country",
-   "agChecked": "2026-12-28"
-  },
-  "emo nite": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/71/80/4c71808c-7fea-9dda-b6ca-9a2cb974026f/1291137.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/emo-nite/6800940717",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/b1/15/7bb11534-5528-54d1-51e7-278220b1d5a5/mzaf_17096910756350936999.plus.aac.p.m4a",
-    "t": "Give Me A Minute"
-   },
-   "ag": "Alternative",
    "agChecked": "2026-12-28"
   },
   "eric johanson": {
@@ -1028,19 +1015,6 @@
     "t": "When I See U"
    },
    "ag": "R&B/Soul",
-   "agChecked": "2026-12-28"
-  },
-  "fayuca": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/a7/b6/84/a7b6848b-4d5e-182e-8894-4fcbfb6bb3bb/766897549175.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/fayuca/270509122",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b3/a2/14/b3a214ab-08be-b572-7fba-8b81b670ce1f/mzaf_3804032591446290798.plus.aac.p.m4a",
-    "t": "Sweet Reggae Music (feat. Jahricio)"
-   },
-   "ag": "Reggae",
    "agChecked": "2026-12-28"
   },
   "feid": {
@@ -1441,26 +1415,12 @@
    "ag": "Pop Latino",
    "agChecked": "2026-12-28"
   },
-  "jim brickman": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/5f/32/29/mzi.prkewvni.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 11955,
-   "link": "https://music.apple.com/us/artist/jim-brickman/11955",
-   "checked": "2026-12-27",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/40/a5/27/40a52783-5438-7a8e-795f-0313ea5e7994/mzaf_9075130797275104693.plus.aac.p.m4a",
-    "t": "Beautiful"
-   },
-   "ag": "New Age",
-   "agChecked": "2026-12-28"
-  },
   "jimi primetime smith": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/82/84/e6/8284e609-45dc-7e98-36c7-44a2a8bac3f6/634457126381.png/400x400bb.jpg",
    "src": "apple",
    "link": "https://music.apple.com/us/artist/jimi-primetime-smith/940176041",
    "checked": "2026-11-17",
-   "last": "2026-12-31",
+   "last": "2027-01-23",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/98/ac/9c/98ac9c5b-5ef7-e6f0-6ca7-8c211ab176ea/mzaf_15211395331998939928.plus.aac.p.m4a",
     "t": "I Got the World in a Jug"
@@ -1650,20 +1610,7 @@
   },
   "loomer": {
    "none": true,
-   "checked": "2026-12-02"
-  },
-  "los caimanes de sinaloa": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/7b/6b/24/7b6b2460-1490-18ff-8833-9d112654a2b5/16935.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/los-caimanes-de-sinaloa/1445447556",
-   "checked": "2026-11-18",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/db/42/58/db4258c2-7450-8761-8c2d-974d6aff77c7/mzaf_855810509810769841.plus.aac.p.m4a",
-    "t": "Derecho Y Chueco"
-   },
-   "ag": "Música Mexicana",
-   "agChecked": "2026-12-28"
+   "checked": "2027-01-01"
   },
   "los jones": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/5e/f2/f0/5ef2f093-9035-abad-1ac9-2a9fb9e2b2df/artwork.jpg/400x400bb.jpg",
@@ -1899,19 +1846,6 @@
    "ag": "Rock",
    "agChecked": "2026-12-28"
   },
-  "mindchatter": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c8/79/2b/c8792baa-3301-42c2-1fad-daa14923ef31/199538538878.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mindchatter/1448296984",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d8/e2/77/d8e27743-a3e3-b7d7-fbfd-aa3f9867a818/mzaf_17935133203652612054.plus.aac.p.m4a",
-    "t": "Every Single Sound"
-   },
-   "ag": "Dance",
-   "agChecked": "2026-12-28"
-  },
   "mitch freedom lo fi beats instrumental hip hop": {
    "none": true,
    "checked": "2026-12-20"
@@ -1984,10 +1918,6 @@
    },
    "ag": "Alternative",
    "agChecked": "2026-12-28"
-  },
-  "new year s eve 2027 with playboy manbaby and friends": {
-   "none": true,
-   "checked": "2026-12-29"
   },
   "nickelback": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ba/e4/40/bae44075-8cd6-ca2e-7f90-845983f30a70/mzi.tprsucpv.jpg/400x400bb.jpg",
@@ -2385,10 +2315,6 @@
    },
    "ag": "Alternative",
    "agChecked": "2026-12-28"
-  },
-  "spin lizzy": {
-   "none": true,
-   "checked": "2026-12-02"
   },
   "starset": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/8b/e4/83/8be48377-1ea1-443c-ae0c-2cc276040dd3/19CRGIM11173.rgb.jpg/400x400bb.jpg",
@@ -2982,11 +2908,6 @@
    "ag": "Pop",
    "agChecked": "2026-12-28"
   },
-  "valley bar s 5th annual nye block party": {
-   "none": true,
-   "checked": "2026-12-23",
-   "skip": "event"
-  },
   "vampires everywhere": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/25/3d/bc253dfc-65be-5856-d8c5-d2f545f8f385/859716491608_cover.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3138,42 +3059,6 @@
   }
  },
  "shows": {
-  "2026-12-31-classico-los-caimanes-de-sinaloa": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-crescentballroom-new-year-s-eve-2027-with-playboy-manbaby-and-friends": {
-   "img": "https://i.ticketweb.com/i/00/13/66/47/73_Original.jpg?v=9",
-   "src": "venue"
-  },
-  "2026-12-31-mimtheater-jim-brickman": {
-   "img": "https://mim.org/wp-content/uploads/2026/08/concerts-jim-brickman-1800x1350-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-31-rebellounge-spin-lizzy": {
-   "none": true,
-   "checked": "2026-12-22"
-  },
-  "2026-12-31-rhythmroom-jimi-primetime-smith": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-valleybar-valley-bar-s-5th-annual-nye-block-party-": {
-   "none": true,
-   "checked": "2026-12-23"
-  },
-  "2026-12-31-vanburen-emo-nite": {
-   "img": "https://s1.ticketm.net/dam/a/bd6/32e3c503-5c23-4d1b-96fe-887a218c0bd6_1035051_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "src": "venue"
-  },
-  "2026-12-31-walterwherehouse-mindchatter": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-yucca-fayuca": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "2027-01-01-rebellounge-eternal": {
    "none": true,
    "checked": "2026-12-27"
@@ -3188,7 +3073,7 @@
   },
   "2027-01-02-rebellounge-sad---boujee": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   "2027-01-02-rhythmroom-taken-by-the-horns": {
    "none": true,
@@ -3396,7 +3281,7 @@
   },
   "2027-01-16-rebellounge-sad---boujee": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   "2027-01-16-rhythmroom-the-sugar-thieves": {
    "none": true,
@@ -3588,7 +3473,7 @@
   },
   "2027-01-31-rebellounge-elias": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   "2027-02-02-marqueetempe-death-from-above-1979": {
    "none": true,
@@ -3736,7 +3621,7 @@
   },
   "2027-02-17-rebellounge-dustbowlchampion": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   "2027-02-18-rhythmroom-sliced-limes": {
    "img": "https://cdn.vor.us/site/images/version3/images/v3-event-large.f53cbfb8.jpg",
@@ -3816,7 +3701,7 @@
   },
   "2027-02-27-rebellounge-destroy-all-humans": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   "2027-02-27-rhythmroom-the-forty-fours": {
    "none": true,
@@ -3852,7 +3737,7 @@
   },
   "2027-03-01-rebellounge-andrea-bejar": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   "2027-03-02-vanburen-sylvan-esso": {
    "img": "https://s1.ticketm.net/dam/a/676/983a21d6-933e-4fb7-9f83-7d73c6e16676_TABLET_LANDSCAPE_LARGE_16_9.jpg",
@@ -4072,7 +3957,7 @@
   },
   "2027-03-22-rebellounge-the-backfires": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
   },
   "2027-03-22-valleybar-oscar-lindsey": {
    "none": true,

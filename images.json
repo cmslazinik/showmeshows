@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for St. Louis. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-31T09:54:41.514Z",
+ "updated": "2027-01-01T10:35:08.225Z",
  "artists": {
   "1 productions presents": {
    "none": true,
@@ -689,19 +689,6 @@
    "none": true,
    "checked": "2026-12-28",
    "skip": "event"
-  },
-  "fred hammond": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/94/72/779472ff-83fa-f2a6-5184-7581158a3eca/mzi.kwbyudft.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/fred-hammond/1395538",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3c/f5/f7/3cf5f727-5da8-d43a-fffe-ac48ed673130/mzaf_9904466944137406681.plus.aac.p.m4a",
-    "t": "No Weapon"
-   },
-   "ag": "Christian",
-   "agChecked": "2026-12-28"
   },
   "funks grove featuring don walker": {
    "none": true,
@@ -1430,29 +1417,6 @@
    "none": true,
    "checked": "2026-12-28"
   },
-  "miilk": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/34/8d/9a/348d9a4d-75f2-1324-5ac7-118db4160b20/859741569846_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/miilk/1528837926",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pvNone": "2026-12-24",
-   "ag": "Dance",
-   "agChecked": "2026-12-28"
-  },
-  "mike zito": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/80/bf/58/mzi.nnivomgh.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/mike-zito/192567248",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e7/35/be/e735be44-8546-328d-c693-fe8bcd70c9a5/mzaf_15510859526536674852.plus.aac.p.m4a",
-    "t": "Little Red Corvette"
-   },
-   "ag": "Blues",
-   "agChecked": "2026-12-28"
-  },
   "mississippi crossing": {
    "none": true,
    "checked": "2026-12-28"
@@ -1525,10 +1489,6 @@
    "checked": "2026-12-28",
    "skip": "event"
   },
-  "new year s eve dinner and jazz show with ptah williams": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
   "niall horan": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/87/ad/e287ad34-3236-86bd-ccff-c50d1675425e/19UM1IM08786.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1581,35 +1541,9 @@
    "ag": "Country",
    "agChecked": "2026-12-28"
   },
-  "ninajirachi": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/51/41/9c/51419c3f-dce3-5072-eb94-fc453f6fdb87/199350974793.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/ninajirachi/1210938233",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4f/95/ad/4f95ad42-3159-70f5-0e1d-74e41bf2aeaf/mzaf_10985369354936899334.plus.aac.p.m4a",
-    "t": "WannaCry"
-   },
-   "ag": "Dance",
-   "agChecked": "2026-12-28"
-  },
   "nini music": {
    "none": true,
    "checked": "2026-12-11"
-  },
-  "noizu": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/1d/7e/31/1d7e3134-9856-f4d8-075a-a9a110dc73aa/196871373456.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/noizu/1228808084",
-   "checked": "2026-11-17",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/27/b3/51/27b351dd-a52c-4a3e-3ab8-07fb7be1dcdd/mzaf_15351833954746609732.plus.aac.p.m4a",
-    "t": "Summer 91 (Looking Back)"
-   },
-   "ag": "Dance",
-   "agChecked": "2026-12-28"
   },
   "not a robot": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/eb/c8/06ebc805-5ed5-6a0a-dcc2-1741c90c1158/artwork.jpg/400x400bb.jpg",
@@ -1991,11 +1925,6 @@
    "ag": "Singer/Songwriter",
    "agChecked": "2026-12-28"
   },
-  "slso new year s eve celebration with aubrey logan": {
-   "none": true,
-   "checked": "2026-12-17",
-   "skip": "event"
-  },
   "sons of seattle": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/b3/e0/98/b3e09831-4297-fcb3-f888-d8a35d58fbb1/0.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2011,7 +1940,7 @@
   },
   "st louis blues society presents": {
    "none": true,
-   "checked": "2026-12-02",
+   "checked": "2027-01-01",
    "skip": "event"
   },
   "st louis symphony live at the sheldon": {
@@ -2346,6 +2275,11 @@
    "ag": "Indie Rock",
    "agChecked": "2026-12-28"
   },
+  "the st louis blues society presents": {
+   "none": true,
+   "checked": "2027-01-01",
+   "skip": "event"
+  },
   "the st louis rhythm makers with tj muller": {
    "none": true,
    "checked": "2026-12-28"
@@ -2548,10 +2482,6 @@
    "ag": "Country",
    "agChecked": "2026-12-28"
   },
-  "voodoo grateful dead night 2": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
   "voodoo talking heads": {
    "none": true,
    "checked": "2026-12-18"
@@ -2699,38 +2629,6 @@
   }
  },
  "shows": {
-  "2026-12-31-atomic-voodoo-grateful-dead-night-2": {
-   "img": "https://www.jamopresents.com/wp-content/uploads/2025/06/aerial.png",
-   "src": "venue"
-  },
-  "2026-12-31-citywinery-fred-hammond": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-evangelines-new-year-s-eve-dinner-and-jazz-show-with-ptah-williams": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
-  "2026-12-31-factory-ninajirachi": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-missunderground-miilk": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-orh-mike-zito": {
-   "img": "https://oldrockhouse.com/wp-content/uploads/2026/11/mike-zito.jpeg",
-   "src": "venue"
-  },
-  "2026-12-31-powell-slso-new-year-s-eve-celebration-with-aubrey-logan": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-ryse-noizu": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "2027-01-01-evangelines-boogiefoot": {
    "none": true,
    "checked": "2026-12-28"
@@ -2849,7 +2747,11 @@
   },
   "2027-01-10-orh-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase": {
    "none": true,
-   "checked": "2026-12-22"
+   "checked": "2027-01-01"
+  },
+  "2027-01-10-orh-the-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase": {
+   "none": true,
+   "checked": "2027-01-01"
   },
   "2027-01-10-powell-brahms--third--fierce-longing": {
    "img": "https://slso.org/wp-content/uploads/2026/02/Brahms-Third-2000-x-2000.jpg",

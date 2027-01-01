@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Kansas City. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-31T09:55:44.685Z",
+ "updated": "2027-01-01T10:35:08.245Z",
  "artists": {
   "2000 s rave": {
    "none": true,
@@ -237,10 +237,6 @@
    "none": true,
    "checked": "2026-12-18"
   },
-  "cyclops": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
   "david kushner": {
    "none": true,
    "checked": "2026-12-15"
@@ -297,10 +293,6 @@
    },
    "ag": "Alternative",
    "agChecked": "2026-12-28"
-  },
-  "disco dick and the mirrorballs": {
-   "none": true,
-   "checked": "2026-12-18"
   },
   "dumb nathan fielder rave": {
    "none": true,
@@ -917,11 +909,6 @@
    "ag": "Rock",
    "agChecked": "2026-12-28"
   },
-  "new year s eve with neon dance party": {
-   "none": true,
-   "checked": "2026-12-20",
-   "skip": "event"
-  },
   "ninth key": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/79/ab/16/79ab16b3-1efd-b570-9cb9-3a4599bcdeb4/193436476331_NinthKeyHappyFeelsLikeSingleArt.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1224,20 +1211,6 @@
    "none": true,
    "checked": "2026-12-27"
   },
-  "split lip rayfield": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/70/fa/38/mzi.xqfsmgsy.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 4606597,
-   "link": "https://music.apple.com/us/artist/split-lip-rayfield/4606597",
-   "checked": "2026-11-27",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/65/22/3b/65223b4d-ddc5-552d-415d-1ecca87ff045/mzaf_11214082472349215628.plus.aac.p.m4a",
-    "t": "Never Make It Home"
-   },
-   "ag": "Country",
-   "agChecked": "2026-12-28"
-  },
   "staind": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/6e/b9/a2/6eb9a297-89af-f85e-49d0-ef1d62b8d259/mzi.ifagooar.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1294,10 +1267,6 @@
    },
    "ag": "Punk",
    "agChecked": "2026-12-28"
-  },
-  "the elders": {
-   "none": true,
-   "checked": "2026-12-27"
   },
   "the electric light orchestra experience featuring evil woman the american elo": {
    "none": true,
@@ -1412,10 +1381,6 @@
    "none": true,
    "checked": "2026-12-18"
   },
-  "united we dance": {
-   "none": true,
-   "checked": "2026-12-20"
-  },
   "warren zeiders": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/3e/32/733e326f-9a5b-dc51-5117-e49524c304b3/093624874614.jpg/400x400bb.jpg",
    "src": "apple",
@@ -1498,30 +1463,6 @@
   }
  },
  "shows": {
-  "2026-12-31-bottleneck-new-year-s-eve-with-neon-dance-party": {
-   "none": true,
-   "checked": "2026-12-30"
-  },
-  "2026-12-31-granadalawrence-split-lip-rayfield": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-kcmadrid-cyclops": {
-   "img": "https://s1.ticketm.net/dam/a/a55/8a2a31a5-c9a8-4a0b-a36f-25d6bf4f6a55_TABLET_LANDSCAPE_LARGE_16_9.jpg",
-   "src": "venue"
-  },
-  "2026-12-31-kctruman-united-we-dance--nye-rave": {
-   "none": true,
-   "checked": "2026-12-30"
-  },
-  "2026-12-31-kcuptown-the-elders": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2026-12-31-voodookc-disco-dick-and-the-mirrorballs": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "2027-01-08-granadalawrence-queens-of-country": {
    "none": true,
    "checked": "2026-12-24"

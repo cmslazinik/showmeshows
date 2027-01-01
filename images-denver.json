@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2026-12-31T09:55:32.224Z",
+ "updated": "2027-01-01T10:35:08.237Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -45,10 +45,6 @@
    },
    "ag": "Traditional Folk",
    "agChecked": "2026-12-28"
-  },
-  "a night in vienna colorado symphony": {
-   "none": true,
-   "checked": "2026-12-21"
   },
   "a perfect circle with special guest the cult": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/12/8c/22/128c225e-2d75-a283-c13f-0aaaf92ef865/13UABIM59271.rgb.jpg/400x400bb.jpg",
@@ -550,10 +546,6 @@
    "ag": "Electronic",
    "agChecked": "2026-12-28"
   },
-  "ceej nye": {
-   "none": true,
-   "checked": "2026-12-21"
-  },
   "charley crockett": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a9/8f/51/a98f515f-91ce-77fb-6afb-f4f691501323/195081519548.jpg/400x400bb.jpg",
    "src": "apple",
@@ -793,10 +785,6 @@
    "agChecked": "2026-12-28"
   },
   "dave watts annual birthday jam": {
-   "none": true,
-   "checked": "2026-12-21"
-  },
-  "deadphish orchestra": {
    "none": true,
    "checked": "2026-12-21"
   },
@@ -1055,10 +1043,6 @@
   "fruition": {
    "none": true,
    "checked": "2026-12-19"
-  },
-  "gimme gimme disco": {
-   "none": true,
-   "checked": "2026-12-10"
   },
   "global sound studios advanced bands": {
    "none": true,
@@ -2160,20 +2144,6 @@
    "none": true,
    "checked": "2026-12-17"
   },
-  "neal francis": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1b/28/be/1b28be68-3b82-a7c7-bc15-b55b4a6dd1a6/60930.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1446638162,
-   "link": "https://music.apple.com/us/artist/neal-francis/1446638162",
-   "checked": "2026-12-21",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4e/f9/cb/4ef9cb69-4a38-8d21-534c-52c84355e761/mzaf_7490061915577176403.plus.aac.p.m4a",
-    "t": "Changes, Pt. 1"
-   },
-   "ag": "Rock",
-   "agChecked": "2026-12-28"
-  },
   "nelly and ashanti": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/35/2a/20/352a20e1-21d7-9442-0110-eb7087a00bc6/886449455560.jpg/400x400bb.jpg",
    "src": "apple",
@@ -2561,7 +2531,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/pretty-lights/294600594",
    "checked": "2026-11-19",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/d4/a1/d2d4a1e3-bd62-fc6c-985a-e94bd9ade31a/mzaf_13070153443437815487.plus.aac.p.m4a",
     "t": "Finally Moving"
@@ -2938,16 +2908,6 @@
    "ag": "Dance",
    "agChecked": "2026-12-28"
   },
-  "silas herman and the tone unit": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/71/e2/e7/71e2e78f-fe67-59a7-ede9-030d7c8e2128/197368415369_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/silas-herman/1555617274",
-   "checked": "2026-11-21",
-   "last": "2026-12-31",
-   "pvNone": "2026-12-25",
-   "ag": "Rock",
-   "agChecked": "2026-12-28"
-  },
   "sippy": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/e0/18/2a/e0182ac8-c18a-97b3-8883-d624176858a3/23UMGIM01730.rgb.jpg/400x400bb.jpg",
    "src": "apple",
@@ -3317,19 +3277,6 @@
    "ag": "Alternative",
    "agChecked": "2026-12-28"
   },
-  "the infamous stringdusters": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/ce/9e/7a/ce9e7aa3-91e6-1a86-3a87-f7cb2105f66a/886444468732.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-infamous-stringdusters/209591048",
-   "checked": "2026-11-19",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/45/bf/d5/45bfd5f2-6b59-179d-8f87-66b5725dbed7/mzaf_7451179217514217185.plus.aac.p.m4a",
-    "t": "Just Like Heaven"
-   },
-   "ag": "Country",
-   "agChecked": "2026-12-28"
-  },
   "the interrupters": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/13/ee/56/13ee560f-87ad-87ba-d371-49e7c7f69a18/0045778053308.png/400x400bb.jpg",
    "src": "apple",
@@ -3431,19 +3378,6 @@
     "t": "Left Behind"
    },
    "ag": "Hard Rock",
-   "agChecked": "2026-12-28"
-  },
-  "the polish ambassador": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/07/c4/93/07c493c8-09fb-d182-f9e4-b53d31dfb9d5/198937990966_cover.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/the-polish-ambassador/214826678",
-   "checked": "2026-11-19",
-   "last": "2026-12-31",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ea/65/46/ea6546e0-eef1-5f84-dae8-584014dde158/mzaf_10318708843618540304.plus.aac.p.m4a",
-    "t": "Let the Rhythm Just (feat. Mr. Lif & Ayla Nereo)"
-   },
-   "ag": "Electronic",
    "agChecked": "2026-12-28"
   },
   "the runaway grooms": {
@@ -3664,7 +3598,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/umphreys-mcgee/22134818",
    "checked": "2026-11-19",
-   "last": "2026-12-31",
+   "last": "2027-01-01",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/d7/5b/a8d75b0d-8726-0bad-2a51-e878d4fef5c2/mzaf_5786305331747359039.plus.aac.p.m4a",
     "t": "Bittersweet Haj"
@@ -3838,50 +3772,6 @@
   }
  },
  "shows": {
-  "2026-12-31-boettcher-a-night-in-vienna---colorado-symphony": {
-   "img": "https://coloradosymphony.org/app/uploads/2022/10/FY26-Night-in-Vienna-720x400-1.jpg",
-   "src": "venue"
-  },
-  "2026-12-31-bouldertheater-the-infamous-stringdusters": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
-  "2026-12-31-cervantes-neal-francis": {
-   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/10/neal-francis-w-gold-leader-san-leandro.jpeg",
-   "src": "venue"
-  },
-  "2026-12-31-fillmore-the-polish-ambassador": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
-  "2026-12-31-globehall-silas-herman---the-tone-unit": {
-   "img": "https://globehall.com/wp-content/uploads/2026/11/silas-herman-the-tone-unit-w-high-country-hustle.jpeg",
-   "src": "venue"
-  },
-  "2026-12-31-larimer-ceej-nye": {
-   "img": "https://larimerlounge.com/wp-content/uploads/2026/10/nye-w-ceej.jpeg",
-   "src": "venue"
-  },
-  "2026-12-31-marquis-gimme-gimme-disco": {
-   "none": true,
-   "checked": "2026-12-30"
-  },
-  "2026-12-31-mission-pretty-lights": {
-   "img": "https://prettylightsmusic.com/img/share-img.png",
-   "src": "venue"
-  },
-  "2026-12-31-ogden-umphrey-s-mcgee": {
-   "img": "https://umphreys.com/img/og-default.jpg",
-   "src": "venue"
-  },
-  "2026-12-31-otherside-deadphish-orchestra": {
-   "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/09/deadphish-orchestra-w-rado-wednesday-12-30.jpeg",
-   "src": "venue"
-  },
-  "2026-12-31-redrocks-christmas-in-color": {
-   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
-   "src": "venue"
-  },
   "2027-01-01-globehall-michael-morrow---the-culprits": {
    "none": true,
    "checked": "2026-12-31"
