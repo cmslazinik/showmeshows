@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Denver. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2027-01-01T10:35:08.237Z",
+ "updated": "2027-01-02T10:35:18.601Z",
  "artists": {
   "1tbsp": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/b7/69/1bb76924-af1f-c002-eb2d-ed86a6eb51c9/cover.jpg/400x400bb.jpg",
@@ -1337,7 +1337,7 @@
   },
   "hermanos gutierrez": {
    "none": true,
-   "checked": "2026-12-03"
+   "checked": "2027-01-02"
   },
   "heyz": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/88/06/a3/8806a33f-e1a4-2915-1b87-fb1ae2309bfd/21UMGIM28287.rgb.jpg/400x400bb.jpg",
@@ -2061,20 +2061,6 @@
    "ag": "Metal",
    "agChecked": "2026-12-28"
   },
-  "michael morrow and the culprits": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/d1/17/9e/d1179ee1-19ec-ff23-15ea-59825d8ad119/194660909978.jpg/400x400bb.jpg",
-   "src": "apple",
-   "appleId": 1403511714,
-   "link": "https://music.apple.com/us/artist/michael-morrow-the-culprits/1403511714",
-   "checked": "2026-12-21",
-   "last": "2027-01-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview112/v4/f0/84/d8/f084d8ab-3925-3f82-9649-52fb77556371/mzaf_6883088603945785832.plus.aac.p.m4a",
-    "t": "Around the Sun"
-   },
-   "ag": "Rock",
-   "agChecked": "2026-12-28"
-  },
   "mike love": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e2/15/3c/e2153c8c-3d54-7e8c-f79c-a669c7ef9025/700371147624_cover.tif/400x400bb.jpg",
    "src": "apple",
@@ -2290,10 +2276,6 @@
    "checked": "2026-12-17"
   },
   "open house feat fenik": {
-   "none": true,
-   "checked": "2026-12-17"
-  },
-  "open house feat housewife": {
    "none": true,
    "checked": "2026-12-17"
   },
@@ -2531,7 +2513,7 @@
    "src": "apple",
    "link": "https://music.apple.com/us/artist/pretty-lights/294600594",
    "checked": "2026-11-19",
-   "last": "2027-01-01",
+   "last": "2027-01-02",
    "pv": {
     "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/d2/d4/a1/d2d4a1e3-bd62-fc6c-985a-e94bd9ade31a/mzaf_13070153443437815487.plus.aac.p.m4a",
     "t": "Finally Moving"
@@ -3593,19 +3575,6 @@
    "ag": "Rock",
    "agChecked": "2026-12-28"
   },
-  "umphrey s mcgee": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/63/4e/bc/634ebc2d-3e01-52d4-afb0-a53db8f402a2/dj.tjpmtxmq.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/umphreys-mcgee/22134818",
-   "checked": "2026-11-19",
-   "last": "2027-01-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a8/d7/5b/a8d75b0d-8726-0bad-2a51-e878d4fef5c2/mzaf_5786305331747359039.plus.aac.p.m4a",
-    "t": "Bittersweet Haj"
-   },
-   "ag": "Rock",
-   "agChecked": "2026-12-28"
-  },
   "untz is dead": {
    "none": true,
    "checked": "2026-12-21",
@@ -3772,26 +3741,6 @@
   }
  },
  "shows": {
-  "2027-01-01-globehall-michael-morrow---the-culprits": {
-   "none": true,
-   "checked": "2026-12-31"
-  },
-  "2027-01-01-larimer-open-house-feat--housewife": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2027-01-01-mission-pretty-lights": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
-  "2027-01-01-ogden-umphrey-s-mcgee": {
-   "none": true,
-   "checked": "2026-12-28"
-  },
-  "2027-01-01-redrocks-christmas-in-color": {
-   "img": "https://cdn.uploads.webconnex.com/114933/untitled-1.png?1778181297769",
-   "src": "venue"
-  },
   "2027-01-02-cervantes-itchy-o": {
    "img": "https://cervantesmasterpiece.com/wp-content/uploads/2026/11/itchy-o-w-legs-the-band.jpeg",
    "src": "venue"
@@ -5393,8 +5342,8 @@
    "checked": "2026-12-31"
   },
   "2027-05-24-redrocks-chris-tomlin-worship-under-the-stars": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/11/18115911/uploadedimage_6afde83e13334.jpg",
+   "src": "venue"
   },
   "2027-05-25-redrocks-crowded-house---the-far-beyond-tour-2027": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/07083510/crowded-house-tickets_05-25-27_18_6b161f20a1301.png",
@@ -5417,8 +5366,8 @@
    "src": "venue"
   },
   "2027-06-03-redrocks-hermanos-guti-rrez": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/12/01101611/hermanos-gutierrez-tickets_06-03-27_18_6b0de65e8f5ea.png",
+   "src": "venue"
   },
   "2027-06-07-redrocks-stick-figure": {
    "img": "https://assets.redrocksonline.com/wp-content/uploads/2026/10/20140512/stick-figure-tickets_06-07-27_18_6ad6bcbd03404.png",

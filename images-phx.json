@@ -1,6 +1,6 @@
 {
  "note": "Band pictures for Phoenix. Filled in automatically by scripts/find-images.mjs; don't edit by hand.",
- "updated": "2027-01-01T10:35:28.232Z",
+ "updated": "2027-01-02T10:35:24.993Z",
  "artists": {
   "130 club": {
    "none": true,
@@ -740,19 +740,6 @@
    "ag": "Rock",
    "agChecked": "2026-12-28"
   },
-  "diabolyk": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/cf/fe/c2/cffec2cc-b9c5-2aef-b9e2-9d974059c25b/888295427159.jpg/400x400bb.jpg",
-   "src": "apple",
-   "link": "https://music.apple.com/us/artist/diabolyk/1108705790",
-   "checked": "2026-11-17",
-   "last": "2027-01-01",
-   "pv": {
-    "u": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview128/v4/19/c9/49/19c94940-ef7d-d28d-fe36-06ce6ced9b66/mzaf_7000085596400324614.plus.aac.p.m4a",
-    "t": "Clavelito"
-   },
-   "ag": "Latin",
-   "agChecked": "2026-12-28"
-  },
   "diego figueiredo": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/e3/db/mzi.tdtacxec.jpg/400x400bb.jpg",
    "src": "apple",
@@ -999,10 +986,6 @@
    },
    "ag": "Blues",
    "agChecked": "2026-12-28"
-  },
-  "eternal": {
-   "none": true,
-   "checked": "2026-12-17"
   },
   "fantasia": {
    "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/2b/a2/c8/2ba2c805-4145-7dd6-0213-d09f93141bbc/886443865136.jpg/400x400bb.jpg",
@@ -3059,14 +3042,6 @@
   }
  },
  "shows": {
-  "2027-01-01-rebellounge-eternal": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
-  "2027-01-01-rhythmroom-diabolyk": {
-   "none": true,
-   "checked": "2026-12-27"
-  },
   "2027-01-02-marqueetempe-atomic-punks": {
    "none": true,
    "checked": "2026-12-27"
@@ -3080,8 +3055,8 @@
    "checked": "2026-12-27"
   },
   "2027-01-02-valleybar-130-club--hip-hop---r-b-w--dj-jme-lee": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://i.ticketweb.com/i/00/13/70/50/63_Edp.jpg?v=3",
+   "src": "venue"
   },
   "2027-01-02-valleybar-earthsurfaceopen----soul---reggae---house---amapiano---dancehall": {
    "img": "https://i.ticketweb.com/i/00/13/70/51/43_Edp.jpg?v=3",
@@ -3120,8 +3095,8 @@
    "checked": "2026-12-27"
   },
   "2027-01-08-valleybar-130-club--hip-hop---r-b-w--dj-james-why": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://i.ticketweb.com/i/00/13/70/50/73_Edp.jpg?v=3",
+   "src": "venue"
   },
   "2027-01-08-valleybar-heat-transfer-ep-release-show": {
    "img": "https://i.ticketweb.com/i/00/13/69/92/33_Edp.jpg?v=3",
@@ -3168,12 +3143,12 @@
    "checked": "2026-12-27"
   },
   "2027-01-09-valleybar-130-club--hip-hop---r-b-w--dj-javin": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://i.ticketweb.com/i/00/13/70/50/83_Edp.jpg?v=3",
+   "src": "venue"
   },
   "2027-01-09-valleybar-stlb3----funk---soul---jazz---world": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://i.ticketweb.com/i/00/13/70/51/73_Edp.jpg?v=3",
+   "src": "venue"
   },
   "2027-01-09-valleybar-super-drive-single-release-show": {
    "img": "https://i.ticketweb.com/i/00/13/66/95/13_Edp.jpg?v=7",
@@ -3512,8 +3487,8 @@
    "checked": "2026-12-27"
   },
   "2027-02-05-crescentballroom-elijah-scott": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://i.ticketweb.com/i/00/13/10/89/54_Edp.jpg?v=9",
+   "src": "venue"
   },
   "2027-02-05-rhythmroom-eddie-9v": {
    "none": true,
@@ -3524,8 +3499,8 @@
    "src": "venue"
   },
   "2027-02-06-crescentballroom-daft-disko": {
-   "none": true,
-   "checked": "2026-12-23"
+   "img": "https://i.ticketweb.com/i/00/13/69/86/03_Edp.jpg?v=8",
+   "src": "venue"
   },
   "2027-02-06-footprint-valentine-s-super-love-jam": {
    "none": true,
