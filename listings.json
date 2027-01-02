@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T10:34:53Z",
+ "updated": "2027-01-02T10:34:37Z",
  "note": "Updated daily by a scheduled task. Past shows are kept 60 days so people can review them.",
  "shows": [
   {
@@ -5401,32 +5401,18 @@
    "added": "2026-12-28"
   },
   {
-   "id": "2027-01-10-orh-the-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase",
-   "date": "2027-01-10",
-   "time": "15:00",
-   "timeNote": "doors",
-   "artist": "The St Louis Blues Society Presents: 2026 Road to Memphis Winners Showcase",
-   "support": "",
-   "venue": "orh",
-   "genre": "Blues",
-   "price": "Ticketed",
-   "tickets": "https://www.etix.com/ticket/p/94013908/the-st-louis-blues-society-presents2026-road-to-memphis-winners-showcase-stlouis-old-rock-house?partner_id=100",
-   "source": "https://www.oldrockhouse.com/concert-calendar",
-   "added": "2027-01-01"
-  },
-  {
    "id": "2027-01-10-orh-st-louis-blues-society-presents-2026-road-to-memphis-winners-showcase",
    "date": "2027-01-10",
    "time": "16:00",
    "artist": "St. Louis Blues Society Presents: 2026 Road to Memphis Winners Showcase",
    "support": "Matt \"The Rattlesnake\" Lesch Band",
    "venue": "orh",
+   "genre": "Blues",
    "price": "Ticketed",
    "tickets": "https://www.etix.com/ticket/p/94013908/the-st-louis-blues-society-presents2026-road-to-memphis-winners-showcase-stlouis-old-rock-house?partner_id=100",
    "source": "https://www.oldrockhouse.com/concert-calendar",
    "added": "2026-12-02",
-   "ages": "All ages",
-   "genreGuess": "Blues"
+   "ages": "All ages"
   },
   {
    "id": "2027-01-12-duck-the-retrograde",
