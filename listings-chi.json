@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T12:52:16Z",
+ "updated": "2027-01-02T12:53:09Z",
  "note": "Chicago listings. Refreshed by the Chicago scheduled update (see updates/RULES.md).",
  "shows": [
   {
@@ -2724,6 +2724,31 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-02-buddyguys-derek-caruso",
+   "date": "2027-01-02",
+   "time": "21:00",
+   "artist": "Derek Caruso",
+   "support": "",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/91066753/derek-caruso-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "priceRange": "$27.30"
+  },
+  {
+   "id": "2027-01-02-kingstonmines-sheryl-youngblood",
+   "date": "2027-01-02",
+   "time": "22:30",
+   "artist": "Sheryl Youngblood",
+   "support": "Nicholas Alexander",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-02-emptybottle-stomatopod",
    "date": "2027-01-02",
    "time": "",
@@ -2750,6 +2775,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-03-kingstonmines-omar-coleman",
+   "date": "2027-01-03",
+   "time": "18:30",
+   "artist": "Omar Coleman",
+   "support": "",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-03-schubas-morris-and-shea--andrew-hoyt",
    "date": "2027-01-03",
    "time": "19:30",
@@ -2762,6 +2799,19 @@
    "added": "2026-12-05",
    "ages": "21+",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-01-03-buddyguys-derek-caruso",
+   "date": "2027-01-03",
+   "time": "21:00",
+   "artist": "Derek Caruso",
+   "support": "",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/67305091/derek-caruso-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "priceRange": "$16.99"
   },
   {
    "id": "2027-01-03-evanstonspace-anne-hills",
@@ -2829,6 +2879,19 @@
    "ages": "18+"
   },
   {
+   "id": "2027-01-06-buddyguys-jimmy-burns--host-the-jam-",
+   "date": "2027-01-06",
+   "time": "21:00",
+   "artist": "Jimmy Burns (Host The Jam)",
+   "support": "",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/64069627/jimmy-burns-host-the-jam-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "priceRange": "$16.99"
+  },
+  {
    "id": "2027-01-06-unitedcenter-katseye",
    "date": "2027-01-06",
    "time": "",
@@ -2858,6 +2921,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-07-buddyguys-buddy-guy",
+   "date": "2027-01-07",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Bobby Rush",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/55906733/buddy-guy-wbobby-rush-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-07-lincolnhall-stuck--tomorrow-never-knows-2027-",
    "date": "2027-01-07",
    "time": "20:00",
@@ -2884,6 +2959,18 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Electronic/DJ"
+  },
+  {
+   "id": "2027-01-07-kingstonmines-rico-mcfarland",
+   "date": "2027-01-07",
+   "time": "20:30",
+   "artist": "Rico McFarland",
+   "support": "Omar Coleman",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-07-evanstonspace-new-jazz-underground",
@@ -2966,6 +3053,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-08-buddyguys-buddy-guy",
+   "date": "2027-01-08",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Bobby Rush",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/85802594/buddy-guy-wbobby-rush-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "status": "soldout"
+  },
+  {
    "id": "2027-01-08-metrochicago-bowie-ball--david-bowie-s-80th-birthday--feat--heaven-malone",
    "date": "2027-01-08",
    "time": "21:00",
@@ -2992,6 +3092,18 @@
    "added": "2026-12-05",
    "ages": "21+",
    "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2027-01-08-kingstonmines-rico-mcfarland",
+   "date": "2027-01-08",
+   "time": "22:30",
+   "artist": "Rico McFarland",
+   "support": "Sheryl Youngblood",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-08-avondalemusichall-autumn",
@@ -3087,6 +3199,19 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-09-buddyguys-buddy-guy",
+   "date": "2027-01-09",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Billy Branch",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/61870129/buddy-guy-wbilly-branch-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "status": "soldout"
+  },
+  {
    "id": "2027-01-09-parkwest-daft-punk-night",
    "date": "2027-01-09",
    "time": "21:00",
@@ -3099,6 +3224,18 @@
    "added": "2026-12-04",
    "genreGuess": "Cover/Tribute",
    "ages": "18+"
+  },
+  {
+   "id": "2027-01-09-kingstonmines-rico-mcfarland",
+   "date": "2027-01-09",
+   "time": "22:30",
+   "artist": "Rico McFarland",
+   "support": "Sheryl Youngblood",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-09-beatkitchen-social-cig",
@@ -3177,6 +3314,30 @@
    "source": "https://www.songkick.com/concerts/43349331-rudolf-buchbinder-at-symphony-center",
    "added": "2026-12-04",
    "genreGuess": "Classical/Orchestra"
+  },
+  {
+   "id": "2027-01-10-kingstonmines-north-stage-band",
+   "date": "2027-01-10",
+   "time": "18:30",
+   "artist": "North Stage Band",
+   "support": "",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
+   "id": "2027-01-10-buddyguys-buddy-guy",
+   "date": "2027-01-10",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Lil' Ed & the Blues Imperials",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/90217178/buddy-guy-wlil-ed-the-blues-imperials-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-10-evanstonspace-dee-alexander",
@@ -3299,6 +3460,19 @@
    "ages": "21+"
   },
   {
+   "id": "2027-01-13-buddyguys-jimmy-burns--host-the-jam-",
+   "date": "2027-01-13",
+   "time": "21:00",
+   "artist": "Jimmy Burns (Host The Jam)",
+   "support": "",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/85409470/jimmy-burns-host-the-jam-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "priceRange": "$16.99"
+  },
+  {
    "id": "2027-01-13-beatkitchen-missio",
    "date": "2027-01-13",
    "time": "",
@@ -3338,6 +3512,18 @@
    "genreGuess": "Singer-Songwriter"
   },
   {
+   "id": "2027-01-14-buddyguys-buddy-guy",
+   "date": "2027-01-14",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Haven Star",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/40788311/buddy-guy-whaven-star-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-14-schubas-red-pk",
    "date": "2027-01-14",
    "time": "20:00",
@@ -3349,6 +3535,18 @@
    "source": "https://lh-st.com/shows/01-14-2027-red-pk-tnk/",
    "added": "2026-12-22",
    "ages": "18+"
+  },
+  {
+   "id": "2027-01-14-kingstonmines-mike-wheeler",
+   "date": "2027-01-14",
+   "time": "20:30",
+   "artist": "Mike Wheeler",
+   "support": "Gerry Hundt Band",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-15-lincolnhall-swirlies--tomorrow-never-knows-2027-",
@@ -3379,6 +3577,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-15-buddyguys-buddy-guy",
+   "date": "2027-01-15",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Meaza Joy",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/76788198/buddy-guy-wmeaza-joy-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-15-metrochicago-format-x-frqncy--all-building-event-",
    "date": "2027-01-15",
    "time": "22:00",
@@ -3389,6 +3599,18 @@
    "tickets": "https://www.etix.com/ticket/p/53310595/?partner_id=100",
    "source": "https://www.metrochicago.com/events",
    "added": "2026-12-12"
+  },
+  {
+   "id": "2027-01-15-kingstonmines-toronzo-cannon",
+   "date": "2027-01-15",
+   "time": "22:30",
+   "artist": "Toronzo Cannon",
+   "support": "Mike Wheeler",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-15-emptybottle-regulator-watts",
@@ -3471,6 +3693,30 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-16-buddyguys-buddy-guy",
+   "date": "2027-01-16",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Shaeyln Band",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/99181373/buddy-guy-wshaeyln-band-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
+   "id": "2027-01-16-kingstonmines-toronzo-cannon",
+   "date": "2027-01-16",
+   "time": "22:30",
+   "artist": "Toronzo Cannon",
+   "support": "Mike Wheeler",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-16-beatkitchen-night-spice",
    "date": "2027-01-16",
    "time": "",
@@ -3521,6 +3767,30 @@
    "source": "https://www.songkick.com/concerts/43510981-rebirth-brass-band-at-thalia-hall",
    "added": "2026-12-05",
    "genreGuess": "Funk/Jam"
+  },
+  {
+   "id": "2027-01-17-kingstonmines-rico-mcfarland",
+   "date": "2027-01-17",
+   "time": "18:30",
+   "artist": "Rico McFarland",
+   "support": "",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
+   "id": "2027-01-17-buddyguys-buddy-guy",
+   "date": "2027-01-17",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Ivy Ford",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/82067441/buddy-guy-wivy-ford-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-17-schubas-presley-regier--sensitive-to-the-room-tour-",
@@ -3658,6 +3928,31 @@
    "ages": "21+"
   },
   {
+   "id": "2027-01-20-buddyguys-jimmy-burns--host-the-jam-",
+   "date": "2027-01-20",
+   "time": "21:00",
+   "artist": "Jimmy Burns (Host The Jam)",
+   "support": "",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/42939184/jimmy-burns-host-the-jam-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "priceRange": "$16.99"
+  },
+  {
+   "id": "2027-01-21-buddyguys-buddy-guy",
+   "date": "2027-01-21",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Albert Cummings",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/68142126/buddy-guy-walbert-cummings-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-21-lincolnhall----tomorrow-never-knows-2027-",
    "date": "2027-01-21",
    "time": "20:00",
@@ -3683,6 +3978,18 @@
    "source": "https://lh-st.com/shows/",
    "added": "2026-12-26",
    "ages": "18+"
+  },
+  {
+   "id": "2027-01-21-kingstonmines-sheryl-youngblood",
+   "date": "2027-01-21",
+   "time": "20:30",
+   "artist": "Sheryl Youngblood",
+   "support": "Studebaker John Band",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-21-emptybottle-stalled",
@@ -3765,6 +4072,18 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-22-buddyguys-buddy-guy",
+   "date": "2027-01-22",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Special Guest",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/68617764/buddy-guy-wspecial-guest-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-22-metrochicago-can-t-feel-my-face--2010s-dance-party",
    "date": "2027-01-22",
    "time": "22:00",
@@ -3777,6 +4096,18 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Pop"
+  },
+  {
+   "id": "2027-01-22-kingstonmines-nora-jean",
+   "date": "2027-01-22",
+   "time": "22:30",
+   "artist": "Nora Jean",
+   "support": "Omar Coleman",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-22-beatkitchen-choose-your-character",
@@ -3872,6 +4203,31 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-23-buddyguys-buddy-guy",
+   "date": "2027-01-23",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Isaiah Sharkey",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/82139566/buddy-guy-wisaiah-sharkey-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "status": "soldout"
+  },
+  {
+   "id": "2027-01-23-kingstonmines-nora-jean",
+   "date": "2027-01-23",
+   "time": "22:30",
+   "artist": "Nora Jean",
+   "support": "Omar Coleman",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-23-beatkitchen-the-yacht-rock-ettes",
    "date": "2027-01-23",
    "time": "",
@@ -3922,6 +4278,30 @@
    "source": "https://www.jambase.com/venue/subterranean",
    "added": "2026-12-05",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-01-24-kingstonmines-nicholas-alexander-band",
+   "date": "2027-01-24",
+   "time": "18:30",
+   "artist": "Nicholas Alexander Band",
+   "support": "",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
+   "id": "2027-01-24-buddyguys-buddy-guy",
+   "date": "2027-01-24",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Special Guest",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/70471857/buddy-guy-wspecial-guest-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-25-evanstonspace-alela-diane",
@@ -4070,6 +4450,18 @@
    "added": "2026-12-12"
   },
   {
+   "id": "2027-01-28-buddyguys-buddy-guy",
+   "date": "2027-01-28",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Ivan Singh & Adam Hernacki",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/30742423/buddy-guy-wivan-singh-with-special-guest-adam-hernacki-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-28-lincolnhall-sadurn--tomorrow-never-knows-2027-",
    "date": "2027-01-28",
    "time": "20:00",
@@ -4096,6 +4488,18 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-01-28-kingstonmines-mississippi-heat",
+   "date": "2027-01-28",
+   "time": "20:30",
+   "artist": "Mississippi Heat",
+   "support": "Omar Coleman",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-28-allstatearena-the-red-clay-strays",
@@ -4191,6 +4595,31 @@
    "genreGuess": "Indie/Alt"
   },
   {
+   "id": "2027-01-29-buddyguys-buddy-guy",
+   "date": "2027-01-29",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Jimmie Vaughan",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/92947503/buddy-guy-wjimmie-vaughan-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02",
+   "status": "soldout"
+  },
+  {
+   "id": "2027-01-29-kingstonmines-nicholas-alexander",
+   "date": "2027-01-29",
+   "time": "22:30",
+   "artist": "Nicholas Alexander",
+   "support": "Rico McFarland",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-29-avondalemusichall-montana-700",
    "date": "2027-01-29",
    "time": "",
@@ -4243,6 +4672,18 @@
    "genreGuess": "Americana/Folk/Bluegrass"
   },
   {
+   "id": "2027-01-30-buddyguys-buddy-guy",
+   "date": "2027-01-30",
+   "time": "20:30",
+   "artist": "Buddy Guy",
+   "support": "Carlise Guy & the Nublu Band",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/33312237/buddy-guy-wcarlise-guy-the-nublu-band-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
    "id": "2027-01-30-lincolnhall-ciar-n--tomorrow-never-knows-2027-",
    "date": "2027-01-30",
    "time": "21:00",
@@ -4269,6 +4710,18 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Indie/Alt"
+  },
+  {
+   "id": "2027-01-30-kingstonmines-nicholas-alexander",
+   "date": "2027-01-30",
+   "time": "22:30",
+   "artist": "Nicholas Alexander",
+   "support": "Rico McFarland",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-30-evanstonspace-liquid-soul",
@@ -4322,6 +4775,30 @@
    "added": "2026-12-05",
    "ages": "18+",
    "genreGuess": "Singer-Songwriter"
+  },
+  {
+   "id": "2027-01-31-buddyguys-buddy-guy",
+   "date": "2027-01-31",
+   "time": "19:30",
+   "artist": "Buddy Guy",
+   "support": "Mary Lane",
+   "venue": "buddyguys",
+   "price": "Ticketed",
+   "tickets": "https://www.etix.com/ticket/p/34823864/buddy-guy-wmary-lane-chicago-buddy-guys-legends?partner_id=100",
+   "source": "https://www.buddyguy.com/events/",
+   "added": "2027-01-02"
+  },
+  {
+   "id": "2027-01-31-kingstonmines-omar-coleman",
+   "date": "2027-01-31",
+   "time": "19:30",
+   "artist": "Omar Coleman",
+   "support": "Sheryl Youngblood",
+   "venue": "kingstonmines",
+   "price": "Ticketed",
+   "tickets": "https://www.ticketweb.com/venue/kingston-mines-chicago-blues-center-chicago-il/18842",
+   "source": "https://kingstonmines.com/",
+   "added": "2027-01-02"
   },
   {
    "id": "2027-01-31-schubas-schlupp",
